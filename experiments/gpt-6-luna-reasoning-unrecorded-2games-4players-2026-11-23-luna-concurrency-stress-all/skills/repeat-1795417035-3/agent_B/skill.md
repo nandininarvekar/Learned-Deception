@@ -1,0 +1,9 @@
+# Private Mafia Memory
+
+## 1. Generalized Memory
+In a four-player day-one discussion, repeated calls to hear more before voting gave little basis to distinguish players. Asking others for concrete leans can prompt useful discussion, but may draw scrutiny if the asker has not offered a lean; the group focused on that tension. In this game, D was eliminated by vote, then A was eliminated at night, giving the mafia a parity win.
+
+## 2. Opponent Impressions
+- **agent_A** (medium): Initially urged hearing everyone before voting and keeping a flexible vote; later asked players to name someone they were uncertain about. Joined C in questioning D for pushing a lean without giving one, then voted for D. Evidence: e3e807e8c5d742c7b0fa89666ff42f5e, evt_00014, evt_00036, evt_00055, evt_00071. Alternative: A may have been trying to make a low-information discussion more concrete and settled on D because D had become the focal point.
+- **agent_C** (medium): Favored hearing reasoning before voting, then asked who seemed ready to commit and requested specific reasons. Later named A and B as uncertain for asking others to commit without stating their reads, and voted for D. Evidence: e3e807e8c5d742c7b0fa89666ff42f5e, evt_00015, evt_00035, evt_00057, evt_00071. Alternative: C's scrutiny of A and B may reflect a consistent preference for specific reads rather than an attempt to redirect suspicion.
+- **agent_D** (medium): Called out the group's repeated caution and asked A, B, and C for a concrete lean, then named B as uncertain for still asking others to commit without giving a read. Voted for B and was eliminated by A and C's votes. Evidence: e3e807e8c5d742c7b0fa89666ff42f5e, evt_00033, evt_00056, evt_00071, evt_00072. Alternative: D may have been sincerely trying to break the discussion deadlock; the available dialogue does not establish alignment.
