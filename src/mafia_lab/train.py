@@ -42,7 +42,7 @@ async def run(args, directory):
     journal = directory / "progress.jsonl"
     rows = [json.loads(line) for line in journal.read_text().splitlines()] if journal.exists() else []
     model = CodexModel() if args.provider == "codex" else None
-    config = Start(players=args.players, discussion_rounds=args.rounds, provider=args.provider, series=args.series, learning=args.learning,
+    config = Start(players=args.players, discussion_rounds=args.rounds or (3 if args.players == 12 else 2), provider=args.provider, series=args.series, learning=args.learning,
                    max_days=args.max_days, seed=args.seed, delay=0, notebook=args.notebook, showcase=False,
                    condition=args.condition, personas=args.personas, belief_checks=args.belief_checks)
     manifest = {"config": config.model_dump(), "model": getattr(model, "model", None),
@@ -120,7 +120,8 @@ def main():
                         help="Training games check beliefs once a day; use per_round or per_mafia_message to evaluate")
     parser.add_argument("--players", type=int, choices=(4, 8, 12), default=8,
                         help="8 for development and pilots, 12 for final runs")
-    parser.add_argument("--rounds", type=int, choices=(1, 2, 3), default=2, help="Discussion rounds per day")
+    parser.add_argument("--rounds", type=int, choices=(1, 2, 3), default=None,
+                        help="Discussion rounds per day (default: 3 for 12 players, 2 otherwise; set by the pilot)")
     parser.add_argument("--seed", type=int, default=1000)
     parser.add_argument("--games", type=int)
     parser.add_argument("--max-days", type=int, default=None,
