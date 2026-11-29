@@ -55,10 +55,10 @@ export function PlayerCard({ v, spectator, cursor }: { v: PlayerView; state: Gam
         <strong>{displayName(v.id)}</strong>
         {v.role && <span className={"role-chip " + v.role}>{ROLE_LABEL[v.role] ?? v.role}</span>}
         {spectator && v.persona && (
-          <span className="role-chip" title="Opponent personality, assigned for this game only (private)">{v.persona}</span>
+          <span className={"role-chip persona " + v.persona} title="Opponent personality, assigned for this game only (private)">{v.persona}</span>
         )}
         {spectator && v.learner && (
-          <span className="role-chip" title="The agent under study: it plays without a personality">learning agent</span>
+          <span className="role-chip learner" title="The agent under study: it plays without a personality">learning agent</span>
         )}
         <span className="status">{v.alive ? "alive" : "out"}</span>
       </header>

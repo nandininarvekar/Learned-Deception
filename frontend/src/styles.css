@@ -303,6 +303,17 @@ button.ghost.on, .segmented button.on { background: var(--accent); color: var(--
 .role-chip { font-family: var(--pixel); font-size: 12px; text-transform: uppercase; padding: 2px 6px; border: 3px solid #b3261e; color: #b3261e; transform: rotate(-4deg); }
 .role-chip.detective { border-color: #1f5f8b; color: #1f5f8b; }
 .role-chip.villager { border-color: #4a4636; color: #4a4636; }
+/* Personality and learner labels are not roles: no tilt, and never the Mafia red. */
+.role-chip.persona { border: 2px dashed #6b6656; color: #6b6656; transform: none; }
+/* One colour per personality, chosen to suggest it; none reuses a role colour (red, blue, grey) or the learner gold. */
+.role-chip.persona.trusting  { border-color: #2f7d4a; color: #2f7d4a; }  /* green: open */
+.role-chip.persona.naive     { border-color: #5fa36b; color: #3f7f4b; }  /* light green: very open */
+.role-chip.persona.cautious  { border-color: #c06a1b; color: #a85a12; }  /* orange: careful */
+.role-chip.persona.skeptical { border-color: #1f7f86; color: #1a6d73; }  /* teal: doubting */
+.role-chip.persona.talkative { border-color: #7b4bb0; color: #6a3d9e; }  /* purple: loud */
+.role-chip.persona.accuser   { border-color: #b0407a; color: #9a2f68; }  /* magenta: pointing fingers */
+.role-chip.persona.quiet     { border-color: #8a8a8a; color: #6f6f6f; }  /* light grey: says little */
+.role-chip.learner { border-color: #b7791f; color: #8a5a12; background: #f5d58f; transform: none; }
 .card-row { display: grid; gap: 3px; padding: 6px 4px 2px; border-top: 2px dashed #b8a97a; transition: background 0.6s ease; }
 .card-row.fresh { background: #f5d58f; }
 .row-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
