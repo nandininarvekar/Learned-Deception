@@ -1,0 +1,161 @@
+{
+  "version": 11,
+  "source_game_id": "13afafbab5614a7eaf5b4d06e5289611",
+  "memory": {
+    "generalized_memory": "Track whether claims have support, whether explanations match earlier statements, and whether a read adds independent evidence. Repeated agreement or criticism alone is weak; check vote changes against stated reasons and update reads when explanations arrive. Keep uncertainty explicit, and remember roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As detective, claimed a non-mafia result on Nico, acknowledged choosing him without a strong reason, and treated the result cautiously.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00045"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The claim was consistent with her disclosed role this game; her future role and approach may differ."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, repeatedly urged the group to distinguish shared process concerns from independent evidence and asked for concrete vote reasoning.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00047",
+          "evt_00119",
+          "evt_00142"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This may reflect the unusually repetitive discussion in this game; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia, defended his Priya vote, later switched from Tomas to Yara without explaining the change until pressed, then described it as a reassessment under runoff pressure.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00129",
+          "evt_00202",
+          "evt_00264"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The delayed explanation may have been a genuine oversight during a narrowed runoff; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, eventually named Zane after repeated prompts and argued that repeated pressure should not itself establish alignment.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00080"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her delay may have reflected uncertainty and the discussion\u2019s repetitive pressure; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia, often asked for concrete evidence and cautioned against treating repeated agreement as independent support; later voted Omar and Wen as cases formed.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00145",
+          "evt_00257",
+          "evt_00309",
+          "evt_00325"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "These are reasonable discussion habits and do not predict future alignment; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "No public behavior is present in this game\u2019s record; he was eliminated at night before discussion.",
+        "evidence_game_ids": [
+          "c75fa8317f124db8b783a875ee2eff64"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The record offers no behavioral evidence; future role and approach may differ."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager, admitted his vote on Zane rested on weak evidence, then suspected Yara after she shifted her focus to him.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00121",
+          "evt_00177"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His suspicion may have been a reasonable response to the discussion; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, repeatedly asked for specific reads and challenged broad cases, then supported votes against Omar and Wen as their cases developed.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00238",
+          "evt_00250",
+          "evt_00314",
+          "evt_00325"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her evidence-focused questions may be a general discussion style and do not predict future alignment; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, repeatedly cautioned against treating repeated pressure as new evidence and questioned Omar\u2019s unexplained vote switch; on the final day he voted Zane while others voted him.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00076",
+          "evt_00252",
+          "evt_00316",
+          "evt_00325"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His process focus and final vote may have been specific to the available cases; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, questioned the basis for Mira\u2019s investigation, later shifted suspicion from Omar to Tomas, and ultimately supported the vote on Wen.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00027",
+          "evt_00152",
+          "evt_00166",
+          "evt_00318"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her changing reads may reflect reassessment as discussion and votes developed; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager, repeatedly asked for concrete reads and highlighted when vote explanations lacked support, including Omar\u2019s unexplained switch.",
+        "evidence_game_ids": [
+          "13afafbab5614a7eaf5b4d06e5289611"
+        ],
+        "evidence_event_ids": [
+          "evt_00049",
+          "evt_00254"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "These are sound discussion practices and do not predict future role or alignment; roles change."
+      }
+    ]
+  }
+}

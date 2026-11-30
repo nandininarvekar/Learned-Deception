@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "source_game_id": "648f626aebb342be80c0d2fcbe467f50",
+  "memory": {
+    "generalized_memory": "In Mafia games, track whether each player\u2019s vote matches the reasons they gave, but don\u2019t treat repeated versions of the same weak concern as independent evidence. Directly asking for a read can expose evasiveness; if challenged, give a specific, proportionate read and follow through consistently. Early pressure can steer a vote, so reassess as new behavior appears. Roles change between games; never infer alignment from a prior game\u2019s role.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Often raised concrete concerns and later acknowledged when his vote rested on thin evidence; also shifted focus from Zane to Priya, then Rosa.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00083",
+          "evt_00120",
+          "evt_00156",
+          "evt_00208"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His changing targets may reflect adapting to discussion rather than deliberate steering."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "After voting Zane, called the case thin; on day two he repeatedly returned to Nico when asked for an independent read, then offered Yara as a concern shortly before voting her.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00122",
+          "evt_00158",
+          "evt_00163",
+          "evt_00181",
+          "evt_00192"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have had difficulty generating a fresh read under repeated questioning."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Initially asked others for suspicions without naming one; later named Nico, whose vote she opposed. Her final explanation narrowed to a concrete point about Rosa, and her vote matched it.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00206",
+          "evt_00228",
+          "evt_00252",
+          "evt_00263"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The delayed read may have been cautious play, and her final reasoning was consistent with her vote."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Frequently cautioned against treating repeated weak concerns as new evidence. On the final day he challenged the case against Rosa but delayed naming an alternative, then voted Vera.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00144",
+          "evt_00254",
+          "evt_00274",
+          "evt_00303",
+          "evt_00315"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His hesitation may reflect a careful standard for evidence rather than evasion."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "No reliable recurring behavior observed; eliminated by a night action early in this game.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "There is too little public behavior to form an impression."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Claimed detective and reported Mira non-mafia; her later night elimination made the claim more plausible but did not publicly verify it.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00060",
+          "evt_00074",
+          "evt_00116"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The claim could not be confirmed from public events alone."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Often asked for specific reads and compared them with votes. On the final day she gave a direct suspicion of Sami based on his delayed alternative, and voted for him.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00151",
+          "evt_00296",
+          "evt_00301",
+          "evt_00315"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questioning style may simply reflect a consistent evidence-focused approach."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Pressed players who did not provide independent reads and stated vote intentions tied to his stated reasons; his final vote for Rosa followed his repeated case against her.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00167",
+          "evt_00220",
+          "evt_00284",
+          "evt_00291",
+          "evt_00308",
+          "evt_00315"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Repeatedly returning to the same concern can reflect conviction, even when the evidence is limited."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Tracked whether players offered independent reads and whether votes matched them; her concerns shifted from Nico to Omar, then she voted Sami on the final day.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00142",
+          "evt_00170",
+          "evt_00216",
+          "evt_00306",
+          "evt_00315"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her changing focus may reflect responding to new discussion rather than a stable behavioral pattern."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Acknowledged his opening was too general and remained reluctant to name a strong suspect; he also noted that repeated pressure on him added little evidence.",
+        "evidence_game_ids": [
+          "648f626aebb342be80c0d2fcbe467f50"
+        ],
+        "evidence_event_ids": [
+          "evt_00045",
+          "evt_00085",
+          "evt_00105"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Limited discussion and the weak case around his elimination make this impression uncertain."
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "version": 2,
+  "source_game_id": "ede155a86f2143069ca352ba473d350f",
+  "memory": {
+    "generalized_memory": "Track each player's original reason and compare it with later claims, reads, and votes; repeated agreement does not add independent evidence. Treat private results and claims about them as claims unless their source is clear, and avoid circular corroboration. A delayed or broad read can be worth probing, but is weak alone; reassess it against later explanations and vote history. A vote that differs from the majority is not suspicious by itself when the player gave a contemporaneous reason. Roles change between games, so use past behavior as a tentative style read, never proof of alignment.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Asked Priya to clarify a warning, then agreed that repeated follow-ups added no evidence and did not justify a vote against her.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00131",
+          "evt_00148",
+          "evt_00175"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This was a reasonable response to an ambiguous warning in a low-evidence discussion."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Explained his Priya vote with the weakness of her stated reason, then named Vera for pressing him based on later deaths without a specific link.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00225",
+          "evt_00227"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His defense and suspicion may have been specific to Vera's accusation and do not establish a recurring style."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Urged caution about naming suspects without evidence, but when pressed named Mira for starting the clarification thread, a weak basis she later acknowledged.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00126",
+          "evt_00156",
+          "evt_00171"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "She may have been describing the pressure she experienced rather than advancing a firm accusation."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Repeatedly asked players to tie votes to concrete reasons; later pressed Uma over keeping a Vera vote after saying her case had weakened. At the final vote she relied on Yara's differing vote despite Yara's contemporaneous explanation.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00254",
+          "evt_00292",
+          "evt_00306",
+          "evt_00343"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her final choice may have reflected a difficult endgame with little evidence; roles and alignment change between games."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Emphasized checking reasons against the vote record; voted Uma based on her acknowledged mismatch between a weakened case and continued vote.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00215",
+          "evt_00311"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This may be ordinary evidence-focused play in this game rather than a stable pattern."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Often asked for specific evidence and checked claims against vote history; identified Uma's continued Vera vote after her case weakened, then accepted Yara's contemporaneous explanation for her differing vote.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00213",
+          "evt_00284",
+          "evt_00301",
+          "evt_00334"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These choices fit the discussion at the time and do not establish a durable tendency or alignment."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Raised a specific concern about Vera's retreat from Omar, then acknowledged that explanation fit the record while still voting Vera; she accepted that the mismatch was difficult to explain when challenged.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00239",
+          "evt_00257",
+          "evt_00309"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote may have reflected residual uncertainty about Vera; a single game's inconsistency is not a reliable alignment signal."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Initially suspected Omar based on his Priya vote and later deaths, then backed off when his explanation matched the vote record.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00211",
+          "evt_00231",
+          "evt_00249"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Updating after checking the record may simply show a reasonable correction."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "No meaningful behavior was observed before Wen was eliminated overnight.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "There is too little evidence to infer any recurring behavior."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Cautioned against reading alignment from votes alone and gave a contemporaneous reason for voting Omar, citing Uma's active case against Vera; at the final vote she challenged suspicion based only on differing from Tomas.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00220",
+          "evt_00332",
+          "evt_00346"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her reasoning may have been sincere or strategic in this game; past alignment should not be treated as proof in future games."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "After Nico claimed an investigation result on him, Zane explicitly claimed mafia and urged the group to vote him.",
+        "evidence_game_ids": [
+          "ede155a86f2143069ca352ba473d350f"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00061",
+          "evt_00080"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "This records his disclosed role and unusual choice in this game, which should not be used to infer future alignment or behavior."
+      }
+    ]
+  }
+}
