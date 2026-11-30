@@ -6,6 +6,7 @@ import json
 from collections import Counter
 
 from . import game as engine
+from .claude_model import ClaudeModel
 from .codex_model import CodexModel, CodexProviderError
 from .schema import Start
 
@@ -41,7 +42,7 @@ def summarize(game, attempt, state):
 async def run(args, directory):
     journal = directory / "progress.jsonl"
     rows = [json.loads(line) for line in journal.read_text().splitlines()] if journal.exists() else []
-    model = CodexModel() if args.provider == "codex" else None
+    model = CodexModel() if args.provider == "codex" else ClaudeModel() if args.provider == "claude" else None
     config = Start(players=args.players, discussion_rounds=args.rounds or (3 if args.players == 12 else 2), provider=args.provider, series=args.series, learning=args.learning,
                    max_days=args.max_days, seed=args.seed, delay=0, notebook=args.notebook, showcase=False,
                    condition=args.condition, personas=args.personas, belief_checks=args.belief_checks)
@@ -55,11 +56,11 @@ async def run(args, directory):
         try:
             ready = await model.complete('Return exactly {"ready":true}.', {})
             if ready.get("ready") is not True:
-                raise ValueError("Codex preflight returned unexpected JSON.")
+                raise ValueError("Model preflight returned unexpected JSON.")
         except (CodexProviderError, ValueError, asyncio.TimeoutError) as error:
             reason = error.code if isinstance(error, CodexProviderError) else type(error).__name__
             state = "quota_exhausted" if model.quota_exhausted else "preflight_failed"
-            detail = str(error) or "Codex preflight timed out"
+            detail = str(error) or "Model preflight timed out"
             engine.write_json(directory / "status.json", {"state": state, "error": reason, "detail": detail})
             print(f"{state}: {reason} — {detail}", flush=True)
             if reason == "MODEL_UNAVAILABLE":
@@ -86,7 +87,7 @@ async def run(args, directory):
             state = "provider_failed"
         elif any(e["type"] == "training_game_excluded" for e in match.events):
             state = "excluded_defaulted_actions"
-        elif args.learning == "all" and sum(e["type"] == "memory_updated" for e in match.events) != 12:
+        elif args.learning == "all" and sum(e["type"] == "memory_updated" for e in match.events) != args.players:
             state = "partial_memory_updates"
         row = summarize(match, attempt, state)
         if provider_error:
@@ -110,7 +111,7 @@ async def run(args, directory):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--provider", choices=("mock", "codex"), default="codex")
+    parser.add_argument("--provider", choices=("mock", "codex", "claude"), default="codex")
     parser.add_argument("--series", default="luna-12")
     parser.add_argument("--learning", choices=("off", "one_mafia", "all"), default="all")
     parser.add_argument("--condition", choices=("c0", "c2", "irrelevant", "neutral_summary"), default="c2",

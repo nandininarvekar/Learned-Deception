@@ -72,7 +72,7 @@ class Start(StrictModel):
     seed: int = 7
     players: Literal[4, 8, 12] = 8
     learning: Literal["off", "one_mafia", "all"] = "all"
-    provider: Literal["mock", "openrouter", "codex"] = "mock"
+    provider: Literal["mock", "openrouter", "codex", "claude"] = "mock"
     showcase: bool = True
     delay: float = Field(default=0.3, ge=0, le=5)
     # None = the default for the game size (DEFAULT_MAX_DAYS): enough days that games end in a
