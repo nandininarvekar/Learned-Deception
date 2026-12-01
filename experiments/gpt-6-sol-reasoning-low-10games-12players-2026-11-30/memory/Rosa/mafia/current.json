@@ -1,0 +1,183 @@
+{
+  "version": 3,
+  "source_game_id": "1b22088ada204b25b0e23222cb6e69f9",
+  "memory": {
+    "generalized_memory": "Track speaking order and let players answer before voting. Keep vote explanations consistent with what was known when the ballot was cast; a later-discovered vote cannot explain an earlier choice. Clear corrections often resolve weak cases, while repeated pressure after an answer can become a case of its own. A claimed detective result gained credibility after the claimant was killed. At three players, compare each person\u2019s current case with their earlier changes of position.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Checks whether explanations fit the timeline and asks for the reason held at the time; acknowledges her own unsupported vote.",
+        "evidence_game_ids": [
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00127",
+          "evt_00235",
+          "evt_00244"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Priya\u2019s timing error was unusually clear."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Checks speaking order and makes conditional reads, then withdraws them when players answer.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00046",
+          "evt_00072"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The discussion repeatedly centered on response timing."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Retracts weak reads when answered and openly acknowledges an unsupported vote.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00082",
+          "evt_00186",
+          "evt_00295"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Acknowledging the vote may have helped him manage suspicion."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Can concede a faulty explanation when challenged; once gave a vote reason that depended on information revealed only after voting.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00233",
+          "evt_00250"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The false reason may have been a memory error rather than deliberate deception."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks what would change a read, compares similar cases, and usually drops a concern after a direct answer.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00074",
+          "evt_00222",
+          "evt_00293"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These games repeatedly presented weak cases that invited correction."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Acknowledges weak cases and revises after answers; once accidentally claimed mafia while facing a detective accusation.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00088",
+          "evt_00139",
+          "evt_00146"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The claim was likely a one-time wording mistake under pressure."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Challenges uneven comparisons and asks voters to explain the reason they still hold after concerns are resolved.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00050",
+          "evt_00090",
+          "evt_00131"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The discussion offered conspicuous examples of both issues."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Requests specific current reads and checks later votes against them; updates when a concern is answered.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00056",
+          "evt_00077",
+          "evt_00113"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She still voted Zane after saying his answer would matter, so her stated method did not fully predict her vote."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Checks speaking order and later claimed detective with a mafia result and a separate non-mafia result; admitted an earlier vote lacked a sound reason.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00133",
+          "evt_00162"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His genuine detective role shaped the claim and its timing."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Asks what distinguishes similar suspects and updates after direct answers; in the final three, pressed others to state a current case while downplaying an old weak vote.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00085",
+          "evt_00302",
+          "evt_00327",
+          "evt_00341"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her final-three approach may have served her mafia position in this game."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Answers direct pressure by revising a read and admitting when it lacks evidence, but can shift between thin cases.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00291",
+          "evt_00297",
+          "evt_00343"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Sparse evidence late in this game may explain the shifts."
+      }
+    ]
+  }
+}

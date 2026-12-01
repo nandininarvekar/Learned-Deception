@@ -1,0 +1,184 @@
+{
+  "version": 7,
+  "source_game_id": "2a4178efd5824f99a4b82e149a193dd1",
+  "memory": {
+    "generalized_memory": "Ask for a specific read, what would change it, and whether the speaker follows through. Compare votes with answers available at the ballot, but treat a mistaken vote or an admission of error as evidence to investigate, not proof of alignment. Check speaking order before voting on a claimed contradiction. A specific detective result deserves substantial weight, especially when later events support it. Avoid a unanimous thin case: test separate suspects and notice when someone reopens a resolved question without new evidence. Apply that test consistently; mafia can also correctly challenge weak reasoning.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Gives specific detective accounts and checks whether votes fit answered concerns.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00067",
+          "evt_00123",
+          "evt_00203"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her detective role supplied concrete information; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Can drop an answered concern and question quick agreement on a thin case. In this game he clarified his detective result late; his subsequent death strengthened it.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00088",
+          "evt_00179",
+          "evt_00214"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His detective role supplied information; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Can answer a challenge and explain a vote switch, though he may withhold his own read until pressed. His runoff explanation was repeatedly reopened in this game.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00168",
+          "evt_00222",
+          "evt_00254",
+          "evt_00319"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have needed time to form a read; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Challenges whether a vote still fits its stated reason and presses for a new reason when an answered question is reopened.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00252",
+          "evt_00220",
+          "evt_00321"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote record made both inconsistencies visible; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Can withdraw a concern after an answer, but may join a thin consensus. He accepted Omar's runoff explanation and pressed Vera on her remaining reason.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00069",
+          "evt_00237",
+          "evt_00256"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The answers may have genuinely resolved his concerns; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Asks for specific reasons but can keep a vote after the target answers. Here he promised to set aside his Omar concern if answered, then voted Omar.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00133",
+          "evt_00160",
+          "evt_00168",
+          "evt_00191"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Omar's answer may have raised a separate concern for him; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Checks votes against stated reasons, but in this game misstated speaking order when building a case against Sami and did not correct it before the ballot.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00277",
+          "evt_00088",
+          "evt_00090",
+          "evt_00103"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The order error may have been an honest mistake; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "States what would change her read, but can retain a vote after its reason is answered. She later admitted no reason remained for her Omar vote.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00084",
+          "evt_00261",
+          "evt_00218",
+          "evt_00242"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The admission may reflect an honest voting mistake; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Revises reads under questioning and asks why similar behavior is treated differently. Here he reopened Omar's explained runoff switch and became the decisive vote target.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00225",
+          "evt_00229",
+          "evt_00309",
+          "evt_00328"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have sought clarification about whether Vera still concerned Omar; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Tracks whether reasons fit votes and can press a fair comparison. Here she challenged Zane's repeated question, then treated Wen's similar reopening as her strongest concern.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00250",
+          "evt_00298",
+          "evt_00300",
+          "evt_00314"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The exchanges offered plausible concerns, and roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Can clarify a question and set aside an answered concern. Here he questioned Wen's runoff choice despite giving the same explanation for his own, then withdrew the concern when challenged.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1"
+        ],
+        "evidence_event_ids": [
+          "evt_00272",
+          "evt_00290",
+          "evt_00307",
+          "evt_00317"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have sincerely wanted Wen's account before comparing the votes; roles change."
+      }
+    ]
+  }
+}

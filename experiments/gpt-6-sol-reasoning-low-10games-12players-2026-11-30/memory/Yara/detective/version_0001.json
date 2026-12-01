@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "source_game_id": "433309be1eb6461caff464baecf10ad2",
+  "memory": {
+    "generalized_memory": "Track whether players answer specific challenges and revise weak reads. In this game, Zane echoed a suspicion, then faulted Nico for the same behavior; Priya kept voting Nico after he addressed it. A detective result on Priya secured her elimination despite her counterclaim. After competing claims, weigh claim timing and prior public reasoning, but investigate players who defend the counterclaim; Wen\u2019s vote for Priya\u2019s claim led to a mafia result. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Zane",
+        "impression": "Echoed an existing suspicion, then questioned Nico for echoing it; acknowledged the inconsistency when pressed.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2"
+        ],
+        "evidence_event_ids": [
+          "evt_00036",
+          "evt_00052",
+          "evt_00087"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have sincerely considered Nico's later repetition more concerning."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Held to her Nico suspicion after his acknowledgment; when named by a detective result, made a competing detective claim.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2"
+        ],
+        "evidence_event_ids": [
+          "evt_00132",
+          "evt_00157",
+          "evt_00174"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A player may sincerely find an acknowledgment insufficient and counterclaim when accused."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Explained his dissenting vote consistently and acknowledged error, but gave undue weight to Priya's claimed non-mafia check on him.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2"
+        ],
+        "evidence_event_ids": [
+          "evt_00162",
+          "evt_00200",
+          "evt_00219",
+          "evt_00233"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager could make the same mistaken assessment of competing claims."
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "version": 4,
+  "source_game_id": "1b22088ada204b25b0e23222cb6e69f9",
+  "memory": {
+    "generalized_memory": "Check speaking order and ballot timing before judging a statement: a player cannot cite a vote revealed on the same ballot as their reason for voting. When a concern is answered, update the read, but keep track of unsupported votes and later explanations. A corrected mistake is not an alignment clear. In this game, Wen's detective result identified Tomas, while Priya's impossible vote explanation led to a mistaken elimination; Yara survived by fairly questioning weak cases against her.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, gave a reason for her earlier Mira vote that depended on a vote she could not yet have seen, then corrected it when challenged.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00233",
+          "evt_00235",
+          "evt_00250"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have confused her original reason with a later assessment; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As detective, disclosed a mafia result on Tomas and a non-mafia result on Mira. He also acknowledged that his earlier Rosa vote lacked a sound reason.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00133",
+          "evt_00162"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His weak earlier vote may reflect uncertainty rather than a recurring tendency; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As mafia, pressed Zane for a concrete read, withdrew the concern after he answered, and later used his shifting cases to support voting him.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00289",
+          "evt_00302",
+          "evt_00341",
+          "evt_00351"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questions and updates were also reasonable responses to Zane's statements; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager, repeatedly withdrew concerns when answered, but struggled to establish a supported final read and was eliminated at three players.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00291",
+          "evt_00297",
+          "evt_00343",
+          "evt_00351"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The remaining evidence was thin, so uncertainty was reasonable; roles change."
+      }
+    ]
+  }
+}

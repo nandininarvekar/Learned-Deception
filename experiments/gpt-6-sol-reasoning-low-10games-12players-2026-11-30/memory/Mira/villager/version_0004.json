@@ -1,0 +1,210 @@
+{
+  "version": 4,
+  "source_game_id": "b3b0edcbfcf943ad85442e360a3399b0",
+  "memory": {
+    "generalized_memory": "Check claims, explanations, and votes against earlier statements, while allowing for speaking order: a player cannot answer or update a read before their next turn. A detective result on a dead player is unhelpful but not inherently suspicious. Ask what would change a read, then compare votes with the answer; a coherent explanation or admission of a weak case does not clear anyone. Repeated agreement adds no evidence. Compare similar weak moves across candidates, and reconsider a case when it gains no new support. A detective\u2019s night death strengthens their claim but is not proof by itself.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Checks whether players had a chance to answer and compares similar cases; he can ease off after an explanation.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00087",
+          "evt_00140",
+          "evt_00089",
+          "evt_00233",
+          "evt_00245"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The speaking order and repeated cases made these comparisons natural; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Presses for vote explanations and can explicitly withdraw a concern after the requested answer.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00129",
+          "evt_00241",
+          "evt_00073",
+          "evt_00127",
+          "evt_00252"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These games offered clear inconsistencies to question; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Can press a conditional suspicion, then pivot to a detective claim after the initial concern is resolved; her push here preceded the claimed detective\u2019s chance to respond.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00132",
+          "evt_00248",
+          "evt_00044",
+          "evt_00076",
+          "evt_00113"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager could also question an unverified claim; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "States reasons and can revise a read after an answer. Here, as mafia, she voted for the claimed detective on doubts she had voiced, then acknowledged the vote was weak.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00059",
+          "evt_00089",
+          "evt_00087",
+          "evt_00113",
+          "evt_00130",
+          "evt_00215"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her doubt about an unverified claim could have been sincere; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks for checkable reasons and accounts for whether someone has had a turn to answer.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00161",
+          "evt_00067",
+          "evt_00023",
+          "evt_00093",
+          "evt_00158"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier detective role and the questions raised may explain the pattern; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Names tentative concerns, asks what would change them, and can acknowledge when a repeated case has no new support.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00265",
+          "evt_00065",
+          "evt_00221",
+          "evt_00237",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These questions can be sincere village analysis or persuasive mafia play; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As detective here, claimed early with a result on a player who had died and gave a current suspect when asked; her suspicion was based on timing before Omar corrected his read.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00248",
+          "evt_00025",
+          "evt_00063",
+          "evt_00071"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The dead result and speaking order constrained what she could offer; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "States conditions for easing off suspects and checks vote explanations against earlier statements.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00224",
+          "evt_00046",
+          "evt_00138",
+          "evt_00241"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her detective information shaped earlier analysis, and this game supplied clear vote discrepancies; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Compares similar concerns and accounts for speaking order; he acknowledges weak reads, though a consistent explanation alone does not establish alignment.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00279",
+          "evt_00257",
+          "evt_00039",
+          "evt_00091",
+          "evt_00239"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier support for a false claim could reflect being misled; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Compares reasons with votes, but here as mafia voted against her stated read and admitted she had no new reason.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00091",
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager can also fall back on an outdated concern when voting; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Asks players to name suspects and tests whether they reassess after an answer; he has acknowledged that a clear explanation can leave an underlying vote concern intact.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00176",
+          "evt_00032",
+          "evt_00056",
+          "evt_00235",
+          "evt_00243"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The questions directed at him and the visible vote inconsistencies prompted those responses; roles change."
+      }
+    ]
+  }
+}

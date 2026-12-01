@@ -1,0 +1,167 @@
+{
+  "version": 5,
+  "source_game_id": "799b220537aa44eea462f696e3213622",
+  "memory": {
+    "generalized_memory": "Compare each vote with what its voter said before the ballot. When two players make the same questionable vote, ask what distinguishes their reasons and when each reconsidered. An admission made before new evidence can matter, but it does not clear the voter: Omar later accepted Rosa's reason for voting Vera, voted Rosa alongside Vera, and could not explain why Rosa was the better choice (evt_00241, evt_00261, evt_00290). Check whether a proposed alternative is stronger before moving a vote.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As detective, gave night-specific results and urged the table to assess later votes using evidence available when cast.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00123",
+          "evt_00169"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her investigative role supplied evidence unavailable in ordinary discussion; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Revises a concern after an answer and questions rapid agreement on a thin case.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00065",
+          "evt_00088"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This can be sincere or strategic in a future role."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Acknowledged a mistaken vote before a detective claim, but later voted against Rosa after accepting her reason to suspect Vera and could not justify Rosa as the better choice.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00119",
+          "evt_00241",
+          "evt_00261",
+          "evt_00290"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A future inconsistent vote may be an honest error; judge its stated reasons in that game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Explained and updated her Nico concern, then compared Omar's and Vera's similar votes using when each reconsidered.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00230",
+          "evt_00252"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A sound comparison does not establish future alignment."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Dropped an answered concern and pressed for a distinction between similar votes; her slight Vera lean rested on when Vera and Omar reconsidered.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00049",
+          "evt_00224",
+          "evt_00245"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Responsive reassessment can occur in any role."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Dropped his Zane concern after an answer, but shifted to Priya on a thin case and ultimately voted Tomas.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00058",
+          "evt_00069",
+          "evt_00103"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The final vote may reflect a changed read that was not publicly explained."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As mafia, dropped an answered Zane concern but kept a Priya vote after her answer; when confronted with a detective result, asked about the investigation choice without answering the result.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00061",
+          "evt_00103",
+          "evt_00133",
+          "evt_00146"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A residual concern or question about an investigation can be sincere in another game."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Requested specific suspicions and revisable reasons, questioned quick convergence on Priya, then compared Omar's and Vera's votes and pressed Omar on his later Rosa vote.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00086",
+          "evt_00228",
+          "evt_00277"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Careful questioning is possible in any role."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia, accepted Zane's answer but retained a Priya vote after Priya answered; reconsidered only after Mira's claim and later voted Rosa alongside Omar.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00054",
+          "evt_00103",
+          "evt_00220",
+          "evt_00261"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The timing of reconsideration alone is a slight distinction and may be innocent in another game."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Asked for current reads, compared similar votes on the same standard, and later challenged Omar's vote against Rosa after he accepted her reasoning.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00160",
+          "evt_00270",
+          "evt_00298"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These questions do not predict her role."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Explained his repeated question and updated after Omar answered; later tested whether Omar's Rosa vote matched his stated reasoning.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622"
+        ],
+        "evidence_event_ids": [
+          "evt_00051",
+          "evt_00238",
+          "evt_00272",
+          "evt_00294"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Prompt explanations and vote checks can occur across roles."
+      }
+    ]
+  }
+}

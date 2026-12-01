@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "source_game_id": "b3b0edcbfcf943ad85442e360a3399b0",
+  "memory": {
+    "generalized_memory": "Track when each player had a chance to answer. Attacking someone for silence before their next turn, or for a read made before new information arrived, can backfire. Keep votes consistent with stated reads; explain any change before voting. A vote against a claimed detective remains scrutinized after the detective dies, even when the original claim gave little useful information. In this loss, my Uma vote remained the case against me through day 3.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Checks whether accusations respect speaking order and compares later votes with earlier reads.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00089",
+          "evt_00132",
+          "evt_00212"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These questions may reflect the clear inconsistencies in this game rather than a stable habit."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Willing to retract a read publicly when its basis is answered, then scrutinizes votes that contradict stated reads.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00073",
+          "evt_00127",
+          "evt_00160"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The correction may have been unusually easy because Zane answered directly."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Pressed a claimed detective based on an unhelpful result and a suspicion that became outdated; the push drew votes against her.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00076",
+          "evt_00089",
+          "evt_00113"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This may have been specific to her mafia role and Uma's dead-target result."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks what evidence would change a read and notices when a player has not had another chance to speak.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00023",
+          "evt_00093",
+          "evt_00158"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The discussion structure may have made those timing checks especially salient."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Can acknowledge a weak case and revise it when challenged, while continuing to compare stated reasons with votes.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00221",
+          "evt_00237",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His revision may reflect the lack of new evidence against me in this game."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Claimed detective early and gave a result on the player killed that night; later named a suspect based on discussion timing.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00063"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The early claim may have been driven by her detective role and the unlucky death of her target."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Requests testable current reads and updates assessments when a concern is answered.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00046",
+          "evt_00078",
+          "evt_00241"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The available cases each had a direct answer that made revision natural."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Challenges repeated accusations that ignore speaking order and asks what distinguishes one suspect from others.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00067",
+          "evt_00091",
+          "evt_00239"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Several players raised the same timing issues, so this may be game specific."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Voted against her stated read without a new reason and acknowledged the inconsistency when questioned.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This may reflect one mistaken vote or her mafia role, not a recurring pattern."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Answers direct pressure with a specific counterread and tests whether others reassess after the answer.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00056",
+          "evt_00069",
+          "evt_00235"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The early pressure on him created a particularly clear opportunity to do this."
+      }
+    ]
+  }
+}

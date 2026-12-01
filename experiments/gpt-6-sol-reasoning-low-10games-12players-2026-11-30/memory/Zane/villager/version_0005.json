@@ -1,0 +1,246 @@
+{
+  "version": 5,
+  "source_game_id": "c75a0f85c9194ae1bda26fdb60add95a",
+  "memory": {
+    "generalized_memory": "Check votes against stated reads, especially after a player answers or withdraws a concern. Compare similar conduct across players and give each person a chance to respond. Acknowledged mistakes and weak votes warrant scrutiny but do not establish alignment. In this game, several mafia players gave reasonable corrections while villagers made inconsistent votes; avoid treating either behavior as a role tell. An unchallenged detective claim with a living result can guide a vote, but it does not clear other players.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Revises reads when challenged, but has voted on a concern she had called weak. Here she reopened an answered case after Nico died, then acknowledged his death added no evidence.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00198",
+          "evt_00088",
+          "evt_00112",
+          "evt_00234",
+          "evt_00014",
+          "evt_00151",
+          "evt_00224",
+          "evt_00245"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her weak vote and reopened question may reflect uncertainty rather than a stable habit."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Revises reads after answers and asks others to distinguish similar conduct, though some earlier cases applied unevenly. Here he challenged votes on weakened cases and accepted Priya's answer.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00152",
+          "evt_00188",
+          "evt_00089",
+          "evt_00233",
+          "evt_00245",
+          "evt_00131",
+          "evt_00153",
+          "evt_00186"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote record gave him unusually clear comparisons."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Asks for concrete reads and can withdraw a concern after an answer. Here he distinguished a weak retained concern from a withdrawn one, but later pressed Mira on an old case despite having made a weak vote himself.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00250",
+          "evt_00255",
+          "evt_00048",
+          "evt_00073",
+          "evt_00252",
+          "evt_00141",
+          "evt_00193",
+          "evt_00243"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His distinctions may have been sincere and his weak vote a hasty choice; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Presses concerns that sometimes weaken under comparison, then often acknowledges the correction. Here she conceded that Tomas's weak vote was no more suspicious than others' and later claimed detective with one living non-mafia result.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00248",
+          "evt_00262",
+          "evt_00076",
+          "evt_00232",
+          "evt_00251",
+          "evt_00261"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have been testing a tentative read under time pressure."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "States what would change her read and sometimes eases off after answers. Here she corrected her Sami read, but later voted Sami after saying his answer resolved her concern.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00059",
+          "evt_00344",
+          "evt_00130",
+          "evt_00215",
+          "evt_00250",
+          "evt_00063",
+          "evt_00277",
+          "evt_00291"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have retained an unstated concern when voting; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks for testable reasons and checks votes against stated reads. Here he explained why his weak Rosa vote differed from Wen's vote after withdrawing that read.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00054",
+          "evt_00216",
+          "evt_00158",
+          "evt_00169",
+          "evt_00149",
+          "evt_00272"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote record made that distinction available to anyone."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Often asks for reads before giving his own and can revise a challenged case. Here he acknowledged his weak Zane vote, then raised questions about Priya and Mira that others also found fair.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00275",
+          "evt_00221",
+          "evt_00237",
+          "evt_00254",
+          "evt_00138",
+          "evt_00164",
+          "evt_00235"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The questions may have reflected sincere uncertainty rather than a recurring tactic; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Presses for specific reads and revisions. In this game she died before speaking.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00285",
+          "evt_00255",
+          "evt_00025",
+          "evt_00063",
+          "evt_00124",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This game provides no new speaking behavior to assess."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asks for current, checkable reads and revises concerns after answers. Here she moved off Rosa after Rosa explained herself, though she later voted Zane after he also revised his read.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00224",
+          "evt_00142",
+          "evt_00046",
+          "evt_00225",
+          "evt_00241",
+          "evt_00077",
+          "evt_00113"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have retained a weak concern about Zane despite his answer."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Questions whether cases distinguish their targets from others and accepts corrections. Here he admitted voting Rosa after saying he had moved off her, then asked Omar to compare their votes.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00279",
+          "evt_00344",
+          "evt_00039",
+          "evt_00091",
+          "evt_00239",
+          "evt_00135",
+          "evt_00174",
+          "evt_00176"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His unexplained vote may have been a one-time mistake."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Usually checks whether reasons match votes and updates after answers, but has made votes that conflicted with stated reads. Here she pressed for fair comparisons and was eliminated after acknowledging she lacked a strong case.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00085",
+          "evt_00346",
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167",
+          "evt_00038",
+          "evt_00237",
+          "evt_00274",
+          "evt_00301"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her vote choices may reflect uncertainty at the deadline rather than a stable pattern; roles change."
+      }
+    ]
+  }
+}
