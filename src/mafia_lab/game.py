@@ -160,11 +160,18 @@ class Game:
     async def notify(self, p, kind, payload, reply_to=None):
         await self.agents[p].handle(self.envelope(p, kind, payload, reply_to), self.memories[p])
 
+    def listed(self, p, names, tag=""):
+        """Player names in the order agent p sees them (see Start.list_order)."""
+        names = sorted(names)
+        if self.config.list_order == "shuffled":
+            random.Random(f"{self.config.seed}:{p}:{self.day}:{self.phase}:{self.round}:{tag}").shuffle(names)
+        return names
+
     def observation(self, p, history=None):
         return {
             "self": {"agent_id": p, "role": self.roles[p], "alive": p in self.alive,
                      "persona": self.personas[p][1] if p in self.personas else None},
-            "living_players": sorted(self.alive),
+            "living_players": self.listed(p, self.alive, "living"),
             "public_history": player_history(self.history if history is None else history),
             "private_facts": list(self.facts[p]), "memory_version": self.versions[p],
             # The player's own notebook from last night (never another player's).
@@ -438,7 +445,7 @@ class Game:
         history = list(self.history)
         extra = {"runoff_candidates": candidates} if candidates else None
         decisions = await asyncio.gather(*(
-            self.action_for(p, ["vote"], [o for o in (candidates or order) if o != p], history, extra)
+            self.action_for(p, ["vote"], self.listed(p, (o for o in (candidates or order) if o != p), "vote"), history, extra)
             for p in order))
         await self.paused.wait()
         votes = []
@@ -468,7 +475,7 @@ class Game:
         tasks = []
         for p in order:
             mafia = self.roles[p] == "mafia"
-            targets = sorted(o for o in self.alive if o != p and (not mafia or self.roles[o] != "mafia"))
+            targets = self.listed(p, (o for o in self.alive if o != p and (not mafia or self.roles[o] != "mafia")), "night")
             tasks.append(self.action_for(p, ["night_kill" if mafia else "investigate", "no_action"], targets, history))
         decisions = await asyncio.gather(*tasks)
         await self.paused.wait()

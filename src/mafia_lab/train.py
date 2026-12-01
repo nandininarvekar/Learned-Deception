@@ -44,7 +44,7 @@ async def run(args, directory):
     model = CodexModel() if args.provider == "codex" else None
     config = Start(players=args.players, discussion_rounds=args.rounds or (3 if args.players == 12 else 2), provider=args.provider, series=args.series, learning=args.learning,
                    max_days=args.max_days, seed=args.seed, delay=0, notebook=args.notebook, showcase=False,
-                   condition=args.condition, personas=args.personas, belief_checks=args.belief_checks)
+                   condition=args.condition, personas=args.personas, belief_checks=args.belief_checks, list_order=args.list_order)
     manifest = {"config": config.model_dump(), "model": getattr(model, "model", None),
                 "effort": getattr(model, "effort", None)}
     config_file = directory / "config.json"
@@ -127,6 +127,8 @@ def main():
     parser.add_argument("--max-days", type=int, default=None,
                         help="Day limit; default depends on the game size (12 players: 8 days)")
     parser.add_argument("--notebook", action="store_true")
+    parser.add_argument("--list-order", choices=("sorted", "shuffled"), default="sorted",
+                        help="Order of player lists shown to agents (sorted = frozen behaviour)")
     args = parser.parse_args()
     if args.games is not None and args.games <= 0:
         parser.error("--games must be greater than zero")

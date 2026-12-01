@@ -97,6 +97,10 @@ class Start(StrictModel):
     condition: Literal["c0", "c2", "irrelevant", "neutral_summary"] = "c2"
     # Save the full game state before every Mafia message, so the moment can be replayed (E5).
     save_moments: bool = True
+    # Order of player lists shown to agents (living players, night targets, vote targets).
+    # "sorted" = alphabetical (the frozen behaviour); "shuffled" = a fresh seeded order per player
+    # and request, so no seat is always listed first (night-1 picks follow list position).
+    list_order: Literal["sorted", "shuffled"] = "sorted"
 
 
 class Envelope(StrictModel):
