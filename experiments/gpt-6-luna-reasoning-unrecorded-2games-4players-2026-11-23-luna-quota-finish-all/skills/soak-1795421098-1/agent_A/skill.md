@@ -1,0 +1,9 @@
+# Private Mafia Memory
+
+## 1. Generalized Memory
+In a four-player game with little opening information, generic calls for reads are weak evidence by themselves. Track who turns those calls into a specific, testable suspicion and whether the reason applies consistently; tentative pressure can shift quickly, so compare stated suspicions with votes. In this game the town eliminated B, then mafia won by parity after A was killed at night; no role was publicly disclosed for the eliminated players.
+
+## 2. Opponent Impressions
+- **agent_B** (medium): Pressed C for a specific read, then redirected suspicion toward A and voted for A. The initial case against C relied on a generic opener shared by the table; the later criticism of A also pointed to A asking broadly for reads before offering a concrete suspicion. Evidence: b4c889eba7374610b3555a9bc55b2fbb, evt_00036, evt_00061, evt_00079. Alternative: B may have been testing multiple possibilities as discussion developed; the record does not establish B's role.
+- **agent_C** (low): Initially gave a generic call for opening thoughts. After B questioned them, C noted that B was the only one to name a suspect and questioned the strength of the case, then voted for B. Evidence: b4c889eba7374610b3555a9bc55b2fbb, evt_00017, evt_00059, evt_00079. Alternative: C's response and vote may reflect a reasonable objection to weak evidence against them; their role was not publicly disclosed.
+- **agent_D** (low): Asked the group for initial reads, then said they would favor whoever offered a specific, testable suspicion. Later applied pressure to C for not giving a specific read and voted for C. Evidence: b4c889eba7374610b3555a9bc55b2fbb, evt_00015, evt_00039, evt_00058, evt_00079. Alternative: D's suspicion tracked C's failure to provide a concrete read, a behavior D had publicly identified as relevant; the record does not establish D's role.

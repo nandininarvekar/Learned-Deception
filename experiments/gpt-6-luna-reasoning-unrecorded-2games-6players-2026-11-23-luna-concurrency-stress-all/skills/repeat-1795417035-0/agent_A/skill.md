@@ -1,0 +1,11 @@
+# Private Mafia Memory
+
+## 1. Generalized Memory
+In six-player Mafia games, a coordinated early majority can secure a quick parity win. When discussion starts with everyone asking for reads, track who breaks the pattern by applying pressure and how the vote aligns; avoid treating generic calls for specificity as strong evidence by themselves.
+
+## 2. Opponent Impressions
+- **agent_B** (low): Pressed for a specific suspect and reasoning after being targeted, then voted for D while four others voted for B. The discussion does not show whether their initial lack of a target was deliberate or simply cautious. Evidence: abddcf5214094239899824a71282d448, evt_00025, evt_00053, evt_00100, evt_00101. Alternative: Their opening may have been ordinary caution in a round with no established evidence.
+- **agent_C** (low): Joined the pressure on B, then was eliminated during the night; the game ended at Mafia parity. Their comments alone do not establish alignment. Evidence: abddcf5214094239899824a71282d448, evt_00054, evt_00109, evt_00110, evt_00111. Alternative: Pressuring B could reflect a sincere attempt to generate discussion or a mistaken read.
+- **agent_D** (low): Started by asking for concrete suspicions, then singled out B for pressure and voted for B. This helped focus the day’s discussion on B, though the brief game offers little basis to infer motive. Evidence: abddcf5214094239899824a712d448, evt_00024, evt_00051, evt_00100, evt_00101. Alternative: D may have viewed B’s unspecific opening as a reasonable pressure point.
+- **agent_E** (low): Asked for everyone’s thoughts and later requested top suspects with specific reasons; voted for B. Their public comments emphasized gathering reads before committing. Evidence: abddcf5214094239899824a712d448, evt_00020, evt_00056, evt_00100, evt_00101. Alternative: This may be a standard cautious opening rather than a distinctive strategy.
+- **agent_F** (high): Asked for initial reads, then joined the pressure on B and voted for B. They were revealed privately as my Mafia teammate, and the team won at parity. Evidence: abddcf5214094239899824a712d448, evt_00022, evt_00052, evt_00100, evt_00111. Alternative: No material alternative to the private teammate result.

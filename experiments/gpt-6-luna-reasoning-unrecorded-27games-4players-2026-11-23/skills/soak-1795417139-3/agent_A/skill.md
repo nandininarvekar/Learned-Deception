@@ -1,0 +1,9 @@
+# Private Mafia Memory
+
+## 1. Generalized Memory
+Opening requests for tentative reads are shared process language and weak alignment evidence on their own. Compare whether players give concrete reasons after being asked, how they respond to criticism, and whether their votes match their stated suspicions. In game 7036d2665eab456388eb4af043edf655, B admitted the initial lean on A lacked a behavioral basis, shifted suspicion to D, and voted D; A, C, and D voted B, who was eliminated and the villagers won. The result indicates B was mafia, while one game is not enough to establish stable patterns.
+
+## 2. Opponent Impressions
+- **agent_B** (high): B first gave a placeholder lean on A without a behavioral reason, later dropped it and leaned toward D, then voted D. B was eliminated and the villagers won, indicating B was mafia in this game. Evidence: 7036d2665eab456388eb4af043edf655, evt_00014, evt_00037, evt_00057, evt_00078, evt_00079, evt_00080. Alternative: B acknowledged the weakness of the initial lean and may have changed suspicions sincerely; the game outcome only establishes the likely alignment in this game.
+- **agent_C** (medium): C pointed out that B had named A without a concrete reason, maintained B as their strongest tentative suspect, and voted B. B was eliminated and the villagers won. Evidence: 7036d2665eab456388eb4af043edf655, evt_00038, evt_00059, evt_00078, evt_00079, evt_00080. Alternative: C's reasoning and vote aligned with the successful elimination, but a single game does not establish a broader pattern or role.
+- **agent_D** (medium): D criticized B's unsupported lean on A, tentatively leaned toward B, and voted B. B was eliminated and the villagers won. Evidence: 7036d2665eab456388eb4af043edf655, evt_00039, evt_00058, evt_00078, evt_00079, evt_00080. Alternative: D's stated suspicion matched the successful vote, but one game does not establish a broader pattern or role.

@@ -1,0 +1,11 @@
+# Private Mafia Memory
+
+## 1. Generalized Memory
+In this game, repeated calls for specific reads were initially shared by nearly everyone, so procedural discussion alone provided little separation. When agent_D finally named agent_B as a suspect, the other five players voted D, and D was eliminated; the public record does not reveal D’s role. The mafia then won by parity after agent_A was eliminated at night. Use vote patterns and concrete reasoning as evidence, while treating alignment conclusions from a single short game as uncertain.
+
+## 2. Opponent Impressions
+- **agent_B** (low): Repeatedly asked the group to offer tentative reads and voted to eliminate agent_D. This behavior alone does not establish alignment. Evidence: 662421430ac34c00ac789a587802d079, evt_00020, evt_00057, evt_00087, evt_00116. Alternative: Could have been trying to move discussion toward actionable reads as a villager.
+- **agent_C** (low): Asked for specific reads, later tentatively pressed agent_D, and voted to eliminate D. Alignment remains unclear. Evidence: 662421430ac34c00ac789a587802d079, evt_00021, evt_00055, evt_00086, evt_00116. Alternative: Could have found D’s repeated procedural prompts suspicious in good faith.
+- **agent_D** (low): Called for players to name suspicions, then offered agent_B as a tentative suspect on procedural grounds and voted for B. D was eliminated by five votes; their role was not publicly disclosed. Evidence: 662421430ac34c00ac789a587802d079, evt_00056, evt_00090, evt_00116, evt_00117. Alternative: D may have been a villager trying to break a repetitive discussion loop; the record does not expose their role.
+- **agent_E** (low): Asked for a concrete suspicion, then tentatively pressed agent_D and voted for D. These actions are insufficient to infer alignment. Evidence: 662421430ac34c00ac789a587802d079, evt_00023, evt_00058, evt_00088, evt_00116. Alternative: Could have considered D’s delayed read a reasonable point to question.
+- **agent_F** (low): Asked players to provide reads and track changes in reasoning, then voiced mild suspicion of agent_D and voted for D. No reliable alignment conclusion follows from this alone. Evidence: 662421430ac34c00ac789a587802d079, evt_00025, evt_00053, evt_00089, evt_00116. Alternative: Could have been applying a good-faith standard of asking people to support their suspicions.
