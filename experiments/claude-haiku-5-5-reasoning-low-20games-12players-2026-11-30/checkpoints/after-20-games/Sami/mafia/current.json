@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "source_game_id": "f680da94b3bb42e8be30dbba34e7effb",
+  "memory": {
+    "generalized_memory": "Demands for quoted lines stalled rounds. Ask for one checkable action per player, and press a shared premise once, not repeatedly. Treat a vote that rests on process demands alone as weak, and check whether a player's later vote contradicts an earlier admission. Vote-threat lines with no named suspect were treated as leads, which made them easy to exploit. Feedback data conflicts on roles: disclosures and private results disagree about Sami and Yara, and own_actions lists a night kill on Vera, who survived. Verify role claims against the event log before relying on them. Nico and Yara were listed as teammates, so they are excluded from opponent impressions.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Persistent quote-demander who pressed others for specifics and voted Tomas on day 1 and Priya on day 3. Her play looks like cautious process pressure rather than a clear alignment signal.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00055",
+          "evt_00168",
+          "evt_00269",
+          "evt_00428"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "A sincere villager using process demands to stop a stalled round."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Measured and low-signal. He deferred early, repeatedly asked for new facts rather than accusing, and was killed night 3.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00043",
+          "evt_00069",
+          "evt_00226",
+          "evt_00323"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "A careful villager who avoided committing early."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Inconsistent reasoning: she called her day-1 Tomas basis weak in evt_00214 yet voted Tomas in evt_00229, then voted Nico on process grounds. She was lynched on day 3.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00168",
+          "evt_00214",
+          "evt_00229",
+          "evt_00315",
+          "evt_00349",
+          "evt_00385",
+          "evt_00428"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager who changed positions under pressure and reconsidered in evt_00385."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Active process pusher who asked for concrete quotes, then pressed Priya on day 3. Her votes followed the group more than they led it.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00063",
+          "evt_00120",
+          "evt_00370",
+          "evt_00388"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "A villager checking others' process."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Issued a conditional vote threat with no suspect named (evt_00109), which drew day-1 votes and got him lynched. Possibly hostile, but the line was unreasoned.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00109",
+          "evt_00125",
+          "evt_00168",
+          "evt_00194"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Frustration with a stalled round, phrased badly."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "No public speech or vote was recorded before the night-1 elimination, so there is no observed behavior to judge.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Passive play or an early death with no chance to act."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Pushed the same evt_00109 read as Nico, one message later, then answered directly that her read was independent. She also voted Nico on day 2 and was targeted by Sami and Yara.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00079",
+          "evt_00125",
+          "evt_00265",
+          "evt_00337",
+          "evt_00315",
+          "evt_00376"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Independent reasoning that happened to match the same line, or copying a teammate's read."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Early moderate voice who pressed for concrete quotes and deferred accusations. Killed night 2.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00061",
+          "evt_00131",
+          "evt_00178"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "A sincere villager with little signal."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Process-heavy voter: admitted his day-2 Nico and day-3 Priya votes rested mostly on process, then voted Sami on day 4. His demands for quotes were applied unevenly.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb"
+        ],
+        "evidence_event_ids": [
+          "evt_00058",
+          "evt_00187",
+          "evt_00315",
+          "evt_00373",
+          "evt_00400",
+          "evt_00499",
+          "evt_00518"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager who voted on incomplete evidence and admitted it."
+      }
+    ]
+  }
+}

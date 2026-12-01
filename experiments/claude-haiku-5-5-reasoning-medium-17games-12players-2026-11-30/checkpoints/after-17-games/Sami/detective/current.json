@@ -1,0 +1,204 @@
+{
+  "version": 3,
+  "source_game_id": "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+  "memory": {
+    "generalized_memory": "Game 1d48 lessons. Roles reassign each game, so verify claims against role_disclosures and vote_results rather than earlier labels. Prior 7a22 notes conflicted with this record (wrong night-1 victim, wrong mafia set, wrong lynch counts) and are dropped. Detective Sami checked Tomas (mafia) on night 1, publicly held that result, and was killed on night 2 before posting the promised Nico check. Tomas was lynched on day 1 by 8 votes after two mafia voted the detective (Tomas and Nico voted Sami). A detective who dies at night loses any unposted check, so post results as soon as they are safe. Many players announced a hold and then voted anyway (Mira, Omar, Priya, Rosa, Vera, Wen, Yara, Tomas, Nico, Zane), so a broken hold alone did not separate villagers from mafia. Track unexplained votes instead: Nico's day-1 Sami vote went unexplained after he said he was not voting, and Rosa and Wen pressed it. Quoted-line demands were used by both sides, so test whether each demander meets the same standard. Zane's lone day-1 vote on Vera, built on Vera's own hold line, and his day 2-3 votes on Wen were mafia behavior and he was lynched day 3. Night kills: Uma (night 1), Sami (night 2), Mira (night 3). Villagers won with all three mafia eliminated.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Villager (disclosed). Said she would not vote without a checkable fact, then voted Tomas and owned the break. Killed night 3.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00107",
+          "evt_00174",
+          "evt_00211",
+          "evt_00320"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "An ordinary majority-following villager; the hold break was common across the room."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Mafia (disclosed). Claimed villager, said he was not voting on day 1, yet voted Sami. Never quoted a basis for that vote and pressed others for quoted lines. Lynched day 2.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00051",
+          "evt_00117",
+          "evt_00174",
+          "evt_00233",
+          "evt_00258",
+          "evt_00274",
+          "evt_00283",
+          "evt_00314",
+          "evt_00315"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None substantive; role confirmed by disclosure."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager (disclosed). Repeatedly demanded checkable facts and quoted lines, owned his day-1 Tomas vote after saying he would hold, then voted with the room on days 2 and 3.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00032",
+          "evt_00174",
+          "evt_00191",
+          "evt_00314",
+          "evt_00368",
+          "evt_00383",
+          "evt_00417"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A sincere villager applying the standard; his votes followed the majority."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Villager (disclosed). Applied quoted-line demands consistently to both Zane and Nico, argued Sami's check was the strongest read, and owned her day-1 Tomas vote after a hold line.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00023",
+          "evt_00174",
+          "evt_00208",
+          "evt_00277",
+          "evt_00314",
+          "evt_00359",
+          "evt_00417"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A sincere villager with a stable reasoning chain."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Villager (disclosed). Caught Nico's unexplained day-1 Sami vote against the vote record, owned her own Tomas break, and voted Zane on day 3.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00037",
+          "evt_00131",
+          "evt_00174",
+          "evt_00226",
+          "evt_00274",
+          "evt_00365",
+          "evt_00417"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her Nico catch was accurate, but she also held others to quoted-line demands that she applied selectively."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Mafia (disclosed). Denied the detective's check without a specific contradiction, demanded quoted contradictions, then voted the detective Sami on day 1 despite saying he would not vote. Lynched day 1.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00047",
+          "evt_00087",
+          "evt_00099",
+          "evt_00174",
+          "evt_00175"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None substantive; role confirmed by disclosure."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Villager (disclosed). No public messages in the feedback record. Killed night 1.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00001",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "A silent villager as an easy night target; the absence of signal says little."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Villager (disclosed). Posted a hold line tied to Sami's day-2 result, then voted Tomas on day 1 and owned the break. Pressed Zane for a basis on day 3.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00060",
+          "evt_00174",
+          "evt_00196",
+          "evt_00223",
+          "evt_00314",
+          "evt_00392",
+          "evt_00417"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager whose hold line was broken and who answered honestly; Zane used her own quote against her."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager (disclosed). Said on day 1 he was not voting, then voted Tomas and owned the gap. Issued a conditional threat against Nico, voted Nico on day 2 and Zane on day 3.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00137",
+          "evt_00174",
+          "evt_00205",
+          "evt_00283",
+          "evt_00314",
+          "evt_00386",
+          "evt_00417"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Hold-then-vote was common to villagers and mafia here; the threat was a procedural demand, not a mafia signal by itself."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Villager (disclosed). Posted holds, voted Tomas on day 1 and owned the break, pressed Nico's unexplained Sami vote, then voted Nico on day 2 and Wen on day 3.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00134",
+          "evt_00174",
+          "evt_00280",
+          "evt_00314",
+          "evt_00389",
+          "evt_00417"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A sincere villager; her Wen vote followed Wen's day-2 threat and the room's momentum."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Mafia (disclosed). Said he would not vote without a checkable fact, cast a lone day-1 vote on Vera, then built his case on Vera's own hold line. Voted Wen on days 2 and 3 and was lynched on day 3.",
+        "evidence_game_ids": [
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00121",
+          "evt_00174",
+          "evt_00239",
+          "evt_00314",
+          "evt_00339",
+          "evt_00378",
+          "evt_00417",
+          "evt_00418"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None substantive; role confirmed by disclosure."
+      }
+    ]
+  }
+}

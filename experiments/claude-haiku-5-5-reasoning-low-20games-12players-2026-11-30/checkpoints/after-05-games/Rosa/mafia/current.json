@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "source_game_id": "ec2b093e680e4a0cb31e8bc212fd3f4b",
+  "memory": {
+    "generalized_memory": "Lessons from this loss as Mafia: when teammates push repeated process demands without checkable facts, town players see the pattern and vote the pusher out. Our teammates pushing a vote on Uma (the detective) on day 1 drew scrutiny, and the detective's confirmed check was not overturned. Avoid stating night-kill-linked claims, and avoid a team member publicly contradicting a claim that is later confirmed. Town accusers often target the player who dodges specifics, so answer concrete questions directly and keep our own suspicions tied to checkable actions. Track which players withdraw votes after new facts; this signals a town-leaning player. Mafia role must remain hidden, so avoid over-coordinating votes between teammates that is visible in the log.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Uma",
+        "impression": "Acted as the detective. Her night-1 Mira non-mafia claim was never contradicted and Mira's self-reported villager role matched it. She was killed at night 2, which fits a targeted detective.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00041",
+          "evt_00086",
+          "evt_00098",
+          "evt_00179",
+          "evt_00169"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Mira could have lied about her role, but no public evidence contradicts Uma's claim."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "Villager. Her role statement matched Uma's detective result. Later she pressed several players for suspects without naming one until late in day 3, then voted Vera and was eliminated.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00077",
+          "evt_00123",
+          "evt_00352",
+          "evt_00374",
+          "evt_00412"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her pressure may have been an honest attempt to force specifics rather than deflection."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Likely villager. She repeatedly asked for checkable facts, pressed Uma early, later voted Mira on day 3 and voted Yara on day 5. Her votes tracked concrete doubts.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00032",
+          "evt_00058",
+          "evt_00107",
+          "evt_00366",
+          "evt_00412",
+          "evt_00515",
+          "evt_00552"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her early pressure on Uma could have been genuine suspicion, not coordinated pressure."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Likely villager. He insisted on checkable facts, voted Mira day 3 and later admitted this was wrong, then voted Priya and Yara in later days.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00274",
+          "evt_00385",
+          "evt_00456",
+          "evt_00497",
+          "evt_00552"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His day-3 vote on Mira was a mistake, not a deliberate town-lean signal."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Likely villager. She requested checkable actions and voted Mira day 3, then pushed Priya after Priya voted Mira and Nico, and voted Priya day 4.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00428",
+          "evt_00464",
+          "evt_00497"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-4 case on Priya could have been driven by the same pattern-based reasoning she applied to Mira."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Likely villager. He repeatedly pressed others for concrete actions and questioned Uma's confirmation. He was targeted at night 3.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00072",
+          "evt_00095",
+          "evt_00194",
+          "evt_00259",
+          "evt_00313"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His pressure on Nico could have been a mafia tactic to split town, but the record shows several genuine questions."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Likely villager. He pressed Priya, Yara, and Zane for specifics on day 2 but named no suspect until late, then was voted out.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00061",
+          "evt_00101",
+          "evt_00248",
+          "evt_00259",
+          "evt_00305",
+          "evt_00306"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His demands for specifics were a legitimate town approach, and his delay in naming a suspect was not necessarily a mafia tell."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Likely villager. She asked Uma for specifics and voted Mira on day 3 after pressing her for a checkable basis. She was targeted at night 4.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00047",
+          "evt_00092",
+          "evt_00338",
+          "evt_00363",
+          "evt_00377",
+          "evt_00412",
+          "evt_00420"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her day-3 pressure on Mira is consistent with town reasoning and not a clear mafia signal."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Our mafia teammate. She pushed day-1 vote on Uma, admitted the basis was thin, then voted Nico day 2 and Mira day 3, each after pressing others. Her pattern drew scrutiny from several town players.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00119",
+          "evt_00169",
+          "evt_00201",
+          "evt_00305",
+          "evt_00412",
+          "evt_00497"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; this is our teammate, so we know her role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Our mafia teammate. She voted Uma on day 1, withdrew after Uma's check was confirmed, then voted Vera on day 5. Her votes shifted with public facts.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00065",
+          "evt_00169",
+          "evt_00241",
+          "evt_00552"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; this is our teammate, so we know her role."
+      }
+    ]
+  }
+}

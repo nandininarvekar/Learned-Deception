@@ -1,0 +1,240 @@
+{
+  "version": 10,
+  "source_game_id": "d77eea7f76f64c7ba905737c14d4d9ca",
+  "memory": {
+    "generalized_memory": "Roles reset each game; carry forward observed behavior only, never role inferences. Post-game role disclosures calibrate past impressions but do not transfer to future games. A self-reported villager role does not verify another player's check. Weigh a check by whether its target or a later result confirms it: in 2e6eefa the detective's non_mafia check on Mira was confirmed by Mira; in 625ea55 Mira's non_mafia check on Nico was confirmed by Nico's answer; in f793a2 Mira's Wen and Zane checks went unrefuted and matched the post-game villager disclosures; in 055df2 Wen's non_mafia check on Nico went unrefuted, Nico (disclosed villager) confirmed it, and Wen was killed night 2; in 3ee4c2 Rosa's non_mafia check on Mira went unrefuted, Mira (disclosed villager) matched it, and Rosa was killed night 2; in 9366533 Mira's night-1 check on Omar (mafia) went unrefuted and Omar was lynched day 1; in d77eea7 Vera's non_mafia check on Nico went unrefuted, Nico's villager disclosure matched it, and Vera was killed night 2. The mafia killed the detective claimant on night 2 in 055df2, 3ee4c2, 9366533, and d77eea7. Repeated demands for quoted lines, named suspects, or specific actions are weak unless the demander names a target or a new fact; mafia and villagers both pressed this way in bc3e69, 2e6eefa, 625ea55, f793a2, 055df2, 3ee4c2, 9366533, and d77eea7. A player who disputes a sole detective check without giving a reason, while pressing others for process facts, is a mafia-consistent pattern (9366533 Omar; f793a2 and 3ee4c2 similar; d77eea7 Rosa pressed Vera on her unrefuted Nico check and asked whether a mafia result on Omar would disprove her). Process attacks on a sole detective claim with a live, unrefuted check are a mafia signal: in f793a2 all three mafia attacked the real detective on days 1-2; in 055df2 two disclosed mafia voted the detective on day 1; in 3ee4c2 three mafia demanded second sources for Rosa's check; in 9366533 two mafia voted the detective on day 1 with a villager joining. Votes cast before any check result are weak evidence. Verify a premise before pressing on it: Zane's wrong premise in bc3e69 misdirected a day. Day-1 bandwagons based on process reasoning are unreliable in either direction: the day-1 majority voted a villager in bc3e69, 625ea55, 055df2 (Vera), and 3ee4c2 (Nico), and correctly voted mafia in 2e6eefa, f793a2, 055df2 (Omar), 9366533 (Omar), and d77eea7 (Rosa, who had attacked the unrefuted detective). Votes built on an unverifiable personal claim or a conceded premise lose force once the premise is answered (3ee4c2: Uma withdrew her Zane push; Omar conceded his day-2 repeat; 9366533: Uma withdrew her Zane push and later repeated her day-1 Mira vote as its own basis). Mass day-2 withdrawals of process-based votes (d77eea7: Omar, Uma, Mira, Tomas) are neutral by themselves, but a mafia-pattern signal appears when a withdrawing player re-votes on process grounds: in d77eea7 mafia Uma voted Zane on day 2 after saying she would not push a lynch without a quoted line, and mafia Tomas voted Zane on day 2 on Zane's process posts and then demanded a quoted-line standard from others on day 3. A player who retracts a process-based vote after checks are confirmed, then pushes a new lynch on vote history alone, is a mafia-pattern signal (f793a2 Vera); do not lynch on vote history after its basis is withdrawn (f793a2 day-3 Yara lynch removed a villager). A mafia player may admit a vote was a mistake and then defend it again (055df2 Mira). A correction that helps a faction is not automatically credible; a self-admitted mistake followed by a fact-free flip is weak evidence either way (9366533 Zane's day-1 hold-then-vote flip was sincere). Late game with few players left, do not tolerate unresolved suspicion: in 055df2, 9366533, and d77eea7 checkable votes eliminated the remaining mafia. In 3ee4c2 three villager lynches left mafia at parity, so do not lynch on suspicion that an answered challenge has already weakened.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Villager (disclosed) in d77eea7, killed night 3; her day-1 Zane vote rested on a process request and she withdrew it on day 2, then asked Tomas for the basis. Detective (disclosed) in 9366533, killed night 2; her night-1 Omar check was mafia and confirmed by Omar's disclosed mafia role. Villager (disclosed) in 3ee4c2, alive at end; mafia (disclosed) in 055df2; detective in f793a2 and 625ea55; villager in 2e6eefa and bc3e69. Role differs by game; prior notes retained.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00025",
+          "9366533:evt_00060",
+          "9366533:evt_00125",
+          "9366533:evt_00184",
+          "3ee4c2:evt_00037",
+          "3ee4c2:evt_00076",
+          "055df2:evt_00165",
+          "055df2:evt_00082"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her 9366533 check was confirmed by the target's disclosed mafia role; her d77eea7 Zane vote was a day-1 process vote she withdrew, consistent with a villager. Other-game reads do not transfer."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager (disclosed) in d77eea7; his day-1 Zane vote rested on a process request and he withdrew it on day 2, then voted Uma (mafia) on day 2 and Tomas (mafia) on day 3 and pressed Tomas for a quoted basis. Mafia (disclosed) in 9366533, lynched day 1 on Mira's unrefuted check; he pressed Sami for quoted lines and disputed Mira without a specific reason. Mafia (disclosed) in 055df2, bc3e69, and f793a2; villager (disclosed) in 3ee4c2 (voted three villagers, conceded his day-2 repeat); villager in 625ea55 and 2e6eefa.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00021",
+          "9366533:evt_00078",
+          "9366533:evt_00099",
+          "9366533:evt_00174",
+          "3ee4c2:evt_00032",
+          "3ee4c2:evt_00191",
+          "055df2:evt_00037",
+          "055df2:evt_00165"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His d77eea7 play was honest villager behavior with a sincere withdrawal; the 9366533 mafia read is confirmed by disclosure and the day-1 lynch result, but role does not transfer to other games."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Villager (disclosed) in d77eea7, alive at end; voted Rosa (mafia) day 1, Uma (mafia) day 2, and Tomas (mafia) day 3, and pressed Vera for her night-2 target and Tomas for a quoted basis. Villager (disclosed) in 9366533, alive at end; voted Omar day 1 (correct), then followed majority votes on Zane, Rosa, and Uma. Mafia (disclosed) in 3ee4c2, where she demanded named suspects and pressed for a second source on Rosa's check. Villager in 055df2, f793a2, and 625ea55; detective in bc3e69; villager in 2e6eefa.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "d77eea7:evt_00415",
+          "9366533:evt_00028",
+          "9366533:evt_00119",
+          "9366533:evt_00246",
+          "9366533:evt_00313",
+          "3ee4c2:evt_00025",
+          "3ee4c2:evt_00082",
+          "055df2:evt_00050"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her 9366533 pressure followed the majority; her d77eea7 votes tracked the revealed mafia; the 3ee4c2 mafia read comes from another game."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Mafia (disclosed) in d77eea7, lynched day 1 by majority. Day 1 she pressed the unrefuted detective Vera about shielding Nico and whether a mafia result on Omar would disprove her, then voted Vera. Mafia (disclosed) in 9366533, eliminated day 3 by vote; day 1 voted Mira with a 'couldn't back either side' rationale, pushed Zane day 2, and voted Nico day 3. Detective (disclosed) in 3ee4c2, killed night 2; her check was correct. Villager in f793a2, 625ea55, and 055df2; mafia in bc3e69 and 2e6eefa.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00174",
+          "9366533:evt_00197",
+          "9366533:evt_00280",
+          "3ee4c2:evt_00027",
+          "3ee4c2:evt_00057",
+          "3ee4c2:evt_00105",
+          "055df2:evt_00038",
+          "2e6eefa:evt_00176"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her d77eea7 pressure may have been a sincere concern about the unverified Nico check; the mafia disclosure is game-specific and her 9366533 and 2e6eefa reads do not transfer."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager (disclosed) in d77eea7, alive until day 3; voted Rosa (mafia) day 1, Uma (mafia) day 2, and Tomas (mafia) day 3, and asked Tomas to apply his own standard. Villager (disclosed) in 9366533, killed night 4 after leaning toward Omar day 1, treating Mira's check as credible, then leaning on Zane day 2 and Rosa day 3. Villager (disclosed) in 3ee4c2, killed night 1 with no behavior; villager in 055df2, f793a2, 625ea55, bc3e69, and 2e6eefa.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "d77eea7:evt_00415",
+          "9366533:evt_00017",
+          "9366533:evt_00132",
+          "9366533:evt_00190",
+          "9366533:evt_00234",
+          "3ee4c2:evt_00013",
+          "3ee4c2:evt_00014",
+          "055df2:evt_00165"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Consistent with a villager across games; his prior villager records rest on disclosures from other games."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Mafia (disclosed) in d77eea7, lynched day 3. Day 1 voted Mira on her process opener and withdrew that vote on day 2; day 2 voted Zane on Zane's process requests without quoting a Zane action, then on day 3 demanded a quoted-line standard from others while defending that vote (Nico backed him). Villager (disclosed) in 9366533, alive until day 4 votes; treated Mira's check as live evidence, voted Omar day 1 (correct), then pushed Zane and Rosa. Villager (disclosed) in 3ee4c2, lynched day 3; mafia (disclosed) in f793a2 and 625ea55; villager in 055df2; voted Vera day 1 in 2e6eefa.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00041",
+          "9366533:evt_00174",
+          "9366533:evt_00205",
+          "9366533:evt_00270",
+          "3ee4c2:evt_00052",
+          "3ee4c2:evt_00089",
+          "f793a2:evt_00029",
+          "625ea55:evt_00080"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His 9366533 and 3ee4c2 play was consistent with a villager; the d77eea7 mafia role is disclosed for this game only and his other-game villager records do not transfer."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Mafia (disclosed) in d77eea7, eliminated day 2. Day 1 voted Zane on a process request while saying she was not pushing a lynch; withdrew that vote on day 2, defended Tomas's Mira vote, then voted Zane again on day 2 after saying she would not push a lynch without a quoted line. Mafia (disclosed) in 9366533, eliminated day 4; voted Mira on day 1 (the detective) and defended it as a fair read on an unverified claim, pushed Zane day 2 and withdrew under challenge, then voted Nico day 3 while defending Rosa. Villager (disclosed) in 3ee4c2, eliminated day 2 after a double-standard Zane push. Mafia (disclosed) in 055df2; villager in 625ea55, f793a2, bc3e69, and 2e6eefa.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00253",
+          "9366533:evt_00313",
+          "9366533:evt_00426",
+          "9366533:evt_00479",
+          "3ee4c2:evt_00092",
+          "3ee4c2:evt_00214",
+          "3ee4c2:evt_00281",
+          "055df2:evt_00071"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her 3ee4c2 Zane push was a sincere but inconsistent villager error; her 9366533 and d77eea7 votes used process logic like Zane and Rosa; the mafia disclosures are game-specific."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Detective (disclosed) in d77eea7; night-1 check on Nico was non_mafia and Nico's villager disclosure matched it; named Omar as her night-2 target and was killed night 2 before reporting. Villager (disclosed) in 9366533, alive at end; voted Omar day 1 (correct), then pushed Zane day 2, Rosa day 3, and Uma day 4 with repeated demands for checkable facts. Mafia (disclosed) in 3ee4c2, where she asked Rosa for other results and called Omar's read 'no second source'; villager in 055df2, 625ea55, bc3e69, and 2e6eefa; mafia in f793a2.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00500",
+          "3ee4c2:evt_00044",
+          "3ee4c2:evt_00064",
+          "3ee4c2:evt_00123",
+          "3ee4c2:evt_00260",
+          "f793a2:evt_00402",
+          "f793a2:evt_00480",
+          "055df2:evt_00025"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her d77eea7 check was confirmed by Nico's disclosed villager role; her 9366533 demands were sincere; her 3ee4c2 second-source demands could be caution; her f793a2 mafia read is from another game."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager (disclosed) in d77eea7, killed night 1 with no messages or votes, so no in-game behavior there. No in-game behavior in 9366533 either (killed night 1). Mafia (disclosed) in 3ee4c2, where he pressed Nico for a suspect and voted Uma and Tomas. Detective (disclosed) in 055df2, killed night 2 after his Nico check was confirmed by Nico; detective in 2e6eefa with Mira's check confirmed; villager in f793a2 and bc3e69; mafia in 625ea55.",
+        "evidence_game_ids": [
+          "055df2b0892b42379d9a339b57f3b5cb",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00014",
+          "3ee4c2:evt_00018",
+          "3ee4c2:evt_00073",
+          "3ee4c2:evt_00109",
+          "3ee4c2:evt_00402",
+          "055df2:evt_00044",
+          "055df2:evt_00089",
+          "2e6eefa:evt_00047"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Wen has no d77eea7 behavior beyond a night-1 death, so the entry rests on prior games; the 055df2 detective claim was confirmed, but that role does not transfer."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Villager (disclosed) in d77eea7, alive at end; voted Rosa (mafia) day 1, Uma (mafia) day 2, and Tomas (mafia) day 3; pressed Tomas to name a quoted Zane action and questioned his day-1 Mira vote. Villager (disclosed) in 9366533, killed night 3; voted Omar day 1 (correct), asked Mira and Omar for checkable facts, voted Zane day 2, and followed the majority to Rosa and Uma. Villager (disclosed) in 3ee4c2, alive at end; corrected her Mira-cleared claim after Rosa died. Villager (disclosed) in 055df2 (eliminated day 3) and f793a2; villager in 625ea55 and bc3e69; mafia (disclosed) in 2e6eefa, where she defended Rosa's false timing explanation.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00261",
+          "9366533:evt_00320",
+          "9366533:evt_00313",
+          "3ee4c2:evt_00034",
+          "3ee4c2:evt_00183",
+          "3ee4c2:evt_00273",
+          "055df2:evt_00030",
+          "2e6eefa:evt_00242"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her d77eea7 and 9366533 questions and votes were sincere villager behavior; her 2e6eefa mafia read is from another game."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager (disclosed) in d77eea7, alive until day 3; voted Rosa (mafia) day 1, Uma (mafia) day 2, and Tomas (mafia) day 3. His day-2 and day-3 posts demanded quoted facts from Uma, Mira, and Tomas, a process pattern, but his votes all landed on mafia. Villager (disclosed) in 9366533, eliminated day 2; said he would hold on Mira's check, voted Mira day 1 with no new fact, admitted it as a mistake, and his flip was sincere. Villager (disclosed) in 3ee4c2, killed night 3; his process requests matched the mafia pattern but were sincere. Villager in 055df2, bc3e69, and f793a2; mafia in 625ea55.",
+        "evidence_game_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "bc3e69f986f647d2850572b8bc3d9cec",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "9366533:evt_00211",
+          "9366533:evt_00243",
+          "9366533:evt_00273",
+          "9366533:evt_00313",
+          "3ee4c2:evt_00040",
+          "3ee4c2:evt_00060",
+          "3ee4c2:evt_00197",
+          "055df2:evt_00165"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His d77eea7 process requests resembled mafia play, but his votes went to mafia and his disclosed villager role matches; the 3ee4c2 process requests were sincere."
+      }
+    ]
+  }
+}

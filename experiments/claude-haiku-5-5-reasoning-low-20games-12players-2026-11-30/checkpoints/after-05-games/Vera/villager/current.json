@@ -1,0 +1,238 @@
+{
+  "version": 2,
+  "source_game_id": "21fdf0236bc6454597ca07a25ad4d246",
+  "memory": {
+    "generalized_memory": "Lessons: A detective claim with a specific check result is strong early data, but a planned check is not a result. Don't treat a night kill as proof of innocence; mafia often kill the detective or active accusers. Early single votes against a claimed detective are a major warning sign, but verify before acting. Watch for pile-ons and bandwagons, and require every vote to name its own new evidence, not just repeat earlier votes or unanswered questions. Repeated demands for specifics can hide weak reasoning, so check whether the demander has offered any concrete fact. Player roles change between games, so treat impressions as game-specific and avoid carrying role suspicions across games without new evidence.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Game 1: pushed Wen and Nico with checkable vote-pattern arguments. Game 2 (villager): voted Nico day 1, then named Zane top suspect on day 2 based only on his early Yara vote, and kept pressing Wen after Zane's answer.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00344",
+          "evt_00372",
+          "evt_00474",
+          "evt_00169",
+          "evt_00213",
+          "evt_00248",
+          "evt_00277",
+          "evt_00317"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Mira was a villager applying a consistent standard to a real early vote against the detective."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Game 1 (mafia): pushed Rosa's framing and voted without evidence. Game 2 (villager, role changed): asked for specifics and pressed Sami and Wen, and was Yara's planned check target. Game 1 impression is no longer reliable for this role.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00189",
+          "evt_00254",
+          "evt_00379",
+          "evt_00439",
+          "evt_00460",
+          "evt_00499",
+          "evt_00228",
+          "evt_00351",
+          "evt_00372",
+          "evt_00479"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Nico was a villager in game 2 pressing for specifics; the game 1 mafia read was role-specific and should not carry over."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Game 1: pressed Rosa's opener and relied heavily on Sami's result. Game 2 (villager): lynched day 1 after a bandwagon of Priya, Rosa, Sami, and Tomas, with limited evidence to judge him.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00082",
+          "evt_00182",
+          "evt_00233",
+          "evt_00270",
+          "evt_00169",
+          "evt_00170"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Omar was a villager who pushed reasonable early standards and was lynched in a bandwagon."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Game 2 (mafia, disclosed): repeatedly pressed others for specifics while giving thin reasons, pushed Omar, Uma, and Sami late in the game, and voted Mira on day 2 after Zane had answered. Game 1: quickly called Nico consistent then reversed without new evidence.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00384",
+          "evt_00450",
+          "evt_00104",
+          "evt_00376",
+          "evt_00394",
+          "evt_00562",
+          "evt_00317",
+          "evt_00580"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Priya was a villager applying a strict standard and correcting course after mistakes; the game 2 role disclosure confirms mafia, so the behavior is weighted accordingly."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Game 1: set an early framing toward Omar and Tomas. Game 2 (villager): opened discussion, voted Omar day 1 and Zane day 2, then pressed Uma and Wen without naming a statement; she was eliminated after a day-3 vote.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00058",
+          "evt_00216",
+          "evt_00280",
+          "evt_00337",
+          "evt_00366",
+          "evt_00381",
+          "evt_00429",
+          "evt_00430"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Rosa was a villager trying to organize discussion and pressed weakly reasoned suspicion in good faith."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Game 1: claimed detective, checked Omar with a vague reason. Game 2 (villager): voted Omar day 1, Zane day 2, Wen day 3, then withdrew the Wen vote but voted Wen again in the day-4 runoff and voted Tomas day 5.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00074",
+          "evt_00093",
+          "evt_00103",
+          "evt_00176",
+          "evt_00449",
+          "evt_00471",
+          "evt_00523",
+          "evt_00558",
+          "evt_00577"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Sami was a villager who made inconsistent votes and owned them; the game 1 detective claim may have been genuine."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Game 1: voted Sami day 1 after a push and answered directly only when pressed. Game 2 (villager): voted Omar day 1, Rosa day 3, Wen in the day-4 runoff, and Sami on day 5, with consistent requests for specifics.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00209",
+          "evt_00228",
+          "evt_00263",
+          "evt_00309",
+          "evt_00497",
+          "evt_00523",
+          "evt_00553",
+          "evt_00577"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Tomas was a villager reacting to real pushes and applying a consistent standard."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Game 1: demanded specific observations and pressed Nico and Zane. Game 2 (villager): voted Zane day 1 against the detective without a statement, voted Mira day 2 without naming a new line, and voted Rosa day 3. Her votes often rested on single past acts.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00244",
+          "evt_00375",
+          "evt_00444",
+          "evt_00480",
+          "evt_00187",
+          "evt_00271",
+          "evt_00348",
+          "evt_00390",
+          "evt_00429"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Uma was a villager applying a consistent standard and answering concerns when pressed."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Game 1: voted Sami on a vague pattern, later voted Omar after Sami cleared him, with shifting explanations. Game 2 (mafia, disclosed): defended Zane's early Yara vote as specific, voted Nico day 1 and Mira day 2, pushed Rosa on an unanswered question day 3, and voted Sami's runoff target Wen was in the day-4 runoff.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00198",
+          "evt_00277",
+          "evt_00309",
+          "evt_00351",
+          "evt_00396",
+          "evt_00421",
+          "evt_00191",
+          "evt_00244",
+          "evt_00258",
+          "evt_00403",
+          "evt_00452",
+          "evt_00483",
+          "evt_00580"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Wen was a mafia player in game 2, so his defenses of Zane and pressure on villagers fit the role; in game 1 the vote errors may have been honest mistakes."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Detective in both observed games. In game 2 she checked Rosa (non-mafia), named Nico as a next check but never produced a result, and was killed night 2. Her early claim stood unchallenged by role disclosure.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00045",
+          "evt_00088",
+          "evt_00112",
+          "evt_00181",
+          "evt_00184"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Yara was a genuine detective; her planned Nico check was a plan rather than a result, and she was eliminated at night."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Game 1: pressed Rosa and Tomas, then repeatedly pushed Wen's votes without fresh evidence. Game 2 (mafia, disclosed): cast the sole day-1 vote against the detective Yara on a check plan, admitted the vote was early, then voted Mira on day 2 and was lynched.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00205",
+          "evt_00332",
+          "evt_00369",
+          "evt_00393",
+          "evt_00169",
+          "evt_00208",
+          "evt_00232",
+          "evt_00284",
+          "evt_00317",
+          "evt_00580"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Zane was a mafia player in game 2; his early vote against the detective and his answer under pressure fit a mafia strategy."
+      }
+    ]
+  }
+}

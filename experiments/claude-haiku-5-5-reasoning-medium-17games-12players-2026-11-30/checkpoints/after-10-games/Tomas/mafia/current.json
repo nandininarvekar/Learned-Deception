@@ -1,0 +1,337 @@
+{
+  "version": 6,
+  "source_game_id": "2121b9022f0d4c0ca3356ba5f3d30a89",
+  "memory": {
+    "generalized_memory": "Game 55ff00b665dc47c79b510151eff2b0e1 (mafia loss; villagers won day 4). Mafia: Omar, Rosa, Tomas. Priya claimed detective and named Omar as mafia on night 1; the claim matched the outcome and Priya was killed on night 2. 1. Day-1 votes against the only mafia claim, cast by several mafia players alongside the accused teammate, formed a visible bloc. Mafia should not join such a vote without a named, checkable reason (evt_00171, evt_00309). 2. Repeated 'name one fresh checkable fact' demands drove day votes. Answer with a specific quote, not restatements (evt_00263, evt_00422). 3. Misstating the vote record ('lone vote') created a contradiction the village exploited; the correction did not fully remove it (evt_00431, evt_00464). 4. Announce every vote in the same message it is cast. Unannounced or withdrawn votes were the main contradictions the village used. 5. Night kills hit active accusers and questioners. Mix targets and tie them to a visible reason. 6. Verify mafia night-kill logs against public night_resolved events each game. 7. Three-round standoffs give no new information; add one checkable point each round. 8. Two mafia players converging on the same non-mafia target on the same day is noticed; avoid it without a named justification. 9. When a detective claims a result, answer night-number and 'stand by it' questions early. 10. Do not defend or dismiss a detective claim without a concrete reason, and do not let one teammate be the only target while the other stays silent. Game 6b08e... (mafia loss; villagers won day 4). I was Tomas; mafia Rosa, Tomas, Yara. Detective Wen claimed night-1 check on Mira (non-mafia, correct); Wen was killed night 2. Night kills: Mira (1), Wen (2), Priya (3), Zane (4). Day lynches: Nico (1), Yara (2), Tomas (3), Rosa (4). 11. Tomas and Yara both said they were not voting, then voted Wen on day 1 with no announcement; the unannounced switch was exploited and Yara's false claim that she had announced it cost credibility (evt_00165, evt_00192, evt_00231). 12. A defense must match the record: Rosa's day-2 vote on Vera was cast in the same vote that lynched Yara, so its 'testing Yara' reason could not have run; villagers pressed it through day 4 (evt_00308, evt_00438). 13. A night kill of a claimed detective did not discredit the claim for villagers; they treated the detective's death as confirming it (evt_00176, evt_00180). 14. Villagers read deaths of players who had just accused a mafia-aligned voter as signals; vary kills and avoid kill patterns that match accusers. Game 59d5642834414f29bf47cd564c9b9f10 (mafia loss; villagers won day 3). I was Tomas; mafia Tomas, Wen, Zane. Detective Mira named Tomas as mafia on night 1 (correct). Night kills: Priya (1, silent player), Mira (2), Omar (3). Day lynches: Tomas (1, 9 votes), Zane (2), Wen (3). 15. Mafia Wen and Zane voted the detective Mira on day 1 right after she named a teammate; the village treated that as a visible tell. Do not vote a claimant without a checkable reason (evt_00172, evt_00086, evt_00124). 16. Zane and Wen each posted a hold and then voted; the village quoted the posts against the vote record. Never post a hold and then vote without announcing the change (evt_00246, evt_00201). 17. Wen's day-2 conditional vote on Nico was conceded as thin once Nico's post was checked; check a vote's stated basis against what was posted (evt_00311, evt_00368). 18. The night-1 kill of a silent player gained nothing, and the detective survived to name a teammate. Prefer kill targets whose posts carry weight or who could challenge a claim (evt_00013, evt_00181). 19. Threats to vote a player without a new fact were withdrawn under pressure (evt_00379); pressure must cite a new checkable fact. 20. Zane and Nico drew repeated pressure from the same mafia side over several days; spread pressure across targets to avoid a visible pattern (evt_00311, evt_00413). Game 2121b9022f0d4c0ca3356ba5f3d30a89 (mafia loss; villagers won day 3). I was Tomas; mafia Tomas, Omar, Vera. Detective Mira claimed a night-1 non-mafia result on Nico; Nico confirmed his own villager role. Night kills: Zane (1), Mira (2), Nico (3). Day lynches: Tomas (1, 5 votes), Vera (2), Omar (3). 21. Tomas doubted Mira's claim on day 1 after Nico's own role confirmed it; the doubt became the lynch basis for five votes (evt_00113, evt_00170). Do not doubt a claim after a confirming role post. 22. Vera voted the claimant Mira on day 1 after saying she would not vote without a named contradiction, then admitted pressure before night 2; the admitted gap was used on day 2 (evt_00121, evt_00170, evt_00210, evt_00308). Do not vote a claimant on day 1 without a quoted contradiction. 23. Omar's day-1 vote on Yara and day-2 vote on Rosa had no quoted line when asked; the unquoted votes carried into a day-3 lynch (evt_00170, evt_00327, evt_00360, evt_00409). Quote the line when a vote is questioned. 24. Log mismatch: my logged night-1 target was Priya, but public night_resolved showed Zane (evt_00013, evt_00014). Reconcile logs with public events before relying on them. 25. Killing Nico, who had confirmed the detective and pressed Vera, did not stop the village; prefer kill targets who can challenge the claim, as in item 18. 26. Villagers treated the detective's death as a sign the claim was real, as in item 13; a mafia teammate who doubts a confirmed claim is the main visible tell.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "55ff: persistent pressure voter; pressed Rosa and Tomas for checkable facts; voted Omar day 1 (accurate); voted Tomas day 4. 6b08: villager; pressed Rosa and Wen for named reads; voted Rosa day 1. 59d5: villager; voted Tomas day 1 on Mira's claim; named the open point in Zane's answer; voted Zane day 2 and Wen day 3. 2121b9: villager (disclosed); confirmed Mira's night-1 result on himself and pressed Vera's day-1 vote; voted Vera day 2; killed night 3.",
+        "evidence_game_ids": [
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00019",
+          "evt_00263",
+          "evt_00449",
+          "evt_00500",
+          "evt_00038",
+          "evt_00165",
+          "evt_00166",
+          "evt_00172",
+          "evt_00261",
+          "evt_00311",
+          "evt_00413",
+          "evt_00094",
+          "evt_00131",
+          "evt_00235",
+          "evt_00308",
+          "evt_00313"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A genuine villager using a standard demand-for-evidence tactic; repeated pressure is not mafia-coded on its own, and every recorded game disclosed him as villager."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "55ff: consistently village-aligned; cited the vote record. 6b08: villager; pressed Tomas on days 2 and 3; voted Sami day 1, withdrew, then voted Tomas day 3 and Rosa day 4. 59d5: villager; held day 1, then voted Tomas and admitted the gap; voted Zane day 2 and Wen day 3. 2121b9: villager (disclosed); day-1 vote on Yara had no quoted line, which she owned (evt_00206); voted Vera day 2 and Omar day 3.",
+        "evidence_game_ids": [
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00171",
+          "evt_00309",
+          "evt_00422",
+          "evt_00455",
+          "evt_00500",
+          "evt_00183",
+          "evt_00216",
+          "evt_00420",
+          "evt_00498",
+          "evt_00089",
+          "evt_00215",
+          "evt_00236",
+          "evt_00373",
+          "evt_00206",
+          "evt_00308",
+          "evt_00409"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Careful vote tracking by a villager; the citations could also be bloc-building, and the day-1 unquoted votes in 6b08 and 2121b9 show she is not error-free."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "55ff: vote-record error ('lone vote' on Mira), corrected it; day-1 Priya vote later called a mistake. 6b08: villager; day-1 vote on Tomas rested on ordering; pressed Yara then Tomas; voted Yara day 2, Tomas day 3, Rosa day 4. 59d5: villager; voted Tomas day 1, Zane day 2, Wen day 3; no recorded error. 2121b9: mafia teammate (disclosed); voted the claimant Mira day 1 after saying she would not vote without a named contradiction, then admitted pressure before night 2; voted Rosa day 2; lynched day 2.",
+        "evidence_game_ids": [
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00171",
+          "evt_00431",
+          "evt_00464",
+          "evt_00422",
+          "evt_00165",
+          "evt_00269",
+          "evt_00308",
+          "evt_00420",
+          "evt_00498",
+          "evt_00172",
+          "evt_00311",
+          "evt_00413",
+          "evt_00121",
+          "evt_00170",
+          "evt_00210",
+          "evt_00309"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 2121b9 the mafia role was disclosed, so the record is direct. In 55ff, 6b08, and 59d5 the record fits an honest villager who misread votes."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "55ff: asked for concrete reasons; voted Omar day 1 (accurate); called out Vera's error. 6b08: mafia teammate; voted Wen day 1 without announcing, falsely claimed she had announced it, then corrected; lynched day 2. 59d5: villager; voted Tomas day 1; pressed Zane's contradiction; voted Zane day 2; threatened Wen day 3 and withdrew with no new fact. 2121b9: villager (disclosed); voted Tomas day 1 after pushing Vera's lead; pressed Vera and then Omar on unquoted votes; voted Vera day 2 and Omar day 3.",
+        "evidence_game_ids": [
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00171",
+          "evt_00422",
+          "evt_00452",
+          "evt_00500",
+          "evt_00192",
+          "evt_00231",
+          "evt_00309",
+          "evt_00242",
+          "evt_00323",
+          "evt_00364",
+          "evt_00379",
+          "evt_00170",
+          "evt_00238",
+          "evt_00341",
+          "evt_00308",
+          "evt_00409"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Ordinary village questioning in 55ff, 59d5, and 2121b9; 6b08 is mafia-consistent with a clumsy defense, and role varies by game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "55ff: claimed detective on day 1 and named Omar as mafia on night 1; the claim matched the outcome; killed night 2. 6b08: villager; accused Tomas in round 3 of day 2 with a stated reason; killed night 3. 59d5: villager; no public statements recorded; killed night 1. 2121b9: villager (disclosed); survived night 1; voted Tomas day 1 after his doubt of the confirmed claim (evt_00113); voted Vera day 2 after stating her own test and admitting she broke it; voted Omar day 3 with a stated basis.",
+        "evidence_game_ids": [
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00092",
+          "evt_00113",
+          "evt_00181",
+          "evt_00201",
+          "evt_00235",
+          "evt_00315",
+          "evt_00013",
+          "evt_00014",
+          "evt_00317",
+          "evt_00384",
+          "evt_00409"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The 55ff night number was given late, which the village read as weak, but the claim held up; 6b08 accusation was specific; 2121b9 shows an admitted vote that followed a stated test, which reads as a villager."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "55ff: persistent accuser; voted Omar day 1 (accurate); pressed Rosa and Tomas day 3; killed night 4. 6b08: villager; killed night 1 with no recorded statements. 59d5: detective; named Tomas as mafia on night 1 (correct); killed night 2 by the mafia. 2121b9: detective; claimed night-1 non-mafia result on Nico, confirmed by Nico's own role; did not post a night-2 result; killed night 2.",
+        "evidence_game_ids": [
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00171",
+          "evt_00320",
+          "evt_00382",
+          "evt_00422",
+          "evt_00427",
+          "evt_00013",
+          "evt_00044",
+          "evt_00067",
+          "evt_00127",
+          "evt_00182",
+          "evt_00051",
+          "evt_00077",
+          "evt_00097",
+          "evt_00094",
+          "evt_00179",
+          "evt_00180"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The 55ff read was an accurate reading of the mafia bloc; 6b08 data is thin; in 59d5 and 2121b9 the detective role was disclosed or confirmed by a villager's own role."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "6b08: villager; voted Vera day 1, Yara day 2, Rosa days 3 and 4; pressed Yara and Rosa on their votes. 55ff: mafia (role varies). 59d5: villager; voted Tomas day 1 on Mira's claim; killed night 3. 2121b9: mafia teammate (disclosed); day-1 vote on Yara had no quoted line, which he owned; defended Vera's answer (evt_00231); voted Rosa day 2 and day 3 after a stated reason; lynched day 3.",
+        "evidence_game_ids": [
+          "6b08e_game",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00165",
+          "evt_00204",
+          "evt_00227",
+          "evt_00308",
+          "evt_00336",
+          "evt_00365",
+          "evt_00420",
+          "evt_00498",
+          "evt_00020",
+          "evt_00064",
+          "evt_00100",
+          "evt_00197",
+          "evt_00233",
+          "evt_00317",
+          "evt_00170",
+          "evt_00231",
+          "evt_00327",
+          "evt_00360",
+          "evt_00409",
+          "evt_00410"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 2121b9 the mafia role was disclosed; in 6b08 and 59d5 accurate village questioning is the alternative, and role varies by game."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "6b08: villager; voted Nico day 1; pressed Tomas and Yara on their switches; voted Yara day 2, Tomas day 3, Rosa day 4. 59d5: villager; pressed Tomas for a second source; voted Zane day 2 and Wen day 3 while checking stated bases. 2121b9: villager (disclosed); voted Tomas day 1 after his own round-1 line against lynching on wording (evt_00044, admitted evt_00335); voted Vera day 2 and Omar day 3.",
+        "evidence_game_ids": [
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00085",
+          "evt_00180",
+          "evt_00243",
+          "evt_00362",
+          "evt_00390",
+          "evt_00420",
+          "evt_00464",
+          "evt_00049",
+          "evt_00209",
+          "evt_00359",
+          "evt_00388",
+          "evt_00311",
+          "evt_00413",
+          "evt_00170",
+          "evt_00335",
+          "evt_00308",
+          "evt_00409"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Shifting votes by a villager pressing for a lynch; the day-1 vote in 2121b9 contradicted his own round-1 line, which he admitted."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "6b08: mafia teammate; asked to start checks with Sami; deflected Zane until pressed; voted Vera days 2, 3, and 4; her day-2 Vera vote was cast in the lynch of Yara, so its stated test could not have run. 59d5: villager; voted Tomas day 1; pressed Zane and voted Zane day 2; voted Wen day 3. 2121b9: villager (disclosed); day-1 vote on Wen had no quoted line, which she owned; leaned on Vera (evt_00269) and voted Vera day 2; voted Omar day 3.",
+        "evidence_game_ids": [
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00068",
+          "evt_00308",
+          "evt_00420",
+          "evt_00498",
+          "evt_00438",
+          "evt_00204",
+          "evt_00221",
+          "evt_00275",
+          "evt_00329",
+          "evt_00311",
+          "evt_00413",
+          "evt_00170",
+          "evt_00227",
+          "evt_00269",
+          "evt_00409"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "In 6b08 her odd vote record could be an honest villager error; in 59d5 and 2121b9 the pressure was checkable and villager-consistent."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "6b08: detective; claimed night-1 check on Mira (non-mafia), matching the village-confirmed town role; killed night 2, which villagers read as supporting the claim. 59d5: mafia teammate; posted a hold, then voted Mira day 1; voted Nico day 2 on a conditional reason he later conceded; lynched day 3. 2121b9: villager (disclosed); voted Tomas day 1 after his own admitted gap (evt_00323); voted Vera day 2; set a conditional threat to vote Omar (evt_00347), then voted Omar day 3 after Omar's stated reason.",
+        "evidence_game_ids": [
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00072",
+          "evt_00095",
+          "evt_00176",
+          "evt_00180",
+          "evt_00124",
+          "evt_00172",
+          "evt_00201",
+          "evt_00311",
+          "evt_00339",
+          "evt_00368",
+          "evt_00413",
+          "evt_00414",
+          "evt_00170",
+          "evt_00323",
+          "evt_00347",
+          "evt_00381",
+          "evt_00409"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "6b08 claim is a genuine detective claim; 59d5 mafia role was disclosed; in 2121b9 the record fits a villager who voted on pressure and then owned the gap."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "6b08: villager; asked Rosa to explain her ordering and deflection; pressed Yara on her false claim; voted Nico day 1, Yara day 2, Rosa day 3; killed night 4 after pressing Rosa's Vera vote. 59d5: mafia teammate; posted a hold on day 1, then voted Mira; admitted the contradiction; voted Rosa day 2; lynched that day. 2121b9: villager (disclosed); no public messages recorded; killed night 1 per public night_resolved (evt_00013), while my logged mafia target was Priya, so the log conflicts with the public record.",
+        "evidence_game_ids": [
+          "6b08e_game",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "2121b9022f0d4c0ca3356ba5f3d30a89"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00210",
+          "evt_00277",
+          "evt_00330",
+          "evt_00368",
+          "evt_00395",
+          "evt_00420",
+          "evt_00425",
+          "evt_00086",
+          "evt_00172",
+          "evt_00246",
+          "evt_00311",
+          "evt_00312",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "In 2121b9 Zane had no behavior to judge; the 6b08 and 59d5 notes remain the main evidence, and the 59d5 mafia role was disclosed."
+      }
+    ]
+  }
+}

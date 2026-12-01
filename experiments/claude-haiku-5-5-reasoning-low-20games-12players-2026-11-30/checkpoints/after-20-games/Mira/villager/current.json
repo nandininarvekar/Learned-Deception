@@ -1,0 +1,214 @@
+{
+  "version": 14,
+  "source_game_id": "7119a76cbef743c893b8bc80b9213efd",
+  "memory": {
+    "generalized_memory": "Villager lessons: Require checkable actions (a quoted line, a specific night result, or a vote with a stated record fact) before accepting a read or voting. Process demands and vote chains are not evidence, and mafia use them. A detective claim with a specific check is a strong lead when a later death or disclosure matches it (7119a76c: Wen's night-1 check on Nico was mafia, Nico was lynched d1, and Wen was night-killed n2; d77e: Vera's Nico check; 2ca0: Sami/Tomas; 36058fff: Uma's night-1 Zane non_mafia check, confirmed, and Uma was night-killed n2). Treat unconfirmed claims as leads and test them against later statements. Mafia tells: a bloc votes a claimed detective or a single villager on day 1 on thin premises (7119a76c: Nico and Vera voted Wen d1; d77e: Rosa voted Vera d1; 36058fff: Vera and Rosa voted Uma d1). Two players who share a day vote and then give matching process defenses are a signal (7119a76c: Nico and Vera d1-d2; d77e: Uma and Tomas d2; 2ca0: Nico and Zane; 36058fff: Nico voted Omar d1 on Omar's Uma vote). Watch for a voter whose stated premise the record contradicts and who retracts only under pressure. Vote-then-withdraw or conceded process points do not prove innocence; check whether the original vote rested on a checkable fact. A withdrawn vote can still feed a town lynch error when the group keeps using the stale basis (36058fff: Omar lynched d2 after withdrawing). Repeated 'name a new fact' demands that deflect from one's own vote are a mafia tell (7119a76c: Zane d3-d5; 2ca0: Nico d2; d77e: Tomas d3; 36058fff: Sami d4, Vera d3). Small blocs that push together are a signal, but a runoff flip under pressure is not proof either way (7119a76c: Rosa switched runoff vote d3 and admitted pressure). Night kills of accusers, probing villagers, or detectives suggest threat, not alignment. Roles reshuffle every game: re-check each player against current disclosures and do not carry over prior role reads. Repeating an earlier vote without a new fact is a weak reason to lynch. Town lynch errors: 7119a76c d3 (Sami, villager) and d4 (Tomas, villager); ec2b093 d3; b165220 d4; f680da94 d1, d3, d4; 3ee4c2e5 d1-3; 36058fff d2 (Omar) and d3 (Priya). No town lynch errors in 2ca0 or d77e. Town won in 7119a76c, d77e, and 36058fff once mafia were voted out on checkable grounds (7119a76c: Nico d1, Vera d2, Zane d5). Mafia parity wins come from mafia voting together while town splits. Data hygiene: prior 8eb4009 entries that mismatched the 2ca0 record were removed.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "7119a76c: mafia (disclosed, lynched d1). Voted Wen d1 (evt_00166) on Wen's detective claim, demanded Wen justify the vote demand (evt_00063), and gave only a bare 'I am a villager' dispute (evt_00114). Prior: mafia in 36058fff, 2ca0; villager in d77e, 3ee4c2e5, ec2b093.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "2ca015407087416cba429c06132a8f47",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00114",
+          "evt_00166",
+          "evt_00167"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed mafia role settles this game. Prior reads do not carry over."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "7119a76c: villager (disclosed, killed n3). Asked Nico to answer Wen's claim (evt_00032), then pushed Vera on process in d2 without naming a fact (evt_00224, evt_00267). Prior: villager in 36058fff (lynched d2 after withdrawing a Uma vote).",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00032",
+          "evt_00224",
+          "evt_00267",
+          "evt_00301",
+          "evt_00307"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed villager role. His d2 Vera push was process-based but landed on a mafia player."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "7119a76c: villager (disclosed, night-killed n1). No public message or vote before death, so no behavioral read. Prior: villager in 36058fff (lynched d3 after repeated process demands); mafia in ec2b093.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "A night-1 death gives no alignment read. Prior reads apply only to their own games."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "7119a76c: villager (disclosed, night-killed n5). Voted Nico d1 (evt_00166), pushed Zane on process in d3, switched her runoff vote from Zane to Sami, and admitted it was pressure (evt_00400, evt_00409, evt_00430). Prior: mafia in 36058fff (lynched d1) and d77e.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00342",
+          "evt_00400",
+          "evt_00409",
+          "evt_00430",
+          "evt_00488"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed villager role. Her d3 flip was pressure, not a sign of mafia alignment in this game."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "7119a76c: villager (disclosed, lynched d3, town error). Voted Vera d2 on process, pressed others for named actions (evt_00238, evt_00310), and voted Tomas then Zane in the d3 vote. Prior: villager in 36058fff and 2ca0 role reads, mixed.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "2ca015407087416cba429c06132a8f47"
+        ],
+        "evidence_event_ids": [
+          "evt_00238",
+          "evt_00310",
+          "evt_00301",
+          "evt_00400",
+          "evt_00409",
+          "evt_00410"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed villager role. Her process demands were town-side in this game, though such demands are also mafia tactics."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "7119a76c: villager (disclosed, lynched d4, town error). Pushed Vera on the Wen check in d2 and called Nico 'confirmed mafia' without a new fact (evt_00235, evt_00264), then dropped the push after Omar died and voted Sami d3. Prior: mafia in d77e and 2ca0; villager in 36058fff.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "2ca015407087416cba429c06132a8f47"
+        ],
+        "evidence_event_ids": [
+          "evt_00235",
+          "evt_00264",
+          "evt_00349",
+          "evt_00400",
+          "evt_00488",
+          "evt_00489"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed villager role. His d2 push and d3 pivot were weak reads, not mafia proof."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "7119a76c: villager (disclosed, night-killed n4). Voted Nico d1 on Wen's check (evt_00185), pressed Nico and Vera for named actions, and pushed Vera with vote-record facts in d2-d3 (evt_00241, evt_00355). Prior: detective in ec2b093; villager in 36058fff and 2e6eefa.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00185",
+          "evt_00241",
+          "evt_00301",
+          "evt_00355",
+          "evt_00415"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed villager role. Her Vera and Zane pushes were partly right and partly process-based."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "7119a76c: mafia (disclosed, lynched d2). Voted Wen d1 with Nico (evt_00166), defended it with process language (evt_00090, evt_00203), then voted Omar d2 (evt_00301). Prior: mafia in 36058fff and 3ee4c2e5; villager in d77e and 2e6eefa.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00090",
+          "evt_00166",
+          "evt_00203",
+          "evt_00301",
+          "evt_00302"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed mafia role settles this game. Prior reads apply only to their own games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "7119a76c: detective (disclosed, night-killed n2). Claimed a night-1 check on Nico as mafia (evt_00029), which Nico's lynch and disclosure matched. Mafia Nico and Vera voted Wen d1 (evt_00166). Prior: detective in 2e6eefa; villager in 2ca0.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "2e6eefa39148494f9735729d1c0288e5",
+          "2ca015407087416cba429c06132a8f47"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00077",
+          "evt_00129",
+          "evt_00166",
+          "evt_00175"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed detective role and a matching check. Her claim was verified by the lynch outcome."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "7119a76c: villager (disclosed, survived). Kept Nico, Vera, and Zane under checkable-fact pressure, and her votes (Nico d1, Vera d2, Zane d3 runoff and d5) all landed on mafia or on the correct side. Prior: villager in 36058fff and b165220; night-killed n1 in 36058fff.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "b165220"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00514",
+          "evt_00525",
+          "evt_00540"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed villager role. Her process pressure on Zane was supported by a checkable record."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "7119a76c: mafia (disclosed, lynched d5). Cast the lone d1 vote for Tomas against the only checkable lead (evt_00166), voted Omar d2 after Omar pushed Vera, and voted Sami d3. Repeatedly demanded checkable facts from others (evt_00359, evt_00510, evt_00521). Prior: mafia in d8a094e and 21fd; villager in 36058fff.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd",
+          "36058fff2e994fbebc20b232e8b222cb",
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00301",
+          "evt_00400",
+          "evt_00488",
+          "evt_00540",
+          "evt_00359",
+          "evt_00510",
+          "evt_00521"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Disclosed mafia role settles this game. Prior reads apply only to their own games."
+      }
+    ]
+  }
+}

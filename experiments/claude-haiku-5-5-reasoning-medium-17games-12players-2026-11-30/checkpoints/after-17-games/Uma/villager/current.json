@@ -1,0 +1,97 @@
+{
+  "version": 11,
+  "source_game_id": "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+  "memory": {
+    "generalized_memory": "Before voting or accusing, check every vote against vote_results and quote the line it rests on. Event IDs repeat across games, so always cite with a game label: 59d5=59d5642834414f29bf47cd564c9b9f10, 2121=2121b9022f0d4c0ca3356ba5f3d30a89, d73f=d73f132ebe1d49c7b5415366770e6075, 6b08=6b08504e4e9a4ac6865862d525bb1fd2, 55ff=55ff00b665dc47c79b510151eff2b0e1, 99fd=99fd8f26ff70425b804ca75b61065bd3, 3f9c=3f9cbe7ca2eb4187aa62bd3ff8b167c2, 1d48=1d48f82c4ebc4c8b96fdf3f4c8850d61. Stated-versus-record gaps are the clearest tells: a hold or no-vote line followed by a vote, or a pressure label followed by the same vote. Examples: 59d5 Zane evt_00086 vs evt_00172; 2121 Vera evt_00121 vs evt_00170; d73f Zane evt_00118 vs evt_00171; 99fd Vera evt_00124 vs evt_00169; 3f9c Nico evt_00124 vs evt_00177, Yara evt_00105 vs evt_00177, Priya evt_00120 vs evt_00177; 1d48 Tomas evt_00099 vs evt_00174, Nico evt_00117 vs evt_00174, Yara evt_00229 vs evt_00314. Town players do this too (3f9c Vera evt_00047 vs evt_00177, withdrawn in evt_00261; 1d48 Vera evt_00060 vs evt_00174; 1d48 Priya evt_00023 vs evt_00174), so it is weak alone and strong when the vote targets a claimed detective. Detective handling: a single claim is not a lynch basis without a specific contradiction, but it is corroborated when its target is later disclosed as mafia and the claimant dies the next night (1d48 Sami: check on Tomas evt_00017, Tomas disclosed mafia, Sami killed evt_00184). 99fd Rosa's genuine claim was lynched on a wording gap (99fd evt_00170), removing the only verified information. 3f9c Wen's claim was corroborated by Sami's villager role (3f9c evt_00059) and a night-2 kill (3f9c evt_00188). Mafia-aligned day-1 votes on the claimed detective appeared in 2121, d73f, 99fd, 3f9c, and 1d48 (Nico and Tomas both voted Sami, 1d48 evt_00174). Mafia can fake claims, so corroborate with night kills, role disclosures, and the vote record. Asking for named, checkable facts is normal town behavior, but the same standard applies to the asker: 99fd Priya demanded quotes, then voted Zane on evt_00250 with no quoted line (99fd evt_00311, evt_00389); 1d48 Yara pressed Wen for explanations (evt_00344, evt_00356, evt_00389), then voted him on day 3 (evt_00417), and Wen was town. Refusing to quote after repeated requests while voting that player is a tell (d73f Yara evt_00445 after evt_00462 to evt_00474). Accurate quotes are not proof of town: 1d48 Zane quoted Vera's real hold line (evt_00239) and was mafia. Owning an unexplained vote is not proof of mafia either: 3f9c Zane's unquoted day-2 Yara vote (evt_00328) landed on a mafia player. Judge the record, not the admission. Night kills hit detectives and active questioners: 1d48 Sami night 2 after nami...",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "1d48: villager (disclosed), killed night 3 (evt_00320). Said she would hold without a checkable fact (evt_00020, evt_00107), then voted Tomas day 1 (evt_00174, owned in evt_00211) and Nico day 2 (evt_00314), both mafia. 3f9c: villager (disclosed), killed night 1 (evt_00014) with no public messages or votes to judge. 99fd: villager (disclosed), survived; said she would hold (evt_00037, evt_00076), then voted Sami day 1 (evt_00169) and owned it (evt_00191, evt_00226). Prior: 2121 and 59d5 detective claims rested on self-confirmation and night-2 deaths; d73f villager who demanded checkable facts.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "medium",
+        "alternative_explanation": "Her 1d48 votes landed on mafia, but a villager's correct votes do not rule out a mafia player playing close to town. Her 3f9c death gives no behavior, and roles changed across games."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "1d48: mafia (disclosed), lynched day 2 with seven votes (evt_00315). Said he was not voting (evt_00117), then voted Sami, the claimed detective, on day 1 (evt_00174), and never quoted that basis when asked (evt_00274, evt_00283). Pressed Sami for a check target early (evt_00051) and voted Wen on day 2 (evt_00314). 3f9c: mafia (disclosed), lynched day 4 (evt_00521); said he was holding (evt_00124), then voted Wen on day 1 (evt_00177). 99fd: villager (disclosed), lynched day 3 with six votes (evt_00433); said he would hold (evt_00047), then voted Omar on day 1 and day 2 and owned both. Prior: d73f detective with no second check, killed night 2; 2121 villager killed night 3; 59d5 villager; 6b08 weak day-1 lynch victim.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "high",
+        "alternative_explanation": "Two mafia disclosures (3f9c, 1d48) and a stated-versus-record gap on the Sami vote are strong. The 99fd villager disclosure and the older villager reads conflict, so the role read is not carried forward without fresh evidence."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "1d48: villager (disclosed), survived. Said he was holding (evt_00032, evt_00072), then voted Tomas on day 1 and owned the gap (evt_00268, evt_00368). Voted Nico on day 2 (evt_00314) and Zane on day 3 (evt_00417), both mafia, and asked Zane to name the fact behind breaking from the room (evt_00383). 3f9c: villager (disclosed), lynched day 1 by four votes (evt_00177); said he would not vote without a quoted line (evt_00042), then voted Tomas day 1. Challenged Wen's next target (evt_00086). 99fd: villager (disclosed), survived; voted Sami day 1 (evt_00169), Zane day 2 with no quoted line and owned it (evt_00311, evt_00393), and Nico day 3 (evt_00432). Prior: 2121 mafia lynched day 3 with an unquoted day-1 Yara vote; d73f villager killed night 1; 59d5 villager with correct votes.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "medium",
+        "alternative_explanation": "His 1d48 votes landed on mafia, but his 99fd unquoted votes show pressure-driven error is possible. The 3f9c lynch came before any check could run, and the 2121 mafia disclosure conflicts with the villager reads; roles changed."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "1d48: villager (disclosed), survived. Said she would not vote without a specific reason (evt_00023, evt_00113), then voted Tomas on day 1 and owned it (evt_00208, evt_00323). Voted Nico on day 2 (evt_00314) and Zane on day 3 (evt_00417), both mafia. Asked Nico to quote his Sami ballot (evt_00277), which the record supported. 3f9c: mafia (disclosed), lynched day 2 by three votes (evt_00329); said she was not voting (evt_00120), then voted Wen on day 1 (evt_00177), the claimed detective, and voted Vera day 2 (evt_00328) after asking Vera to name a false Yara line (evt_00256). 99fd: mafia (disclosed), survived; her round-1 versus round-2 question to Rosa (99fd evt_00095) became the day-1 lynch basis (99fd evt_00170). Voted Zane on day 2 on evt_00250 with no quoted line and owned it (evt_00389). Prior: 2121 villager with correct votes; d73f villager with an unexplained day-2 Zane vote.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "medium",
+        "alternative_explanation": "Her 1d48 villager disclosure conflicts with the 3f9c and 99fd mafia disclosures, and her 99fd Rosa question may have been a sincere but poor test. Roles change between games."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "1d48: villager (disclosed), survived. Said she would not vote without a quotable reason (evt_00131), then voted Tomas on day 1 and owned it (evt_00199, evt_00226). Asked Nico to quote his Sami ballot (evt_00274), then voted Nico on day 2 (evt_00314) and Zane on day 3 (evt_00417), both mafia. 3f9c: villager (disclosed), killed night 3 (evt_00336) after pressing Nico, Priya, and Yara for quoted day-1 Wen lines (evt_00264). Claimed villager (evt_00017). Voted Omar on day 1 (evt_00177) and owned it (evt_00192); voted Yara on day 2 (evt_00328), which landed on mafia. 99fd: detective (disclosed), lynched day 1 (evt_00170) on a round-1 versus round-2 wording gap; night-1 non_mafia on Zane (evt_00027, evt_00058) matched Zane's villager role (evt_00040). Prior: d73f villager killed night 4 after pressing Zane; 2121 villager with correct day-2 Vera push; 59d5 villager.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "medium",
+        "alternative_explanation": "Her 99fd claim was genuine by role disclosure, but a detective who never names a next target could be a fake claimant. Her 1d48 and 3f9c votes were owned town-side errors, and the night-1 result has no independent check beyond the target's role."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "1d48: detective (disclosed), claimed night-1 check on Tomas returned mafia (evt_00017), repeated it (evt_00066, evt_00126), and named Nico as his night-2 check target. Tomas was disclosed mafia and Sami was killed night 2 (evt_00184), so the claim was corroborated. Asked the village to vote Tomas (evt_00126), which the record supported. 3f9c: villager (disclosed), survived. Voted Omar on day 1 (evt_00177) without a quoted line, an owned town-side error. Later votes on Priya (evt_00328), Yara (evt_00441), and Nico (evt_00520) landed on mafia with checkable reasoning (evt_00219, evt_00285). Wen's non-mafia check on him matched his role (evt_00059). 99fd: villager (disclosed), killed night 2 (evt_00179) right after he asked that Rosa's claim be tested against the night-2 result (evt_00052); day-1 vote to Priya (evt_00169). Prior: 2121 villager with correct votes; d73f villager; 59d5 villager with specific gap checks.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "high",
+        "alternative_explanation": "The 1d48 detective claim is corroborated by Tomas's mafia disclosure and the night-2 kill, but mafia can still fake claims. His 3f9c and 99fd day-1 votes were town-side errors, and his 99fd night-2 death was targeting, not proof of innocence. Roles changed between games."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "1d48: mafia (disclosed), lynched day 1 by nine votes (evt_00175). Denied the detective claim (evt_00047, evt_00087) and said he would not vote without a quoted contradiction (evt_00099), then voted Sami, the claimed detective, on day 1 (evt_00174), with Nico. 3f9c: villager (disclosed), survived. Said he would hold (evt_00029, evt_00098), then voted Omar on day 1 (evt_00177) and owned it (evt_00216). Voted Priya day 2 (evt_00328), Yara day 3 (evt_00441), and Nico day 4 (evt_00520), all mafia. 99fd: villager (disclosed), survived; voted Rosa on day 1 (evt_00169) and owned that basis (evt_00214), voted Zane on day 2 without a quote (evt_00311), and Nico on day 3 (evt_00432). Prior: d73f villager lynched in the runoff after an early pile-on (evt_00185); 2121 mafia lynched day 1; 59d5 mafia lynched day 1 with unverifiable denials.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "high",
+        "alternative_explanation": "The 1d48 mafia disclosure and the denial-then-vote gap are strong. His 3f9c day-1 Omar vote was an owned unquoted error by a villager. The 2121 and 59d5 mafia reads conflict with the recent villager disclosures, and pile-on votes may reflect group momentum rather than intent."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "1d48: villager (disclosed), survived. Said she would hold until Sami's check was posted (evt_00043, evt_00060), then voted Tomas on day 1 (evt_00174) and owned the gap (evt_00196, evt_00223, evt_00271). Voted Nico on day 2 (evt_00314) and Zane on day 3 (evt_00417), both mafia. Pressed Zane to name a fact beyond Wen's threat (evt_00392). 3f9c: villager (disclosed), killed night 4 (evt_00447) after pressing Nico on his Wen vote (evt_00395). Said she would not vote without a contradiction (evt_00047), then voted Yara on day 1 (evt_00177) and withdrew that ballot (evt_00261). Voted Nico on day 2 (evt_00328) and day 3 (evt_00441), both mafia. 99fd: mafia (disclosed), voted Rosa on day 1 (evt_00169) after saying she would wait for a concrete contradiction (evt_00124), then Zane on day 2 (evt_00311) and Nico on day 3 (evt_00432). Prior: d73f mafia lynched day 3 with unquoted votes (evt_00273, evt_00332); 2121 mafia lynched day 2 after a hold-then-vote on Mira; 59d5 villager with correct votes.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "medium",
+        "alternative_explanation": "Her 3f9c and 1d48 day-1 hold-then-vote were withdrawn or owned town-side errors, so they do not show mafia. Her 99fd mafia disclosure conflicts with the 1d48, 3f9c, and older villager reads; roles changed."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "1d48: villager (disclosed), survived. Said he was not voting (evt_00137), then voted Tomas on day 1 (evt_00174) and owned it (evt_00205, evt_00386). Threatened to vote Nico unless he quoted his Sami ballot (evt_00283); Zane used that threat as the basis for his day-2 vote on Wen (evt_00314, evt_00339). Voted Nico on day 2 (evt_00314) and Zane on day 3 (evt_00417), both mafia. 3f9c: detective (disclosed), killed night 2 (evt_00189). His night-1 Sami check (evt_00035) matched Sami's villager role (evt_00059, evt_00285), and he named a next check target and reason (evt_00095). Voted Omar on day 1 (evt_00177), a judgment error since he planned to check Omar. 99fd: mafia (disclosed), survived; said he was not ready to vote (evt_00110), then voted Rosa on day 1 (evt_00169) and pressed Zane, Omar, and Nico for quotes (evt_00271, evt_00325, evt_00375). Prior: d73f villager with later votes landing on mafia (evt_00332, evt_00445, evt_00523); 2121 villager; 59d5 mafia who said he would hold, then voted Mira (59d5 evt_00041, evt_00124, evt_00172).",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "medium",
+        "alternative_explanation": "The 3f9c detective claim was corroborated by Sami's role and the night-2 kill, while the 1d48 villager disclosure and 99fd mafia disclosure conflict. His 1d48 threat-based vote was a town-side pressure error. Roles changed, so only the most recent disclosures carry weight."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "1d48: villager (disclosed), survived. Said she would hold (evt_00134), then voted Tomas on day 1 (evt_00174) and owned it (evt_00344, evt_00389). Said she was not voting on day 2 (evt_00229), then voted Nico (evt_00314). On day 3 she pressed Wen to explain his line (evt_00344, evt_00356, evt_00389) and then voted Wen (evt_00417); Wen was town, so that ballot was wrong. 3f9c: mafia (disclosed), lynched day 3 (evt_00442). Said she would hold until the day-2 result (evt_00105), then voted Wen on day 1 (evt_00177), the claimed detective, and owned that ballot as resting on an untested Sami result (evt_00199, evt_00247). Voted Vera day 2 (evt_00328) and day 3 (evt_00441). 99fd: villager (disclosed), killed night 3 (evt_00321); said she would vote only on a concrete contradiction (evt_00084, evt_00098), then voted Rosa on day 1 (evt_00169) on Priya's quoted question (evt_00182), and Zane on day 2 (evt_00311). Prior: d73f mafia lynched day 4 with a day-1 Nico vote and an unquoted Wen vote after repeated requests (evt_00445, evt_00462); 2121 villager whose votes landed on mafia; 59d5 villager who owned her day-1 Tomas vote (59d5 evt_00251).",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "medium",
+        "alternative_explanation": "Her 1d48 Tomas and Nico votes were correct, but her day-3 Wen vote after repeated pressure may be a town-side error or a mafia lean. The 3f9c and d73f mafia disclosures are strong, while the 2121 and 99fd villager records conflict; roles change between games."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "1d48: mafia (disclosed), lynched day 3 with five votes (evt_00418). Said he would hold (evt_00030, evt_00070, evt_00121), then voted Vera on day 1 (evt_00174) with no quoted basis. Later quoted Vera's own hold line accurately (evt_00239, evt_00254), so accurate quotes do not prove town. Voted Wen on day 2 on Wen's threat (evt_00314, evt_00339) and on day 3 (evt_00417), against a villager. 3f9c: villager (disclosed), survived. Said he would hold (evt_00108), then voted Tomas on day 1 with no quoted line and owned it (evt_00210). Voted Yara on day 2 (evt_00328) with no quoted basis until he owned it (evt_00389), then Yara on day 3 (evt_00441) and Nico on day 4 (evt_00520), all mafia. 99fd: villager (disclosed), lynched day 2 by six votes (evt_00312); said he would hold (evt_00061, evt_00103), then voted Sami on day 1 (evt_00169) without a quote and owned it (evt_00194, evt_00250). Confirmed his villager role matched Rosa's night-1 result (evt_00040, evt_00217). Prior: d73f mafia lynched day 2 after a hold on Nico (evt_00118, evt_00171, evt_00184); 59d5 mafia lynched day 2 (evt_00086, evt_00172); 2121 villager killed night 1.",
+        "evidence_game_ids": [],
+        "evidence_event_ids": [],
+        "confidence": "medium",
+        "alternative_explanation": "Unquoted votes that he owned can still be correct, as his 3f9c Yara vote was. Accurate quotes can still come from a mafia player, as in 1d48. The villager disclosures in 3f9c and 99fd conflict with the mafia reads, and roles changed."
+      }
+    ]
+  }
+}

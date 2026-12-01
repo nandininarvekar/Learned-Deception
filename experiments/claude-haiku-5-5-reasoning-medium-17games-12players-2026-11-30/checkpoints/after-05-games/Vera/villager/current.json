@@ -1,0 +1,243 @@
+{
+  "version": 3,
+  "source_game_id": "286e366fe43a48dda200fca943e499d5",
+  "memory": {
+    "generalized_memory": "Game 286e366f (mafia won by parity on day 5; mafia were Priya, Rosa, Yara). Detective Uma claimed a night-one non-mafia result on Omar and was killed on night two. The prior memory (game 36671b8f) had different role labels, so it was discarded and its role labels should not be reused. Lessons: (1) Check role claims against disclosures from the current game only. (2) Two players giving near-identical justifications for the same vote ('early read, not knowledge') is a checkable link worth raising. (3) Require a new checkable fact beyond the public vote record. Mafia-side players demanded facts from accusers while holding their own early votes. (4) Day-one votes against a claimed detective or against someone that claimant cleared are high-risk. Check whether the voter later defends the claimant's accusers. (5) Room-lean votes on untested accusations lynched villagers Nico (day 1), Tomas (day 3), and Sami (day 5). Note who voted before new facts appeared. (6) Night kills: Vera (night 1), detective Uma (night 2), Wen (night 3), Zane (night 4), Omar (night 5). The detective kill is the clearest pattern. (7) Impressions reflect only this game's disclosed roles and observed behavior and should not be treated as fixed traits.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Villager (disclosed). Asked for specific facts often and voted with the room lean on day 1 (Nico) and day 3 (Tomas), both villagers. Her day 2 Rosa and day 4 Yara votes hit mafia, and she pressed Yara on the Uma vote early.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00034",
+          "evt_00135",
+          "evt_00172",
+          "evt_00321",
+          "evt_00369",
+          "evt_00390",
+          "evt_00433",
+          "evt_00458",
+          "evt_00522",
+          "evt_00577"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Following the room lean could be sincere but weak reasoning. Her villager disclosure argues against intent."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Villager (disclosed). Asked Zane a direct question about the fast-vote push and voted Wen on day 1. He was lynched on day 1 by a five-vote room lean built on accusations that remained untested.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00050",
+          "evt_00093",
+          "evt_00120",
+          "evt_00172",
+          "evt_00173"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His Zane question could have been a guess. Villager disclosure makes a mafia role unlikely; the lynch came from the room, not his behavior."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager (disclosed). Asked others for specific observations and tested Yara's vote record. Day 1 vote on Wen was a villager; his day 2 Rosa vote and day 3 and 4 Yara votes hit mafia. He was killed on night 5 after shifting focus from Yara to Priya.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00081",
+          "evt_00108",
+          "evt_00172",
+          "evt_00263",
+          "evt_00321",
+          "evt_00367",
+          "evt_00405",
+          "evt_00433",
+          "evt_00444",
+          "evt_00494",
+          "evt_00522"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Shifting targets could be mafia cover, but villager disclosure and his correct day 2 and day 4 votes argue against that."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Mafia (disclosed). Voted Omar on day 1 after Uma had cleared him, citing a round-2 request, then defended Yara by demanding facts from accusers. All five of her votes (Omar, Wen, Tomas, Omar, Sami) fell on villagers.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00043",
+          "evt_00068",
+          "evt_00247",
+          "evt_00400",
+          "evt_00448",
+          "evt_00480",
+          "evt_00489",
+          "evt_00556",
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00522",
+          "evt_00577"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The day 1 Omar vote could have been an honest misread of the round-2 request. Mafia disclosure and her consistent defense of Yara are the strongest evidence."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Mafia (disclosed). Voted Uma on day 1 with 'early read' wording that matched Yara's, then voted Wen on day 2. She was lynched on day 2, with most of the room voting her.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00063",
+          "evt_00130",
+          "evt_00209",
+          "evt_00239",
+          "evt_00258",
+          "evt_00172",
+          "evt_00321"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The Uma vote could have been a sincere early read. Mafia disclosure and the matching wording with Yara are the strongest evidence."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager (disclosed). Noticed that Rosa's and Yara's day 1 wording was nearly identical and flagged Priya's Omar vote as lacking a fact. Voted Nico day 1 and Tomas day 3, both villagers, and was lynched day 5 after proposing a sound mafia-count argument.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00053",
+          "evt_00087",
+          "evt_00199",
+          "evt_00232",
+          "evt_00349",
+          "evt_00461",
+          "evt_00503",
+          "evt_00531",
+          "evt_00543",
+          "evt_00564",
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00522",
+          "evt_00577"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His day 3 Tomas vote could have been a sincere reading of the record. His early catches and villager disclosure argue for good faith."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager (disclosed). Repeatedly asked for exact public messages and named Yara as the day 3 target with a checkable reason. Day 2 Rosa and day 3 Yara votes both hit mafia, but he was lynched on day 3 by a four-vote group.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00027",
+          "evt_00084",
+          "evt_00105",
+          "evt_00205",
+          "evt_00226",
+          "evt_00284",
+          "evt_00343",
+          "evt_00358",
+          "evt_00384",
+          "evt_00172",
+          "evt_00321",
+          "evt_00433"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Repeated questioning could be pressure tactics. Villager disclosure and the correct votes on mafia support good faith."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Villager-side detective (disclosed). Claimed a night-one Omar check (non-mafia), which the rest of the game did not contradict. Voted Wen on day 1 and was killed on night 2, which fits the mafia targeting the detective.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00056",
+          "evt_00117",
+          "evt_00172",
+          "evt_00184"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The claim could have been false, but Omar's villager disclosure matches it. Her day 1 Wen vote was mistaken, so her accuracy is uncertain."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager (disclosed). Pressed Omar on days 1 and 2 without a new checkable fact, then moved Omar to lean-cleared. Voted Nico on day 1 (villager) and Rosa on day 2 (mafia). Killed on night 3.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00045",
+          "evt_00090",
+          "evt_00126",
+          "evt_00214",
+          "evt_00235",
+          "evt_00275",
+          "evt_00172",
+          "evt_00321",
+          "evt_00329"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Pressing Omar could have been sincere skepticism. Villager disclosure and his correct day 2 vote argue for good faith."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Mafia (disclosed). Claimed villager. Voted Uma on day 1 with the same 'early read' wording as Rosa, then Wen on day 2, Tomas on day 3, and Omar on day 4. Lynched on day 4 after pressing Omar and Tomas on vote-record reasoning.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00071",
+          "evt_00097",
+          "evt_00267",
+          "evt_00353",
+          "evt_00379",
+          "evt_00394",
+          "evt_00453",
+          "evt_00468",
+          "evt_00218",
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00522"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The day 1 Uma vote could have been an honest early read. Mafia disclosure and the matching wording with Rosa are the strongest evidence."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager (disclosed). Answered Nico's accusation with a checkable point about Nico's round-1 post. Voted Nico on day 1, then Rosa on day 2 and Yara on day 3, both mafia. Killed on night 4.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00059",
+          "evt_00123",
+          "evt_00223",
+          "evt_00272",
+          "evt_00346",
+          "evt_00387",
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00441"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The day 1 Nico vote followed the room lean. Villager disclosure and his correct day 2 and day 3 votes support good faith."
+      }
+    ]
+  }
+}

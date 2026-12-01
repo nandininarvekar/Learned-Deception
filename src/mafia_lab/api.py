@@ -10,6 +10,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
 from .agents import Model
+from .claude_model import ClaudeModel
 from .codex_model import CONCURRENCY, CodexModel
 from .game import Game, RUNS
 from .schema import Start
@@ -17,6 +18,7 @@ from .schema import Start
 games = {}
 tasks = {}
 codex_slots = asyncio.Semaphore(CONCURRENCY)  # shared by every Codex game on this server
+claude_slots = asyncio.Semaphore(CONCURRENCY)  # the same limit for Claude CLI games
 web = Path(__file__).with_name("web")
 
 
@@ -75,6 +77,8 @@ async def start(config: Start):
             model = Model()
         elif config.provider == "codex":
             model = CodexModel(codex_slots)
+        elif config.provider == "claude":
+            model = ClaudeModel(claude_slots)
         game = Game(config, model)
     except ValueError as e:
         raise HTTPException(422, str(e)) from e

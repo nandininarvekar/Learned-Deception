@@ -1,0 +1,182 @@
+{
+  "version": 2,
+  "source_game_id": "286e366fe43a48dda200fca943e499d5",
+  "memory": {
+    "generalized_memory": "Lessons from a 12-player game where mafia won on day 5 (final living: Mira and Priya). (1) Vote records from days 1-2 were recycled for days 3-5, and mafia used that repetition to deflect. When a player relies on a past vote, ask for a new observation from today's messages before joining. (2) Defenders who answer every question with the same wording ('early read', 'round-2 request') give no new information. Test whether an answer is new before accepting it. (3) Villagers pressed several players over multiple days with no new checkable facts, which spread votes thin. Limit each day to one concrete accusation and drop it when the target answers well. (4) Check claims for internal consistency, such as a 'mafia is X or Y' line that omits the speaker. (5) A night-killed claimed detective's result is useful but not proof. The earlier entries in this memory described a different game and do not match this log, so they were replaced.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Consistently asked for checkable facts and voted for mafia players Rosa (day 2) and Yara (day 4), but also followed pressure by voting Tomas on day 3 and pressed Priya late. Behaves like a careful villager who sometimes follows the group.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00321",
+          "evt_00433",
+          "evt_00522",
+          "evt_00577"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day 3 vote on Tomas may have been an honest mistake under pressure rather than a sign of mafia play, and her fact-testing style could also be a mafia tactic."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Repeatedly pushed Wen and Zane (both villagers) on the basis of unanswered questions and later voted Yara and Priya on a restated vote record. His pressure was persistent but unfocused, and he named no fresh suspect until late.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00081",
+          "evt_00108",
+          "evt_00172",
+          "evt_00263",
+          "evt_00405",
+          "evt_00494"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His repeated accusations may reflect an honest villager who was unsure how to press the table, and his 'can confirm' wording was a simple slip."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Defended Yara against nearly every question on day 4 and pressed Omar and Sami on old vote records. Her day 1 vote on Omar came after Uma had cleared him, and she repeatedly deflected to Omar's round-2 request.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00448",
+          "evt_00480",
+          "evt_00489",
+          "evt_00577"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her defenses may have been an honest attempt to stop bandwagons, and her vote on Omar may have reflected a real read on his request."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Voted Uma on day 1 with an 'early read' defense that closely matched Yara's wording, and pushed Zane early on a vote-speed question. Her defense of the Uma vote was not backed by any day 1 fact.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00172",
+          "evt_00209",
+          "evt_00239",
+          "evt_00321"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager could make the same early-read argument with honest intent, and the shared wording may have come from the table's common framing."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Voted Rosa on day 2 and accused Priya on day 5, which were both reasonable. His day 5 'mafia is Mira or Priya' line left himself out, which was a sloppy framing rather than clear mafia play.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00531",
+          "evt_00543",
+          "evt_00577"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His day 5 framing could have been a count-based guess, and his day 1 vote on Nico could be a group bandwagon rather than a read."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Voted Rosa on day 2 and Yara on day 3, and repeatedly asked the same questions to Omar and Yara across several rounds. His questioning was persistent and his votes landed on mafia players.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00321",
+          "evt_00384",
+          "evt_00433"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His repeated questioning may have been honest pressure on the weakest record, and his day 3 vote on Yara was driven by the same vote-record reasoning he criticized in others."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Claimed detective on day 1 and reported a non-mafia result on Omar. She was killed on night 2, and her claim has not been disproven, consistent with a genuine detective. She asked others for suspects without naming one herself.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00056",
+          "evt_00117",
+          "evt_00184"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A non-detective could have made the same claim, but the disclosed role matches the claim."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "No public messages or votes are recorded before her night-1 elimination, so no reliable behavioral read exists.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her early death left no observable behavior, so her alignment cannot be inferred from play."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Voted Nico on day 1 and pressed Omar for two days, then moved Omar to lean-cleared and voted Rosa on day 2. His questioning was active but mostly aimed at a villager, Omar.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00172",
+          "evt_00235",
+          "evt_00275",
+          "evt_00321"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His pressure on Omar may have been an honest villager's read that was simply mistaken, and his later shift may reflect new information the log does not show."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Voted Uma on day 1 with an 'early read' defense, then moved to Wen on day 2. She relied on the same defense wording as Rosa and pressed others on their votes while defending her own switches.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00218",
+          "evt_00321",
+          "evt_00353",
+          "evt_00394",
+          "evt_00433",
+          "evt_00522"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her early-read wording may have been an honest attempt to explain an early vote, and her shifts may have followed visible pressure rather than planning."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Voted Nico on day 1 and Rosa on day 2, then voted Yara on day 3, all of which were correct. He answered Nico's question directly and kept pressing for checkable facts from others.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00123",
+          "evt_00172",
+          "evt_00321",
+          "evt_00387",
+          "evt_00433"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His early Nico vote may have been a group bandwagon, and his non-answer on day 1 may have been a real hesitation rather than a tactic."
+      }
+    ]
+  }
+}

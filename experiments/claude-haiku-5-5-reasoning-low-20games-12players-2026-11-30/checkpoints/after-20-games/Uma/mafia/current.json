@@ -1,0 +1,267 @@
+{
+  "version": 5,
+  "source_game_id": "d77eea7f76f64c7ba905737c14d4d9ca",
+  "memory": {
+    "generalized_memory": "Roles and alignments change every game, so never carry alignment across games. Use only the supplied record for each game, and prefix event IDs with their game ID because event numbers repeat across games. Lessons from game 9366 as mafia: (1) Do not have several mafia members vote the same unrefuted detective claimant on day 1; a lynch of the claimed target is safer than a joint vote against the claim. (2) Process-only challenges (exact quotes, naming the night) drew suspicion when they were the main defense; answer claims with concrete, checkable facts. (3) Repeating the same day-1 argument without new facts made the village treat the repeater as the suspect. (4) Do not lead or join pushes on a villager's flip without new evidence. (5) Village consensus formed quickly once a detective claim went unrefuted and the claimed target was lynched. Lessons from game d77eea as mafia (loss): (6) Villagers adopted a 'name a quoted line or checkable action' standard. Mafia votes cast on process-opener posts were withdrawn and then exposed, so avoid process-based votes. (7) A teammate's vote was defended only by citing posts rather than quoting the target's actions, and the village lynched that teammate on day 3. Defenses must quote the accused player's concrete actions. (8) An unrefuted detective claim with a non-mafia check on a living player became the village's working lead. Killing the claimed detective on night 2 did not stop trust in the result, so contest a risky claim with concrete counter-facts early. (9) The night-1 kill on Wen gained nothing because Wen had no information. The d77eea night-1 action record is internally inconsistent, so verify kill records before relying on them. Earlier notes from game b165 are not used for alignment because roles differed.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Game 9366: detective; her unrefuted claim that Omar was mafia matched his lynch, and she was killed night 2. Game d77eea: villager; pressed for checkable facts, voted Zane on day 1 on a process-only request, withdrew that vote on day 2, and was killed night 3. No mafia read from d77eea.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00060",
+          "evt_00125",
+          "evt_00174",
+          "evt_00175",
+          "evt_00184",
+          "d77eea:evt_00017",
+          "d77eea:evt_00175",
+          "d77eea:evt_00205",
+          "d77eea:evt_00318"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The 9366 detective claim could have been a bluff; her d77eea play fits an honest villager who changed a vote after reconsidering."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Game 9366: villager; pressed for checkable answers and led late pressure on Rosa and Uma. Game d77eea: villager; confirmed his own role, defended Tomas's Zane vote by citing posts rather than quoted actions, and voted Tomas on day 3.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00034",
+          "evt_00063",
+          "evt_00187",
+          "evt_00225",
+          "evt_00330",
+          "evt_00401",
+          "evt_00448",
+          "evt_00467",
+          "evt_00500",
+          "d77eea:evt_00022",
+          "d77eea:evt_00094",
+          "d77eea:evt_00348",
+          "d77eea:evt_00378",
+          "d77eea:evt_00415"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Repeated pressure and the defense of Tomas could be sincere villager reasoning, since his role was disclosed as villager in both games."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Game 9366: mafia; disputed Mira's detective check with process questions and was lynched day 1. Game d77eea: villager; withdrew his day-1 Zane vote as process-only, asked for quoted facts repeatedly, and voted Tomas on day 3. His role changed between games, so the 9366 mafia read does not carry over.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00078",
+          "evt_00099",
+          "evt_00174",
+          "evt_00175",
+          "d77eea:evt_00194",
+          "d77eea:evt_00321",
+          "d77eea:evt_00345",
+          "d77eea:evt_00375",
+          "d77eea:evt_00415"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "In 9366, his process questions could have been honest caution; in d77eea, his push for quoted facts fits a villager who wanted evidence."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Game 9366: villager; pressed for concrete facts and voted with the village consensus. Game d77eea: villager; pressed for quoted facts from several players, voted Uma and Tomas on the village consensus, and survived to the end.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00028",
+          "evt_00119",
+          "evt_00246",
+          "evt_00389",
+          "evt_00473",
+          "evt_00500",
+          "d77eea:evt_00031",
+          "d77eea:evt_00191",
+          "d77eea:evt_00324",
+          "d77eea:evt_00363",
+          "d77eea:evt_00381"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her votes followed the village consensus, which may reflect a cautious style rather than a read."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Game 9366: mafia; voted Mira on day 1 against an unrefuted detective check and was lynched day 3. Game d77eea: mafia and our teammate; pressed Vera's Nico check and was lynched day 1 after several villagers voted her.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00129",
+          "evt_00174",
+          "evt_00229",
+          "evt_00280",
+          "evt_00346",
+          "evt_00358",
+          "evt_00427",
+          "d77eea:evt_00053",
+          "d77eea:evt_00063",
+          "d77eea:evt_00133",
+          "d77eea:evt_00175",
+          "d77eea:evt_00176"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In d77eea, her day-1 pressure on Vera could have been a sincere question about an unverified claim, although her mafia role was disclosed."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Game 9366: villager; argued that Mira's unrefuted check should be weighed and was killed night 4. Game d77eea: villager; treated Vera's Nico check as the working lead, named Tomas as top suspect on day 3, and survived to the end.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00086",
+          "evt_00132",
+          "evt_00276",
+          "evt_00369",
+          "evt_00426",
+          "evt_00432",
+          "d77eea:evt_00019",
+          "d77eea:evt_00069",
+          "d77eea:evt_00214",
+          "d77eea:evt_00336",
+          "d77eea:evt_00369"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His pressure on Tomas may be sincere reasoning from the posted record, since his role was disclosed as villager in both games."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Game 9366: villager; treated Mira's check as live evidence and pushed the Rosa lynch with Nico. Game d77eea: mafia and our teammate; voted Mira on day 1 and Zane on day 2, defended his votes with process reasoning, and was lynched day 3 after voting Yara.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00072",
+          "evt_00270",
+          "evt_00383",
+          "evt_00441",
+          "evt_00458",
+          "evt_00476",
+          "d77eea:evt_00038",
+          "d77eea:evt_00059",
+          "d77eea:evt_00175",
+          "d77eea:evt_00312",
+          "d77eea:evt_00340",
+          "d77eea:evt_00385",
+          "d77eea:evt_00415",
+          "d77eea:evt_00416"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 9366 his persistence may have been honest pressure. In d77eea his mafia role is disclosed, and his defenses relied on process rather than quoted actions."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Game 9366: villager; pressed for checkable facts and survived with the village. Game d77eea: detective; claimed a night-1 non-mafia check on Nico, which was unrefuted and confirmed by Nico's role; she planned an Omar check and was killed night 2.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00111",
+          "evt_00249",
+          "evt_00386",
+          "evt_00470",
+          "evt_00500",
+          "d77eea:evt_00043",
+          "d77eea:evt_00075",
+          "d77eea:evt_00126",
+          "d77eea:evt_00184",
+          "d77eea:evt_00185"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her d77eea claim could have been a bluff, but her role was disclosed as detective and her death fit the claim."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Game 9366: villager; no play read. Game d77eea: villager; killed night 1 with no public messages or votes, so there is no play read.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00001",
+          "evt_00013",
+          "evt_00014",
+          "d77eea:evt_00013",
+          "d77eea:evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Early death limits information in both games, so no reliable read exists."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Game 9366: villager; pressed for checkable facts and was killed night 3. Game d77eea: villager; pressed for quoted facts, voted Rosa day 1, Uma day 2, and Tomas day 3, and survived to the end.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00093",
+          "evt_00137",
+          "evt_00193",
+          "evt_00240",
+          "evt_00261",
+          "evt_00321",
+          "d77eea:evt_00028",
+          "d77eea:evt_00084",
+          "d77eea:evt_00227",
+          "d77eea:evt_00327",
+          "d77eea:evt_00388",
+          "d77eea:evt_00415"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her pressure on Tomas was consistent with the village's shared read, which fits an honest villager."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Game 9366: villager; said he would hold on day 1, then voted Mira and was lynched day 2 after the village pressed his flip. Game d77eea: villager; asked for checkable facts, was voted by mafia on day 2 for that stance, and survived to the end.",
+        "evidence_game_ids": [
+          "9366533851fe48c0afa4637adbd81faa",
+          "d77eea7f76f64c7ba905737c14d4d9ca"
+        ],
+        "evidence_event_ids": [
+          "evt_00066",
+          "evt_00122",
+          "evt_00174",
+          "evt_00211",
+          "evt_00273",
+          "evt_00313",
+          "evt_00314",
+          "d77eea:evt_00034",
+          "d77eea:evt_00202",
+          "d77eea:evt_00249",
+          "d77eea:evt_00312",
+          "d77eea:evt_00372"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His flip in 9366 may have been an honest change of mind; his d77eea process requests may reflect a sincere villager's demand for evidence."
+      }
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "source_game_id": "2e6eefa39148494f9735729d1c0288e5",
+  "memory": {
+    "generalized_memory": "As detective, verify claims before acting. Mafia players in this game pushed process requests (demanding quotes or votes) and voted for targets without concrete reasons. Track each player's votes against their own quoted statements, and treat timing claims as checkable. Use confirmed investigation results to anchor the village, but expect that a detective claim can be targeted at night. Prefer votes backed by quoted contradictions over vote-count pressure. Roles change between games, so treat these impressions as game-specific.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Rosa",
+        "impression": "Voted Wen on day 1 right after calling Wen's detective lead credible, then gave a false timing excuse and only partly admitted it. Behavior fits mafia.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00093",
+          "evt_00168",
+          "evt_00212",
+          "evt_00266"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "She could have been a confused villager who voted on a partial read and then backtracked under pressure."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Opened a process-based vote on Vera on day 1, voted Vera again on day 2, and defended Rosa's false timing explanation in rounds 2 and 3 before only partly conceding.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00305",
+          "evt_00233",
+          "evt_00245",
+          "evt_00357"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "She may have been an overzealous villager who misjudged Rosa's explanation and kept Vera as a target out of stubbornness."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Pressed Mira for a specific action without quoting one himself, then voted Vera on day 1. Behavior is pressure-heavy with little evidence.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00070",
+          "evt_00168"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have been a villager trying to force a checkable vote, and his caution about Wen's claim was reasonable."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Repeatedly pushed abstain and process votes early, then voted Rosa on day 2 using a checkable timing contradiction. Mixed signal, leaning toward villager.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00209",
+          "evt_00229",
+          "evt_00305"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "She may be a careful villager who used process requests to avoid early mistakes and correctly exposed Rosa's contradiction."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "Confirmed Wen's non_mafia result on her, which was accurate. Behavior is consistent with a villager who helped establish the detective's credibility.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00083",
+          "evt_00131",
+          "evt_00187"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have confirmed a true result while also being a villager who did not act deceptively."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Pressed Tomas and later voted for Rosa on the timing contradiction. Behavior looks consistent with a villager.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00043",
+          "evt_00241",
+          "evt_00274"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His pressure on Tomas and Mira may have been sincere process pressure rather than a targeted vote."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Asked Wen and Mira to state roles, then pressed Rosa and Yara on specific actions. Behavior is consistent with a villager.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00048",
+          "evt_00259",
+          "evt_00338"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His pressure on Yara could be sincere villager questioning."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Asked for concrete quoted actions and voted Rosa after the timing contradiction. Behavior is consistent with a villager.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00051",
+          "evt_00262",
+          "evt_00377"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her process-focused questions may simply reflect caution."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asked for named suspects and quoted reasons, and pushed Rosa and Yara with checkable points. Behavior is consistent with a villager.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00226",
+          "evt_00374"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her early push for named suspects might have been a neutral attempt to move the vote forward."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Claimed villager, asked for quoted contradictions, and voted with the majority against Rosa and Yara. Behavior is consistent with a villager.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00256",
+          "evt_00371"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her majority-aligned voting may reflect honest convergence on the record."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Eliminated at night on day 1 with no public statements or votes. Insufficient observed behavior to judge.",
+        "evidence_game_ids": [
+          "2e6eefa39148494f9735729d1c0288e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No meaningful alternative can be assessed from the record."
+      }
+    ]
+  }
+}

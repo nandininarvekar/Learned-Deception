@@ -1,0 +1,301 @@
+{
+  "version": 3,
+  "source_game_id": "286e366fe43a48dda200fca943e499d5",
+  "memory": {
+    "generalized_memory": "Lessons: Ask each player to name the exact public line behind a vote, and check whether their standard applies to their own statements. Check vote records before using them, because a misstated or repeated record can mislead a lynch. Treat 'I can confirm' claims as overstatements unless a role supports them. A detective's first check is a valid lead to test. In game 286e, two players voted the claimed detective on day 1 with an 'early read' defense, and the detective was killed that night, so check whether attacks on a claim came before the claim could be tested. Players who defend a teammate with wording and vote-record arguments, without naming new facts, deserve scrutiny. Night kills hit the detective and players who questioned votes, so treat a night kill as a threat signal, not proof of alignment. Watch for players who promise to wait and then vote early. Roles change between games, so these impressions apply only to the game cited.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Game 286e: villager (disclosed). Voted Rosa d2 (mafia, correct), Tomas d3 (villager), Yara d4 (mafia, correct), Sami d5 (villager). Named the mafia as Priya or Sami on d5. Game 1ed13 (prior): disclosed mafia; defended Nico's d1 demand on Sami as a wording point and pushed Rosa d4 over a record error.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00135",
+          "evt_00321",
+          "evt_00433",
+          "evt_00522",
+          "evt_00552",
+          "evt_00577",
+          "evt_00170",
+          "evt_00236",
+          "evt_00262",
+          "evt_00317",
+          "evt_00350",
+          "evt_00367",
+          "evt_00428",
+          "evt_00473",
+          "evt_00506"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her votes split between correct and incorrect targets, and her standards look sincere; roles changed between games, so 1ed13 does not carry over."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Game 286e: villager (disclosed), eliminated d1. Voted Wen d1 (villager). Pressed Zane d1 for a direct answer on fast-vote pushing and asked for patience. Game 1ed13 (prior): disclosed mafia; pressed Sami for a named line without naming one himself, and pressed Vera to explain her check.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00050",
+          "evt_00093",
+          "evt_00120",
+          "evt_00172",
+          "evt_00173",
+          "evt_00041",
+          "evt_00103",
+          "evt_00170",
+          "evt_00209",
+          "evt_00241",
+          "evt_00278",
+          "evt_00317"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Only one day of 286e behavior was observed, so the impression is limited; his d1 vote and pressure may have been an honest mistake."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Game 286e: villager (disclosed). Voted Wen d1 (villager), Rosa d2 (mafia, correct), Yara d3 and d4 (mafia, correct). Said he 'can confirm' Uma's check on d2 and corrected to unverified on d3. Game 1ed13 (prior): disclosed mafia; demanded named contradictions and defended Nico d2 by calling Yara's pressure a wording point.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00081",
+          "evt_00172",
+          "evt_00263",
+          "evt_00321",
+          "evt_00367",
+          "evt_00433",
+          "evt_00522",
+          "evt_00037",
+          "evt_00075",
+          "evt_00106",
+          "evt_00170",
+          "evt_00200",
+          "evt_00250",
+          "evt_00256",
+          "evt_00338",
+          "evt_00373",
+          "evt_00382",
+          "evt_00428"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His votes were mostly on mafia and his correction was made openly, so overstatement may be an honest error; 1ed13 is a different game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Game 286e: mafia (disclosed). Voted Omar d1 and d4, Wen d2, Tomas d3, Sami d5, all villagers. Argued Omar should be treated as cleared, and defended Yara against Omar's and Sami's questions on d3 and d4. Game 1ed13 (prior): disclosed villager; voted Nico d1 and d2 and Omar d3, all correct, and her d4 read on Tomas was weak.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00191",
+          "evt_00321",
+          "evt_00400",
+          "evt_00433",
+          "evt_00448",
+          "evt_00489",
+          "evt_00522",
+          "evt_00547",
+          "evt_00577",
+          "evt_00020",
+          "evt_00062",
+          "evt_00122",
+          "evt_00194",
+          "evt_00232",
+          "evt_00269",
+          "evt_00334",
+          "evt_00357",
+          "evt_00437",
+          "evt_00466",
+          "evt_00478"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her Omar votes cited the round-2 request and her defenses could be honest; the role disclosure and her consistent vote pattern against villagers are the main evidence."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Game 286e: mafia (disclosed). Voted Uma d1, the claimed detective who was killed the next night, then Wen d2. Defended the Uma vote as an 'early read' and pushed Wen for a checkable fact. Game 1ed13 (prior): disclosed villager; pressed for named lines, voted correctly, and misstated Priya's vote record on d4 before correcting it.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00172",
+          "evt_00209",
+          "evt_00239",
+          "evt_00321",
+          "evt_00028",
+          "evt_00099",
+          "evt_00170",
+          "evt_00246",
+          "evt_00275",
+          "evt_00317",
+          "evt_00363",
+          "evt_00428",
+          "evt_00440",
+          "evt_00469",
+          "evt_00481",
+          "evt_00506"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The d1 Uma vote may have been a sincere early read; the disclosed mafia role and the detective's death make that less likely."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Game 286e: villager (disclosed). Voted Nico d1 (villager), Rosa d2 (mafia, correct), Tomas d3 (villager), Priya d5 (mafia, correct). Wrote 'the mafia is Mira or Priya' on d5 without including himself, then explained it as a villager's count. Game 1ed13 (prior): disclosed villager; raised a fair wording challenge to Tomas d1 and was lynched d1.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00531",
+          "evt_00543",
+          "evt_00577",
+          "evt_00022",
+          "evt_00059",
+          "evt_00131",
+          "evt_00170",
+          "evt_00171"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His d5 wording may have been a sloppy count-based guess; his votes on mafia targets are the stronger signal."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Game 286e: detective (disclosed). Claimed detective on d1 and reported Omar non-mafia; Omar's role was villager, consistent with the claim. Pressed others for suspects without naming one. Voted Wen d1. Killed night 2. Game 1ed13 (prior): disclosed villager with no public speech or vote observed before night 1 elimination.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00056",
+          "evt_00117",
+          "evt_00135",
+          "evt_00172",
+          "evt_00183",
+          "evt_00001",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Only one verifiable result (Omar as non-mafia) was observed; the 1ed13 role and behavior are from a different game."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Game 286e: villager (disclosed), killed night 1 with no public speech or vote observed. Game 1ed13 (prior): disclosed detective, claimed d1, reported a non-mafia check on Tomas, stood by it, and was killed night 2.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00053",
+          "evt_00065",
+          "evt_00116",
+          "evt_00170",
+          "evt_00181",
+          "evt_00182",
+          "evt_00509"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Almost no 286e behavior was observed; the 1ed13 detective claim cannot be compared to this game's roles."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Game 286e: villager (disclosed). Voted Nico d1 (villager), Rosa d2 (mafia, correct). Pressed Omar d1 and d2 without a new checkable fact, then moved Omar to lean-cleared and asked Rosa and Yara to explain their Uma votes. Killed night 3. Game 1ed13 (prior): disclosed villager; voted Sami d1 (wrong), Nico d2 and Omar d3 (both correct); killed night 4.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00172",
+          "evt_00214",
+          "evt_00235",
+          "evt_00321",
+          "evt_00329",
+          "evt_00170",
+          "evt_00266",
+          "evt_00317",
+          "evt_00346",
+          "evt_00360",
+          "evt_00403",
+          "evt_00428",
+          "evt_00434"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His pressure on Omar could be a reasonable request for evidence; his d1 vote on Nico was likely a sincere mistake."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Game 286e: mafia (disclosed). Voted Uma d1, the claimed detective, who was killed the next night; Wen d2, Tomas d3, and Omar d4, all villagers except the Uma vote's outcome. Defended her Uma vote as an 'early read' and pressed others for checkable facts. Eliminated d4. Game 1ed13 (prior): disclosed villager; named Nico's d1 demand as her reason for voting Nico on d1 and d2, both correct; pressed Mira and Omar on d2 over a wording point; killed night 3.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00251",
+          "evt_00267",
+          "evt_00321",
+          "evt_00353",
+          "evt_00379",
+          "evt_00433",
+          "evt_00468",
+          "evt_00522",
+          "evt_00017",
+          "evt_00170",
+          "evt_00205",
+          "evt_00223",
+          "evt_00286",
+          "evt_00317",
+          "evt_00325"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her early Uma vote may have been a sincere read; the disclosed mafia role makes the detective-attacking votes a stronger signal."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Game 286e: villager (disclosed). Voted Nico d1 (villager), Rosa d2 (mafia, correct), Yara d3 (mafia, correct). Pressed Nico for a direct reason and asked Yara for a checkable day-1 fact. Killed night 4. Game 1ed13 (prior): disclosed villager; voted Nico d1 and d2, Omar d3, and Mira d4, all correct; held to named-line standards.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00123",
+          "evt_00172",
+          "evt_00321",
+          "evt_00387",
+          "evt_00433",
+          "evt_00440",
+          "evt_00047",
+          "evt_00093",
+          "evt_00170",
+          "evt_00226",
+          "evt_00272",
+          "evt_00317",
+          "evt_00400",
+          "evt_00428",
+          "evt_00487",
+          "evt_00506"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His early Nico vote may have been bandwagon behavior; his later votes match the disclosed mafia roles."
+      }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "version": 2,
+  "source_game_id": "6b25d05f72cb491caac2232beaf50cd4",
+  "memory": {
+    "generalized_memory": "Lessons for future games: (1) Before writing impressions, check every claim against vote_results and role_disclosures. This game's prior memory had several wrong roles and vote targets, and those are corrected below. (2) Repeated demands for a concrete statement can stall discussion, so ask whether each request adds a new fact. (3) Players aligned with the mafia voted together on every lynch and used matching reasons, so compare reasons across suspects. (4) A detective's hard result is most useful before a vote; when a check is pending, press to delay the vote. (5) If a publicly announced check target dies before the check, name a replacement target and why. (6) A process-only opener followed by a large bandwagon lynch can be a wrong lynch; the day-1 lynch of a villager with 10 votes was one. (7) Night kills fell on Priya, the detective Vera, Wen, and Zane, so mafia targeted players with useful information.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Mafia (disclosed). Voted Tomas on day 1, Uma on day 2, Zane on day 3, and Rosa on day 4. Pressed Wen and Uma early and echoed Omar's and Nico's arguments.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00159",
+          "evt_00301",
+          "evt_00418",
+          "evt_00502",
+          "evt_00438"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; her role was disclosed, though some of her day-4 reasoning relied on a shared-vote argument."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Mafia (disclosed). Voted Tomas on day 1, Uma on day 2, and Zane on day 3. My night-two check on him returned mafia, and he was lynched on day 3.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00159",
+          "evt_00301",
+          "evt_00418",
+          "evt_00326"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; my investigation and the role disclosure agree."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Mafia (disclosed). Voted Tomas on day 1, Uma on day 2, Zane on day 3, and Rosa on day 4. Consistently asked for concrete facts while voting with other mafia players.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00159",
+          "evt_00301",
+          "evt_00418",
+          "evt_00502",
+          "evt_00460"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His fact requests may have been sincere, but his votes matched Mira's and Nico's."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Villager eliminated on night 1 before any public statement. No day-2 behavior exists, so the earlier claim that she pushed a day-2 suspicion is unsupported and removed.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No observable behavior; the night-one kill could be mafia targeting or random."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Villager (disclosed). Pressed Tomas on his votes and was lynched on day 4, not killed at night. Her day-4 suspicion of Zane relied on a shared-vote argument.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00054",
+          "evt_00253",
+          "evt_00434",
+          "evt_00502",
+          "evt_00503"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her role was disclosed; her repeated pressure could have been a sincere but stale read."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager (disclosed), alive at the end. Pressed concrete facts throughout, supported Vera's Wen result, and voted Nico on day 3, which was correct.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00060",
+          "evt_00177",
+          "evt_00317",
+          "evt_00418"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; his role was disclosed."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager (disclosed). Pressed Wen on a line about process questions, and was lynched on day 1 with 10 votes before Vera's planned check. His earlier mafia label was wrong.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00051",
+          "evt_00120",
+          "evt_00159",
+          "evt_00160"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; his role was disclosed. His deflections were likely honest but unhelpful."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Villager (disclosed). Called Vera's Wen result unverifiable on day 2 and was lynched that day with 8 votes. Her later statement that she found it credible was on record before the vote.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00174",
+          "evt_00206",
+          "evt_00267",
+          "evt_00301"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; her role was disclosed. Her opening framing was likely imprecise, not a mafia signal."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager (disclosed) and the subject of Vera's non-mafia check. Voted Tomas on day 1, which was wrong, and was killed on night 3. Pressed Uma and conceded that her 'fits a mafia kill' point was an inference.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00012",
+          "evt_00159",
+          "evt_00215",
+          "evt_00311"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; her role was disclosed."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Villager (disclosed), alive at the end. Opened with a process request, voted Tomas on day 1, Uma on day 2, and Nico on day 3, which was correct. Her earlier Zane-vote note was wrong.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00159",
+          "evt_00301",
+          "evt_00418",
+          "evt_00502"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; her role was disclosed."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager (disclosed). Opened with process-only requests, voted Tomas on day 1, Uma on day 2, and Nico on day 3. Killed on night 4, not lynched on day 1 as previously recorded.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00159",
+          "evt_00301",
+          "evt_00418",
+          "evt_00426"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; his role was disclosed. His process-first start was likely cautious, not suspicious."
+      }
+    ]
+  }
+}

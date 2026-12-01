@@ -1,0 +1,196 @@
+{
+  "version": 13,
+  "source_game_id": "6872fea6766b46e4bae952a4f8e76431",
+  "memory": {
+    "generalized_memory": "Labels are the first 8 hex chars of each game id; pair event ids with their game label. Roles change per game, so carry a read only with that game's disclosed role. Games: 40d38046 (mafia Nico,Tomas,Uma; parity d4 mafia win). 1ed13de6 (mafia Mira,Nico,Omar; villagers d4). 286e366f (mafia Priya,Rosa,Yara; parity d5 mafia win). 55ff00b6 (mafia Omar,Rosa,Tomas; villagers d4). 6b08504e (mafia Rosa,Tomas,Yara; villagers d4). 59d5 (mafia Tomas,Wen,Zane; villagers d3). 2121b902 (mafia Omar,Tomas,Vera; villagers d3). d73f132e (mafia Vera,Yara,Zane; villagers d4). f94bb741 (mafia Mira,Omar,Uma; villagers d5). 99fd8f26 (mafia Priya,Vera,Wen; mafia parity d3). 3f9cbe7c (I was Sami, villager; mafia Nico,Priya,Yara; villagers d4). 6872fea6 (I was Sami, villager; mafia Omar,Rosa,Uma; villagers d5; Mira true detective n1 check on Tomas, killed n2). Lessons: 1) Quoted-line standards stalled several tables, but in 59d5, 3f9cbe7c and 6872fea6 they forced mafia to concede or contradict a quoted line. Apply them symmetrically and check the accuser's own quoted basis first (3f9cbe7c Zane d2 Yara vote, evt_00389; my unquoted d1 Omar votes, 3f9cbe7c evt_00219 and 6872fea6 evt_00162). In 6872fea6 Omar set the standard (evt_00020) then cast an unquoted d1 Yara vote. 2) Keep a daily vote ledger and watch bloc clusters: 59d5 Tomas/Wen/Zane on Mira d1; f94bb741 Mira/Uma on Wen d1; 99fd8f26 Priya/Vera/Wen on one target daily; 3f9cbe7c Nico/Priya/Yara voted confirmed detective Wen d1 after saying they would hold; 6872fea6 Omar/Rosa/Uma all voted Nico d2 (evt_00300). 3) Verify relayed vote records and claimed announcements (1ed13de6, 55ff, 6b08504e, 59d5). 4) A single detective check that fits disclosed roles is strong but unverified until confirmed. A claimant killed the next night was genuine in 6b08504e, 59d5, 2121b902, d73f132e, f94bb741, 3f9cbe7c (Wen) and 6872fea6 (Mira). In 99fd8f26 the claim fit the record, yet Rosa was lynched d1. 5) Night kills hit questioners, accusers, detectives and voters (3f9cbe7c Rosa, Vera; 6872fea6 Zane, Vera, Tomas). A night kill is not proof of innocence. 6) Correcting an earlier statement does not clear the record; check vote history. 7) Wording-only pressure was mafia's main tool; require a quoted false statement before a lynch. 8) Two voters repeating one phrase while backing one target is a coordination signal (286e366f; f94bb741; 3f9cbe7c hold-then-vote; 6872fea6 Omar/Rosa on Nico). 9) Day-1 lynches built on wording or unquoted votes were wrong: Nico 1ed13de6, 286e366f, 6b08504e; Wen 55ff d2; Tomas d73f132e (runoff); Vera f94bb741 (runoff); Rosa 99fd8f26; Omar 3f9cbe7c; Yara 6872fea6 (3 votes). 10) Mutual defense, pressure followed by voting the same person, and 'treat X as cleared' followed by voting X are tells. 11) Lynch accuracy: 286e366f 2/5; 55ff 3/4; 6b08504e 3/4; 59d5 3/3; 2121b902 3/3; d73f132e 3/4; f94bb741 3/5; 99fd8f26 0/3; 3f9cbe7c 3/4; 6872fea6 3/5. Be wary of lynches supported only by past vote records. 12) Accuser redirection is a mafia tell: 55ff, 6b08504e, 59d5, 99fd8f26, 3f9cbe7c, and 6872fea6 (Rosa d4 moved pressure to Tomas's posts, evt_00478). 13) A stated test that could not run is unverifiable; require checkable tests before the vote. 14) A player may demand named facts already answered; check the record first (59d5; 6872fea6 Rosa's d1 Mira vote on a round-one test answered in round two, conceded evt_00268). 15) Unquoted day-1 votes were common and often admitted; weak alone, but a defended teammate followed by an accusation is stronger. An unquoted vote on a true mafia target (6872fea6 Zane d1 Omar) is not proof by itself. 16) Vera was mafia in 2121b902, d73f132e and 99fd8f26, and a villager in f94bb741, 3f9cbe7c and 6872fea6. Judge each game by disclosed role. 17) Similar wording is not identity. 18) A stated hold that was broken, or a vote with no quoted line after repeated requests, is a checkable contradiction (d73f132e, f94bb741, 99fd8f26, 3f9cbe7c evt_00105/00120/00124 vs evt_00177; 6872fea6 Omar, Nico). 19) A broken hold alone is weak; many villagers and mafia broke holds. Weigh the break with the voter's next move. 20) Contradictions based on unquoted votes are weak when most players share them. 21) A vote citing a post that quotes no line from today is an unquoted vote; get the line before lynching. 22) When a claimant's check is confirmed by a villager's role and nothing contradicts it, do not lynch on wording. Both 3f9cbe7c and 6872fea6 showed mafia using wording tests against a confirmed claimant. 23) Self-check: my own unquoted day-1 Omar votes (3f9cbe7c, 6872fea6) came after I said I would wait for a quote. Hold my ballots to the same standard. 24) Verify attribution: 6872fea6 Omar's d4 Tomas ballot cited Rosa's line as Tomas's (evt_00517; owned evt_00530). 25) Mafia can join a villager majority (6872fea6 Omar and Rosa on Nico d3, evt_00421). Do not treat majority agreement as proof either way.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Detective in 6872fea6 (disclosed): night-1 check on Tomas non-mafia, confirmed by Tomas's villager role; named Yara as n2 target; killed n2 after mafia Rosa and Uma voted her d1. Villager in 3f9cbe7c (disclosed; night-killed n1, no speech), with unquoted d1 Sami and d2 Nico votes in 99fd8f26, owned. Detective true in 59d5 and 2121b902 (both night-killed n2); mafia in f94bb741 and 1ed13de6; villager in 55ff, 6b08504e and d73f132e.",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00014",
+          "99fd8f26:evt_00191",
+          "99fd8f26:evt_00362",
+          "99fd8f26:evt_00382",
+          "99fd8f26:evt_00432"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her 6872fea6 detective role is disclosed, and her true claim was night-killed. Her 99fd8f26 ballots were shared by most survivors, and villagers also break holds. Other-game reads depend on those games' disclosed roles."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Villager in 6872fea6 (disclosed): unquoted d1 Vera ballot, owned; d2 runoff vote for Uma was correct; he did not defend his Uma ballots with a quote and was lynched d3 by six votes, including mafia Omar and Rosa. Mafia in 3f9cbe7c (disclosed): said he would hold on d1, then voted detective Wen; pressed Zane's quoted basis on d2; lynched d4. Prior: villager in 99fd8f26 (unquoted Omar votes after holding; lynched d3), 59d5, 2121b902 and f94bb741; detective in d73f132e (killed n2); mafia in 1ed13de6 and 40d38046; lynched d1 on wording pressure in 6b08504e.",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00381",
+          "3f9cbe7c:evt_00441",
+          "3f9cbe7c:evt_00520",
+          "99fd8f26:evt_00188",
+          "99fd8f26:evt_00267"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Villager role in 6872fea6 and mafia role in 3f9cbe7c are disclosed, so each applies only to its game. His 99fd8f26 and earlier-game reads depend on those games' disclosures."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Mafia in 6872fea6 (disclosed): set the quoted-line standard on d1, then cast an unquoted d1 Yara vote with Tomas and Wen, a wrong lynch. Later voted with the crowd on Nico (d2 and d3), voted Tomas d4 on Rosa's line misattributed to Tomas, owned it, and was lynched d5 on two votes. Villager in 3f9cbe7c (disclosed): lynched d1 on four votes after saying he would not vote without a quote, then voted Tomas unquoted. Prior: villager in 99fd8f26 (unquoted d1 Sami and d2 Zane votes, later withdrawn); mafia in f94bb741, 2121b902, 1ed13de6 and 55ff; villager in 59d5, 6b08504e, 40d38046 and 286e366f.",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00177",
+          "3f9cbe7c:evt_00178",
+          "99fd8f26:evt_00032",
+          "99fd8f26:evt_00169",
+          "99fd8f26:evt_00393"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Mafia role in 6872fea6 and villager role in 3f9cbe7c are disclosed for those games. His d1 Yara vote was shared by two villagers, and his 3f9cbe7c hold break was shared by several players, so those are weak alone."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Villager in 6872fea6 (disclosed), killed n1 before any public speech, so no behavioral read here. Mafia in 3f9cbe7c (disclosed): set the quoted-line standard, voted detective Wen d1 after saying she was not voting, pressed Vera, and was lynched d2. Prior: mafia in 99fd8f26 (round-1 vs round-2 wording question cited for the Rosa lynch; unquoted d2 Zane vote) and 286e366f; villager in f94bb741, 59d5, 6b08504e, 1ed13de6, 40d38046 and d73f132e; detective in 55ff; all her 2121b902 votes were mafia.",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00256",
+          "3f9cbe7c:evt_00328",
+          "3f9cbe7c:evt_00329",
+          "99fd8f26:evt_00095",
+          "99fd8f26:evt_00389"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Villager role in 6872fea6 and mafia role in 3f9cbe7c are disclosed, so there is no behavioral read in 6872fea6. Her other-game reads depend on those games' roles."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Mafia in 6872fea6 (disclosed): on d1 pressed Mira's Tomas check as a test, then voted Mira d1 on a round-one question Mira had answered in round two (conceded, evt_00268). Voted Nico d2 with Omar and Uma. Pressed Nico for quoted lines on d3, then redirected pressure to Tomas's posts when asked for a quoted falsehood (evt_00478); lynched d4 on three votes. Villager in 3f9cbe7c (disclosed): would not vote without a checkable line, voted Omar d1 and owned it, pressed quoted d1 Wen lines, night-killed n3. Prior: detective in 99fd8f26 (true n1 check on Zane non-mafia; lynched d1 on five votes after Priya's wording question); mafia in 6b08504e, 286e366f and 55ff (redirected pressure at accusers); villager in d73f132e, 59d5, 2121b902, 1ed13de6 and f94bb741.",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00336",
+          "99fd8f26:evt_00027",
+          "99fd8f26:evt_00058",
+          "99fd8f26:evt_00095",
+          "99fd8f26:evt_00170"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Mafia role in 6872fea6 is disclosed. Her villager role in 3f9cbe7c and detective role in 99fd8f26 are fixed to those games."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager in 6872fea6 (disclosed): confirmed his own role to support Mira's n1 check (evt_00080, evt_00122); cast an unquoted d1 Yara vote and owned it (evt_00224); pressed Nico on his d2 Uma ballots (evt_00351); read Rosa correctly on d4 (evt_00485, evt_00504); night-killed n5. Villager in 3f9cbe7c (disclosed): said he would hold, then voted Omar d1 and owned it; later votes on mafia targets Priya d2, Yara d3, Nico d4. Prior: villager in d73f132e (doubted Nico's single check; wrong runoff lynch), 1ed13de6, 286e366f and f94bb741 (day-1 Vera vote, owned); villager in 99fd8f26 (held d1, unquoted votes owned); mafia in 2121b902, 59d5, 6b08504e, 40d38046 and 55ff.",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00328",
+          "3f9cbe7c:evt_00375",
+          "3f9cbe7c:evt_00441",
+          "3f9cbe7c:evt_00520",
+          "99fd8f26:evt_00214"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Villager role is disclosed in both games. His unquoted d1 ballots are admitted breaks, and doubting a single check is a legitimate skeptic stance. His mafia reads in other games do not carry."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Mafia in 6872fea6 (disclosed): said she would decide after Mira answered Rosa, then voted Mira d1 on an unanswered test that Mira had already answered in round two (evt_00205). Voted Nico d2 with Omar and Rosa, and was runoff-lynched d2 on five votes. Pressed Wen and Nico for quoted lines. Villager in 3f9cbe7c (disclosed): said she would hold, voted Tomas d1 (owned); later votes hit mafia targets Priya d2 and Nico d3 and d4; pressed Nico and Yara for quoted d1 Wen lines. Prior: mafia in f94bb741 (d1 Wen ballots with no quote, owned) and 40d38046; detective in 286e366f (true n1 check on Omar); villager in d73f132e, 59d5, 6b08504e, 55ff, 1ed13de6 and 2121b902; villager in 99fd8f26 (night-killed n1, no read).",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00195",
+          "3f9cbe7c:evt_00328",
+          "3f9cbe7c:evt_00441",
+          "3f9cbe7c:evt_00520",
+          "99fd8f26:evt_00014"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Mafia role in 6872fea6 and villager role in 3f9cbe7c are disclosed. Her detective and mafia reads in other games are fixed to those games' roles. Silence in 99fd8f26 gives no read."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Villager in 6872fea6 (disclosed): said she would hold, cast an unquoted d1 Wen vote and owned it; correctly voted Uma in the d2 runoff; pressed Nico on d2 and voted Nico d3 (evt_00393, evt_00421), with Nico lynched; night-killed n4. Villager in 3f9cbe7c (disclosed): said she would hold, voted Yara d1 unquoted and withdrew it; voted Nico d2; pressed Nico's d1 Wen ballot on d3; night-killed n4. Prior: mafia in d73f132e (unquoted d1 Tomas ballot, then voted Uma), 2121b902 (voted Mira d1) and 99fd8f26 (asked Rosa which night her check ran; voted Rosa d1 and Zane d2); villager in f94bb741 (broke d1 hold, runoff lynch), 59d5 and 55ff; detective in 1ed13de6; pressed Rosa's unverifiable vote in 6b08504e.",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00395",
+          "3f9cbe7c:evt_00447",
+          "99fd8f26:evt_00044",
+          "99fd8f26:evt_00209",
+          "99fd8f26:evt_00311"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Villager roles in 6872fea6 and 3f9cbe7c are disclosed, and her unquoted ballots were admitted and shared by others. Her mafia reads from other games are fixed to those games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager in 6872fea6 (disclosed): cast an unquoted d1 Yara vote and owned it; voted Uma d2 in the correct runoff; voted Rosa d4 and Omar d5, both correct. Survived to the end. Detective in 3f9cbe7c (disclosed): true n1 check on Sami non-mafia; demanded named quoted reasons; voted Omar d1; night-killed n2. Prior: detective in f94bb741 (true n1 check on Rosa; Tomas check never posted) and 6b08504e (true check on Mira); mafia in 59d5 (voted Mira d1 with Tomas and Zane; Nico d2 reason contradicted by the record); mafia in 99fd8f26 (pressed Omar and Nico; d1 Rosa vote on wording; d2 Zane vote with no quote; d3 Nico vote); villager in 1ed13de6, 40d38046, 286e366f, 55ff, 2121b902 and d73f132e.",
+        "evidence_game_ids": [
+          "99fd8f26",
+          "59d5"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00285",
+          "99fd8f26:evt_00018",
+          "99fd8f26:evt_00169",
+          "99fd8f26:evt_00311",
+          "99fd8f26:evt_00397"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Villager role in 6872fea6 and detective role in 3f9cbe7c are disclosed or confirmed. Mafia reads from 99fd8f26 and 59d5 are fixed to those games."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Villager in 6872fea6 (disclosed): said she would hold, pressed Tomas to answer Mira's claim, and was named as Mira's n2 target. Voted Rosa d1 and was lynched d1 on three votes (Omar, Tomas, Wen), a wrong lynch. Mafia in 3f9cbe7c (disclosed): said she would hold on d1, then voted detective Wen and owned it; pressed Vera and Zane on d2; voted Vera d3; lynched d3. Prior: mafia in d73f132e (voted Nico on a stated test; no quoted line for Wen after three requests), 6b08504e (voted Wen d1 after saying she was not voting; false announcement claim corrected under pressure) and 286e366f ('early read, not knowledge'); villager in 99fd8f26 (held d1, voted Rosa on Priya's wording basis; night-killed n3), f94bb741, 2121b902, 1ed13de6, 40d38046, 55ff and 59d5.",
+        "evidence_game_ids": [
+          "3f9cbe7c",
+          "99fd8f26"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00441",
+          "3f9cbe7c:evt_00442",
+          "99fd8f26:evt_00182",
+          "99fd8f26:evt_00233",
+          "99fd8f26:evt_00321"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Villager role in 6872fea6 and mafia role in 3f9cbe7c are disclosed for those games. Her mafia reads in d73f132e and 6b08504e and her villager read in 99fd8f26 are fixed to those games."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager in 6872fea6 (disclosed): said he would treat Mira's claim as a test; cast an unquoted d1 Omar vote (correct, Omar was mafia) and owned it; voted Uma in the correct d2 runoff; night-killed n3. Villager in 3f9cbe7c (disclosed): said he would hold, voted Tomas d1 (owned); voted Yara d2 with no quoted basis, admitted; later Yara d3 and Nico d4; survived. Prior: villager in 99fd8f26 (Rosa's n1 check on him non-mafia; lynched d2 wrong); mafia in d73f132e (voted Nico on both d1 ballots, broke a stated hold, lynched d2) and 59d5 (voted Mira d1, demanded a fact outside Rosa's post, then voted Rosa d2); villager in 6b08504e, 1ed13de6, 40d38046, 286e366f, 55ff, 2121b902 and f94bb741 (night-killed n1, no speech).",
+        "evidence_game_ids": [
+          "99fd8f26",
+          "59d5"
+        ],
+        "evidence_event_ids": [
+          "3f9cbe7c:evt_00441",
+          "3f9cbe7c:evt_00520",
+          "99fd8f26:evt_00027",
+          "99fd8f26:evt_00040",
+          "99fd8f26:evt_00311"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Villager role in 6872fea6 and 3f9cbe7c is disclosed. His unquoted d1 and d2 ballots were admitted, and his mafia reads in d73f132e and 59d5 are fixed to those games."
+      }
+    ]
+  }
+}

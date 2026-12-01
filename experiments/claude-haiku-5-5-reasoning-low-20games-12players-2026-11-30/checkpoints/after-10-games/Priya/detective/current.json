@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "source_game_id": "bc3e69f986f647d2850572b8bc3d9cec",
+  "memory": {
+    "generalized_memory": "Lessons: (1) Early quote-demand loops stall the table. Ask for one new checkable action per round, and move on when the answer is given. (2) Verify claimed vote records against vote_results before accepting or attacking a premise; Zane's day-2 premise error cost credibility. (3) Votes based only on process requests or pressure, not concrete actions, were often withdrawn later. Weigh them lightly. (4) Track consistency between a player's stated reason and their own prior posts; Rosa's 'quick decision' reason did not match Uma's day-1 post. (5) Mafia coordinated pressure on a single living target and avoided naming a concrete suspect early. Treat unanimous late pressure with suspicion. (6) Confirm your investigation results and keep them private until a decisive moment; the detective claim risk is high when the table is process-focused.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Rosa",
+        "impression": "Pressed Uma on day 2 with a 'quick decision' reason that did not match Uma's day-1 post, and deflected when asked to quote it. Rosa was mafia.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00208",
+          "evt_00198",
+          "evt_00241",
+          "evt_00325",
+          "evt_00531"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A genuine misreading of Uma's post; disclosure confirms mafia, so this is strong."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Steered quote requests and pressed Zane, then voted Uma on day 3 and Sami on day 4. Tomas was mafia, and our investigation returned mafia on him.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00010",
+          "evt_00069",
+          "evt_00438",
+          "evt_00528",
+          "evt_00531"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Ordinary process-driven pushing; the investigation result and final disclosure make mafia the likely reading."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Made an accurate correction of Zane's day-2 premise but later joined mafia-aligned votes on Wen and Uma. Omar was mafia.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00202",
+          "evt_00325",
+          "evt_00438",
+          "evt_00531"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The correction was true and may reflect a careful villager; voting patterns could be coincidental."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "Asked for concrete quotes and voted Rosa on day 2 with a reason tied to Uma's post. Mira's reasoning appeared sound, and she was a villager.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00249",
+          "evt_00279",
+          "evt_00325",
+          "evt_00399",
+          "evt_00531"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Mira may have been right by reasoning, not by insight; the day-3 Uma vote was not clearly supported."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Voted Rosa on day 2 with a sound reason, but his day-3 vote on Omar was weak and later withdrawn. Nico was a villager.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00276",
+          "evt_00325",
+          "evt_00470",
+          "evt_00494",
+          "evt_00531"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Following Mira's lead on day 2 may reflect general villager caution rather than deduction."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Consistently demanded quoted reasons, but her day-3 vote on Mira rested on no checkable action. Uma was a villager.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00198",
+          "evt_00241",
+          "evt_00438",
+          "evt_00531"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Uma may have been pressing hard for process reasons; the Mira vote may have been a genuine misread."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Repeated the same quote request about Rosa for three rounds, then voted Omar on day 3 on pressure and withdrew it. Wen was a villager.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00258",
+          "evt_00261",
+          "evt_00409",
+          "evt_00438",
+          "evt_00491",
+          "evt_00531"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Persistent process pressure while looking for a real read; she corrected course openly."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Voted Mira on day 3 based on Mira's process requests, which she later admitted, and was later eliminated on a day-4 vote. Sami was a villager.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00382",
+          "evt_00503",
+          "evt_00528",
+          "evt_00531"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Honest process reasoning that was simply wrong; not evidence of mafia."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Requested quotes early, then made a false claim on day 2 that Rosa voted alone, which he corrected. Zane was a villager.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00192",
+          "evt_00202",
+          "evt_00228",
+          "evt_00531"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "An honest recall error, corrected quickly; not mafia-like."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Made vague process posts and deflected repeated requests to name her contradiction. Yara was a villager.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00047",
+          "evt_00134",
+          "evt_00176",
+          "evt_00531"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Mere reluctance to engage in the quote loop; her villager role was confirmed."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Opened with a clear villager process request and gave no suspect. Vera was a villager and was eliminated night 2.",
+        "evidence_game_ids": [
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00080",
+          "evt_00186",
+          "evt_00531"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Little evidence either way; her villager role was confirmed."
+      }
+    ]
+  }
+}

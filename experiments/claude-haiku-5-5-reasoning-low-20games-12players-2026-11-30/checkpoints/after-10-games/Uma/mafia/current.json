@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "source_game_id": "d773ea4c5ca24d3fbcdba88ae418f8fc",
+  "memory": {
+    "generalized_memory": "As mafia: avoid identical day-one votes against a claimed detective, since a shared vote pattern (Nico and Tomas on Vera, evt_00167) became a checkable lead. Reuse of the same justification wording ('no stated reason') across teammates made the pair look coordinated. Night kills on the detective were sound, but killing active pressers (Priya, Rosa) while we pressed others ourselves made our votes look like a pattern. Late runoff votes split between teammates (evt_00514) reduced cohesion. Villagers who repeatedly demand specific facts may be genuine; treat such pressure as a signal to answer with a concrete, checkable fact about the target's own play rather than process arguments.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Vera",
+        "impression": "Claimed detective on night one and reported Mira as non-mafia. She was killed on night two, which fits a real detective being targeted.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00100",
+          "evt_00178"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her claim was never corroborated by a second source, so it could have been a false claim by a mafia player, though the disclosed role is detective."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Pressed others for specific round-one statements while naming none himself until round three. Lynched on day one.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00067",
+          "evt_00103",
+          "evt_00168"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His process-focused opening was an unforced error by a villager, not evidence of mafia play; the group may have lynched him on a weak read."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Persistent accuser who voted Zane on day one and pressed Nico, Tomas, Rosa and Uma with checkable-fact demands. Survived to the end.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00088",
+          "evt_00224",
+          "evt_00344",
+          "evt_00507"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her pressure was largely repeated process demands, but it aligned with the villager majority, so it may have been sincere rather than a mafia tactic."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Pressed Nico and Tomas on day two for concrete actions and was killed on night three, the day after pushing.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00236",
+          "evt_00281",
+          "evt_00325"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her push was based on a shared vote pattern rather than new evidence, which could make it look like a weak read even if she was an honest villager."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Pressed Tomas on day three using his Vera and Priya votes, and was killed on night four.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00265",
+          "evt_00370",
+          "evt_00381",
+          "evt_00434"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her repeated pressure was accurate on the shared-vote pattern, so her targeting may reflect correct villager reasoning rather than a tell."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager who pushed Tomas on day three from his Vera and Priya votes, then admitted the read was weak.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00367",
+          "evt_00387",
+          "evt_00429",
+          "evt_00485"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Admitting a weak read may be honest self-correction, or a deliberate attempt to appear reasonable after a bad vote."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Consistently refused to vote without concrete facts and asked for specifics from several players, then voted Nico and later Wen.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00086",
+          "evt_00352",
+          "evt_00393",
+          "evt_00317",
+          "evt_00507"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Consistent restraint is typical of a careful villager but also of a mafia player avoiding exposure."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "Villager cleared by Vera's check who repeatedly demanded concrete facts and voted for Nico on day two and Tomas on day three, both mafia.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00106",
+          "evt_00317",
+          "evt_00429"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her votes followed the majority, so they may reflect bandwagoning rather than independent insight."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Eliminated on night one with no public messages or votes, so no observed behavior to judge.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No evidence either way; the night-one kill gives no information about alignment."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Mafia teammate. Voted Vera on day one with the same 'no stated reason' justification as Tomas, which created a visible shared pattern; lynched on day two.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00167",
+          "evt_00207",
+          "evt_00247",
+          "evt_00317"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; role was disclosed as mafia, but the shared-justification pattern was a team-level mistake, not a player-level tell."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Mafia teammate. Voted Vera on day one and Priya on day two, with reasons matching Nico's; lynched on day three after voting Wen.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc"
+        ],
+        "evidence_event_ids": [
+          "evt_00167",
+          "evt_00189",
+          "evt_00317",
+          "evt_00429"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; role was disclosed as mafia. His explanations repeated Nico's wording, which was the main exposure risk."
+      }
+    ]
+  }
+}

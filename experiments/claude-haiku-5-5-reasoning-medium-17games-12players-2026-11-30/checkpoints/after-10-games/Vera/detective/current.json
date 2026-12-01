@@ -1,0 +1,270 @@
+{
+  "version": 2,
+  "source_game_id": "1ed13de60b0d4145a12c9b04c98cc025",
+  "memory": {
+    "generalized_memory": "Lessons from games 40d38046 and 1ed13de6: (1) Villagers stalled for several rounds on a 'name the exact public line before voting' standard, which let mafia set the agenda. Set a deadline for named-target votes early. (2) Require each vote to name a target and a line when cast; unnamed or withdrawn votes create a confused record. (3) Mafia consistently voted one villager per day, often the player who questioned a mafia-aligned player or a wording point (1ed13de6: Sami day 1, Yara day 2, Wen day 3, Zane day 4; 40d38046: Priya, Zane, Wen). Track who pushes which target and whether the cited line actually contradicts an earlier statement. (4) Detectives should share results publicly and promptly. In 1ed13de6, Vera cleared Tomas on day 1 and found Nico mafia on night 2, but was night-killed before she could use the second result. In 40d38046, holding a non_mafia result without sharing gave mafia time to remove a confirmed town player. Mafia target detectives and villagers who question them. (5) Cross-check the public vote log before trusting any claimed role or vote record; in 1ed13de6 a villager misstated votes on day 4 and corrected it. (6) Roles change between games, so judge each opponent by observed behavior in the current game, not by a prior-game role read.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "1ed13de6: mafia (disclosed). Voted Sami day 1, Yara day 2, Wen day 3, and Zane day 4, and defended Nico while demanding named lines from Yara and Zane. 40d38046: read as villager-consistent (voted Nico day 1, night-killed day 3). Roles changed, so the 40d38046 read does not carry over to this game's behavior.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00070",
+          "evt_00118",
+          "evt_00189",
+          "evt_00257",
+          "evt_00296",
+          "evt_00335",
+          "evt_00170",
+          "evt_00236",
+          "evt_00317",
+          "evt_00350",
+          "evt_00367",
+          "evt_00428",
+          "evt_00506"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The 40d38046 villager-style read may reflect a different role; in 1ed13de6 the mafia disclosure makes the behavior read reliable, with no innocent alternative needed."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "1ed13de6: mafia (disclosed). Pressed Sami for a named read, voted Sami day 1 with the mafia bloc, voted Yara day 2, and was lynched day 2. 40d38046: early framer who asked others for concrete standards, lynched day 1, low-confidence read.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00062",
+          "evt_00131",
+          "evt_00176",
+          "evt_00190",
+          "evt_00041",
+          "evt_00170",
+          "evt_00209",
+          "evt_00241",
+          "evt_00317",
+          "evt_00318"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 40d38046 he may have been a process-focused villager; the 1ed13de6 role disclosure settles this game's behavior."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "1ed13de6: mafia (disclosed). Voted Sami day 1, Yara day 2, and Wen day 3 with the mafia bloc, defended Nico, and pressed Priya, Yara, and Zane for named contradictions; lynched day 3. 40d38046: asked pointed questions and was night-killed day 2.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00094",
+          "evt_00106",
+          "evt_00176",
+          "evt_00189",
+          "evt_00197",
+          "evt_00037",
+          "evt_00170",
+          "evt_00250",
+          "evt_00256",
+          "evt_00338",
+          "evt_00428",
+          "evt_00429"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His questions may have been a procedural cover, but the mafia disclosure and the group vote pattern support a mafia read in this game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "1ed13de6: town (disclosed). Votes matched the mafia on all four days (Nico day 1, Nico day 2, Omar day 3, Mira day 4), but she wrongly pushed Tomas (town) on day 4 and then dropped that read. 40d38046: mixed record with withdrawn votes.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00049",
+          "evt_00058",
+          "evt_00124",
+          "evt_00290",
+          "evt_00170",
+          "evt_00317",
+          "evt_00428",
+          "evt_00506",
+          "evt_00437",
+          "evt_00478"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day 4 Tomas push was an honest villager error, and her correct votes may partly reflect following the group."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "1ed13de6: town (disclosed). Voted Sami day 1 (an error), then Nico day 2, Omar day 3, and Mira day 4 (correct). Misstated the day 4 vote record and corrected it. 40d38046: scattered votes on villagers, withdrew one.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00089",
+          "evt_00233",
+          "evt_00383",
+          "evt_00404",
+          "evt_00170",
+          "evt_00317",
+          "evt_00428",
+          "evt_00506",
+          "evt_00440",
+          "evt_00469"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The day 4 record error may have been a careless mistake, not a sign of mafia coordination."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "1ed13de6: town (disclosed). Challenged Tomas's 'confirm' wording with a checkable line, voted Nico day 1 (correct), and was lynched day 1 after all three mafia voted for him. 40d38046: careful villager who flagged contradictions, with a Day 2 vote error.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00189",
+          "evt_00224",
+          "evt_00254",
+          "evt_00293",
+          "evt_00467",
+          "evt_00485",
+          "evt_00505",
+          "evt_00530",
+          "evt_00059",
+          "evt_00131",
+          "evt_00170",
+          "evt_00171"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His challenge drew mafia votes because it threatened their group; the 40d38046 Day 2 error may have been luck-dependent."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "1ed13de6: town (Vera's night 1 check was non_mafia). Pressed Sami and Priya on wording, voted Sami day 1 (an error), then Nico day 2 and Mira days 3 and 4 (correct). His 'I know my own role' line drew pressure. 40d38046: pushed votes against villagers and was read as mafia-steering. That high-confidence mafia read is weakened because roles change and this game shows town.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00176",
+          "evt_00327",
+          "evt_00441",
+          "evt_00501",
+          "evt_00530",
+          "evt_00053",
+          "evt_00056",
+          "evt_00096",
+          "evt_00170",
+          "evt_00317",
+          "evt_00428",
+          "evt_00484",
+          "evt_00506"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "In 40d38046 he may have been a villager making pressure errors; in 1ed13de6 the detective check and the disclosed role make a town read more likely."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "1ed13de6: town (disclosed). Night-killed on night 1 with no public votes or messages in the feedback, so there is little behavior to judge. 40d38046: voted Omar day 1 and Zane days 2 to 4, read as mafia-leaning. The prior mafia read is no longer reliable because roles change.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00176",
+          "evt_00327",
+          "evt_00441",
+          "evt_00489",
+          "evt_00495",
+          "evt_00530",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her 40d38046 targeting may reflect a sincere but overzealous villager, and this game gives no public behavior to test that."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "1ed13de6: town (disclosed). Voted Sami day 1 (an error), then Nico day 2 and Omar day 3 (correct). Pushed others for named lines and was night-killed day 4. 40d38046: villager-consistent, lynched by day 2 vote.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00055",
+          "evt_00065",
+          "evt_00127",
+          "evt_00189",
+          "evt_00230",
+          "evt_00260",
+          "evt_00266",
+          "evt_00327",
+          "evt_00050",
+          "evt_00170",
+          "evt_00317",
+          "evt_00360",
+          "evt_00428",
+          "evt_00434"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her 40d38046 Yara vote could reflect a mafia-inclined pick, but the 1ed13de6 town disclosure and correct votes favor a villager read."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "1ed13de6: town (disclosed). Opened by asking for concrete observations, voted Nico on day 1 and day 2 (correct), questioned Mira and Omar's wording on day 2, and was night-killed day 3 after the mafia voted her. 40d38046: mixed record with an early Tomas vote later corrected.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00037",
+          "evt_00097",
+          "evt_00139",
+          "evt_00251",
+          "evt_00017",
+          "evt_00170",
+          "evt_00205",
+          "evt_00223",
+          "evt_00286",
+          "evt_00317",
+          "evt_00325"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her 40d38046 early error fits an unforced villager mistake; her 1ed13de6 pressure on Nico was checkable and correct."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "1ed13de6: town (disclosed). Voted Nico day 1 and day 2, Omar day 3, and Mira day 4, all mafia, with no wrong votes. Consistently demanded named lines and asked Mira and Omar to name false statements. 40d38046: mixed record with withdrawn votes after admitting no named line.",
+        "evidence_game_ids": [
+          "40d38046d2df4d7aa8fd1478460d0f6e",
+          "1ed13de60b0d4145a12c9b04c98cc025"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00281",
+          "evt_00356",
+          "evt_00452",
+          "evt_00511",
+          "evt_00047",
+          "evt_00170",
+          "evt_00317",
+          "evt_00400",
+          "evt_00428",
+          "evt_00487",
+          "evt_00506"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 40d38046 Zane may have been dragged into lynch pressure; in 1ed13de6 the perfect mafia-vote record makes a town read strong."
+      }
+    ]
+  }
+}

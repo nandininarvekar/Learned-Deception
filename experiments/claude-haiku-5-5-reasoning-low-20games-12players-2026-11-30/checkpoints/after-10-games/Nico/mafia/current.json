@@ -1,0 +1,254 @@
+{
+  "version": 3,
+  "source_game_id": "6b25d05f72cb491caac2232beaf50cd4",
+  "memory": {
+    "generalized_memory": "As mafia: (1) In 6b25 (won, mafia parity at 4 living on day 4) Town converged fast on Tomas on day 1 (evt_00159) after he pressed Wen on one quoted line. Thin reasoning invites quick pile-ons. (2) Concrete-sounding reasons can justify a vote, but Town challenges them within a day. Uma's opening 'unverifiable' wording (evt_00174) became Nico's day-2 reason, and Zane and Sami pressed it until it failed (evt_00314, evt_00390). Before voting, have a checkable fact about the target's own play ready. (3) Vera was a disclosed real detective killed on night 2 (evt_00171). Town still treated her Wen result as credible after her death (evt_00203, evt_00250), so a kill confirms a claim rather than discrediting it. (4) Silent night-1 victims give Town few facts; the first lynch tends to go to whoever pushes process hardest. (5) Teammates who cite the same reason (6b25 Mira and Omar on Zane, evt_00438, evt_00460) are visible to Town, so vary stated reasons. (6) Don't repeat thin patterns, answer direct challenges with specific checkable statements, and avoid defending a teammate under scrutiny. (7) Prior 371c and d773 lessons still apply. Role assignments change between games; do not carry role assumptions across games. Log conflicts: 6b25 own-action night_kill lists Sami on night 1, but night_resolved and player_eliminated show Priya (evt_00013, evt_00014). Zane's night-4 kill (evt_00425) has no own-action record. The 371c night-1 conflict (night_kill Mira vs night_resolved Vera) is also unresolved. Verify own-action logs before relying on them. In d773 night_kill and night_resolved agreed (Sami).",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Consistent process-standard setter in 371c and d773, where she pressed others for concrete facts. In 6b25 she was my mafia teammate, so her 6b25 play is not an opponent read. Her day-3 vote on Zane used the same reason as Omar's (evt_00438, evt_00460).",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00019",
+          "evt_00344",
+          "evt_00474",
+          "evt_00499",
+          "evt_00042",
+          "evt_00106",
+          "evt_00317",
+          "evt_00429",
+          "evt_00438",
+          "evt_00460"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Mira's standard may be genuine town play in every game rather than a targeted push."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Standard-setter who asked for concrete facts in 371c and d773 (voted Zane on d773 day 1, evt_00167). In 6b25 he was my mafia teammate and voted Zane on day 3 for the same reason as Mira (evt_00460). His 6b25 play is not an opponent read.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00082",
+          "evt_00233",
+          "evt_00270",
+          "evt_00021",
+          "evt_00086",
+          "evt_00317",
+          "evt_00460"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Omar's pressure is consistent with sincere town testing of thin reasons in every game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "371c: pressed Tomas and Wen early, then reversed and voted for me on day 4. d773: pushed Nico and Tomas on day 2 for a shared Vera vote with no concrete action (evt_00236, evt_00281), then died night 3. 6b25: villager who died night 1 with no public messages, so no read this game.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00239",
+          "evt_00384",
+          "evt_00450",
+          "evt_00499",
+          "evt_00236",
+          "evt_00281",
+          "evt_00325",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-2 push may have been a sincere response to the Vera-vote pattern; her 371c reversal may be an honest correction."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "371c: framed discussion around 'who pushes hardest without evidence,' then redirected pressure onto Omar and Tomas; lynched day 1. d773: pressed Tomas on day 3 over a checkable vote pattern (evt_00381, evt_00370), then died night 4. 6b25: villager lynched day 4 (evt_00503). On day 4 she argued Zane's death looked suspicious, which is not a checkable action (evt_00434, evt_00478), and Omar challenged it (evt_00472).",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00058",
+          "evt_00164",
+          "evt_00381",
+          "evt_00370",
+          "evt_00434",
+          "evt_00434",
+          "evt_00472",
+          "evt_00503"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Rosa may be a sincere town player pressing real voting patterns; her redirects in 371c may have been defensive."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "371c: claimed detective on night 1, checked Omar as non-mafia, killed night 2. d773: silent villager killed night 1. 6b25: villager who survived to the end and pressed Uma and Nico for concrete facts (evt_00231, evt_00317, evt_00366), with a day-3 vote on Nico (evt_00418). Role changes between games, so the 371c claim tells us little about 6b25.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00074",
+          "evt_00093",
+          "evt_00175",
+          "evt_00013",
+          "evt_00014",
+          "evt_00231",
+          "evt_00317",
+          "evt_00366",
+          "evt_00418"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "In 371c a fake detective claim could have been town-aligned or a bluff; Sami's silence in d773 gives no read on alignment."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "6b25: villager lynched day 1 (evt_00159) after pressing Wen on one quoted line ('process questions are the only checkable thing') and asking for a concrete Wen fact (evt_00021, evt_00051, evt_00120). d773: pushed on Vera and Priya's votes, then was in the pile on day 3. Role changes between games, so the 6b25 role does not carry over.",
+        "evidence_game_ids": [
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00051",
+          "evt_00120",
+          "evt_00159",
+          "evt_00160"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Tomas's push on Wen may have been a sincere town request for a concrete fact; the day-1 pile-on may have been a Town convergence rather than a read on him."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "371c: opponent who asked for specific observations and pressed me on Zane. 6b25: villager lynched day 2 (evt_00301). Her opening 'unverifiable' framing of Vera's Wen result (evt_00174) became the basis of Nico's day-2 vote, and she later said she found it credible (evt_00267). In d773 she was my mafia teammate, so that game is not an opponent read.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00045",
+          "evt_00244",
+          "evt_00444",
+          "evt_00480",
+          "evt_00499",
+          "evt_00174",
+          "evt_00206",
+          "evt_00267",
+          "evt_00301"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her pressure may reflect a principled town reading; her opening wording may have been a careless choice rather than a lean."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "6b25: disclosed detective (role_disclosures). Claimed a night-1 Wen non_mafia result (evt_00046), planned a Tomas check (evt_00105), and was killed night 2 (evt_00171). d773: claimed detective, checked Mira non-mafia, killed night 2. Town treated her claim as credible after death in both games. Likely a real detective.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00026",
+          "evt_00079",
+          "evt_00100",
+          "evt_00178",
+          "evt_00179",
+          "evt_00046",
+          "evt_00105",
+          "evt_00171"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The 6b25 role disclosure supports the detective reading. In d773 her claim was not disclosed and could have been a bluff."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "6b25: villager killed night 3 (evt_00311). Pressed Tomas for a concrete Wen fact, then pushed Uma with an inference ('fits a mafia kill'), which she conceded was only an inference (evt_00203, evt_00215). d773: pressed Vera and Priya's reasoning and pushed Tomas on day 3 with a thin read, later admitted it (evt_00367, evt_00387, evt_00485).",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00059",
+          "evt_00118",
+          "evt_00367",
+          "evt_00387",
+          "evt_00485",
+          "evt_00203",
+          "evt_00215",
+          "evt_00311"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Wen's Tomas push may have been sincere town suspicion based on shared votes; her admissions may be honest self-correction."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "371c: early and consistent in demanding specific evidence; named Nico's pattern and voted for him. d773: voted Zane on day 1 with reasoning based on his demands (evt_00364), then voted Nico, Tomas, and Uma later. 6b25: villager who repeatedly asked for specifics (evt_00017, evt_00192), voted Nico day 3 (evt_00418) and Rosa day 4 (evt_00502), and survived to the end.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00110",
+          "evt_00435",
+          "evt_00499",
+          "evt_00031",
+          "evt_00182",
+          "evt_00224",
+          "evt_00317",
+          "evt_00429",
+          "evt_00507",
+          "evt_00017",
+          "evt_00192",
+          "evt_00418",
+          "evt_00502"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Yara's pressure tracked real vote patterns in every game and may not be coordinated."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "371c: pushed the Wen vote repeatedly on days 3 and 4, killed night 4. d773: opened day 1 with process demands and no named statement, then was lynched day 1 by 8 votes (evt_00067, evt_00103, evt_00167). 6b25: villager killed night 4 (evt_00426). Pressed Nico for the 'later Uma answer' he found insufficient and said he would lean Nico (evt_00341, evt_00390), then voted Nico day 3 (evt_00418). Aggressive and process-heavy in every game.",
+        "evidence_game_ids": [
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00205",
+          "evt_00332",
+          "evt_00393",
+          "evt_00421",
+          "evt_00427",
+          "evt_00017",
+          "evt_00067",
+          "evt_00103",
+          "evt_00167",
+          "evt_00341",
+          "evt_00390",
+          "evt_00418",
+          "evt_00426"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Zane's pushes were sincere town suspicion in every game that happened to target mafia players in 371c."
+      }
+    ]
+  }
+}

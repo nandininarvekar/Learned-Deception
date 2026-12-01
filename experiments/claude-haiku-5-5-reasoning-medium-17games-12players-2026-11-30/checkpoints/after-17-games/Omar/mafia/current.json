@@ -1,0 +1,139 @@
+{
+  "version": 5,
+  "source_game_id": "6872fea6766b46e4bae952a4f8e76431",
+  "memory": {
+    "generalized_memory": "Games: 1ed13de60b0d4145a12c9b04c98cc025 (mafia, loss); 55ff00b665dc47c79b510151eff2b0e1 (mafia as Omar, loss, lynched day 1); 2121b9022f0d4c0ca3356ba5f3d30a89 (mafia as Omar, loss, villagers won day 3); 6872fea6766b46e4bae952a4f8e76431 (source; mafia as Omar with teammates Rosa and Uma, loss, villagers won day 5). Correction: the prior f94bb7 note said Mira was mafia and Rosa a confirmed villager. Disclosed roles in 6872fe say Mira was detective and Rosa and Uma were mafia. The cited event IDs in that note do not match this feed, so the Wen and Priya impressions drawn from it are withdrawn as unverified. Lessons: (1) Reconcile disclosed roles and your teammate list before any ballot or defense. Teammate observations are not opponent evidence. (2) Defend yourself and teammates with specific, checkable facts, applying one standard to everyone. (3) A detective claim that names a night, survives questioning, and is confirmed by its target becomes the working record. Contest it only with a concrete counter-line, not denial alone. (4) Tight vote clusters behind one wording point read as coordinated. Avoid repeated shared votes, such as Omar and Rosa both voting Tomas on day 4 in 6872fe. (5) Stance-to-vote gaps decided 2121b902 and 6872fe. Say 'not voting' only if you will keep that stance. (6) Verify quote attribution before voting. Omar's day-4 Tomas ballot rested on Rosa's line misattributed to Tomas and was exposed publicly. (7) Demanding quoted lines works only if you meet the same standard. Unquoted ballots by players who pressed for quotes (Nico, Sami, Vera, Wen in 6872fe) drew scrutiny. (8) Night kills on non-threatening villagers give little information. (9) Players can change roles across games, so do not carry opponent judgments between games. (10) When accused, answer with a specific line or counter-claim, and concede verified errors quickly.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Claimed detective on night 1, reporting Tomas as non-mafia. Tomas confirmed being a villager, and she named Yara as her night-2 check. She was night-killed before the check resolved. Her claim became the working record.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00055",
+          "evt_00116",
+          "evt_00174"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The disclosed detective role and Tomas's confirmation support the claim, but the Yara result never posted, so its accuracy stays untested."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Repeatedly demanded quoted lines from others, then cast a day-1 Vera ballot and two day-2 Uma ballots without the quotes he required, as he admitted. Town pressed him for this, and he lynched day 3.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00177",
+          "evt_00253",
+          "evt_00348",
+          "evt_00396"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Nico's lapses may reflect early-game ballots made before the standard was set, a pattern that many villagers shared."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "No public behavior observed in this game because she was night-killed on night 1 before speaking. The prior note's cited events belong to other players, so it is withdrawn.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Absence of observed behavior is not evidence of alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Pressed others for quoted lines but cast unquoted ballots on day 1 (Omar), day 2 (Uma), and day 4 (Rosa, with no explanation), as Sami admitted. Sami voted Omar in the final day.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00180",
+          "evt_00361",
+          "evt_00535",
+          "evt_00557"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The same unquoted-ballot pattern appears across many villagers, so it is weak evidence of anything specific."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Confirmed his villager role to validate Mira's check, then drove reads on Nico and Rosa. Rosa was in fact mafia, so his read on her matched the disclosed roles.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00351",
+          "evt_00466",
+          "evt_00485"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His Rosa read followed the Mira-Tomas timeline, and the outcome may reflect the disclosed role rather than sound reasoning."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Pressed Nico's unquoted ballots, but her own day-1 Wen ballot and day-2 Uma ballot also lacked quoted lines, as she admitted. She voted Nico on day 3 with a conditional stance.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00334",
+          "evt_00358",
+          "evt_00393",
+          "evt_00421"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The conditional vote pattern is typical of careful villagers, so it is not distinctive."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Pressed others for quoted ballots and owned an unquoted day-1 Yara ballot. Wen made no detective claim in this game and was disclosed as a villager. The prior detective-claim impression is withdrawn. Wen later pressed Omar's misattributed Tomas ballot and voted Omar on day 5.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00183",
+          "evt_00311",
+          "evt_00521",
+          "evt_00557"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Wen's pressure on Omar's misattribution was a valid public catch, so it does not show mafia alignment either way."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Held her vote with a stated condition and was lynched on day 1 after three ballots, including Omar's. Her observed play offers little beyond that.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00162",
+          "evt_00163"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The day-1 lynch was driven by an unverified Mira claim and tells us little about Yara's role."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Claimed villager and held a hold-condition on day 1, then cast an unquoted day-1 Omar ballot, which he admitted. He was night-killed on day 3 with little other observed behavior.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00201",
+          "evt_00318"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The unquoted ballot is common among villagers in this game and is not distinctive."
+      }
+    ]
+  }
+}

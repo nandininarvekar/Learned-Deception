@@ -1,0 +1,187 @@
+{
+  "version": 4,
+  "source_game_id": "8eb4009211d74813b957e5d58cd999c3",
+  "memory": {
+    "generalized_memory": "Roles reshuffle between games, so do not carry teammate or opponent role identities forward without fresh evidence. Game 8eb4 (I was mafia as Priya; teammates Nico and Yara; detective Wen, role-disclosed at game end): mafia won by parity on day 3. Night kills were Uma (n1), Wen (n2, the detective after his non-mafia result on Omar), and Zane (n3). Day-1 consensus vote on Mira, who had voted Wen, eliminated a town player early. Day 2 vote on Sami, then day 3 vote on Tomas, followed the same pattern of pressing an untested lead. Lessons: (1) Pressing 'name a suspect and the exact action' repeatedly is effective pressure, but as mafia, discounting a detective's unrefuted check while making the same demand looked suspicious and was the main town read on me. (2) When the claimed detective is killed, town will weight that lone check heavily; I should counter with concrete contradictions rather than process objections. (3) Withdrawn votes (Tomas on Priya day 3) do not carry much weight with the group. (4) Prior 3ee4 entries cite events I cannot verify against this record, so I am not relying on them. ec2b notes are retained as low-confidence prior context only.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Villager (disclosed). Voted Wen on day 1 (the detective) and was lynched at the day-1 vote. Pressed Wen and Priya for specifics; her day-1 read on Priya was correct (Priya was mafia).",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00064",
+          "evt_00109",
+          "evt_00160",
+          "evt_00161"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Vote on Wen may have been an honest reaction to an untested claim; the Priya read may have been a lucky guess."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Mafia teammate in game 8eb4 (private results). Voted Mira day 1, Sami day 2, and Tomas day 3. Defended Priya on day 3 by calling Mira's case process-only, and pushed Sami for his day-2 Priya argument.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00037",
+          "evt_00113",
+          "evt_00269",
+          "evt_00160",
+          "evt_00301",
+          "evt_00414"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Role is from private results, so this describes teammate coordination, not a read on town."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager (disclosed) and the player Wen checked non-mafia on night 1. Relied on Wen's check and voted Mira (day 1), Sami (day 2), Tomas (day 3). Survived to game end.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00083",
+          "evt_00349",
+          "evt_00160",
+          "evt_00301",
+          "evt_00414"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His defense was largely repeating Wen's check, which turned out correct; he may have been an honest town player with few other actions."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Villager (disclosed). Pressed Tomas for a non-Wen basis on Omar, and voted Priya on day 3 (the mafia player). Survived to game end.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00202",
+          "evt_00259",
+          "evt_00378",
+          "evt_00414"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Pressure on Tomas could be a reasonable request for checkable facts rather than a coordinated read."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager (disclosed). Treated Wen's Omar check as town-leaning and pushed Priya on day 2 for discounting it; was voted out day 2 with Priya and Nico voting him.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00199",
+          "evt_00265",
+          "evt_00301",
+          "evt_00302"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His push on Priya was correct in direction (Priya was mafia), but his lack of a named suspect early may have looked suspicious."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager (disclosed). Treated Omar as town-leaning on Wen's check alone, voted Priya day 2, withdrew that vote day 3, and was lynched day 3.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00208",
+          "evt_00301",
+          "evt_00319",
+          "evt_00370",
+          "evt_00414",
+          "evt_00415"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Tomas may have been a villager who correctly pressed Priya and withdrew under pressure from a mafia-favoring consensus."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Villager (disclosed). Killed night 1 with no speeches in this game's record, so there is little behavior to judge. Prior ec2b and 3ee4 reads are not confirmed by this record.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Night-one death gives no behavioral information here."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Villager (disclosed). Asked for Wen's reasons and Omar's view, then challenged Tomas on Priya; voted Sami (day 2) and Tomas (day 3). Survived to game end.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00053",
+          "evt_00314",
+          "evt_00339",
+          "evt_00301",
+          "evt_00414"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her challenges to Tomas were consistent with town pressure for checkable facts."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Detective (disclosed). Claimed night-one check on Omar non-mafia, which fits Omar being town. Consistent claims across days; killed night 2 as the detective.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00083",
+          "evt_00120",
+          "evt_00171",
+          "evt_00172"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Result accuracy is confirmed only by role disclosure and Omar's town role, not by an independent check."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Mafia teammate in game 8eb4 (private results). Repeatedly demanded concrete actions, questioned Tomas's Omar lean, and voted Mira (day 1), Sami (day 2), and Tomas (day 3).",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00057",
+          "evt_00328",
+          "evt_00361",
+          "evt_00374",
+          "evt_00160",
+          "evt_00301",
+          "evt_00414"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Role is from private results, so this describes teammate coordination, not a read on town."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager (disclosed). Asked repeatedly for second facts, voted Priya on day 2 (mafia), and was night-killed night 3.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00097",
+          "evt_00191",
+          "evt_00219",
+          "evt_00262",
+          "evt_00301",
+          "evt_00311"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His demands for second facts were consistent with town play and his Priya vote was correct in direction."
+      }
+    ]
+  }
+}

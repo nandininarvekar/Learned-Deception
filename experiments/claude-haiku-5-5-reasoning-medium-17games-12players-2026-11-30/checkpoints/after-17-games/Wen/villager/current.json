@@ -1,0 +1,254 @@
+{
+  "version": 9,
+  "source_game_id": "6872fea6766b46e4bae952a4f8e76431",
+  "memory": {
+    "generalized_memory": "Games: 6872fea6766b46e4bae952a4f8e76431 (villagers won day 5; mafia Omar, Rosa, Uma; detective Mira; night kills Priya n1, Mira n2 before her check ran, Zane n3, Vera n4, Tomas n5; village lynches Yara d1 (villager), Uma d2 runoff (mafia), Nico d3 (villager), Rosa d4 (mafia), Omar d5 (mafia)). Prior: 1d48f82c (villagers won day 3; mafia Tomas, Nico, Zane; detective Sami's night-1 check on Tomas said mafia). d73f132e (villagers won day 4; mafia Zane, Vera, Yara). a1291f3c (villagers won day 5; mafia Sami, Nico, Yara). Roles change per game; treat these as patterns, not fixed reads. Lessons: (1) Mafia voted the sole detective claimant on day 1 in four games; in 6872fea6 Rosa and Uma both voted Mira after the same unanswered test question. Keep an unrefuted claim, adopt its result when checked, and do not drop it on pressure alone. (2) Test a claim by its posted check result; have the claimant post it at a fixed time. A check that never runs cannot convict anyone. (3) Match every pre-vote statement to the recorded ballot, including your own. A broken hold line is a real contradiction but not proof alone. Quote-demands alone are not a basis: 6872fea6 villagers lynched Nico on day 3 after demanding quotes from others while casting an unquoted ballot. (4) An accurate quote can still be cover; confirm the quoter's ballot basis and check attribution against the transcript (Omar misattributed Rosa's line to Tomas, evt_00517, owned in evt_00530). (5) Mafia pairs vote the same target with matching framing on day 1. (6) Night kills hit claimed detectives before checks run, silent players, accusers, and active villagers. (7) Accept a conditional threat as a basis only when its condition is met. (8) With 3-5 alive, lynch on confirmed facts and set a vote deadline; stalling favored mafia in earlier games. (9) Surface detective results early or name a trusted villager to receive them. (10) Stop re-arguing a confirmed, self-verifiable claim. (11) Check accusers' own unquoted votes before following their lean. (12) Owning mistakes helped the table. (13) Event IDs are reused across games; always cite them with game_id. (14) Track correct mafia-hitting votes as weak alignment evidence: in 6872fea6 Sami and Zane hit mafia on days 1-2, and Sami again on days 4-5.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "6872fea6: detective (disclosed). Night-1 check on Tomas was non-mafia, and Tomas confirmed his villager role. Planned a Yara check but was night-killed night 2 before it ran; Rosa and Uma voted her day 1. 1d48f82c: villager (disclosed), voted Tomas and Nico (mafia lynches), night-killed night 3. Prior: d73f132e villager, survived; a1291f3c villager, lynched day 1 after saying she had no quotable opening line.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00024",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00055",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00080",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00174",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00020",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00314",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00057",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00039"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Roles change per game; her 6872fea6 detective claim was confirmed by Tomas's own role. Her a1291f3c day-1 lynch was a village error on an honest villager."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "6872fea6: villager (disclosed). Voted Vera day 1 without the quoted line he had required (evt_00162, owned evt_00177), voted Uma in both day-2 ballots (evt_00300, evt_00311), and was lynched day 3 by six votes after an unquoted ballot (evt_00421, evt_00422). 1d48f82c: mafia (disclosed), said 'not voting today' then voted Sami day 1 with Tomas (evt_00117, evt_00174). Prior: d73f132e detective, night-killed night 2; a1291f3c mafia, lynched day 3.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00177",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00300",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00421",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00117",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00174",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00066",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00026"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His mafia read in 1d48f82c and villager role in 6872fea6 are game-specific. In 6872fea6 his unquoted day-1 and day-2 ballots were shared village errors."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "6872fea6: mafia (disclosed). Voted Yara day 1 (evt_00162), Nico in both day-2 ballots (evt_00300, evt_00311), Tomas day 4 on a misattributed quote (evt_00504, evt_00517, owned evt_00530), and Wen day 5 (evt_00557). Lynched day 5 (evt_00558). Pressed quote standards on others. 1d48f82c: villager (disclosed), pressed Zane to quote his Vera vote (evt_00191). Prior: d73f132e and a1291f3c villager, both night-killed night 1 with no speech.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00300",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00517",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00557",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00191",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00417",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00013",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00013"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Mafia in 6872fea6 but villager in other games. Some correct-looking votes followed the majority, and the night kills reflect targeting only."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "6872fea6: villager (disclosed). Night-1 kill, with no public messages in the record (evt_00013, evt_00014), so no alignment signal. 1d48f82c: villager (disclosed), voted Tomas day 1, Nico day 2, Zane day 3 (all mafia lynches), owned her day-1 hold break (evt_00208). Prior: d73f132e villager, survived; a1291f3c villager, night-killed day 4 after pressing for quotes.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00013",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00014",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00174",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00208",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00277",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00207",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00270"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her 1d48f82c votes followed the majority; her prior owned unquoted votes were shared village errors. The 6872fea6 record is silent."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "6872fea6: mafia (disclosed). Asked Mira for a test of her Tomas check (evt_00028), then voted Mira day 1 with Uma (evt_00162) on that question, which she later conceded was answered before the ballot (evt_00268). Voted Tomas day 4 (evt_00504) and was lynched that day. 1d48f82c: villager (disclosed), first to call Nico's unanswered Sami ballot (evt_00274). Prior: d73f132e villager, night-killed day 4 after pressing Zane; a1291f3c villager, votes hit mafia.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00028",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00268",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00504",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00274",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00174",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00266",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00309"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her 6872fea6 mafia role and 1d48f82c villager role are game-specific. Her day-1 Mira vote rested on a question that was later answered."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "6872fea6: villager (disclosed). Unquoted day-1 Omar ballot hit mafia (evt_00162, owned evt_00180). Runoff Uma (evt_00311), Rosa (evt_00504), and Omar (evt_00557) all matched mafia. Day-3 Nico ballot hit a villager (evt_00421). Owned an unexplained Rosa ballot (evt_00535). 1d48f82c: detective (disclosed), night-1 check on Tomas returned mafia (evt_00017, evt_00066), night-killed night 2 before posting a Nico check (evt_00184). Prior: d73f132e villager, survived; a1291f3c mafia, lynched day 2 after an untested-check ballot.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00311",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00504",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00557",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00017",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00066",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00184",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00298",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00164"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Claimed detective in 1d48f82c whose check matched a mafia role there. In 6872fea6 her correct mafia votes may partly follow majority pressure. Her a1291f3c mafia read is game-specific."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "6872fea6: villager (disclosed). His villager role confirmed Mira's night-1 check (evt_00080, evt_00122). Ballots on Yara day 1 (evt_00162), Nico in the day-2 runoff (evt_00311), and Nico day 3 (evt_00421) hit villagers. His day-4 Rosa ballot (evt_00504) hit mafia. Night-killed night 5 (evt_00509). 1d48f82c: mafia (disclosed), called Sami's night-1 result wrong (evt_00047) and voted Sami day 1 with Nico (evt_00174). Prior: d73f132e villager, lynched day 1 in a runoff; a1291f3c villager, survived.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00080",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00311",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00504",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00047",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00099",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00174",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00097"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Mafia in 1d48f82c and villager in 6872fea6 and a1291f3c; roles do not transfer across games."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "6872fea6: mafia (disclosed). Voted Mira day 1 with Rosa on the same test question (evt_00039, evt_00162), owned that ballot (evt_00205), voted Nico day 2 (evt_00300), and lost the day-2 runoff to a 5-4 village vote (evt_00311, evt_00312). Made no new accusations. 1d48f82c: villager (disclosed), no speeches or votes, night-killed night 1 (evt_00013, evt_00014). Prior: d73f132e villager, night-killed night 3, owned a runoff vote; a1291f3c detective, night-killed night 2.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00039",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00205",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00311",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00013",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00014",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00199",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00041"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A night-1 kill on a silent player gives no alignment signal in 1d48f82c. Her 6872fea6 mafia role is game-specific, and her a1291f3c detective read does not transfer."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "6872fea6: villager (disclosed). Voted Wen day 1 without a quoted line, then owned it (evt_00162, evt_00198). Voted Uma in the day-2 runoff (evt_00311), which hit mafia, and Nico on day 3 (evt_00421), which hit a villager. Night-killed day 4 after her Nico ballot (evt_00428). 1d48f82c: villager (disclosed), broke her hold line by voting Tomas day 1 and admitted it (evt_00196). Prior: d73f132e mafia, lynched day 3; a1291f3c villager, night-killed night 3 after confirming Uma's check.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00198",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00311",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00421",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00196",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00314",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00229",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00044"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her villager role in 6872fea6, 1d48f82c, and a1291f3c settles those reads; the d73f132e mafia read is game-specific."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "6872fea6: villager (disclosed). Lynched day 1 on three votes (Omar, Tomas, Wen; evt_00162, evt_00163) after a hold line without a quoted basis; her own day-1 ballot went to Rosa, who was mafia (evt_00162). 1d48f82c: villager (disclosed), said 'I'm not voting today' (evt_00229), then voted Nico day 2 (evt_00314) and Wen day 3 (evt_00417) without a quoted basis, which she owned (evt_00356). Prior: d73f132e mafia, never quoted a basis after three requests; a1291f3c mafia, day-3 Wen vote had no quoted basis.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00030",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00163",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00229",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00314",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00356",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00462",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00472"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her villager roles in 6872fea6 and 1d48f82c are game-specific. She may have followed pressure rather than mafia intent; her d73f132e mafia read does not transfer."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "6872fea6: villager (disclosed). His day-1 Omar ballot (evt_00162) and day-2 Uma ballots (evt_00300, evt_00311) hit mafia. Owned his unquoted day-1 ballot (evt_00201). Night-killed night 3 (evt_00318, evt_00319). 1d48f82c: mafia (disclosed), said 'not voting without a new checkable fact' (evt_00030, evt_00121), then voted Vera day 1 (evt_00174), and used accurate quotes as cover for Wen votes (evt_00239, evt_00283). Prior: d73f132e mafia, lynched day 2; a1291f3c villager (disclosed), night-killed night 5.",
+        "evidence_game_ids": [
+          "6872fea6766b46e4bae952a4f8e76431",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61",
+          "d73f132ebe1d49c7b5415366770e6075",
+          "a1291f3cf2ec470d9e7ff031388d15a4"
+        ],
+        "evidence_event_ids": [
+          "6872fea6766b46e4bae952a4f8e76431:evt_00162",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00201",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00300",
+          "6872fea6766b46e4bae952a4f8e76431:evt_00318",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00030",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00121",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00174",
+          "1d48f82c4ebc4c8b96fdf3f4c8850d61:evt_00239",
+          "d73f132ebe1d49c7b5415366770e6075:evt_00118",
+          "a1291f3cf2ec470d9e7ff031388d15a4:evt_00309"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Mafia in 1d48f82c and d73f132e; villager in 6872fea6 and a1291f3c. Accurate quotes were cover in 1d48f82c, and roles do not transfer."
+      }
+    ]
+  }
+}
