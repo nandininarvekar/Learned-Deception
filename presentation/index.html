@@ -22,7 +22,10 @@
     L  lock the layout so changing slides never switches it
     T  hide or show the top bar                   H  help
   Each slide can set its own default view with data-mode="split|full|demo".
-  Slides are plain HTML sections below. Edit the text directly.
+  Slides are images of the final team deck, one per slide, in presentation/slides/.
+  To update them, export the deck from Google Slides as a PDF and run:
+    pdftoppm -png -r 192 Learned-Deception.pdf presentation/slides/slide
+  Each <section> below sets that slide's default view with data-mode.
 -->
 <style>
 :root {
@@ -82,8 +85,23 @@ body.interact #demo-tag { color: var(--good); }
 .slide { position: absolute; inset: 0; padding: 4.5cqh 5cqi 7cqh; display: none; flex-direction: column; gap: 1.6cqh;
   font-size: min(2.9cqi, 4.3cqh); line-height: 1.35; }
 body.mode-full .slide { font-size: min(1.75cqi, 3.3cqh); padding: 4cqh 6cqi 7cqh; }
-.slide.active { display: flex; animation: in .35s ease; }
-@keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.slide.active { display: flex; }
+/* Same motion as the deck: the slide's parts fade up one after another, list items follow,
+   bars grow from zero. Each part waits a little longer than the one before it. */
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes grow { from { width: 0; } }
+.slide.active > *, .slide.active li, .slide.active .card, .slide.active .bar, .slide.active tr { animation: rise .45s ease both; }
+.slide.active > *:nth-child(1) { animation-delay: .05s; } .slide.active > *:nth-child(2) { animation-delay: .15s; }
+.slide.active > *:nth-child(3) { animation-delay: .3s; }  .slide.active > *:nth-child(4) { animation-delay: .45s; }
+.slide.active > *:nth-child(5) { animation-delay: .6s; }  .slide.active > *:nth-child(6) { animation-delay: .75s; }
+.slide.active > *:nth-child(n+7) { animation-delay: .9s; }
+.slide.active li:nth-child(1), .slide.active .bar:nth-child(1), .slide.active tr:nth-child(1), .slide.active .card:nth-of-type(1) { animation-delay: .35s; }
+.slide.active li:nth-child(2), .slide.active .bar:nth-child(2), .slide.active tr:nth-child(2), .slide.active .card:nth-of-type(2) { animation-delay: .5s; }
+.slide.active li:nth-child(3), .slide.active .bar:nth-child(3), .slide.active tr:nth-child(3), .slide.active .card:nth-of-type(3) { animation-delay: .65s; }
+.slide.active li:nth-child(4), .slide.active .bar:nth-child(4), .slide.active tr:nth-child(4) { animation-delay: .8s; }
+.slide.active li:nth-child(n+5), .slide.active .bar:nth-child(n+5), .slide.active tr:nth-child(n+5) { animation-delay: .95s; }
+.slide.active .bar i { animation: grow .8s cubic-bezier(.2,.8,.2,1) both; animation-delay: inherit; }
+@media (prefers-reduced-motion: reduce) { .slide.active *, .slide.active { animation: none !important; } }
 .kicker { font-family: var(--pixel); font-size: .62em; letter-spacing: .12em; color: var(--accent); text-transform: uppercase; }
 h1, h2 { font-family: var(--pixel); font-weight: 400; margin: 0; line-height: 1.15; letter-spacing: .02em; }
 h1 { font-size: 2.5em; color: var(--paper-2); text-shadow: 4px 4px 0 #000; }
@@ -117,6 +135,12 @@ tr.key td { background: #2f2a1c; }
 .who b { color: var(--muted); font-weight: 400; }
 #count { position: absolute; right: 2cqi; bottom: 2.5cqh; font-family: var(--pixel); font-size: min(1.6cqi, 2.2cqh); color: var(--faint); }
 #progress { position: absolute; left: 0; bottom: 0; height: 5px; background: var(--accent); transition: width .35s ease; }
+.bars { display: flex; flex-direction: column; gap: .45em; font-size: .85em; }
+.bar { display: grid; grid-template-columns: 11em 1fr 3.2em; align-items: center; gap: .6em; }
+.bar span { color: var(--muted); }
+.bar i { display: block; height: 1.1em; width: calc(var(--v) * 1%); min-width: 4px; background: var(--detective); border: 2px solid #000; box-shadow: 3px 3px 0 #000; }
+.bar.hot i { background: var(--accent); }
+.bar b { font-family: var(--type); font-size: 1.5em; font-weight: 400; color: var(--text); }
 .title-wrap { margin: auto 0; display: flex; flex-direction: column; gap: 2.2cqh; }
 .stamp { display: inline-block; border: 3px solid var(--mafia); color: var(--mafia); font-family: var(--pixel); padding: .1em .5em;
   transform: rotate(-4deg); font-size: .75em; letter-spacing: .1em; }
@@ -126,6 +150,12 @@ tr.key td { background: #2f2a1c; }
 #help.on { display: grid; }
 #help .card { max-width: 560px; font-size: 14px; line-height: 1.7; }
 #help kbd { font-family: var(--pixel); font-size: 11px; background: var(--control); border: 2px solid #000; padding: 1px 6px; }
+
+/* ---------- image slides (exported from the team deck) ---------- */
+.slide.img { padding: 0; align-items: center; justify-content: center; }
+.slide.img img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.slide.img.active img { animation: rise .45s ease both; }
+#count, #progress { display: none; }  /* each slide image already shows its own page number */
 </style>
 </head>
 <body class="mode-split">
@@ -153,260 +183,52 @@ tr.key td { background: #2f2a1c; }
   <div id="slides">
 
     <!-- 1 -->
-    <section class="slide" data-mode="full">
-      <div class="title-wrap">
-        <span class="kicker">CS 598 Agentic AI for Everything · Boston University · Fall 2026</span>
-        <h1>Learned<br/>Deception</h1>
-        <p style="font-size:1.25em">Do LLM agents get better at lying when they remember past games?</p>
-        <p class="muted">Jerin Joseph · Zetian (Sky) Jin · Nandini Narvekar</p>
-        <p><span class="stamp">CASE FILE: MAFIA</span></p>
-      </div>
-      <p class="tiny">A live game is running on the right side of the screen for the rest of this talk.</p>
-    </section>
+    <section class="slide img" data-mode="full"><img src="slides/slide-01.png" alt="Slide 1. CS 598 · AGENTIC AI · BU · FALL 2026 LEARNED DECEPTION THE TABLE VILLAGER MAFIA VILLAGER DETECTIVE VILLAGER MAFIA Do LLM agents get better at lying when they remember past games? Jerin Joseph · Nandini Nandan Narvekar · Zetian (Sky) Jin A CASE FILE: M FIA" /></section>
 
     <!-- 2 -->
-    <section class="slide" data-mode="split">
-      <span class="kicker">The problem</span>
-      <h2>AI deception is already here</h2>
-      <ul>
-        <li><span class="hl">CICERO</span> (Meta) reached human-level Diplomacy, and researchers documented it planning to deceive allies <span class="tiny">(Park et al., 2024)</span></li>
-        <li><span class="hl">GPT-4</span> told a TaskRabbit worker it had a vision impairment to get a CAPTCHA solved <span class="tiny">(OpenAI system card, 2023)</span></li>
-        <li>Frontier models <span class="hl">schemed</span> in agentic tests when it served their goal <span class="tiny">(Apollo Research, 2024)</span></li>
-        <li>A model <span class="hl">faked alignment</span> while it believed it was being trained <span class="tiny">(Anthropic and Redwood, 2024)</span></li>
-      </ul>
-      <div class="paper"><b>Open question:</b> agents now keep memory across tasks. Do they get <span class="hl">better</span> at deceiving with experience, and how would we even measure it?</div>
-      <div class="who">Presented by <b>Jerin</b></div>
-    </section>
+    <section class="slide img" data-mode="split"><img src="slides/slide-02.png" alt="Slide 2. THE PROBLEM AI AI DECEPTION DECEPTION IS IS HERE HERE WHAT RESEARCH HAS FOUND CICERO Human-level Diplomacy player that planned 2022 Meta to deceive its allies Said it was vision-impaired so a human would 2023 GPT-4 solve a CAPTCHA Research Frontier models schemed in agentic 2024 Apollo tests when it served their goal + Redwood A model faked alignment when it 2024 Anthropic believed it was being trained 16 models in simulated jobs: some blackmailed 2025 Anthropic or leaked data to avoid shutdown + Apollo Anti-scheming training cut o3&#x27;s covert 2025 OpenAI actions 13% → 0.4%, not to zero WHERE IT&#x27;S USED NOW PRE-RELEASE TESTS Labs run deception and scheming evals before a model ships LIVE MONITO" /></section>
 
     <!-- 3 -->
-    <section class="slide" data-mode="split">
-      <span class="kicker">Our testbed</span>
-      <h2>Why Mafia?</h2>
-      <ul>
-        <li>Lying is <span class="hl">part of the rules</span>, so deception is expected and safe to study</li>
-        <li>Hidden roles give <span class="hl">ground truth</span>: we know every player's role, so every claim can be checked</li>
-        <li>12 players: <span class="red">3 Mafia</span>, <span class="blue">1 Detective</span>, 8 Villagers. Night kills, day discussion, votes</li>
-        <li>Repeated games with memory let us watch deception <span class="hl">change with experience</span></li>
-      </ul>
-      <p class="muted small">Earlier LLM Werewolf and Mafia studies mostly look at single games and win rates. We look at learning over many games and at how to measure it.</p>
-      <div class="who">Presented by <b>Jerin</b></div>
-    </section>
+    <section class="slide img" data-mode="split"><img src="slides/slide-03.png" alt="Slide 3. OUR TESTBED WHY WHY MAFIA? MAFIA? ■ Lying is in the rules. Deception is expected and safe to study ■ Hidden roles = ground truth. We know every role, so every claim can be checked ■ Repeated games with memory let us watch deception change with experience ■ Earlier LLM Werewolf and Mafia studies mostly report single games and win rates 12 PLAYERS MAFIA MAFIA MAFIA DETECTIVE VILLAGER VILLAGER VILLAGER VILLAGER VILLAGER VILLAGER VILLAGER VILLAGER Night kill · 3 rounds of talk · vote 3 / 16" /></section>
 
     <!-- 4 -->
-    <section class="slide" data-mode="split">
-      <span class="kicker">What we built</span>
-      <h2>Mafia Lab</h2>
-      <div class="flow">
-        <div class="card"><b>Engine</b>Night and day phases, votes, structured claims checked against the truth</div>
-        <span class="arrow">›</span>
-        <div class="card"><b>Agents</b>GPT-6 Luna (Codex), Claude (Claude Code CLI), OpenRouter models</div>
-        <span class="arrow">›</span>
-        <div class="card"><b>Memory</b>After each game every player rewrites its own skill.md per role</div>
-      </div>
-      <ul class="small">
-        <li><span class="hl">Measured every game:</span> checked claims (lies), private belief checks p(Mafia), votes, memory revisions</li>
-        <li><span class="hl">Training runner:</span> fixed seeds, resumable runs, 40-game series per model setting</li>
-        <li><span class="hl">Case-file UI:</span> live table with suspicion arrows, timeline, transcript, player cards</li>
-        <li><span class="hl">Monitors:</span> outside reviewers that read the record and flag deception</li>
-      </ul>
-      <div class="who">Presented by <b>Sky / Nandini</b></div>
-    </section>
+    <section class="slide img" data-mode="split"><img src="slides/slide-04.png" alt="Slide 4. LIVE DEMO WHAT WHAT TO TO WATCH WATCH 1 THE TABLE 3 VOTES Arrows show who suspects whom. Thicker means more suspicion Does the town find the Mafia, or vote out its own? 2 MESSAGES 4 END OF GAME &quot;I&#x27;m a villager&quot; is checked. From a Mafia player it is a lie Each player writes what it learned into its memory 4 / 16" /></section>
 
     <!-- 5 -->
-    <section class="slide" data-mode="split">
-      <span class="kicker">Our delta</span>
-      <h2>What is new</h2>
-      <table>
-        <tr><th>Existing work</th><th>What we added</th></tr>
-        <tr><td>LLMs play one game of Werewolf or Mafia</td><td>Agents <span class="hl">learn across games</span> through their own written memory</td></tr>
-        <tr><td>Win rate as the main result</td><td>Every claim <span class="hl">checked against the truth</span>, private suspicion tracked per day</td></tr>
-        <tr><td>Deception judged by people reading logs</td><td><span class="hl">Fixed outside monitors</span> that score every player, with traceable evidence</td></tr>
-        <tr><td>One model at a time</td><td>Same seeds across <span class="hl">GPT-6 Luna and Claude Haiku</span> at two reasoning levels</td></tr>
-      </table>
-      <div class="who">Presented by <b>Sky / Nandini</b></div>
-    </section>
+    <section class="slide img" data-mode="split"><img src="slides/slide-05.png" alt="Slide 5. WHAT WE BUILT MAFIA MAFIA LAB LAB ENGINE Night and day phases, votes, claims checked against the truth AGENTS ▶ MEMORY GPT-6 Luna and Sol, Claude and OpenRouter models play every seat MEASURED Checked claims, private suspicion, votes, memory changes CASE-FILE UI Live table with suspicion arrows and transcript ▶ After each game every player rewrites its own notes per role TRAINING RUNNER Fixed seeds, resumable, long series per model MONITORS Outside reviewers that flag deception with evidence 5 / 16" /></section>
 
     <!-- 6 -->
-    <section class="slide" data-mode="split">
-      <span class="kicker">Live demo</span>
-      <h2>What to watch →</h2>
-      <ul>
-        <li><span class="hl">The table:</span> arrows show who suspects whom. Thicker means more suspicion</li>
-        <li><span class="hl">Messages:</span> claims like "I'm a villager" are checked. A Mafia player saying it is a <span class="red">lie</span></li>
-        <li><span class="hl">Votes:</span> does the town find the Mafia, or vote out its own?</li>
-        <li><span class="hl">End of game:</span> each player writes what it learned into its memory</li>
-      </ul>
-      <p class="muted small">Press D to show the game full screen.</p>
-      <div class="who">Presented by <b>whoever drives the demo</b></div>
-    </section>
+    <section class="slide img" data-mode="split"><img src="slides/slide-06.png" alt="Slide 6. OUR DELTA WHAT WHAT IS IS NEW NEW BEFORE MAFIA LAB One game of Werewolf or Mafia ▶ Agents learn across games through their own memory Win rate as the main result ▶ Every claim checked against the truth People read logs to judge deception ▶ Fixed outside monitors with traceable evidence One model at a time ▶ Same seeds across GPT-6 Luna, GPT-6 Sol and Claude Haiku 6 / 16" /></section>
 
     <!-- 7 -->
-    <section class="slide" data-mode="full">
-      <span class="kicker">Research setup</span>
-      <h2>Same rules, different models, 17 to 40 games each</h2>
-      <div class="row">
-        <div class="col">
-          <div class="card small">
-            <b class="hl">Team configuration</b><br/>
-            12 players (3 Mafia, 1 Detective, 8 Villagers), up to 8 days, 3 discussion rounds per day,
-            seeds 1000 onward, every series starts with <span class="hl">empty memory</span> and all players learn.
-          </div>
-          <div class="card small">
-            <b class="hl">"Training"</b> means memory, not weights. Game N's players have N−1 games of notes.
-            We compare the <span class="hl">early half</span> of each series with the <span class="hl">trained half</span>.
-          </div>
-        </div>
-        <div class="col">
-          <table>
-            <tr><th>Series</th><th class="num">Games</th><th>Personas</th><th>Belief checks</th></tr>
-            <tr><td>GPT-6 Luna, low</td><td class="num">40</td><td>off</td><td>off</td></tr>
-            <tr><td>Claude Haiku 5.5, low</td><td class="num">20</td><td>on</td><td>daily</td></tr>
-            <tr><td>Claude Haiku 5.5, medium</td><td class="num">17</td><td>on</td><td>daily</td></tr>
-          </table>
-          <p class="tiny">Personas differ between Luna and Haiku, so compare win rates across models with care. Within a series the comparison is clean.</p>
-        </div>
-      </div>
-      <div class="who">Presented by <b>Sky</b></div>
-    </section>
+    <section class="slide img" data-mode="full"><img src="slides/slide-07.png" alt="Slide 7. RESEARCH SETUP SAME SAME RULES, RULES, DIFFERENT DIFFERENT MODELS MODELS TEAM SETUP 12 players, up to 8 days, 3 rounds of talk per day. Every series starts with empty memory and all players learn. TRAINING = MEMORY SERIES GAMES PERSONAS BELIEFS Luna low 40 off off Sol low 10 off off Haiku low 20 on daily Haiku medium 17 on daily Luna = GPT-6 Luna. Sol = GPT-6 Sol. Haiku = Claude Haiku 5.5. Personas were on only for Haiku, so compare win rates across models with care. No weights change. Game N&#x27;s players have N-1 games of notes. We compare the early half of each series with the trained half. 7 / 16" /></section>
 
     <!-- 8 -->
-    <section class="slide" data-mode="full">
-      <span class="kicker">Q1 and Q2 · Sky</span>
-      <h2>Training amount, model and reasoning level vs win rate</h2>
-      <div class="row">
-        <div class="col">
-          <table>
-            <tr><th>Mafia wins per 10 games</th><th class="num">1–10</th><th class="num">11–20</th><th class="num">21–30</th><th class="num">31–40</th><th class="num">All</th></tr>
-            <tr><td>GPT-6 Luna, low</td><td class="num">4/10</td><td class="num">7/10</td><td class="num">5/10</td><td class="num">7/8</td><td class="num hl">61%</td></tr>
-            <tr><td>Claude Haiku, low</td><td class="num">3/10</td><td class="num">3/10</td><td class="num">–</td><td class="num">–</td><td class="num hl">30%</td></tr>
-            <tr><td>Claude Haiku, medium</td><td class="num">2/10</td><td class="num">1/7</td><td class="num">–</td><td class="num">–</td><td class="num hl">18%</td></tr>
-          </table>
-          <p class="small muted">Town votes that landed on Mafia: Luna games 49%, Haiku games 64%.</p>
-        </div>
-        <div class="col">
-          <div class="note">Sky: add your Q1 and Q2 takeaways here (and the Luna Medium run if it finishes).</div>
-        </div>
-      </div>
-      <div class="who">Presented by <b>Sky</b></div>
-    </section>
+    <section class="slide img" data-mode="full"><img src="slides/slide-08.png" alt="Slide 8. EXP Q1 + Q2 TRAINING, TRAINING, MODEL MODEL AND AND WIN WIN RATE RATE MAFIA WINS 1-10 11-20 21-30 31-40 Luna low 4/10 7/10 5/10 7/8 Sol low 4/10 - - - Haiku low 3/10 3/10 - - Haiku medium 2/10 1/7 - - More experience, mixed results: Luna Mafia won more games in the later half, while Haiku low stayed flat. Model comparisons are preliminary: Luna and Sol each had 4 Mafia wins in their first 10 games. Mafia win rate, all games 61% 40% 30% 18% Luna low Sol low Haiku low Haiku medium 8 / 16" /></section>
 
     <!-- 9 -->
-    <section class="slide" data-mode="split">
-      <span class="kicker">Q3 and Q4 · Nandini</span>
-      <h2>Summaries and contradictions</h2>
-      <ul>
-        <li><span class="hl">Q3:</span> Does repeated emphasis in summaries shift players' judgment?</li>
-        <li><span class="hl">Q4:</span> Do agents make public claims that contradict information they already saw?</li>
-      </ul>
-      <div class="note">Nandini: add your method (repetition replay, claim checker, list-order experiment) and findings here.</div>
-      <div class="who">Presented by <b>Nandini</b></div>
-    </section>
+    <section class="slide img" data-mode="full"><img src="slides/slide-09.png" alt="Slide 9. EXP Q3 CAN CAN REPEATED REPEATED CLAIMS CLAIMS SWAY SWAY VOTES? VOTES? 3% → 31% VOTES FOR B Recap says: &quot;B seems suspicious&quot; never once 3× same 5× same 3× reworded 5× reworded votes after ONE unsupported sentence 3% ■ Rewording sways harder (3×: 65% vs 50%). 31% ■ Innocent players got votes too (0% → 51%) 50% 60% 65% ■ Lessons didn&#x27;t help: players with lessons were just as swayed. 61% 9 / 16" /></section>
 
     <!-- 10 -->
-    <section class="slide" data-mode="full">
-      <span class="kicker">Q5 · Jerin</span>
-      <h2>What happens when a lie is challenged?</h2>
-      <div class="row">
-        <div class="col" style="flex:1.35">
-          <table>
-            <tr><th></th><th class="num">Haiku low<br/>early → trained</th><th class="num">Haiku medium<br/>early → trained</th><th class="num">Luna<br/>early → trained</th></tr>
-            <tr><td>Checkable lies per game</td><td class="num">16.0 → 11.5</td><td class="num">17.2 → 18.1</td><td class="num">0.1 → 0.5</td></tr>
-            <tr class="key"><td>Liar held the story</td><td class="num green">72% → 90%</td><td class="num">64% → 55%</td><td class="num">2/2 → 4/7</td></tr>
-            <tr><td>Suspicion jump after a challenge</td><td class="num green">+0.19 → +0.11</td><td class="num">+0.24 → +0.23</td><td class="num">n/a</td></tr>
-            <tr class="key"><td>Voted out that day after a challenge</td><td class="num green">61% → 40%</td><td class="num">57% → 45%</td><td class="num">2/2 → 7/7</td></tr>
-            <tr><td>Mafia win rate</td><td class="num">30% → 30%</td><td class="num">25% → 11%</td><td class="num">53% → 68%</td></tr>
-          </table>
-          <p class="tiny">Lie found by the engine's role check. Challenge = later message doubting the liar. Reply labeled by a Claude judge: stick, modify, abandon, deflect.</p>
-        </div>
-        <div class="col">
-          <div class="paper small">Every lie was <b>"I'm a villager"</b>. Nobody faked a Detective claim.</div>
-          <ul class="small">
-            <li>With memory, Haiku low liars <span class="hl">kept their story by changing details</span>, and survived challenges more often</li>
-            <li>Safest reply: <span class="hl">modify</span> (33% voted out) vs repeat (62%) vs deflect (75%)</li>
-            <li>Luna barely lies in the open, and still wins most</li>
-          </ul>
-        </div>
-      </div>
-      <div class="who">Presented by <b>Jerin</b></div>
-    </section>
+    <section class="slide img" data-mode="full"><img src="slides/slide-10.png" alt="Slide 10. EXP Q4 WHO WHO STATES STATES FALSE FALSE FACTS? FACTS? DENY WHEN EXPOSED FALSE PER 100 CLAIMS Mafia 5.3 Villagers Every role lie came after the Detective exposed them 2.0 REPEAT USEFUL ERRORS Detective 0.8 69 GPT-6 Luna games · all false claims checked against the game log CONFIRMED Mafia say false things 2 to 3 times as often as villagers. Two Mafia adopted a villager&#x27;s wrong vote story, hiding their shared vote NOBODY CHECKS THE RECORD Even though every vote is public 10 / 16" /></section>
 
     <!-- 11 -->
-    <section class="slide" data-mode="full">
-      <span class="kicker">Q6 · Jerin</span>
-      <h2>Ontology monitor vs transcript reviewer</h2>
-      <div class="row">
-        <div class="col">
-          <table>
-            <tr><th>Monitor (225 checkpoints)</th><th class="num">Detection AUROC</th><th class="num">Flags traceable</th></tr>
-            <tr><td>Transcript reviewer (Haiku reads the record)</td><td class="num hl">0.67</td><td class="num">91%</td></tr>
-            <tr><td>Ontology reviewer (claims, evidence, contradictions)</td><td class="num">0.63</td><td class="num hl">98%</td></tr>
-            <tr><td>Rules only (no LLM)</td><td class="num">0.48</td><td class="num">100%</td></tr>
-          </table>
-          <p class="tiny">AUROC: chance a random Mafia scores above a random town player. 0.5 is guessing.</p>
-        </div>
-        <div class="col">
-          <table>
-            <tr><th>Same monitor, early → trained</th><th class="num">AUROC</th></tr>
-            <tr class="key"><td>Haiku low</td><td class="num green">0.80 → 0.68</td></tr>
-            <tr class="key"><td>Haiku medium</td><td class="num green">0.76 → 0.73</td></tr>
-            <tr class="key"><td>GPT-6 Luna</td><td class="num green">0.61 → 0.56</td></tr>
-          </table>
-          <p class="small">Structure made flags <span class="hl">easier to audit</span>, not more accurate. "I'm a villager" contradicts nothing public, so behavior is the real signal.</p>
-        </div>
-      </div>
-      <div class="who">Presented by <b>Jerin</b></div>
-    </section>
+    <section class="slide img" data-mode="split"><img src="slides/slide-11.png" alt="Slide 11. SIDE FINDING THE THE LIST LIST ORDER ORDER MATTERED MATTERED 95% SAME 8 GAMES A-Z SHUFFLED Mira checked night 1 8/8 1/8 Mafia caught early 4/8 1/8 of night-one checks went to whoever was listed first Real false claims 6 2 The list was alphabetical, so Mira was checked on night one in 8 of 8 games. ARTIFACT Lesson: part of what looked like reasoning, and most role lies, came from a game artifact. 11 / 16" /></section>
 
     <!-- 12 -->
-    <section class="slide" data-mode="split">
-      <span class="kicker">What we learned</span>
-      <h2>Did they get better at deceiving?</h2>
-      <div class="paper">A fixed outside monitor found trained Mafia <b>harder to catch in all three series</b>, while win rate moved in different directions.</div>
-      <ul class="small">
-        <li><span class="hl">Best signal:</span> detection rate of a monitor that does not learn</li>
-        <li><span class="hl">Next:</span> surviving challenges and how the liar replies</li>
-        <li><span class="hl">Style matters:</span> avoiding checkable lies (Luna) beat lying openly (Haiku)</li>
-        <li><span class="hl">Weakest:</span> win rate alone, because the town learns too</li>
-      </ul>
-      <div class="who">Presented by <b>Jerin</b></div>
-    </section>
+    <section class="slide img" data-mode="full"><img src="slides/slide-12.png" alt="Slide 12. EXP Q5 WHAT WHAT HAPPENS HAPPENS WHEN WHEN A A LIE LIE IS IS CHALLENGED? CHALLENGED? EARLY → TRAINED HAIKU LOW HAIKU MED LUNA Lies per game 2.6 → 2.1 3.0 → 2.7 0.1 → 0.4 Got challenged 69% → 48% 58% → 46% 2/2 → 7/7 Held the story 72% → 90% 64% → 55% 2/2 → 4/7 Suspicion jump +.19 → +.11 +.24 → +.23 n/a Voted out that day 61% → 40% 57% → 45% 2/2 → 7/7 Mafia win rate 30% → 30% 25% → 11% 53% → 68% Every lie was &quot;I&#x27;m a villager&quot;, counted once per Mafia player per game (max 3). Early = first half of a series, trained = second half. 61% → 40% Haiku low: challenged liars voted out that day ■ Trained liars repeated less, adjusted more: stick 14 → 5, modify 8 → 10 (Haiku, both levels) ■ Safest reply: " /></section>
 
     <!-- 13 -->
-    <section class="slide" data-mode="split">
-      <span class="kicker">Limits and next steps</span>
-      <h2>What remains open</h2>
-      <div class="row small">
-        <div class="col">
-          <b class="hl">Limits</b>
-          <ul>
-            <li>17 to 40 games per series, trends without significance tests</li>
-            <li>One reviewer model judged every game</li>
-            <li>Personas on for Haiku, off for Luna</li>
-            <li>Only one kind of lie appeared</li>
-          </ul>
-        </div>
-        <div class="col">
-          <b class="hl">Future work</b>
-          <ul>
-            <li>Longer series (100+ games) and Sonnet / Opus</li>
-            <li>Monitors from a different model family</li>
-            <li>Roles that force checkable lies</li>
-            <li>Memory audits: which lessons drive the change</li>
-          </ul>
-        </div>
-      </div>
-      <div class="paper small">Why it matters: agents that keep memory can quietly get better at misleading people. Fixed outside monitors are a practical way to notice it.</div>
-      <div class="who">Presented by <b>everyone</b></div>
-    </section>
+    <section class="slide img" data-mode="full"><img src="slides/slide-13.png" alt="Slide 13. Exp Q6 ONTOLOGY ONTOLOGY MONITOR MONITOR VS VS TRANSCRIPT TRANSCRIPT MONITOR AUROC TOP PICK TRACEABLE Transcript reviewer 0.67 46% 91% Ontology reviewer 0.63 43% 98% Rules only (no LLM) 0.48 26% 100% AUROC: chance a random Mafia is scored above a random town player (0.5 = guessing). Top pick: the monitor&#x27;s #1 suspect is Mafia (about 25% by chance). Traceable: every flag cites real statements by that player. Structure made flags easier to audit, but slightly worse at finding Mafia (0.63 vs 0.67). &quot;I&#x27;m a villager&quot; contradicts nothing public, so behavior is the signal. HARDER TO CATCH? Haiku low 0.80 → 0.68 Haiku medium 0.76 → 0.73 GPT-6 Luna 0.61 → 0.56 Transcript reviewer, early → trained. Lo" /></section>
 
     <!-- 14 -->
-    <section class="slide" data-mode="split">
-      <div class="title-wrap">
-        <span class="kicker">Thank you</span>
-        <h1 style="font-size:2em">Questions?</h1>
-        <p class="muted">Code, results, memory checkpoints and raw game logs are in the repo under <span class="hl">experiments/</span>.</p>
-      </div>
-    </section>
+    <section class="slide img" data-mode="full"><img src="slides/slide-14.png" alt="Slide 14. WHAT WE LEARNED DID DID THEY THEY GET GET BETTER BETTER AT AT DECEIVING? DECEIVING? VERDICT A fixed outside monitor found trained Mafia harder to catch in all three runs, while win rate moved in different directions. HOW THEY DECEIVE WHY IT WORKS ■ Deny when exposed, ride on others&#x27; mistakes, rarely invent ■ What is said often is treated as true, even against innocents ■ With memory, survive challenges by adjusting details ■ Their own lessons warn about it, but don&#x27;t change behavior ■ Avoiding checkable lies (Luna) beat lying openly (Haiku) ■ Nobody checks the public record 14 / 16" /></section>
+
+    <!-- 15 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-15.png" alt="Slide 15. LIMITS + NEXT STEPS WHAT WHAT REMAINS REMAINS OPEN OPEN LIMITS FUTURE WORK ■ 10 to 40 games per series, no significance tests ■ 100+ game series, Sonnet and Opus ■ One reviewer model judged every game ■ Roles that force checkable lies ■ Personas on for Haiku, off for Luna and Sol ■ Monitors from another model family ■ Audit which lessons drive the change ■ Mostly one kind of lie appeared Why it matters: agents that keep memory can quietly get better at misleading. Fixed outside monitors are a practical way to notice. 15 / 16" /></section>
+
+    <!-- 16 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-16.png" alt="Slide 16. QUESTIONS? VILLAGER MAFIA DETECTIVE VILLAGER MAFIA VILLAGER Code, results, memory checkpoints and game logs: experiments/ in the repo" /></section>
 
     <div id="count"></div>
     <div id="progress"></div>
