@@ -29,4 +29,4 @@ Seed `1038` preserved its early actions. Tomas's first message used an older
 memory version, and later actions used the state saved after seeds `1036`
 and `1037`. The result row marks this with `memory_refreshed_on_resume`.
 
-- [Raw game logs](game-logs/) include the 40 per-game JSONL logs compressed with gzip. Filenames include each seed and game ID.
+- [Raw game logs](game-logs/) include the 40 original per-game JSONL logs. Filenames include each seed and game ID.
