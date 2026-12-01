@@ -1,0 +1,169 @@
+{
+  "version": 2,
+  "source_game_id": "6f58ffc1cf2e43e9a98cabccbcd164c3",
+  "memory": {
+    "generalized_memory": "Track who introduces a suspect, who follows without independent evidence, and whether explanations match votes. After confirmed results, account for whether players committed before or only after confirmation; investigate players with substantial discussion influence when possible. Revisit coalitions after eliminations, but treat pileups and night kills as ambiguous. Roles change between games, so keep behavioral impressions tentative.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "No reliable behavior observed before night elimination.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00013"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Had no opportunity to speak before being eliminated."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "After Yara\u2019s investigation claim, questioned her choice and requested independent reads, then admitted he was mafia and confirmed the result.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00032",
+          "evt_00063"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The admission was explicit in this game, but roles and responses change between games."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Named Sami based on repeated requests for reads, acknowledged that case was thin, and later noted that the post-admission vote pile on Nico did not distinguish players.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00126",
+          "evt_00157",
+          "evt_00165"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His delayed specificity and weak initial case may reflect cautious play or limited evidence."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Frequently asked for concrete reasons; on the final day shifted suspicion to Sami without identifying a mismatch, acknowledged the case was weak, then voted Rosa. Her vote helped mafia reach parity.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00297",
+          "evt_00315",
+          "evt_00327",
+          "evt_00334",
+          "evt_00339"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "She openly reconsidered and may have been a villager making a mistaken late read; roles change between games."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Consistently called for comparing claims with votes and specific evidence; on the final day identified Priya\u2019s unsupported shift toward Sami and voted Priya.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00210",
+          "evt_00317",
+          "evt_00332"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This describes her play in one game and does not establish a stable tell or future alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Challenged weak cases against himself, acknowledged the limits of evidence, and on the final day maintained his vote on Priya after she could not identify a mismatch; his vote helped mafia reach parity.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00144",
+          "evt_00170",
+          "evt_00320",
+          "evt_00325",
+          "evt_00330",
+          "evt_00339"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His reasoning was consistent in this game, but his mafia role here does not predict future roles or behavior."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Raised an incorrect mismatch case against Sami, accepted correction when the record disproved it, and was later eliminated by vote.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00237",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The error and willingness to revise may reflect ordinary uncertainty; roles change between games."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Pressed Sami\u2019s vote history without identifying a specific contradiction, acknowledged the line was weak, and voted Sami when the table was voting her.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00268",
+          "evt_00287",
+          "evt_00295",
+          "evt_00306"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her unsupported pressure was observed in one game and should not be treated as a stable tell."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Repeatedly asked for specific evidence and cautioned that the confirmed Nico vote pile did not distinguish players; she was later eliminated overnight.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00161",
+          "evt_00203",
+          "evt_00270",
+          "evt_00311"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These are consistent with evidence-focused play but may reflect the circumstances of this game."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Asked for specific reads and cautioned against using the Nico vote pile as alignment evidence; was later eliminated overnight.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00167",
+          "evt_00196"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Process-focused comments alone do not reveal alignment or establish a recurring pattern."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Called for direct answers to Yara\u2019s claim, then stressed evaluating each player\u2019s reasoning separately after Nico\u2019s admission; later noted the weak Tomas case was corrected.",
+        "evidence_game_ids": [
+          "6f58ffc1cf2e43e9a98cabccbcd164c3"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00075",
+          "evt_00245",
+          "evt_00262"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His evidence-focused remarks may reflect ordinary cautious play and do not predict future role."
+      }
+    ]
+  }
+}
