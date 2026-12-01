@@ -1,0 +1,240 @@
+{
+  "version": 11,
+  "source_game_id": "36058fff2e994fbebc20b232e8b222cb",
+  "memory": {
+    "generalized_memory": "Lessons from ec2b093e (villager win, day 5), bc3e69f9 (mafia parity win, day 4), f793a207 (villager win, day 4), d8a094e5 (villager win, day 3), f680da94 (mafia parity win, day 4), 2ca01540 (villager win, day 3), 9366533851 (villager win, day 4), d77eea7f (villager win, day 3), and 36058fff (villager win, day 5). Roles and alignments reset each game, so opponent reads are game-specific. (1) A detective claim with a specific night check is credible; weight it heavily, especially when the target is later lynched as mafia or the claimant dies at night. (2) Mafia pushed the same target in the same window (f793 day 1; bc3e day 3-4; d8a0 day 1; f680 day 2 Vera; 2ca0 day 1 Sami; d77e day 2 Zane; 36058 day 1 detective Uma by Rosa and Vera). Identical vote rationales may signal coordination. (3) Demanding quotes or observations is process, not contradiction; hold votes until a concrete contradiction or action appears. (4) Process-pressure lynches removed villagers in ec2b, bc3e, f793, f680, and 36058 (Priya day 3, joined by mafia Vera and Nico); in 2ca0 and d77e they removed mafia. Test whether the voter names a concrete action. (5) Night kills targeted detectives, active pressers or confirmers, and quiet villagers. (6) Withdrawing a vote after new facts is good; continuing on pressure alone is not. (7) Early bandwagons are reliable when backed by a quoted specific detective check (2ca0 day 1 Tomas), unreliable when backed by an unquoted conditional threat (f680 day 1 Tomas). (8) A mafia player can join a lynch of a town player; check who supplied the basis. (9) Self-confirmation adds no independent check on another's claim. (10) Test each accusation's premise against the quoted record (2ca0 Nico's false opening premise). (11) A confirmed claim followed by the claimant's death is a strong town lead (2ca0 Sami; 9366 Mira; d77e Vera; 36058 Uma). (12) Mafia may seed a shared premise, then ask others for independent reasoning; check whether later accusers cite the same line. (13) When a player concedes a vote basis was weak, do not lynch on the remaining process record; require a new concrete action. (14) A detective who dies silently gives no checks; prioritize early checkable claims. (15) Mafia may oppose the only early detective claim on process grounds (2ca0 Nico and Zane; d77e Rosa; 36058 Rosa and Vera). Treat the claim as baseline and require a contradiction to vote against it. (16) Check who votes against an early claimant and who pushes the next lynch (9366: Rosa and Uma, then Zane; 36058: Rosa and Vera on the detective, then Nico's chain vote on Omar and later Priya and Sami pushes). (17) A flip-based pile-on needs a new fact before it counts (9366 Zane). (18) d77e: Vera's night-1 check on Nico was unrefuted and she was killed night 2; mafia Uma and Tomas then pushed Zane on process only, and Zane survived. (19) A vote is weak unless the voter names a concrete action. A player who demands facts for several rounds while naming no suspect should be tested the same way (d77e Tomas; 36058 Priya and Sami). (20) 36058: a chain vote (I vote X because player Y voted X) was the weakest basis; Omar withdrew his day-1 basis on day 2, and Wen withdrew her day-2 chain vote on Nico.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "36058: villager (role disclosure). Early Rosa vote was correct; day-2 Omar vote was wrong; killed night 3. 9366: detective (role disclosure). Night-1 check on Omar returned mafia, confirmed by Omar's role disclosure; killed night 2. 2ca0: villager, killed night 1 with no read. f680: villager with a correct day-2 Nico vote and a day-3 Priya error. d77e: villager (disclosure); opened with a checkability request, voted Zane day 1 then withdrew, killed night 3. Role reads do not carry across games.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00175",
+          "evt_00205",
+          "evt_00317",
+          "evt_00127",
+          "evt_00164",
+          "evt_00302",
+          "evt_00310"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her 36058 day-2 Omar vote may have been sincere pressure from a town player. Her 9366 detective read is confirmed by Omar's disclosure, but other games do not transfer."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "36058: mafia (role disclosure). Voted Omar day 1 on Omar's process-only Uma vote, voted Omar day 2, voted Priya day 3 (joined mafia Vera), pushed Sami day 4, and was lynched day 5. 9366: villager (disclosure). Pressed Omar to answer Mira's check, voted Zane day 2 (wrong), pushed Rosa day 3 (correct), voted Uma day 4 (correct). 2ca0: mafia, with a false opening premise, an untested-check vote on Sami, and late concession. f680: mafia, with a conditional-threat Tomas line and process demands. d77e: villager (disclosure); voted Rosa day 1 and Uma day 2 (both correct), then defended Tomas's process-based Zane vote on day 3. Process-heavy pressure was mafia in three games and town in two, so it is a weak signal.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00378",
+          "evt_00042",
+          "evt_00205",
+          "evt_00302",
+          "evt_00410",
+          "evt_00496",
+          "evt_00549",
+          "evt_00550"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His 2ca0 and f680 style may have been sincere process demands, and his 9366 and d77e defenses may have been sincere. Alignment is game-specific, so town status in 9366 and d77e does not clear prior games."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "36058: villager (role disclosure). Voted detective Uma day 1 on an unverified claim with no contradiction, withdrew that vote on day 2, and was lynched day 2 by seven votes. 9366: mafia (role disclosure). Demanded quoted lines from Sami, disputed Mira's night-1 check without a reason, pressed Mira to name nights, and was lynched day 1. 2ca0: villager, backed Sami's check early, correct votes on Tomas and Nico. f680: villager, with a sincere day-2 Vera vote error after pressure. d77e: villager (disclosure); withdrew a day-1 Zane vote on process grounds, then voted Uma day 2 and Tomas day 3 (both correct). Roles reset each game.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00345",
+          "evt_00415",
+          "evt_00075",
+          "evt_00201",
+          "evt_00212",
+          "evt_00271",
+          "evt_00302",
+          "evt_00303"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His 36058 and d77e process requests may be sincere. His 9366 mafia role and unrefuted dispute confirm a pattern, but 36058 shows a town player making the same kind of unsupported day-1 vote."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "36058: villager (role disclosure). Day-1 Rosa vote correct, day-2 Omar vote wrong, day-3 Vera vote correct; lynched day 3 after pressing others for named actions while Nico and Vera joined the lynch. 9366: villager (role disclosure). Voted Omar day 1 (correct), Zane day 2 (wrong), Rosa day 3 (correct), Uma day 4 (correct). Process-first but asked for concrete facts. 2ca0: villager with correct votes, partly process-based. f680: villager with a day-1 Tomas error and a process-based day-3 Priya lynch error. d77e: villager (disclosure); correct votes on Rosa, Uma and Tomas, with requests for quoted facts.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00415",
+          "evt_00044",
+          "evt_00115",
+          "evt_00164",
+          "evt_00302",
+          "evt_00372",
+          "evt_00410",
+          "evt_00411"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her correct votes may follow the strongest lead, and her 36058 lynch was a process pile-on by mafia and town. Her f680 errors show she can follow bandwagons."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "36058: mafia (role disclosure). Voted detective Uma day 1 on process-only grounds, pressed for exact quotes, and was lynched day 1. 9366: mafia (role disclosure). Voted Mira day 1 on an unverified-check argument and defended it, voted Zane day 2 (villager), voted Nico day 3, and was lynched day 3. 2ca0: villager, demanded exact quotes, correct votes. f680: villager, with a day-1 Tomas error and a day-3 Priya error. d77e: mafia (role disclosure); voted detective Vera on day 1 and pressed her on shielding Nico, then was lynched day 1.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00133",
+          "evt_00175",
+          "evt_00176",
+          "evt_00031",
+          "evt_00071",
+          "evt_00098",
+          "evt_00164",
+          "evt_00165"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her early votes against claimants came from stated process concerns, but her mafia role is disclosed in three games, so the votes count against her."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "36058: villager (role disclosure). Backed Uma's check early, voted Rosa day 1 (correct), Omar day 2 (wrong), Priya day 3 (wrong), Vera day 4 (correct); killed night 5 after repeatedly demanding named actions without naming a suspect. 9366: villager (role disclosure). Asked for concrete reads early, treated Mira's check as credible, voted Omar day 1 (correct), Zane day 2 (wrong), Rosa day 3 (correct), killed night 4. Town-consistent. 2ca0: detective, night-1 check on Tomas returned mafia, killed night 2. f680: mafia who led the day-3 Priya lynch. d77e: villager (disclosure); treated Vera's claim as the working lead, then voted Rosa, Uma and Tomas (all correct).",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00268",
+          "evt_00302",
+          "evt_00325",
+          "evt_00410",
+          "evt_00421",
+          "evt_00472",
+          "evt_00496",
+          "evt_00502"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The 36058 and 9366 villager roles are confirmed and his 36058 process pressure was town-consistent but weak. His 2ca0 detective and f680 mafia reads are game-specific."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "36058: villager (role disclosure). Backed Uma's check, voted Rosa day 1 (correct), Omar day 2 (wrong), Priya day 3 (wrong); killed night 4 after pressing Wen and Priya for named actions. 9366: villager (role disclosure). Voted Omar day 1 (correct), Zane day 2 (wrong), Rosa day 3 (correct), Uma day 4 (correct). His Rosa push rested on the day-1 argument, which he later called thin. 2ca0: mafia, denied Sami's check and was lynched day 1 on a quoted check. f680: villager lynched day 1 on an unquoted conditional threat. d77e: mafia (role disclosure); voted Mira day 1 and Zane day 2 on process grounds he had said he would refuse, then was lynched day 3.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00416",
+          "evt_00048",
+          "evt_00080",
+          "evt_00223",
+          "evt_00263",
+          "evt_00302",
+          "evt_00410",
+          "evt_00418"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His 2ca0 and d77e mafia roles are confirmed. His 36058 and 9366 villager reads are game-specific, and he was night-killed in 36058 with no mafia read."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "36058: detective (role disclosure). Night-1 check on Zane returned non_mafia and was unrefuted; named Nico as night-2 target and was killed night 2. Her day-1 vote went to Priya, a villager. 9366: mafia (role disclosure). Voted Mira day 1 on the claim being unverified, pushed Zane day 2, voted Nico day 3 while defending Rosa, and was lynched day 4 after voting Nico. 2ca0: villager, asked repeatedly for concrete night actions, correct votes, killed night 3. f680: detective, killed night 1. d77e: mafia (role disclosure); voted Zane day 1 on process grounds, withdrew, then voted Zane day 2 with Tomas and was lynched that day.",
+        "evidence_game_ids": [
+          "f680da94b3bb42e8be30dbba34e7effb",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00209",
+          "evt_00312",
+          "evt_00313",
+          "evt_00033",
+          "evt_00061",
+          "evt_00118",
+          "evt_00164"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her 9366 and d77e mafia roles are confirmed. Her 36058 detective role and 2ca0 villager reads are game-specific. Her 36058 check was unrefuted, which supports the claim without proving it."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "36058: mafia (role disclosure). Voted detective Uma day 1 on process grounds, joined the day-2 Omar lynch, joined the day-3 Priya lynch, pushed Sami day 4, and was lynched day 4. 9366: villager (role disclosure). Voted Omar day 1 (correct), Zane day 2 (wrong), Rosa day 3 (correct), Uma day 4 (correct). Pushed the Rosa and Uma lynches on the day-1 argument and Zane's flip, mostly through process. 2ca0: villager, held votes until a result tested the claim, correct votes. f680: villager who echoed the Tomas line and pushed Priya. d77e: detective (role disclosure); night-1 check on Nico returned non-mafia, held through day 2, and she was killed night 2.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00381",
+          "evt_00410",
+          "evt_00431",
+          "evt_00441",
+          "evt_00455",
+          "evt_00476",
+          "evt_00496",
+          "evt_00497"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her 9366 and 2ca0 votes were town-consistent but relied on process reasoning. Her 36058 mafia role is confirmed and her day-1 detective vote counts against her. Her d77e detective claim held with no refutation."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "36058: villager (role disclosure). Night-killed on night 1 with no public messages or votes, so there is no read. 9366: villager (role disclosure). Voted Omar day 1 (correct), Zane day 2 (wrong), killed night 3. Asked for checkable facts and pressed Zane's flip. 2ca0: villager, corrected Nico's false premise against the record, refused process-only votes, correct votes. f680: mafia who pressed Vera with process demands. d77e: villager (disclosure); correct votes on Rosa, Uma and Tomas, and pressed Tomas to name a quoted action before the day-3 lynch.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00232",
+          "evt_00341",
+          "evt_00175",
+          "evt_00312",
+          "evt_00388",
+          "evt_00415",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her 36058 read is absent because she died on night 1 with no record. Her 2ca0 and d77e records are consistent with town, and her f680 mafia alignment is game-specific."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "36058: villager (role disclosure). Survived to the win. Voted Rosa day 1 (correct), Omar day 2 (wrong), Priya day 3 (wrong), Vera day 4 (correct), Nico day 5 (correct). Relied on Uma's check as the lead. 9366: villager (role disclosure). Said he would hold on day 1, then voted Mira and later admitted the flip was a mistake. Voted Rosa day 2 and was lynched on that process pressure. 2ca0: mafia, voted Sami day 1 with Nico on an untested-check rationale, cast a lone Wen vote on day 2, lynched day 3. f680: villager with process-based errors. d77e: villager (disclosure); voted Rosa day 1 and Uma day 2 (both correct), and survived mafia pushes from Uma and Tomas on process grounds.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "d77eea7f76f64c7ba905737c14d4d9ca",
+          "36058fff2e994fbebc20b232e8b222cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00107",
+          "evt_00164",
+          "evt_00302",
+          "evt_00410",
+          "evt_00496",
+          "evt_00549",
+          "evt_00552"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The 9366 villager role is confirmed, so his day-1 flip was a town error rather than a mafia tell. His 2ca0 mafia reads and 36058 and d77e town reads are game-specific. He survived in 36058 by voting with the final majority."
+      }
+    ]
+  }
+}

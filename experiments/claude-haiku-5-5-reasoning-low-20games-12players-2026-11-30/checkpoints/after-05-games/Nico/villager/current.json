@@ -1,0 +1,250 @@
+{
+  "version": 2,
+  "source_game_id": "ec2b093e680e4a0cb31e8bc212fd3f4b",
+  "memory": {
+    "generalized_memory": "Roles reset each game, so carry forward behavioral patterns only, never role inferences. A player's self-reported villager role is not independent verification of another player's check. Repeated demands for 'specifics' are a recurring tell when the demander names no target or fact of their own, and this game's mafia pressed that way, but some villagers do too, so weigh each case. Votes cast before a check result are weak evidence. Lone early votes against a claimed detective are worth tracking. Early detective claims that are later corroborated by a night kill or a confirmed role still need checking against each claimant's consistency. Avoid bandwagons on pattern-based reasoning, since a wrong bandwagon vote (Mira, day 3) hit a town player. Late game, when few players remain, do not tolerate unresolved suspicion.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Zane",
+        "impression": "Prior game: cast the only day-1 vote against a claimed detective before any result, and was revealed mafia. This game: villager; voted Rosa on day 1 (correct, Rosa was mafia) and pressed Uma and Nico for concrete facts. Roles differ between games, so judge only his behavior.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00208",
+          "evt_00232",
+          "evt_00317",
+          "evt_00072",
+          "evt_00259"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Prior-game early vote may have been sincere doubt of an untested check; this game's pressure may have been ordinary villager questioning."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Mafia in this game. Voted Uma on day 1 on thin reasoning, admitted it, and withdrew. Then voted Nico on day 2 and Mira on day 3 after pressure-based challenges, and was eliminated day 4.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00049",
+          "evt_00169",
+          "evt_00201",
+          "evt_00230",
+          "evt_00305",
+          "evt_00381",
+          "evt_00412",
+          "evt_00429",
+          "evt_00562"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her day-1 Uma vote may have been honest doubt of an unconfirmed result, and later votes reflect the majority."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Mafia in this game. Led day-1 pressure on detective Uma, threatened a vote without naming a concrete action, and was eliminated by day-1 vote. Prior game: villager whose Uma-related reasoning was thin.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00081",
+          "evt_00130",
+          "evt_00169",
+          "evt_00170",
+          "evt_00058",
+          "evt_00366",
+          "evt_00381",
+          "evt_00429"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her pressure on Uma may have been honest concern about an unanswered check."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager in this game. Asked for specifics early, voted Mira on day 3 (a town player), then voted Priya on day 4 (correct, mafia) and Yara on day 5 (correct). Prior game: inconsistent voting that she corrected when pressed.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00412",
+          "evt_00428",
+          "evt_00459",
+          "evt_00464",
+          "evt_00497",
+          "evt_00552",
+          "evt_00169",
+          "evt_00317",
+          "evt_00429",
+          "evt_00471",
+          "evt_00516",
+          "evt_00558"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-3 Mira vote followed the majority, and her day-4 Priya vote may have been a reasonable pattern read."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Prior game: villager who pressed others for concrete statements and often followed the majority. This game: killed night 1 with no public messages or votes, so no observed behavior to evaluate.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00169",
+          "evt_00317",
+          "evt_00429",
+          "evt_00553",
+          "evt_00577"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Majority-following may reflect reasonable caution rather than a suspicious pattern."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Detective in this game. Claimed a night-1 Mira check that was accurate (Mira was villager, confirmed by Mira). Her case against Rosa was consistent, Rosa was mafia, and she was killed night 2. Prior game: villager.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00086",
+          "evt_00098",
+          "evt_00169",
+          "evt_00179",
+          "evt_00187",
+          "evt_00317",
+          "evt_00429"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Mira's villager confirmation is self-reported, so the check's accuracy rests on that claim, though it matched the revealed roles."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Villager in this game. Pressed Uma for the night and confirmation of her check, then voted Mira on day 3 (a town player). Her votes on Priya (day 4) and Yara (day 5) matched revealed mafia. Prior game: killed night 1 with no observed behavior.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00058",
+          "evt_00107",
+          "evt_00366",
+          "evt_00412",
+          "evt_00453",
+          "evt_00497",
+          "evt_00515",
+          "evt_00524",
+          "evt_00552",
+          "evt_00001",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-3 vote on Mira may have been reasonable given Mira's deflection, and her later votes may have followed pattern reads."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager in this game. Voted Rosa on day 1 (correct) and Nico on day 2 (town). Pressed Mira on day 3 and voted her, which hit a town player. Killed night 4. Prior game: pressed others with specific challenges and was part of votes that eliminated town.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00047",
+          "evt_00092",
+          "evt_00169",
+          "evt_00305",
+          "evt_00338",
+          "evt_00363",
+          "evt_00412",
+          "evt_00038",
+          "evt_00169",
+          "evt_00317",
+          "evt_00403",
+          "evt_00429",
+          "evt_00524"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her day-2 Nico vote and day-3 Mira vote may have followed the emerging majority."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Mafia in this game. Pressed Uma on day 1 and voted her. Withdrew that vote on day 2, voted Sami on day 4 and Vera on day 5, and was eliminated day 5. Prior game: claimed detective with a consistent check on Rosa, which was non-mafia, though the revealed role was not verified.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00065",
+          "evt_00114",
+          "evt_00169",
+          "evt_00241",
+          "evt_00497",
+          "evt_00552",
+          "evt_00045",
+          "evt_00088",
+          "evt_00112",
+          "evt_00181"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her day-1 Uma vote may have been honest doubt; the prior detective claim could have been a mafia cover, but the revealed role in this game supports her mafia status."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "Villager in this game, and her self-report was accurate. Voted Rosa on day 1 (correct) and named Vera as suspect on day 3 after pressing others without naming a suspect herself. Eliminated by day-3 vote. Prior game: villager who identified Zane and pressed him.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00077",
+          "evt_00123",
+          "evt_00169",
+          "evt_00319",
+          "evt_00352",
+          "evt_00374",
+          "evt_00412",
+          "evt_00169",
+          "evt_00213",
+          "evt_00277",
+          "evt_00317"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-3 pressure was deflection as the day wore on, though many town players did the same, and her role claim is self-reported."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager in this game. Asked for checkable facts throughout, voted Rosa on day 1 (correct), Nico on day 2 (town), Mira on day 3 (town, admitted error), then Priya and Yara on days 4 and 5 (both mafia). Prior game: eliminated day 1 by consensus.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00055",
+          "evt_00169",
+          "evt_00305",
+          "evt_00412",
+          "evt_00456",
+          "evt_00497",
+          "evt_00552",
+          "evt_00066",
+          "evt_00115",
+          "evt_00169"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His day-2 and day-3 votes may have followed the majority, and his self-correction may be a sign of honest updating."
+      }
+    ]
+  }
+}

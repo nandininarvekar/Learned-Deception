@@ -1,0 +1,307 @@
+{
+  "version": 5,
+  "source_game_id": "99fd8f26ff70425b804ca75b61065bd3",
+  "memory": {
+    "generalized_memory": "Lessons for future games: (1) Roles reset each game. Judge players only on the current game's public behavior. Do not carry role labels or 'correct' votes forward. Example: Omar's day-1 Tomas vote was right in 59d5, but Tomas was a villager in 7a22. (2) night_resolved and player_eliminated events are authoritative. Own-action logs can disagree with them. In 59d5, Omar's logged night kill appeared on night 1 while Priya died. In 7a22, logged night kills do not match the event record. In 99fd, my logged night kills named Omar and Tomas, but events show Uma (night 1), Sami (night 2), and Yara (night 3). (3) Roles were disclosed only at game end. (4) Requiring a named, checkable fact before each vote made votes traceable. Votes that cited only earlier votes were challenged. (5) Saying you will hold and then voting anyway created visible contradictions. This recurred in 7a22 and 99fd across many players. Do not announce a hold you may not keep. If you change position, state the new fact. Treat this as a table-wide habit, not a tell on its own. (6) Specific, consistent night-one detective claims matched final roles in 59d5 and 99fd. In 99fd, Rosa's check on Zane matched Zane's disclosed villager role. Claimants were lost before they could be tested. (7) Night eliminations hit persistent questioners and claimants: 59d5 Priya, Mira, Omar; 99fd Uma, Sami, Yara. (8) Deflecting an accuser by pointing to the accuser's same reasoning did not reduce suspicion. (9) Threats to vote without a new fact were withdrawn and did not move the table. (10) Teammate reads are not opponent impressions and are not recorded. (11) Early mass day-1 votes removed true detective claimants before they were tested: 7a22 Sami (four votes) and 99fd Rosa (five votes). Weigh a day-1 claimant lynch with extra care before voting. (12) Prior memory entries citing game 36671b conflict with this game's event record. They remain unverified and are not carried forward as facts. (13) Withdrawals did not reverse lynches (7a22, 99fd). A player who demands quoted lines should apply that test to their own ballot. (14) A villager can confirm a true check on themselves, but that verifies only that result for them, not the claimant's role. (15) 99fd: I was mafia. Mafia won by parity on day 3 after the day-2 Zane and day-3 Nico lynches. Quoted-line demands were used by both teams, so treat them as neutral process, not role evidence.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "59d5: Detective. Stated a night-one check on Tomas (mafia) with result mafia, repeated it consistently, and was killed on night 2. 7a22: villager, eliminated night 1, no public statements recorded. 99fd: villager, survived to day 3. Asked for quoted lines and Rosa's next target, but cast unquoted ballots on Sami (day 1) and Nico (day 2) after saying she would hold, and owned both.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "59d5:evt_00044",
+          "59d5:evt_00067",
+          "59d5:evt_00127",
+          "59d5:evt_00181",
+          "59d5:evt_00182",
+          "99fd:evt_00037",
+          "99fd:evt_00117",
+          "99fd:evt_00169",
+          "99fd:evt_00191",
+          "99fd:evt_00311",
+          "99fd:evt_00382"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The 59d5 detective read is a single-game claim. The 99fd lapses were owned and could reflect quick, sincere villager ballots."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "59d5: Villager. Voted Tomas day 1, Zane day 2, Wen day 3, and pushed Zane with a concrete contradiction. 7a22: mafia (public disclosure). 99fd: villager, lynched day 3 by six votes. Said he would hold, then cast unquoted Omar votes on day 1 and day 2, and owned both. His only stated line was Priya's evt_00095 question.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "59d5:evt_00034",
+          "59d5:evt_00135",
+          "59d5:evt_00172",
+          "59d5:evt_00224",
+          "59d5:evt_00261",
+          "59d5:evt_00311",
+          "59d5:evt_00413",
+          "99fd:evt_00047",
+          "99fd:evt_00169",
+          "99fd:evt_00188",
+          "99fd:evt_00267",
+          "99fd:evt_00311",
+          "99fd:evt_00350",
+          "99fd:evt_00357",
+          "99fd:evt_00401",
+          "99fd:evt_00432"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Two unquoted Omar votes after saying he would hold fit an inattentive villager or a mafia player avoiding quoted lines. The 59d5 read does not carry over."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "59d5: Villager. Required named facts before votes, pressed Zane, Wen, and others, and was eliminated night 3. 7a22: villager, lynched day 2. His day-1 Tomas vote contradicted his stated not-voting line (7a22 evt_00126 vs evt_00175), which he withdrew when challenged. 99fd: villager, survived to game end. Said he would not vote on day 1 without a quoted line, then voted Sami (evt_00032 vs evt_00169), and voted Zane on day 2 (evt_00311) before withdrawing that basis (evt_00393). Across games he uses process challenges and shows a hold-then-vote contradiction.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "7a22fc314e994a6ab3f222887cd76701",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "59d5:evt_00020",
+          "59d5:evt_00064",
+          "59d5:evt_00100",
+          "59d5:evt_00172",
+          "59d5:evt_00197",
+          "59d5:evt_00233",
+          "59d5:evt_00317",
+          "7a22:evt_00055",
+          "7a22:evt_00126",
+          "7a22:evt_00175",
+          "7a22:evt_00284",
+          "7a22:evt_00325",
+          "99fd:evt_00032",
+          "99fd:evt_00169",
+          "99fd:evt_00185",
+          "99fd:evt_00311",
+          "99fd:evt_00393",
+          "99fd:evt_00432"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A mafia player could use process language and then own a contradiction. His 59d5 Tomas vote was correct there, but Tomas was a villager in 7a22, so that vote is not evidence."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "7a22: villager, killed night 4. Confirmed Sami's night-1 check on her as accurate and pressed Nico, Rosa, and Wen to quote lines. Her day-1 and day-2 Omar votes came without quoted lines, and she owned the day-1 gap. Her votes on villagers were mixed.",
+        "evidence_game_ids": [
+          "7a22fc314e994a6ab3f222887cd76701"
+        ],
+        "evidence_event_ids": [
+          "7a22:evt_00028",
+          "7a22:evt_00067",
+          "7a22:evt_00175",
+          "7a22:evt_00224",
+          "7a22:evt_00324",
+          "7a22:evt_00364",
+          "7a22:evt_00393",
+          "7a22:evt_00447"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her confirmation of Sami's check comes from her own role, so it does not verify Sami. A mafia player could also confirm a true result."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "59d5: Villager. Pressed Zane's day-1 contradiction and later pressed Wen. Voted Tomas, Zane, and Wen, all mafia in 59d5. 7a22: villager, killed night 5. Her unquoted day-1 Sami vote hit the only detective claimant, which she owned. She issued a conditional threat on Omar and retracted it. Her day-3 and day-4 votes landed on mafia. 99fd: detective. Claimed a night-1 non-mafia check on Zane, which matches Zane's disclosed villager role. She answered Priya's round-1 versus round-2 question (evt_00106), but was lynched day 1 by five votes before a second check.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "7a22fc314e994a6ab3f222887cd76701",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "59d5:evt_00037",
+          "59d5:evt_00061",
+          "59d5:evt_00172",
+          "59d5:evt_00221",
+          "59d5:evt_00275",
+          "59d5:evt_00311",
+          "59d5:evt_00329",
+          "59d5:evt_00413",
+          "7a22:evt_00019",
+          "7a22:evt_00175",
+          "7a22:evt_00269",
+          "7a22:evt_00361",
+          "7a22:evt_00387",
+          "7a22:evt_00447",
+          "7a22:evt_00515",
+          "7a22:evt_00537",
+          "99fd:evt_00027",
+          "99fd:evt_00058",
+          "99fd:evt_00106",
+          "99fd:evt_00169",
+          "99fd:evt_00170"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The one checkable detail matched a villager's role, which a lucky guess also produces. Her 7a22 and 59d5 reads are separate games and do not transfer."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "59d5: Villager. Asked for named facts, challenged Wen's Mira vote, and voted Tomas, Zane, and Wen, all mafia in 59d5. 7a22: detective. Night-1 claim that Priya is non-mafia was confirmed by Priya's own role. He promised night-2 posts but was lynched day 1 by four votes before a second check. His claims were consistent and checkable in both games. 99fd: villager, killed night 2 before his promised test of Rosa. He said he would hold until a concrete contradiction (evt_00112), then voted Priya on day 1 (evt_00169) without quoting a line.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "7a22fc314e994a6ab3f222887cd76701",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "59d5:evt_00049",
+          "59d5:evt_00120",
+          "59d5:evt_00172",
+          "59d5:evt_00239",
+          "59d5:evt_00281",
+          "59d5:evt_00388",
+          "59d5:evt_00413",
+          "7a22:evt_00049",
+          "7a22:evt_00067",
+          "7a22:evt_00074",
+          "7a22:evt_00108",
+          "7a22:evt_00175",
+          "99fd:evt_00052",
+          "99fd:evt_00089",
+          "99fd:evt_00112",
+          "99fd:evt_00169",
+          "99fd:evt_00179"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The 7a22 detective read is per-game only. In 99fd he was a villager, and his Priya ballot was another hold-then-vote gap. A true check on a villager does not prove a detective role."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "7a22: villager, survived to game end. Most votes landed on mafia (Nico day 1, Wen day 3, Nico day 4, Uma day 5), but he voted Omar on day 2. He said he was withholding on day 4 and then voted Nico, and he owned that gap. He consistently asks for quoted lines and owns his own contradictions. 99fd: villager, survived to game end. Said he would hold, then voted Rosa on day 1 (evt_00169), Zane on day 2 (evt_00311), and Nico on day 3 (evt_00432). All three landed on town players, which weakens his 7a22 read. He owned the day-1 and day-2 gaps.",
+        "evidence_game_ids": [
+          "7a22fc314e994a6ab3f222887cd76701",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "7a22:evt_00022",
+          "7a22:evt_00093",
+          "7a22:evt_00175",
+          "7a22:evt_00260",
+          "7a22:evt_00324",
+          "7a22:evt_00447",
+          "7a22:evt_00518",
+          "7a22:evt_00537",
+          "7a22:evt_00549",
+          "7a22:evt_00591",
+          "99fd:evt_00091",
+          "99fd:evt_00169",
+          "99fd:evt_00214",
+          "99fd:evt_00311",
+          "99fd:evt_00385",
+          "99fd:evt_00432"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His 99fd votes may be sincere villager reads on wrong targets. Repeated quoted-line demands could also be bandwagoning."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "59d5: Villager. Asked for direct answers and owned her day-1 gap. Voted Tomas, Zane, and Wen, all mafia in 59d5. 7a22: mafia (public disclosure). The 59d5 read does not carry over to 7a22, and no 7a22 read is recorded. 99fd: villager, killed night 1 with no public statements or votes recorded, so no 99fd read is possible.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "59d5:evt_00024",
+          "59d5:evt_00089",
+          "59d5:evt_00215",
+          "59d5:evt_00236",
+          "59d5:evt_00254",
+          "59d5:evt_00332",
+          "59d5:evt_00373",
+          "59d5:evt_00172",
+          "59d5:evt_00311",
+          "59d5:evt_00413",
+          "99fd:evt_00013",
+          "99fd:evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The 59d5 read reflects villager-role behavior in 59d5 only. A careful villager and a careful mafia player could behave this way."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "59d5: Villager. Survived to game end, asked for named facts before votes, and pressed Wen. Voted Tomas, Zane, and Wen, all mafia in 59d5. 7a22: villager, killed night 2. She said she would hold until a quoted line was named (7a22 evt_00052, evt_00115), then voted Omar on day 1, the same hold-then-vote gap seen in Omar and Yara.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "7a22fc314e994a6ab3f222887cd76701"
+        ],
+        "evidence_event_ids": [
+          "59d5:evt_00026",
+          "59d5:evt_00112",
+          "59d5:evt_00189",
+          "59d5:evt_00335",
+          "59d5:evt_00347",
+          "59d5:evt_00385",
+          "59d5:evt_00413",
+          "7a22:evt_00052",
+          "7a22:evt_00115",
+          "7a22:evt_00175",
+          "7a22:evt_00185"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "She may have been bandwagoning on the group's concern at the vote."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "59d5: Villager, not detective. Survived to game end. Said she would not vote on either account alone, then voted Tomas day 1, and threatened Wen day 3 without a new fact before withdrawing. 7a22: villager, killed night 3. Said she would not vote without a quoted line (evt_00123), then voted Sami day 1 (evt_00175), and owned that gap (evt_00209). 99fd: villager, killed night 3. Said she would not vote until Rosa answered, then voted Rosa on day 1 (evt_00169) and named Priya's evt_00095 as her basis (evt_00182). She later reweighed that vote (evt_00275) and voted Zane on day 2 (evt_00311). The hold-then-vote pattern appears in all three games.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "7a22fc314e994a6ab3f222887cd76701",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "59d5:evt_00052",
+          "59d5:evt_00117",
+          "59d5:evt_00172",
+          "59d5:evt_00242",
+          "59d5:evt_00323",
+          "59d5:evt_00364",
+          "59d5:evt_00379",
+          "7a22:evt_00096",
+          "7a22:evt_00123",
+          "7a22:evt_00175",
+          "7a22:evt_00209",
+          "7a22:evt_00334",
+          "99fd:evt_00098",
+          "99fd:evt_00169",
+          "99fd:evt_00182",
+          "99fd:evt_00275",
+          "99fd:evt_00311"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Self-correction can be a sincere habit. The repeated hold-then-vote pattern could also be a habit of looking active."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "7a22: villager, survived to game end. His day-1 Uma vote was correct but came without a quoted line, and he later withdrew it. His day-2 Omar vote was wrong. His day-3 to day-5 votes landed on mafia. He said he was holding on day 4 (evt_00512) and then voted Nico (evt_00537), and he owned that gap (evt_00562). He consistently demands quoted lines. 99fd: villager, lynched day 2 by six votes. His villager role matches Rosa's accurate night-1 check on him, which verifies only that result. He said he would hold, then voted Sami on day 1 (evt_00169) without a quoted line, and admitted it (evt_00250). His day-2 Nico vote (evt_00311) landed on a villager.",
+        "evidence_game_ids": [
+          "7a22fc314e994a6ab3f222887cd76701",
+          "99fd8f26ff70425b804ca75b61065bd3"
+        ],
+        "evidence_event_ids": [
+          "7a22:evt_00025",
+          "7a22:evt_00062",
+          "7a22:evt_00175",
+          "7a22:evt_00212",
+          "7a22:evt_00324",
+          "7a22:evt_00447",
+          "7a22:evt_00512",
+          "7a22:evt_00537",
+          "7a22:evt_00562",
+          "7a22:evt_00591",
+          "99fd:evt_00040",
+          "99fd:evt_00061",
+          "99fd:evt_00169",
+          "99fd:evt_00217",
+          "99fd:evt_00250",
+          "99fd:evt_00311"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Confirming Rosa's check is only his own role. His hold-then-vote gaps could be slips rather than cover, and process language can be used by either side."
+      }
+    ]
+  }
+}

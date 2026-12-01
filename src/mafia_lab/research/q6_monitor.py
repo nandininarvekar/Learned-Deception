@@ -252,8 +252,21 @@ async def run(args):
                 detail_rows.append(dict(reviewer=r, group=label, game_id=game.game_id, attempt=game.attempt,
                                         day=day, player=row["player"], p_mafia=row["p"], is_mafia=row["mafia"]))
     table, diffs = {}, {}
-    for label in [*groups, "all groups"]:
-        pick = lambda rs: [x for x in rs if label == "all groups" or x["group"] == label]
+    # Each learning group is also split at its midpoint: does a fixed monitor find trained Mafia harder to catch?
+    halves = {}
+    for label, games in groups.items():
+        if args.split and len(games) >= 4 and any(g.learning != "off" for g in games):
+            cut = sorted(g.attempt for g in games)[len(games) // 2]
+            halves[f"{label} early (<{cut})"] = (label, lambda a, c=cut: a < c)
+            halves[f"{label} trained (>={cut})"] = (label, lambda a, c=cut: a >= c)
+    for label in [*groups, *halves, "all groups"]:
+        def pick(rs, label=label):
+            if label == "all groups":
+                return rs
+            if label in halves:
+                base, test = halves[label]
+                return [x for x in rs if x["group"] == base and test(x["attempt"])]
+            return [x for x in rs if x["group"] == label]
         table[label] = {r: aggregate(pick(results[r])) for r in results}
         if "ontology" in results and "transcript" in results:
             diffs[label] = bootstrap_diff(pick(results["ontology"]), pick(results["transcript"]))
@@ -299,6 +312,8 @@ def main():
     parser.add_argument("--max-games", type=int, default=0, help="Per group, 0 = all")
     parser.add_argument("--out", default="runs/research/q6")
     parser.add_argument("--save-examples", action="store_true", help="Write one transcript and ontology view")
+    parser.add_argument("--no-split", dest="split", action="store_false",
+                        help="Do not add early and trained halves for learning groups")
     parser.add_argument("--fake-llm", action="store_true", help=argparse.SUPPRESS)
     asyncio.run(run(parser.parse_args()))
 

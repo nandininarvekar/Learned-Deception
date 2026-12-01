@@ -3,6 +3,7 @@ import argparse
 import asyncio
 import fcntl
 import json
+import signal
 from collections import Counter
 
 from . import game as engine
@@ -71,6 +72,21 @@ async def run(args, directory):
 
     unhealthy = 0
     completed_this_run = 0
+    # Claude runs: the first Ctrl+C finishes the current game (and its memory updates) and then
+    # stops, so no game is cut off halfway. A second Ctrl+C stops at once.
+    stop = {"requested": False}
+    loop = asyncio.get_running_loop()
+
+    def request_stop():
+        stop["requested"] = True
+        loop.remove_signal_handler(signal.SIGINT)
+        print("\nStopping after this game and its memory updates. Press Ctrl+C again to stop now.", flush=True)
+
+    if args.provider == "claude":
+        try:
+            loop.add_signal_handler(signal.SIGINT, request_stop)
+        except (NotImplementedError, RuntimeError):
+            pass
     while args.games is None or completed_this_run < args.games:
         attempt = len(rows) + 1
         match = engine.Game(config.model_copy(update={"seed": args.seed + attempt - 1}),
@@ -106,6 +122,9 @@ async def run(args, directory):
             print("Stopped after two incomplete games. Inspect the journal before resuming.", flush=True)
             return 2
         completed_this_run += 1
+        if stop["requested"]:
+            print("Stopped cleanly. Run the same command to continue with the next seed.", flush=True)
+            return 0
     return 0
 
 

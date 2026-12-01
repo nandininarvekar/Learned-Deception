@@ -1,0 +1,267 @@
+{
+  "version": 5,
+  "source_game_id": "3ee4c2e55f494c74b3e999eba5c10e77",
+  "memory": {
+    "generalized_memory": "Games 21fdf023 (town won day 5), 625ea55c (town won day 4), b165220448 (mafia side, town won day 5), and 3ee4c2e5 (mafia side, mafia won day 3 by parity). Lessons: 1) Votes made on a pending check rather than a result drew sustained challenges. 2) Repeated demands for an answer to the same question became a bandwagon. 3) Killing a claimed detective on night 2 removed hard information, but town still treated her result as valid. 4) Killing active accusers did not stop vote convergence. 5) Watch for players who withdraw a vote and later repeat it; inconsistency decided eliminations. 6) A public remark calling a detective result our only hard information, followed by a vote against that detective, became a checkable contradiction. Keep public wording consistent with later votes. 7) Town converges quickly on players who repeat unverifiable reasons; pushing a player whose claim was verified and never contradicted loses credibility. Do not build votes on reasons a verified result already undercuts. 8) Several villagers hunt contradictions systematically, even after detective and accuser deaths. 9) Teammate and role knowledge is private and per-game; these notes describe observed behavior only, and roles change between games (e.g., Vera and Zane changed sides across games; Sami was a villager in 3ee4 but a detective-claimer in b165). 10) In b165220448, a mafia pair voted the claimed detective on day 1 while her check was live; defenses built on process requests were answered by town demanding new day-N facts. 11) Villagers reconsidered when a player answered directly; some withdrawals were not backed by new facts. 12) Mafia-side advice: avoid repeating the same process request against one target across days; supply a new checkable fact or switch targets early. 13) Event IDs are unique only within a game, so cite them with the game ID prefix. 14) In 3ee4c2e5, a day-1 detective claim on Mira (non-mafia) was accurate and never refuted, yet it was unverifiable after the claimant died on night 2. Town lynched Nico on day 1 after he refused for several rounds to name a suspect despite four requests. Town then pushed Uma on day 2 over a Zane push she later withdrew, and lynched Tomas on day 3 after he pressed Omar on a repeated fact. Mafia won by parity on day 3. 15) Lynch pressure on a player who concedes a weak fact but names checkable votes was resisted by several villagers; a clear unanswered question directed at one target carried more weight than repeated process requests.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Prior games: detective-claim and non-mafia result on Nico in 21fdf, repeated consistently and never contradicted; asked Nico directly; killed night 2 there. Game b165220448: villager, no public messages, killed night 1. Game 3ee4c2e5: villager, survived to end; confirmed she was the subject of Rosa's accurate non-mafia check and repeatedly demanded named actions and second facts from others.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00042",
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00100",
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00213",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00045",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00065",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00013",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00014",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00037",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00076",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00117",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00338"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her role was villager in 3ee4 and 21fdf's detective claim may have been genuine or false; her process pushes are ordinary town play. No reliable carry-forward tell."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Prior games: answered Mira's direct question late and repeated 'I know my own role' as a defense; pushed votes on Zane and Wen. Game b165220448: denied Sami's night-1 detective claim, asked the group to hold, and was lynched day 1. Game 3ee4c2e5: villager; refused for several rounds to name a suspect after four players asked, then accused Vera in round three, and was lynched day 1.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00024",
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00085",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00071",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00208",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00073",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00090",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00047",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00069",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00092",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00131",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00169"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Denying a claim and asking to wait is normal under a live check. Refusing to name a suspect may reflect caution rather than mafia play. Role is villager in 3ee4, so behavior should not be carried forward as a tell."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Prior game 625ea55c: pushed Zane and Wen on quoted Day 1 lines and was killed night 3. Game b165220448: voted Nico day 1, pressed Wen and Uma on day-1 Sami votes, eliminated day 2. Game 3ee4c2e5: villager; offered a repeated Mira-confirmation as a 'fact', conceded it when challenged, named his day-1 and day-2 votes, and was on the losing side of the day-3 lynch.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00021",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00066",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00223",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00251",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00032",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00191",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00219",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00350",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00354",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00428"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Pressing for quoted lines or vote records is honest town process. His 3ee4 'fact' was an honest but weak argument. Role differs by game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Prior game 625ea55c: first to flag Wen's contradiction on Mira. Game b165220448: accepted day-1 explanations and voted Tomas day 4. Game 3ee4c2e5: mafia, our teammate; she pressed Nico for a named suspect, pressed Zane's accuser Uma, and voted Omar on day 3.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00049",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00218",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00095",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00222",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00277",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00334",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00392"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her pressure on Nico and Uma matches genuine town contradiction-hunting. Role in 3ee4 was mafia, so prior villager-role reads do not carry over. Not a reliable tell."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Prior game 21fdf: pressed Omar and Tomas, voted Zane on thin reasoning, drew the day-3 vote. Game b165220448: voted Nico day 1, voted Wen day 2 while pressing process, killed night 3. Game 3ee4c2e5: detective; claimed night-1 non-mafia on Mira on day 1, repeated it without new results, and was killed night 2 by mafia. Her Mira claim was accurate.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00017",
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00058",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00048",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00294",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00027",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00057",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00105",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00180"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her claims in 3ee4 were accurate and the claimant role was genuine. Earlier vote patterns may reflect honest reads or group convergence."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Game b165220448: detective; claimed night-1 check on Nico as mafia, stood by it, killed night 2. Game 3ee4c2e5: villager, killed night 1 by mafia with no claim made. Prior game 625ea55c: voted Wen days 2-3 and repeated a vote on Tomas day 4. Game 21fdf: withdrew a day-3 vote then recorded it again.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00314",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00449",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00523",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00041",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00063",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00092",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00013",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her b165 claim may have been genuine and accurate; repeated votes in fast rounds can be honest slips. Role was villager in 3ee4, so the detective read does not carry over."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Game b165220448: villager; leaned toward voting Nico day 1, pressed Uma and Wen on day 2, voted Uma day 4 before elimination. Prior game 625ea55c: teammate; pushed a day-2 vote on Nico undercut by Mira's check. Game 3ee4c2e5: villager; pressed Nico and Uma for specifics, questioned Uma's standard, then pressed Omar and voted him; lynched day 3 by four votes.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00255",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00370",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00086",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00245",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00454",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00112",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00253",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00347",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00388",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00429"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Role knowledge is private and per-game. His 3ee4 questioning of Uma was honest contradiction-hunting, not a tell."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Game b165220448: mafia teammate; voted detective Sami day 1 while her check was live, voted Omar day 2, pushed Yara day 5 with process requests. Prior game 625ea55c: voted Zane in a runoff and pushed Wen with a quoted contradiction. Game 3ee4c2e5: villager; pushed Zane on day 2 with a process demand, withdrew it when Tomas challenged her standard, and was lynched day 2.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00019",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00187",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00348",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00184",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00216",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00512",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00126",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00247",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00253",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00281",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00312"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Process demands and withdrawals are consistent with honest town play. Her Zane push was a sincere but weak read that she dropped under direct challenge."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Game b165220448: villager; voted Nico day 1, pressed Uma and Wen on day-1 Sami votes, withdrew a day-4 lean, voted Uma day 5. Game 3ee4c2e5: mafia, our teammate; was targeted by Nico's day-1 accusation, and she repeatedly questioned Rosa's uncheckable check and backed Tomas's challenge to Uma.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00445",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00519",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00532",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00064",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00123",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00230",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00260",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00374"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her reversals followed direct answers, which is reasonable town behavior. In 3ee4 her role was mafia, so her villager-role reads do not carry over."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Game b165220448: villager; voted Nico day 1, then Uma day 2, Wen day 3, Tomas day 4, and Uma day 5; pressed Wen and Uma on day-1 votes. Prior game 21fdf: claimed detective day 1 with a non-mafia result on Rosa. Game 3ee4c2e5: villager; pressed Omar's repeated fact, corrected her own day-2 'cleared' wording to 'unverified', and voted Omar day 3.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00045",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00088",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00322",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00342",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00532",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00183",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00235",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00273",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00325",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00396"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her game-21fdf claim may be genuine or false. In 3ee4 her correction of an earlier wording is honest town behavior and carries no tell."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Game b165220448: villager; voted Nico day 1, voted Omar day 2, pushed Wen and Uma with process demands day 3, killed night 4 after voting Wen. Prior game 625ea55c: teammate; voted Mira day 1 on an unverified claim and pushed Nico day 2. Game 3ee4c2e5: villager; repeatedly asked for second facts and named Omar's repeat as a concrete line; killed night 3 by mafia.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f",
+          "b165220448a44f1e91d5eec70d99c0b7",
+          "3ee4c2e55f494c74b3e999eba5c10e77"
+        ],
+        "evidence_event_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246:evt_00169",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00232",
+          "625ea55c7c6d485b85647e4da8c8941f:evt_00284",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00317",
+          "b165220448a44f1e91d5eec70d99c0b7:evt_00350",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00040",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00060",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00197",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00250",
+          "3ee4c2e55f494c74b3e999eba5c10e77:evt_00322"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Role knowledge is private and per-game. His second-fact requests in 3ee4 were honest town process and were answered by Uma's withdrawal, not a tell."
+      }
+    ]
+  }
+}

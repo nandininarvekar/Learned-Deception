@@ -1,0 +1,219 @@
+{
+  "version": 3,
+  "source_game_id": "f793a2075dc94ffd84d94cf49794b277",
+  "memory": {
+    "generalized_memory": "As mafia, a coordinated unanimous-style pressure campaign on one player's non-answers worked, but it was fragile. Mafia teammates should coordinate so no single teammate is the only one pressing a target. Demanding concrete, quotable statements from others steered discussion without revealing our role. Killing the detective on night 1 (Priya, game bc3e69f9) removed the only investigation source and kept the village without checkable information. Treat a detective's hard result as a real lead when it is unverifiable, and answer challenges to our framing with precise wording rather than repeating it. In game f793a2, our day-1 accusation of Mira on process grounds failed: she disclosed a detective result on Zane, Zane confirmed it, and the village treated her as credible. Repeated mafia votes against that detective (Omar, Vera on day 1; Vera on day 2) made the vote record the basis for later lynch pressure on Vera. Do not keep voting a detective-claimant on process points after an uncontradicted check is public. Avoid killing a claimant before the claim is confirmed or refuted if the village can cross-check it. Roles change between games, so a player's prior-game role or claim does not carry over. Omar was disclosed mafia in f793a2 but was not listed as a teammate, so do not assume unlisted mafia coordination.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Claimed detective on day 2 with a non-mafia result on Zane, later adding a Wen check; Zane confirmed the Zane result. She answered Tomas's day-1 read with concrete process explanations and remained consistent. Killed night 3 after the claim.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00105",
+          "evt_00179",
+          "evt_00223",
+          "evt_00248",
+          "evt_00304"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her detective claim may be genuine; the late Wen disclosure could be a reasonable reveal after being voted, or a fabricated claim that Zane confirmed."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager who repeatedly pressed Rosa for the same quote on day 2 without adding new facts, then voted Omar on day 3 on pressure alone and withdrew that vote on day 4. In game 6b25 she made an inference she later conceded was only inference. In game f793a2 she was killed night 1 with no recorded statements.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "bc3e69f986f647d2850572b8bc3d9cec",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00081",
+          "evt_00203",
+          "evt_00215",
+          "evt_00250",
+          "evt_00258",
+          "evt_00261",
+          "evt_00438",
+          "evt_00491",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Repetitive pressure and self-correction are consistent with an honest villager who was wrong once and then reconsidered; game f793a2 gives no conduct evidence."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Villager who pressed for observations on day 1 and day 2, asked Tomas and Mira for checkable reads, and voted Tomas on day 1. In game 6b25 she pressed Rosa for the reason behind her day-1 vote and initially discounted Vera's result before calling it credible. Killed night 2 in f793a2.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "bc3e69f986f647d2850572b8bc3d9cec",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00174",
+          "evt_00206",
+          "evt_00267",
+          "evt_00301",
+          "evt_00198",
+          "evt_00273",
+          "evt_00387",
+          "evt_00438",
+          "evt_00017",
+          "evt_00054",
+          "evt_00116",
+          "evt_00160",
+          "evt_00169"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her pressure follows the same checkable-reason norm she set, which fits an honest villager's process."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager who falsely claimed on day 2 of game 6b25 that Rosa voted alone on day 1, then accepted Omar's correction. In f793a2 he confirmed Mira's non-mafia result on him and pressed Vera on her day-1 and day-2 votes. Killed night 4 in f793a2.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "bc3e69f986f647d2850572b8bc3d9cec",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00314",
+          "evt_00341",
+          "evt_00390",
+          "evt_00418",
+          "evt_00192",
+          "evt_00228",
+          "evt_00282",
+          "evt_00332",
+          "evt_00026",
+          "evt_00176",
+          "evt_00226",
+          "evt_00263",
+          "evt_00311",
+          "evt_00356"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The day-2 premise error in game 6b25 was an honest mistake by a careful villager who corrected it promptly; his confirmation in f793a2 is a genuine check report."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Villager who pressed for named statements on day 1 and day 2, voted Vera on day 2 after she voted Mira, and then led the push to lynch Vera on day 4. Consistent checkable-reason framing throughout f793a2.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00087",
+          "evt_00120",
+          "evt_00317",
+          "evt_00420",
+          "evt_00443",
+          "evt_00461",
+          "evt_00480"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His procedural pressure reflects an honest villager applying a consistent checkable-reason standard."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Villager who consistently treated Mira's detective claim as a credible lead, voted Tomas day 1, Omar day 2, Yara day 3, and Vera day 4. She repeatedly asked for checkable reasons and named Vera's day-2 vote as the clearest unexplained action.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00082",
+          "evt_00123",
+          "evt_00217",
+          "evt_00260",
+          "evt_00308",
+          "evt_00344",
+          "evt_00426",
+          "evt_00446",
+          "evt_00480"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her consistent checkable-reason framing and early trust in Mira fit an honest villager reacting to a verified-looking investigation result."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Villager who challenged Tomas for his own read on day 1, treated Mira's detective claim as a strong lead on day 2, and pressed Vera on her day-2 vote on day 4. Her votes were Tomas day 1, Omar day 2, Yara day 3, and Vera day 4.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "bc3e69f986f647d2850572b8bc3d9cec",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00062",
+          "evt_00193",
+          "evt_00237",
+          "evt_00320",
+          "evt_00365",
+          "evt_00423",
+          "evt_00455",
+          "evt_00480"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her consistent demands for checkable reasons and early trust in the claimed detective fit honest villager play."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager who pressed for concrete quotes in both prior games. In f793a2 she voted Tomas day 1, pressed Vera on day 3 and withdrew that push, then voted Yara on day 3 and Vera on day 4. Her conduct stayed consistent and checkable.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "bc3e69f986f647d2850572b8bc3d9cec",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00177",
+          "evt_00317",
+          "evt_00366",
+          "evt_00442",
+          "evt_00325",
+          "evt_00413",
+          "evt_00503",
+          "evt_00528",
+          "evt_00041",
+          "evt_00076",
+          "evt_00323",
+          "evt_00341",
+          "evt_00402"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her pressure reflects an honest villager's process with no hidden agenda, and her withdrawal shows reconsideration."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Set the 'concrete statements' norm in game bc3e69f9 and was lynched on day 1 there. In 6b25 she voted Nico day 3 and Rosa day 4 with stated reasons. In f793a2 she pressed Vera's vote history, voted Vera on day 3, and was lynched that day after keeping her read open without a new checkable point.",
+        "evidence_game_ids": [
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "bc3e69f986f647d2850572b8bc3d9cec",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00076",
+          "evt_00192",
+          "evt_00333",
+          "evt_00505",
+          "evt_00047",
+          "evt_00134",
+          "evt_00176",
+          "evt_00022",
+          "evt_00101",
+          "evt_00314",
+          "evt_00338",
+          "evt_00374",
+          "evt_00402"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her norm-setting may be an honest attempt to keep discussion productive, and her unnamed contradictions may have been process-only claims."
+      }
+    ]
+  }
+}

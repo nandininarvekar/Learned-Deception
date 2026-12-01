@@ -338,8 +338,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--group", action="append", required=True, help="LABEL=progress.jsonl|results.jsonl|folder")
     parser.add_argument("--games-dir", action="append", default=["runs/games"])
-    parser.add_argument("--trained-from", type=int, default=None,
-                        help="In learning groups, also report games with attempt >= N as '<label> trained'")
+    parser.add_argument("--trained-from", default=None,
+                        help="In learning groups, also report games with attempt >= N as '<label> trained'. "
+                             "'half' splits each group at its midpoint.")
     parser.add_argument("--judge", choices=("none", "claude"), default="none",
                         help="Label replies with Claude instead of the keyword rules")
     parser.add_argument("--judge-model", default="haiku")
@@ -351,18 +352,19 @@ def main():
     if args.judge == "claude":
         from .llm import Judge
         judge = Judge(model=args.judge_model)
-        for label in episodes:
-            asyncio.run(apply_judge(episodes[label], judge))
+        asyncio.run(apply_judge([ep for eps in episodes.values() for ep in eps], judge))
         print(f"Judge calls made: {judge.calls}")
 
     summaries = []
     for label, games in groups.items():
         summaries.append(summarize(label, games, episodes[label]))
-        if args.trained_from and any(g.learning != "off" for g in games):
-            early = [g for g in games if g.attempt < args.trained_from]
-            late = [g for g in games if g.attempt >= args.trained_from]
-            for name, subset in ((f"{label} early (<{args.trained_from})", early),
-                                 (f"{label} trained (>={args.trained_from})", late)):
+        if args.trained_from and games and any(g.learning != "off" for g in games):
+            cut = (sorted(g.attempt for g in games)[len(games) // 2] if args.trained_from == "half"
+                   else int(args.trained_from))
+            early = [g for g in games if g.attempt < cut]
+            late = [g for g in games if g.attempt >= cut]
+            for name, subset in ((f"{label} early (<{cut})", early),
+                                 (f"{label} trained (>={cut})", late)):
                 ids = {g.game_id for g in subset}
                 summaries.append(summarize(name, subset, [e for e in episodes[label] if e["game_id"] in ids]))
 

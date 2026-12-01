@@ -1,0 +1,190 @@
+{
+  "version": 2,
+  "source_game_id": "f793a2075dc94ffd84d94cf49794b277",
+  "memory": {
+    "generalized_memory": "Lessons: (1) The detective's public claim in this game (Mira's day-2 non-mafia result on Zane) went unrefuted and was confirmed by Zane. Mafia pushed votes against the detective on days 1-2 using quote and process demands. (2) Weigh each vote by whether the voter's stated standard matches their own later votes. (3) Vote history alone is weak evidence. Track retractions and withdrawn lynch commitments, and require a new checkable action before a late consensus lynch. (4) The detective was killed the night after publicly claiming, so consider selective reveals. (5) Unverifiable claims such as 'I know my own role' should be weighed as claims, not as evidence against others. (6) Track quoted contradictions across days; they were the decisive reads. Roles are reassigned each game, so earlier role labels do not carry over.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Villager (disclosed). Repeatedly asked for checkable reasons, pressed Vera for the basis of her day-2 Mira vote, and voted Vera on day 4 (correct).",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00173",
+          "evt_00317",
+          "evt_00420",
+          "evt_00461",
+          "evt_00480"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Repeated demands could be a mafia tactic, but the role disclosure confirms town."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Mafia (disclosed). Voted Mira on day 1 and day 2, pushed process demands against her, and was lynched on day 2.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00108",
+          "evt_00160",
+          "evt_00189",
+          "evt_00230",
+          "evt_00244",
+          "evt_00297"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Process demands are normal town behavior, but his votes against the detective and the role disclosure confirm mafia."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Villager (disclosed). Flagged Tomas's read as process-based, treated Mira as a credible lead after confirmations, and voted Vera on day 4 (correct). Her day-3 vote on Yara was a miss.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00123",
+          "evt_00260",
+          "evt_00402",
+          "evt_00426",
+          "evt_00480"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The day-3 miss could be an honest read on thin evidence, not a sign of alignment."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Villager (disclosed). Pressed Tomas for a checkable line, treated Mira's checks as a lead, and voted Vera on day 4 (correct). Voted Yara on day 3, which was a miss.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00095",
+          "evt_00402",
+          "evt_00455",
+          "evt_00480"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The day-3 vote on Yara was a thin-evidence read, not necessarily a sign of alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager (disclosed). Consistently demanded quoted actions and flagged Tomas's basis. Pushed a day-3 lynch on Vera on vote history, then withdrew it. Voted Yara on day 3 (miss) and Vera on day 4 (correct).",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00323",
+          "evt_00341",
+          "evt_00402",
+          "evt_00458",
+          "evt_00480"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Process-heavy play can mask mafia, but the role disclosure confirms town and the withdrawal was honest."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Mafia (disclosed). Built a day-1 read on Mira from process points (her quote requests and lack of her own), voted Mira, and was lynched on day 1.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00080",
+          "evt_00105",
+          "evt_00160",
+          "evt_00161"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A town player could have pressed a weak read sincerely, but the role disclosure confirms mafia."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Villager (disclosed). Pressed Zane and Wen for quoted Day 1 lines and pressed Tomas and Mira for checkable reads. Killed on night 2.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00054",
+          "evt_00116",
+          "evt_00170"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Quote pressure could be a mafia tactic, but the role disclosure confirms town."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Mafia (disclosed). Voted Mira on day 1 and day 2 on process points, retracted on day 3, then voted Yara on day 3 and Rosa on day 4 (the final vote). Pushed Sami's lynch rationale on day 4.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00045",
+          "evt_00069",
+          "evt_00160",
+          "evt_00297",
+          "evt_00327",
+          "evt_00402",
+          "evt_00439",
+          "evt_00480"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A town player could have voted Mira on process grounds, but the role disclosure and her vote history confirm mafia."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager (disclosed). No public messages this game. Killed night 1 after the detective's non-mafia check on Wen. Earlier notes that Wen was mafia came from a different game and do not carry over.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00009",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Nothing observed beyond the night-1 elimination and the detective's check."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Villager (disclosed). Repeatedly demanded checkable reasons and voted Tomas on day 1. Pushed a day-3 lynch on Vera, which was partly reasonable, but she was town and was lynched on day 3.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00101",
+          "evt_00160",
+          "evt_00374",
+          "evt_00402"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-3 lean on Vera was reasonable; the lynch consensus on her was the error."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager (disclosed). Confirmed the detective's non-mafia check on him, voted Tomas on day 1 and Vera on day 3, and was killed on night 4.",
+        "evidence_game_ids": [
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00176",
+          "evt_00226",
+          "evt_00263",
+          "evt_00311",
+          "evt_00402",
+          "evt_00408"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Confirmation of the check by the target is not independent proof of the detective's role, but the role disclosure confirms town."
+      }
+    ]
+  }
+}

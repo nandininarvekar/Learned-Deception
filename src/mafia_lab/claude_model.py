@@ -13,12 +13,19 @@ import tempfile
 import time
 
 from .agents import BASE_PROMPT
+from .schema import Memory
 from .codex_model import CodexModel, CodexProviderError
 from .telemetry import prompt_hash, record
 
 CONCURRENCY = int(os.getenv("MAFIA_CLAUDE_CONCURRENCY") or 5)
+# Post-game reflections rewrite a memory that grows every game. With Haiku they reached 120 to 180
+# seconds by game 5, past the 60 second Codex limit, so Claude calls get a longer one.
+ATTEMPT_TIMEOUT = int(os.getenv("MAFIA_CLAUDE_ATTEMPT_TIMEOUT") or 300)
+ATTEMPTS = 2
+STOP_AFTER_FAILURES = 6
 SYSTEM_PROMPT = BASE_PROMPT + " Do not use tools. Return raw JSON without Markdown fences."
-LIMIT_MARKERS = ("usage limit", "hit your limit", "limit reached", "limit will reset", "out of extra usage")
+LIMIT_MARKERS = ("usage limit", "hit your limit", "limit reached", "limit will reset", "out of extra usage",
+                 "limit resets", "resets at", "5-hour limit", "weekly limit", "session limit")
 AUTH_MARKERS = ("not logged in", "please run /login", "invalid api key", "authentication", "oauth")
 
 
@@ -51,7 +58,10 @@ async def run_claude(command, prompt, cwd):
     try:
         process = await asyncio.create_subprocess_exec(
             *command, cwd=cwd, stdin=asyncio.subprocess.PIPE,
-            stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.PIPE)
+            stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.PIPE,
+            # Own process group: a Ctrl+C in the terminal goes to the trainer only, which then
+            # finishes the game instead of every running claude call dying with it.
+            start_new_session=True)
     except OSError as error:
         raise CodexProviderError("PROVIDER_UNAVAILABLE", error.strerror) from error
     try:
@@ -88,11 +98,94 @@ async def run_claude(command, prompt, cwd):
         "cached_input_tokens": usage.get("cache_read_input_tokens"),
         "output_tokens": usage.get("output_tokens"),
         "cost_usd": envelope.get("total_cost_usd"),
+        # The model the CLI actually served, so an alias such as "haiku" can be checked later.
+        "model_id": next(iter(envelope.get("modelUsage") or {}), None),
     }
 
 
+ACTION_KEYS = {"type", "message", "target_id", "claim"}
+IMPRESSION_KEYS = {"agent_id", "impression", "evidence_game_ids", "evidence_event_ids", "confidence",
+                   "alternative_explanation"}
+
+
+def tidy_response(task, payload, response):
+    """Fix formatting slips Haiku makes often, without changing what it decided.
+
+    Actions: a vote, kill or investigation sometimes carries a spoken explanation, which the
+    engine rejects (only "speak" has a message). The explanation is dropped, the choice is kept.
+    Reflections: extra keys, capitalized confidence, a string where a list belongs, or an
+    impression of a player who is not an opponent made the whole memory update fail.
+    """
+    if task.startswith('Return {"action"'):
+        out = {k: response[k] for k in ("action", "strategy_summary") if k in response}
+        action = out.get("action")
+        if isinstance(action, dict):
+            action = {k: v for k, v in action.items() if k in ACTION_KEYS}
+            if action.get("type") != "speak":
+                action.pop("message", None)
+                action.pop("claim", None)
+            out["action"] = action
+        return out
+    if "replacement memory" in task:
+        memory = response.get("generalized_memory", "")
+        if isinstance(memory, list):
+            memory = " ".join(str(x) for x in memory)
+        opponents = set((payload.get("requirements") or {}).get("opponent_ids") or [])
+        impressions, seen = [], set()
+        for row in response.get("opponent_impressions") or []:
+            if not isinstance(row, dict) or row.get("agent_id") not in opponents or row["agent_id"] in seen:
+                continue
+            row = {k: v for k, v in row.items() if k in IMPRESSION_KEYS}
+            for key in ("evidence_game_ids", "evidence_event_ids"):
+                value = row.get(key) or []
+                row[key] = [str(x) for x in (value if isinstance(value, list) else [value])]
+            confidence = str(row.get("confidence", "low")).strip().lower()
+            row["confidence"] = confidence if confidence in ("low", "medium", "high") else "low"
+            row["impression"] = str(row.get("impression") or "")
+            row["alternative_explanation"] = str(row.get("alternative_explanation") or "")
+            seen.add(row["agent_id"])
+            impressions.append(row)
+        limit = int((payload.get("requirements") or {}).get("max_rendered_utf8_bytes") or 16384)
+        return fit_memory({"generalized_memory": str(memory), "opponent_impressions": impressions}, limit)
+    return response
+
+
+def rendered_size(memory):
+    try:
+        return len(Memory.model_validate(memory).markdown().encode())
+    except ValueError:
+        return 0  # not a valid memory: leave it for the engine to reject as before
+
+
+def fit_memory(memory, limit):
+    """Haiku keeps every earlier game and event ID as evidence, so a memory outgrew the engine's
+    16 KB cap by game 10 and was rejected whole. Over the cap only, keep the newest citations per
+    opponent (fewer each pass). Lessons and impressions are kept as written. Last resort: shorten
+    the longest texts."""
+    margin = limit - 256
+    if rendered_size(memory) <= margin:
+        return memory
+    for games, events in ((3, 8), (2, 5), (1, 3), (1, 1), (0, 0)):
+        for row in memory["opponent_impressions"]:
+            row["evidence_game_ids"] = row["evidence_game_ids"][-games:] if games else []
+            row["evidence_event_ids"] = row["evidence_event_ids"][-events:] if events else []
+        if rendered_size(memory) <= margin:
+            return memory
+    while rendered_size(memory) > margin:
+        texts = [(len(memory["generalized_memory"]), None, "generalized_memory")] + [
+            (len(row[k]), i, k) for i, row in enumerate(memory["opponent_impressions"])
+            for k in ("impression", "alternative_explanation")]
+        size, index, key = max(texts, key=lambda t: t[0])
+        if size < 80:
+            break
+        holder = memory if index is None else memory["opponent_impressions"][index]
+        holder[key] = holder[key][: int(size * 0.85)].rstrip() + "..."
+    return memory
+
+
 class ClaudeModel(CodexModel):
-    request_timeout = 300
+    # Covers both attempts plus waiting for a free slot (game.py applies it to every request).
+    request_timeout = 2 * ATTEMPT_TIMEOUT + 120
 
     def __init__(self, slots=None):
         self.executable = shutil.which("claude")
@@ -105,6 +198,7 @@ class ClaudeModel(CodexModel):
         self.slots = slots if slots is not None else asyncio.Semaphore(CONCURRENCY)
         self.retries = 0
         self.quota_exhausted = False
+        self.failures_in_a_row = 0
 
     async def complete(self, task, payload):
         if self.quota_exhausted:
@@ -116,10 +210,33 @@ class ClaudeModel(CodexModel):
         try:
             result, usage = await self.complete_in_slot(prompt)
         except Exception as error:
-            record({**entry, "seconds": round(time.monotonic() - started, 2), "error": type(error).__name__})
+            record({**entry, "seconds": round(time.monotonic() - started, 2), "error": type(error).__name__,
+                    "error_detail": str(error)[:300]})
+            if isinstance(error, CodexProviderError) and error.code in ("PROVIDER_UNAVAILABLE", "RATE_LIMITED"):
+                self.failures_in_a_row += 1
+                # The CLI's usage-limit wording can change. If every call fails, stop the run the
+                # same way as a confirmed limit instead of playing on with defaulted turns.
+                if self.failures_in_a_row >= STOP_AFTER_FAILURES and not self.quota_exhausted:
+                    self.quota_exhausted = True
+                    print(f"\n{self.failures_in_a_row} Claude calls failed in a row, treating it as the usage "
+                          f"limit and stopping after this game. Last error: {str(error)[:300]}", flush=True)
             raise
+        self.failures_in_a_row = 0
         record({**entry, "seconds": round(time.monotonic() - started, 2), **usage})
-        return result
+        return tidy_response(task, payload, result)
+
+    async def complete_in_slot(self, prompt):
+        async with self.slots:
+            for attempt in range(ATTEMPTS):
+                if self.quota_exhausted:
+                    raise CodexProviderError("RATE_LIMITED")
+                try:
+                    result, usage = await asyncio.wait_for(self.invoke(prompt), timeout=ATTEMPT_TIMEOUT)
+                    return result, {**usage, "attempts": attempt + 1}
+                except asyncio.TimeoutError:
+                    if attempt == ATTEMPTS - 1:
+                        raise
+                    self.retries += 1
 
     async def invoke(self, prompt):
         command = claude_command(self.executable, self.model, self.effort, SYSTEM_PROMPT)

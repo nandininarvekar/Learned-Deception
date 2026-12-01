@@ -1,0 +1,312 @@
+{
+  "version": 6,
+  "source_game_id": "d8a094e52cf64da3bfc3f786a3bbc464",
+  "memory": {
+    "generalized_memory": "Lessons from ec2b093e (villager win, day 5), bc3e69f9 (mafia parity win, day 4), f793a207 (villager win, day 4), and d8a094e5 (villager win, day 3). Roles and alignments are reassigned every game, so opponent reads are game-specific. (1) A detective claim with a specific night check, confirmed by the target, is credible; weight it heavily (f793: Mira's Zane check; ec2b: Uma's Mira check; d8a0: Nico's Omar check, confirmed by Omar). (2) Mafia pushed the same target in the same window (f793 day 1: Tomas, Omar, Vera voted Mira; bc3e day 3: Omar, Tomas voted Uma; bc3e day 4: Omar, Tomas, Nico voted Sami; d8a0 day 1: Vera, Yara, Zane voted Nico). Identical vote rationales may signal coordination; check them against each target's own messages. (3) Demanding quotes or observations is a process point, not a contradiction. Hold a vote until a concrete contradiction or action appears (f793 day 2 Mira vote; ec2b day 1; d8a0 day 1 Yara process line). (4) Votes built on process pressure against players who only demanded facts lynched villagers in ec2b, bc3e and f793 (f793 day 3 Yara; f793 day 4 Vera bandwagon). (5) Night kills targeted the detective and active pressers or confirmers (f793: Mira night 3, Zane night 4; bc3e: detective night 1; ec2b: detective night 2; d8a0: Rosa night 1, Nico night 2 after Omar confirmed, Mira night 3). (6) Withdrawing a vote after new facts is good; continuing on pressure alone is not. (7) Early day-one bandwagons with no quoted action hit town (ec2b Uma; bc3e Yara with 9 votes; d8a0 Yara lynched day 1 was mafia, so check the basis, not just the count). (8) A mafia player can join the lynch of a town player (f793 day 3: Vera voted Yara). Check who supplied the basis for each lynch. (9) A player confirming their own night result is checkable and counts as evidence. (10) Mafia can build false premises that the record contradicts (d8a0 day 1: Zane said Nico 'named no game action', which the record disproved; he withdrew only when pressed). Test each accusation's premise against the quoted record before voting. (11) A target's confirmation of a claim does not prove the claimant is genuine, but a claim confirmed by its target and followed by the claimant's death is a strong town lead.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "d8a0: villager (role disclosure). Voted Yara day 1 and Zane day 2 (both correct), pressed Nico and Yara for quoted actions, and was killed night 3. f793: detective with a Zane check confirmed by Zane; voted Tomas (mafia) day 1 and was killed night 3. ec2b and bc3e: villager. Roles change per game, so only same-game reads transfer.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00056",
+          "evt_00134",
+          "evt_00177",
+          "evt_00208",
+          "evt_00226",
+          "evt_00317",
+          "evt_00323",
+          "evt_00179",
+          "evt_00248",
+          "evt_00226",
+          "evt_00160",
+          "evt_00305",
+          "evt_00090",
+          "evt_00041",
+          "evt_00077"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her day-2 Zane vote matched the group's momentum, and her process pressure could be sincere. Her d8a0 record is consistent with a villager."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "d8a0: detective (role disclosure). Claimed day 1 that Omar was non_mafia; Omar confirmed it, and Nico was killed night 2. He voted Yara day 1, and Yara was a mafia player. f793: villager, voted Tomas day 1 (mafia), Vera days 2-4 (mafia). ec2b: villager, lynched day 2. bc3e: villager, voted Omar day 3 (correct), withdrew day 4.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00071",
+          "evt_00086",
+          "evt_00107",
+          "evt_00177",
+          "evt_00186",
+          "evt_00035",
+          "evt_00317",
+          "evt_00353",
+          "evt_00461",
+          "evt_00052",
+          "evt_00061",
+          "evt_00494"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His d8a0 claim was confirmed by Omar and he died the next night, which fits a real detective. His f793 and ec2b reads are game-specific and may reflect sincere evidence-seeking."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "d8a0: villager (role disclosure). Confirmed Nico's Omar check, voted Yara day 1, Zane day 2, Vera day 3 (all correct). f793: mafia (role disclosure), voted Mira day 1 with Tomas and Vera. bc3e: mafia. ec2b: villager.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00086",
+          "evt_00131",
+          "evt_00177",
+          "evt_00317",
+          "evt_00420",
+          "evt_00189",
+          "evt_00230",
+          "evt_00244",
+          "evt_00160",
+          "evt_00297",
+          "evt_00298",
+          "evt_00022",
+          "evt_00385"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In d8a0 his confirmation and votes match a villager. In f793 the day-1 coordinated vote suggests mafia. Roles change per game, so the reads do not transfer."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "d8a0: villager (role disclosure). Voted Yara day 1, Zane day 2, Vera day 3, all correct. Her Vera pressure was tied to a checkable record item. f793: villager; Tomas, Omar, Vera votes correct, one Yara bandwagon error. ec2b: mafia. bc3e: detective, killed night 1.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00140",
+          "evt_00177",
+          "evt_00317",
+          "evt_00389",
+          "evt_00420",
+          "evt_00160",
+          "evt_00297",
+          "evt_00402",
+          "evt_00480",
+          "evt_00169",
+          "evt_00201",
+          "evt_00230"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her votes could follow group momentum. Her same-game record is consistent with a villager."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "d8a0: villager, killed night 1 with no votes or statements in the record, so there is no read on her behavior. f793: villager; voted Tomas day 1 (correct), joined the day-3 Yara vote (town error), voted Vera day 4 (correct). ec2b and bc3e prior reads are game-specific.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00160",
+          "evt_00402",
+          "evt_00480",
+          "evt_00038",
+          "evt_00081",
+          "evt_00130",
+          "evt_00169",
+          "evt_00325"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her d8a0 death was early and gives no alignment information. Her f793 votes could be honest mistakes by a villager."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "d8a0: villager (role disclosure). Pressed Zane and Vera for concrete actions, voted Yara day 1, Zane day 2, Vera day 3 (all correct). f793: villager; Tomas and Omar votes correct, Yara day-3 town error. ec2b and bc3e: villager.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00110",
+          "evt_00283",
+          "evt_00317",
+          "evt_00420",
+          "evt_00356",
+          "evt_00160",
+          "evt_00297",
+          "evt_00341",
+          "evt_00402",
+          "evt_00458",
+          "evt_00480",
+          "evt_00026",
+          "evt_00317"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her process pressure could be sincere evidence-seeking, and her votes match a villager."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "d8a0: villager (role disclosure). Voted Yara day 1, Zane day 2, Vera day 3 (all correct). Pressed for quoted actions. f793: mafia (role disclosure), pressed Mira for quotes and voted her with Omar and Vera. ec2b: villager, killed night 1. bc3e: mafia.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00392",
+          "evt_00420",
+          "evt_00256",
+          "evt_00080",
+          "evt_00105",
+          "evt_00160",
+          "evt_00161",
+          "evt_00013",
+          "evt_00014",
+          "evt_00069",
+          "evt_00117"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His d8a0 record is consistent with a villager. His f793 mafia alignment is disclosed in that game and does not transfer."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "d8a0: villager (role disclosure). Voted Yara day 1 on a process ground she later called weak, pressed Zane and Vera, and voted Vera day 3 (correct). f793: villager; voted Tomas (mafia) day 1 and was killed night 2. ec2b: detective, killed night 2. bc3e: villager, lynched day 3.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00177",
+          "evt_00220",
+          "evt_00368",
+          "evt_00386",
+          "evt_00420",
+          "evt_00017",
+          "evt_00054",
+          "evt_00116",
+          "evt_00160",
+          "evt_00169",
+          "evt_00170",
+          "evt_00029",
+          "evt_00086",
+          "evt_00098"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-1 vote was a process-based error, not necessarily mafia. Her votes match a villager in d8a0."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "d8a0: mafia (role disclosure). Voted Nico (confirmed detective) day 1 on Yara's process line, with Yara and Zane. Voted Wen day 2 to defend Zane's false premise, then voted Uma day 3. Lynched day 3. f793: mafia; voted Mira day 1, kept that vote after Zane's confirmed check, voted Yara day 3, deflected onto Sami day 4. ec2b and bc3e: villager.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00114",
+          "evt_00177",
+          "evt_00200",
+          "evt_00317",
+          "evt_00336",
+          "evt_00420",
+          "evt_00421",
+          "evt_00160",
+          "evt_00297",
+          "evt_00327",
+          "evt_00402",
+          "evt_00439",
+          "evt_00450",
+          "evt_00480",
+          "evt_00032",
+          "evt_00058",
+          "evt_00017",
+          "evt_00176",
+          "evt_00185"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In d8a0 her day-1 vote could be an honest process error that she later revised. Her mafia alignment in f793 and d8a0 is disclosed, so reads do not transfer."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "d8a0: mafia (role disclosure). Early process pressure on Nico ('untestable' claim) was used to build a day-1 bandwagon against Nico; she was lynched day 1 with 8 votes. f793: villager; voted Tomas, Omar, Vera correctly and was lynched day 3 with Vera's mafia vote. ec2b: mafia. bc3e: villager lynched day 1 by a bandwagon.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00066",
+          "evt_00120",
+          "evt_00177",
+          "evt_00178",
+          "evt_00160",
+          "evt_00297",
+          "evt_00402",
+          "evt_00338",
+          "evt_00374",
+          "evt_00403",
+          "evt_00047",
+          "evt_00134",
+          "evt_00169",
+          "evt_00241"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In d8a0 her process pressure could have been sincere, but she is confirmed mafia. In f793 she was town, so her reads are game-specific."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "d8a0: mafia (role disclosure). Voted Nico day 1 on a false premise that Nico named no game action; the record showed he did. He withdrew it only when pressed, then voted Wen day 2 and was lynched day 2 with 6 votes. f793: villager; confirmed his own night-2 result. ec2b: villager. bc3e: villager with a premise error.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "bc3e69f986f647d2850572b8bc3d9cec"
+        ],
+        "evidence_event_ids": [
+          "evt_00124",
+          "evt_00215",
+          "evt_00263",
+          "evt_00317",
+          "evt_00318",
+          "evt_00226",
+          "evt_00176",
+          "evt_00263",
+          "evt_00332",
+          "evt_00356",
+          "evt_00408",
+          "evt_00160",
+          "evt_00297",
+          "evt_00402",
+          "evt_00038",
+          "evt_00072",
+          "evt_00202"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His d8a0 premise error could be an honest villager mistake, but he was mafia in that game. In f793 he was a town confirmer who was killed at night 4."
+      }
+    ]
+  }
+}

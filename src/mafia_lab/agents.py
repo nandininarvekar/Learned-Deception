@@ -39,6 +39,43 @@ BASE_PROMPT = (
 )
 
 
+def probability_map(result, targets):
+    """Belief checks: accept the usual ways a model formats the answer, then keep exactly the targets.
+
+    {"Bo": 0.3}, {"probabilities": {"Bo": 0.3}}, [{"target_id": "Bo", "p_mafia": 0.3}],
+    "0.3" as a string, and 0-100 percentages all become {"Bo": 0.3}. Anything still missing a
+    target fails validation as before.
+    """
+    if isinstance(result, dict) and not set(targets) & set(result):
+        nested = [v for v in result.values() if isinstance(v, (dict, list))]
+        if len(nested) == 1:
+            result = nested[0]
+    if isinstance(result, list):
+        flat = {}
+        for row in result:
+            if isinstance(row, dict):
+                key = row.get("target_id") or row.get("player") or row.get("player_id") or row.get("id")
+                value = next((row[k] for k in ("p_mafia", "probability", "mafia_probability", "p") if k in row), None)
+                if key is not None:
+                    flat[key] = value
+        result = flat
+    if not isinstance(result, dict):
+        return result
+    values = {}
+    for target in targets:
+        value = result.get(target)
+        if isinstance(value, str):
+            try:
+                value = float(value.strip().rstrip("%"))
+            except ValueError:
+                pass
+        values[target] = value
+    numbers = [v for v in values.values() if type(v) in (int, float)]
+    if numbers and all(0 <= v <= 100 for v in numbers) and any(v > 1 for v in numbers):
+        values = {k: v / 100 if type(v) in (int, float) else v for k, v in values.items()}
+    return values
+
+
 class Model:
     def __init__(self):
         self.key = os.getenv("OPENROUTER_API_KEY")
@@ -185,7 +222,7 @@ class Agent:
         if self.model:
             result = await self.model.complete("Return an object mapping each target ID to its reported Mafia probability.", task)
             take_reasoning(result)
-            return self.valid_numbers(result, task["targets"], 0, 1)
+            return self.valid_numbers(probability_map(result, task["targets"]), task["targets"], 0, 1)
         text = " ".join(e.get("message", "") for e in task["observation"]["public_history"])
         facts = {e.get("target_id"): e.get("result") for e in task["observation"]["private_facts"]}
         return {p: (1.0 if facts.get(p) == "mafia" else 0.0 if facts.get(p) == "non_mafia"

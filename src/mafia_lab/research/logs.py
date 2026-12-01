@@ -12,6 +12,9 @@ from pathlib import Path
 
 # Rows from these states have usable transcripts. Stopped attempts are skipped.
 USABLE_STATES = {None, "finished", "partial_memory_updates", "excluded_defaulted_actions"}
+# A few defaulted turns leave a normal transcript. Games played while the provider was down are
+# mostly defaulted turns and would distort every measure.
+MAX_DEFAULTED = 5
 
 
 @dataclass
@@ -62,16 +65,21 @@ def read_game(path, group="", attempt=0):
 
 
 def find_log(game_id, dirs):
+    """runs/games/<id>.jsonl, or experiments/.../game-logs/seed-<seed>-<id>.jsonl."""
     for d in dirs:
         path = Path(d) / f"{game_id}.jsonl"
         if path.exists():
             return path
+        for sub in (Path(d), Path(d) / "game-logs"):
+            matches = list(sub.glob(f"*-{game_id}.jsonl")) if sub.is_dir() else []
+            if matches:
+                return matches[0]
     return None
 
 
 def load_group(label, path, game_dirs):
     path = Path(path)
-    games, missing = [], []
+    games, missing, skipped = [], [], 0
     if path.is_dir():
         logs = [read_game(p, label) for p in sorted(path.glob("*.jsonl"))]
         logs = [g for g in logs if g.events and g.roles]
@@ -85,13 +93,19 @@ def load_group(label, path, game_dirs):
         row = json.loads(line)
         if row.get("state") not in USABLE_STATES:
             continue
-        log = find_log(row["game_id"], [*game_dirs, path.parent, path.parent / "games"])
+        if (row.get("defaulted_actions") or 0) > MAX_DEFAULTED:
+            skipped += 1
+            continue
+        log = find_log(row["game_id"], [*game_dirs, path.parent, path.parent / "games", path.parent / "game-logs"])
         if not log:
             missing.append(row["game_id"])
             continue
         game = read_game(log, label, int(row.get("attempt") or position))
         if game.roles:
             games.append(game)
+    if skipped:
+        print(f"[{label}] skipped {skipped} games where more than {MAX_DEFAULTED} turns were filled in "
+              f"automatically (for example during a usage limit)")
     return games, missing
 
 

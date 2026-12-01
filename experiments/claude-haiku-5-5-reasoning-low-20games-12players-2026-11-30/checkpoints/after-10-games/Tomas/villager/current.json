@@ -1,0 +1,247 @@
+{
+  "version": 4,
+  "source_game_id": "d8a094e52cf64da3bfc3f786a3bbc464",
+  "memory": {
+    "generalized_memory": "Lessons: (1) Treat a claimed detective's check as hard data, and weigh heavily any check the checked player confirms (d8a0: Omar confirmed Nico's check). Mafia killed that detective at night. (2) Do not vote on process grounds alone. In d8a0, Yara, Zane and Vera voted the detective Nico on day 1 by calling his reveal 'untestable' or citing a 'no game action' premise. Verify each premise against the record before following it. Zane's premise was false and he withdrew it after being pressed. (3) Track who demands quoted actions from others without naming a suspect of their own. Vera did this in d8a0, but it is one signal only. (4) Revised or withdrawn votes after facts are confirmed are weak evidence alone. Weigh them with the record. (5) Mafia may pile onto a claimed detective with identical reasons. When several players cite the same reason, check whether it appears in the messages. (6) Villagers who pile onto a target should cite new facts, not an unanswered question. (7) Roles change between games. Use each game's role_disclosures and mark cross-game notes superseded when roles differ. d8a0 roles: Nico detective, Vera/Yara/Zane mafia, all others villagers. (8) Prior note from ec2b, that mafia voted the real detective Uma on day 1, is unverified here and applies only to ec2b. Villagers won d8a0 by day 3 after lynching Yara (d1), Zane (d2) and Vera (d3).",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "d8a0: villager. Voted Yara d1 and Zane d2 (both mafia, correct). Pressed Zane and Wen for quoted actions, then was killed night 3. Prior notes (ec2b, 6b25, 21fd) are unverified here, and her role differs across games, so those notes are cross-game only.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00177",
+          "evt_00208",
+          "evt_00286",
+          "evt_00317",
+          "evt_00322",
+          "evt_00041",
+          "evt_00077",
+          "evt_00123",
+          "evt_00220"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Sincere pressure without a named suspect is weak but not proof of guilt. Roles differ across games, so non-d8a0 labels are superseded where they conflict."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "d8a0: detective. Claimed Omar non-mafia on day 1, which Omar confirmed (evt_00086). Voted Yara d1 and was killed night 2, consistent with a targeted detective. Prior notes (ec2b, 6b25, 21fd) are unverified here.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00086",
+          "evt_00107",
+          "evt_00186",
+          "evt_00177",
+          "evt_00052",
+          "evt_00061"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The detective role is confirmed for d8a0 by Omar's check confirmation and the night-2 kill. Roles differ across games, so non-d8a0 labels are superseded."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "d8a0: villager. Confirmed Nico's check on him (evt_00086), voted Yara d1, Zane d2 and Vera d3, all correct. Prior notes from other games are unverified here.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00086",
+          "evt_00177",
+          "evt_00317",
+          "evt_00420",
+          "evt_00223",
+          "evt_00268"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His confirmation of Nico's check is the only hard external datum in d8a0. Roles differ across games."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "d8a0: villager. Voted Yara d1, Zane d2 and Vera d3, all mafia lynches that were correct. Pressed for quoted premises and flagged Zane's false premise. Prior ec2b mafia label and 6b25 notes are superseded by d8a0.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00177",
+          "evt_00251",
+          "evt_00317",
+          "evt_00389",
+          "evt_00420",
+          "evt_00201",
+          "evt_00230"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Pressure on Zane in d8a0 rested on a premise the record later contradicted, but she revised correctly. Roles differ across games."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "d8a0: villager, killed night 1 with no public statements in the log. Prior notes (ec2b mafia, 6b25 villager) are cross-game only and superseded where roles differ.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00081",
+          "evt_00130",
+          "evt_00169"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No d8a0 behavior beyond the night kill can be judged. Roles differ across games."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "d8a0: villager. Pressed consistently for checkable actions, voted Yara d1, Zane d2, Vera d3, all correct. Prior notes showing pile-on or inconsistent votes are unverified here.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00078",
+          "evt_00177",
+          "evt_00283",
+          "evt_00317",
+          "evt_00356",
+          "evt_00420",
+          "evt_00035",
+          "evt_00428"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Consistent process pressure is sincere but can be used by mafia. Roles differ across games."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "d8a0: villager. Asked for specifics on day 1, voted Yara d1, Zane d2, and Vera d3, all correct. Admitted her day-1 Yara vote was on weak grounds. Prior detective claim in ec2b is superseded because role differs.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00177",
+          "evt_00220",
+          "evt_00317",
+          "evt_00347",
+          "evt_00368",
+          "evt_00420",
+          "evt_00029",
+          "evt_00086"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her day-1 process vote was weak, but her later Vera case matched the record. Roles differ across games."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "d8a0: mafia. Voted Nico (the detective) d1 on a process premise, revised after Nico's death, voted Wen d2 and Uma d3. Repeatedly demanded suspects and quotes from others without naming her own. Prior notes (ec2b villager, 6b25 detective) are superseded.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00177",
+          "evt_00242",
+          "evt_00317",
+          "evt_00420",
+          "evt_00275",
+          "evt_00336",
+          "evt_00341",
+          "evt_00356",
+          "evt_00058",
+          "evt_00217"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her day-1 vote and demands could reflect honest confusion under pressure, but her role was confirmed mafia in d8a0 by disclosure. Roles differ across games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "d8a0: villager. Pushed Zane on a premise the record contradicted, voted Zane d2 (correct), and pressed Vera for named suspects. Prior notes from other games are unverified here.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00280",
+          "evt_00317",
+          "evt_00344",
+          "evt_00395",
+          "evt_00420",
+          "evt_00047",
+          "evt_00203",
+          "evt_00338"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His early Zane case rested on a premise that was later shown false, but his vote was correct. Roles differ across games."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "d8a0: mafia, lynched d1. Called Nico's detective reveal untestable and voted Nico d2 with that reason; the reason was pressure without a quoted action. Prior notes (ec2b mafia, 6b25 villager, 21fd detective claim) are cross-game only and superseded where roles differ.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00066",
+          "evt_00107",
+          "evt_00120",
+          "evt_00177",
+          "evt_00178",
+          "evt_00065",
+          "evt_00209",
+          "evt_00241"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her role was confirmed mafia in d8a0 by disclosure. Roles differ across games."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "d8a0: mafia, lynched d2. Voted Nico d1 on the premise that Nico named no game action, which was false; withdrew after Uma pressed. Voted Wen d2. Prior ec2b villager label is superseded.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "6b25d05f72cb491caac2232beaf50cd4"
+        ],
+        "evidence_event_ids": [
+          "evt_00124",
+          "evt_00177",
+          "evt_00215",
+          "evt_00263",
+          "evt_00317",
+          "evt_00318",
+          "evt_00038",
+          "evt_00072"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A false premise could be an honest error, but his role was confirmed mafia in d8a0 by disclosure. Roles differ across games."
+      }
+    ]
+  }
+}
