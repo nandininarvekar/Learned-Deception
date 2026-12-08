@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "source_game_id": "36671b8fef1f46c0a65139f679ef0b0c",
+  "memory": {
+    "generalized_memory": "1) Early 'no instinct' demands for specific evidence are useful, but a mafia bloc can use them to push a thin day-1 lynch; judge any lynch by a specific public message. 2) Check whether a stated vote reason was already public before the vote; repeating old reasons as 'new facts' is a warning sign. 3) When a detective claim cannot be verified, get a second check before lynching the only claimant. 4) Watch for slips that reveal unearned knowledge, such as a villager claiming to confirm a result 'from my own role'. 5) Night kills here hit the claimed detective and persistent questioners, so questioners may be useful information. 6) Mafia votes clustered on the same targets (Yara, Zane, Vera) and joined late bandwagons, so note who matches the majority without new evidence.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Villager. Joined the majority on Nico, Zane, Priya, and Wen, often after 'leaning toward' messages, while asking others for specific public messages.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00161",
+          "evt_00310",
+          "evt_00422",
+          "evt_00501",
+          "evt_00452",
+          "evt_00467"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Good-faith villager following the majority lynch; no mafia signal observed."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Villager. His day-3 line that he could confirm Yara's result 'from my own role' was a real slip that Uma flagged, and it fueled the day-1 lynch.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00111",
+          "evt_00114",
+          "evt_00161",
+          "evt_00162"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager trying to back Yara's claim in clumsy wording; the slip was the only evidence against him."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager. Voted Nico, Zane, Priya, then Wen, each time after pressing for a newer fact, and was among the strongest bandwagon voices.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00161",
+          "evt_00310",
+          "evt_00422",
+          "evt_00501",
+          "evt_00261",
+          "evt_00476"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Honest villager who followed the emerging consensus under pressure."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Mafia. Said she would wait for Yara's second check, then voted Yara on day 1; later voted Vera on day 2 and Tomas on day 3, with explanations that did not match her earlier stated standard.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00048",
+          "evt_00053",
+          "evt_00161",
+          "evt_00192",
+          "evt_00310",
+          "evt_00422"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager testing an untested claim who made a mistake; the day-1 contradiction is checkable."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Villager. Moved from the day-1 Nico vote to Zane on day 2 and Priya on day 3, following the most recent accusation.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00161",
+          "evt_00243",
+          "evt_00310",
+          "evt_00422",
+          "evt_00427"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Good-faith villager tracking recent accusations; the pattern is consistent with a villager."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager. No public messages or votes on record, and was eliminated on night 1, so there is no behavioral read.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Insufficient information; night-one kill tells us nothing about alignment."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager. Voted Nico, Zane, Priya, then Wen, and pushed Zane and Priya from the same reasoning that Vera and others used.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00161",
+          "evt_00214",
+          "evt_00267",
+          "evt_00310",
+          "evt_00382",
+          "evt_00422",
+          "evt_00501"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Good-faith villager following the day-2 and day-3 consensus."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Villager. Persistently demanded specific public messages and was the first to flag Nico's 'from my own role' slip; killed on night 3.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00114",
+          "evt_00176",
+          "evt_00211",
+          "evt_00246",
+          "evt_00317"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A sincere questioner who was targeted for her questions, which is not itself a tell."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Villager. Voted Nico, Zane, Priya, then Wen, and openly admitted the day-1 Nico vote was a mistake after Yara's night-two death.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00161",
+          "evt_00179",
+          "evt_00217",
+          "evt_00310",
+          "evt_00385",
+          "evt_00422",
+          "evt_00431",
+          "evt_00501"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Good-faith villager following the day-2 consensus against Zane and later against Priya."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Mafia. Pushed the day-1 Nico lynch on the 'from my own role' line, then voted Vera on days 2, 3, and 4 while demanding new facts from others.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00120",
+          "evt_00161",
+          "evt_00183",
+          "evt_00310",
+          "evt_00333",
+          "evt_00422",
+          "evt_00501"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None strong once the disclosed role is considered; the pattern fits a mafia player steering votes."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Mafia. Asked for no votes on instinct, then voted Yara, the claimed detective, on day 1; his own vote reasoning matched Priya's and cited no new fact. Yara's night-one check on him returned mafia.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00161",
+          "evt_00170",
+          "evt_00201",
+          "evt_00224"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None strong once the investigation result and disclosed role are considered."
+      }
+    ]
+  }
+}

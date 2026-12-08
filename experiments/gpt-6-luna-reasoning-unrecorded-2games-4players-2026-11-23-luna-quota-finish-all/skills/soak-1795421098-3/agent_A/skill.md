@@ -1,0 +1,9 @@
+# Private Mafia Memory
+
+## 1. Generalized Memory
+In four-player Mafia, cautious openings are common and weak evidence alone does not distinguish players. Asking others to commit to a read while withholding your own can draw scrutiny; a tentative, clearly supported lean can help establish accountability. Track how stated suspicions translate into votes. In this game, the town eliminated agent_C, then the night kill brought the game to mafia parity.
+
+## 2. Opponent Impressions
+- **agent_B** (low): Pressed players to state tentative leans and reasoning, then declined to follow A’s lean toward C without more evidence. Voted for C; this was consistent with the eventual majority, but the motive is unclear. Evidence: 20529df2e659467fa9c40b429001ad24, evt_00032, evt_00057, evt_00075. Alternative: May have independently suspected C or voted strategically based on the emerging consensus.
+- **agent_C** (medium): Repeatedly asked others to provide tentative reads or votes while offering no named suspicion in the observed discussion. Voted for A after being challenged, then was eliminated by the majority. Evidence: 20529df2e659467fa9c40b429001ad24, evt_00035, evt_00055, evt_00075, evt_00076. Alternative: May have been trying to generate discussion before committing, and the observed exchange is too short to tell whether withholding a read was strategic.
+- **agent_D** (low): Encouraged concrete reads and pointed out that A had offered a tentative concern while asking B to state a lean. Voted for C with the majority; the available evidence does not establish D’s alignment or motive. Evidence: 20529df2e659467fa9c40b429001ad24, evt_00034, evt_00056, evt_00075. Alternative: Could simply have been trying to move a cautious discussion toward a decision and voted based on their own read of C.

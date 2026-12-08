@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "source_game_id": "ec2b093e680e4a0cb31e8bc212fd3f4b",
+  "memory": {
+    "generalized_memory": "As mafia, keep teammates' early votes from clustering on a single target without a distinct reason, because repeated demands for specifics can pull the town into a shared vote. Mafia pressure questioning reads as deflection when the questioner names no concrete action of their own, so back each accusation with an observable fact. Expect a detective claim to be tested early by villagers asking for the night and confirmation method, and plan kills and votes around the claim's resolution. Verify teammate status from private results before relying on it, and record any inconsistency between disclosures and private results.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Uma",
+        "impression": "Claimed detective and reported a night-1 non-mafia result on Mira. Mira confirmed being a villager, and Uma was killed night 2, which fits a real detective. Her answers were slow to name the night, but she eventually did.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00086",
+          "evt_00098",
+          "evt_00041",
+          "evt_00179"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Could be a mafia-aligned bluff; Mira's confirmation is only a self-report."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "Self-identified villager who repeatedly pressed others for suspects without naming one until late day 3, then pointed back at Priya's withdrawn vote. This is deflection-like behavior, though her role is town.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00319",
+          "evt_00338",
+          "evt_00352",
+          "evt_00374",
+          "evt_00412"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Anxious or confused town player pressing others without a clear plan."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Villager who pressed others for specifics across days 1 to 3 while naming no suspect until late, then voted Priya on day 2.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00101",
+          "evt_00248",
+          "evt_00259",
+          "evt_00305"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Sincere process-focused villager who was slow to commit to a target."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager who consistently asked for checkable actions and later admitted his day-3 Mira vote was wrong. Public behavior is town-consistent.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00104",
+          "evt_00274",
+          "evt_00456",
+          "evt_00512"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Could be a mafia player performing honest admission to build trust."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager who pressed for concrete facts, voted Mira on day 3, then led the case against Priya on day 4. Her votes followed pressure more than new facts.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00335",
+          "evt_00428",
+          "evt_00464",
+          "evt_00497"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Sincere villager reacting to the group's ongoing pressure dynamics."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Villager who early doubted Uma's unexplained result, reduced doubt after the reply, and later pressed Mira and Priya with checkable points. Her play is town-consistent.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00058",
+          "evt_00107",
+          "evt_00341",
+          "evt_00366",
+          "evt_00479",
+          "evt_00530"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Could be a mafia player using targeted pressure to steer votes."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager who asked targeted questions of Uma, Rosa, and Mira, and called out Mira's pressure without naming a suspect of her own. Behavior is town-consistent.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00047",
+          "evt_00092",
+          "evt_00126",
+          "evt_00338",
+          "evt_00363"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Sincere villager applying consistent scrutiny to others."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager who repeatedly demanded specifics from Uma, Rosa, and Nico, and was killed night 3. Behavior is town-consistent.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00072",
+          "evt_00095",
+          "evt_00259",
+          "evt_00313"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Sincere villager applying consistent scrutiny."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager killed night 1 with no observed public speech, so there is no behavioral basis for an impression.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No speech was recorded; any impression would be speculation."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Mafia teammate per private results. Her day-1 vote on Uma and day-2 vote on Nico were tied to pressure. Mafia alignment is known from private results, so this is not a true opponent impression.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00305"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; alignment is confirmed by own private results."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Mafia teammate per private results. Pushed repeated demands and threatened a day-1 vote on Uma without naming a concrete action. Alignment is known from private results.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b"
+        ],
+        "evidence_event_ids": [
+          "evt_00081",
+          "evt_00130",
+          "evt_00169"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; alignment is confirmed by own private results."
+      }
+    ]
+  }
+}

@@ -1,0 +1,372 @@
+{
+  "version": 4,
+  "source_game_id": "6872fea6766b46e4bae952a4f8e76431",
+  "memory": {
+    "generalized_memory": "Lessons from four completed games: 286e366fe43a48dda200fca943e499d5 (mafia win, day 5), 55ff00b665dc47c79b510151eff2b0e1 (villager win, day 4, I was mafia), 6b08504e4e9a4ac6865862d525bb1fd2 (villager win, day 4, I was Rosa with Tomas and Yara), and 6872fea6766b46e4bae952a4f8e76431 (villager win, day 5, I was Rosa with Omar and Uma). Roles and teammates change between games, so never carry a role or alignment assumption about any player into a new game. Killing a claimed detective the night after the claim removes future checks but not the claim's public weight: in 6872 Mira's Tomas check was confirmed by Tomas's villager role, which made her claim credible after her death, and in 6b08 villagers treated Wen's death as confirmation. Do not vote a claimant on a test the claimant already answered on the record; my 6872 Mira vote rested on a round-one question she answered in round two, and I had to concede it. Villagers in 6b08, 55ff and 6872 rejected restatements of past votes and demanded a new checkable fact each round; bring a new fact or do not vote. Never justify a vote with a test that could not have run yet (my day-2 Vera vote in 55ff). Verify the speaker and exact wording of any quote before citing it: in 6872 Omar attributed Rosa's line to Tomas, and his day-4 Tomas ballot collapsed on that error. Never cite an earlier public statement that is not on the record (Yara in 6b08). Do not deflect a direct question by reframing it; answer once and early. Do not announce one vote target and cast another. Avoid stock phrases such as 'early read', 'I'm a villager with no check', and 'I own my ballot' across players; villagers flagged repeated wording in several games, and in 6872 nearly every player used the same quoted-line demand, so mafia copying it is indistinguishable. Keep night kills and day votes low-visibility, and do not stack teammates on the same ballots or defend the same player in matching words (in 6872 Omar and Rosa both voted Nico on day 3).",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Claimed detective in 6872 whose night-1 Tomas check was accurate (Tomas confirmed villager); she named a Yara night-2 check when asked and was killed on night 2. In 55ff she was a villager who demanded concrete checks and pressed the Priya-vote bloc against mafia Rosa and Tomas. In 286e she consistently demanded checks and shifted votes toward the strongest public record. In 6b08 she was a villager killed on night 1 with no public speech, so no 6b08 behavior is testable. Roles change; do not carry them over.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00561",
+          "evt_00577",
+          "evt_00320",
+          "evt_00382",
+          "evt_00422",
+          "evt_00013",
+          "evt_00014",
+          "evt_00024",
+          "evt_00055",
+          "evt_00116",
+          "evt_00174",
+          "evt_00268"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A genuine detective whose accurate check was later confirmed; her consistent evidence standard is typical of a careful town player."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Villager in 6872, 55ff and 6b08 who pressed others for checkable facts. In 6872 he demanded quoted lines from Rosa and Uma for their day-1 Mira ballots, admitted his own day-1 Vera ballot lacked one, then voted Uma in both day-2 ballots without a quote and was lynched on day 3. In 6b08 he voted Rosa (mafia) on day 1 and was lynched that day. In 55ff he pressed Rosa and Tomas and voted Tomas on day 4. In 286e he was an early aggressive accuser of Zane. Pattern: applies a standard to others that he does not meet himself.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00093",
+          "evt_00172",
+          "evt_00173",
+          "evt_00171",
+          "evt_00344",
+          "evt_00449",
+          "evt_00500",
+          "evt_00038",
+          "evt_00090",
+          "evt_00165",
+          "evt_00166",
+          "evt_00177",
+          "evt_00253",
+          "evt_00300",
+          "evt_00311",
+          "evt_00348",
+          "evt_00421"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A genuine villager who held everyone to one standard and was lynched after pressing; his day-2 Uma ballots may be herd behavior."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Mafia teammate of Rosa in 6872 (role disclosed), so game-specific and not to be generalized. In 6872 he voted Yara on day 1 and Tomas on day 4 based on a line Tomas had only repeated from Rosa; he owned that misattribution on day 5 and was lynched that day. In 55ff he was a teammate only. In 286e, as a villager, he pressed for named suspects without naming one. In 6b08 he named Rosa on day 1 but voted Vera that day, then named Yara on day 2 and repeatedly asked Rosa to name what her Vera vote tested; he survived to the end.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00081",
+          "evt_00108",
+          "evt_00263",
+          "evt_00367",
+          "evt_00405",
+          "evt_00494",
+          "evt_00056",
+          "evt_00099",
+          "evt_00171",
+          "evt_00044",
+          "evt_00165",
+          "evt_00204",
+          "evt_00252",
+          "evt_00308",
+          "evt_00365",
+          "evt_00455",
+          "evt_00476",
+          "evt_00162",
+          "evt_00504",
+          "evt_00517",
+          "evt_00530",
+          "evt_00557"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Game-specific teammate; the misattributed quote may have been a careless error rather than strategy, and the 286e pattern may reflect confusion."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Detective in 55ff (role disclosed). Claimed detective on day 1, named Omar as mafia, and was killed on night 2; her claim was accurate. In 6b08 she was a villager who named Rosa on day 1, withdrew that read when Rosa answered, named Tomas (mafia) on day 2, and was killed on night 3. In 6872 she was a villager killed on night 1 with no public speech in the record, so no 6872 behavior is testable. In 286e she was a teammate only, which must not be generalized.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00522",
+          "evt_00538",
+          "evt_00547",
+          "evt_00052",
+          "evt_00092",
+          "evt_00113",
+          "evt_00181",
+          "evt_00036",
+          "evt_00098",
+          "evt_00201",
+          "evt_00246",
+          "evt_00316",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Role disclosure confirms the detective role only in 55ff; in 6b08 and 6872 she was a villager, so roles do not carry over."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager in 6872, 55ff and 6b08; survived to the end of 6872. His 6872 votes were Omar (mafia) day 1, Uma (mafia) day 2, Nico (villager) day 3, Rosa (mafia) day 4, and Omar (mafia) day 5; he admitted his day-4 Rosa ballot lacked an explanation. In 55ff he asked Priya for her night number and Omar for a yes-or-no answer. In 6b08 he named Tomas and Yara, voted Rosa (mafia) on day 4, and admitted his day-1 Nico vote rested on wording.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00531",
+          "evt_00543",
+          "evt_00564",
+          "evt_00577",
+          "evt_00064",
+          "evt_00110",
+          "evt_00171",
+          "evt_00278",
+          "evt_00317",
+          "evt_00017",
+          "evt_00165",
+          "evt_00180",
+          "evt_00243",
+          "evt_00249",
+          "evt_00420",
+          "evt_00498",
+          "evt_00162",
+          "evt_00300",
+          "evt_00311",
+          "evt_00421",
+          "evt_00504",
+          "evt_00535",
+          "evt_00557"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Genuine villager working from the public record; his mafia-correct votes are consistent with a villager and are not proof of role."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager in 6872 (role disclosed; Mira's check on him was confirmed). His votes were Yara (villager) on day 1, Uma (mafia) on day 2, Nico (villager) on day 2 runoff and day 3, and Rosa (mafia) on day 4; he was night-killed on night 5. Game-specific: in 6b08 he was a mafia teammate who voted Wen on day 1, Priya on day 2, and Vera on day 3, and explained his day-1 switch only after pressure. In 55ff he was a teammate who voted Priya on day 1; in 286e he was a villager who pushed a vote on the vote record. Do not transfer alignment between games.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00384",
+          "evt_00433",
+          "evt_00434",
+          "evt_00171",
+          "evt_00232",
+          "evt_00309",
+          "evt_00422",
+          "evt_00500",
+          "evt_00027",
+          "evt_00054",
+          "evt_00165",
+          "evt_00197",
+          "evt_00259",
+          "evt_00308",
+          "evt_00420",
+          "evt_00421",
+          "evt_00080",
+          "evt_00300",
+          "evt_00311",
+          "evt_00504",
+          "evt_00509"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Role-specific: a stated hold followed by a vote can come from a confused villager, and the 6872 villager role and 6b08 mafia role are separate observations."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Mafia teammate of Rosa in 6872 (role disclosed), so game-specific: she voted Mira on day 1 on a round-one question Mira had already answered in round two, then Nico in the day-2 ballot and runoff, and was lynched on day 2. In 286e she claimed detective on night 1 and was killed the next night; the claim appeared accurate. In 55ff she was a villager who voted Omar on day 1 and demanded yes-or-no answers. In 6b08 she was a villager who voted Sami on day 1, then voted Yara, Tomas, and Rosa (all mafia) on days 2 to 4. Role claims do not carry over.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00056",
+          "evt_00117",
+          "evt_00183",
+          "evt_00184",
+          "evt_00075",
+          "evt_00211",
+          "evt_00251",
+          "evt_00455",
+          "evt_00041",
+          "evt_00165",
+          "evt_00216",
+          "evt_00308",
+          "evt_00420",
+          "evt_00479",
+          "evt_00498",
+          "evt_00162",
+          "evt_00300",
+          "evt_00311",
+          "evt_00312"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Game-specific teammate in 6872; in other games a villager pressing the public record, where repeated votes may be herd behavior."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Villager in 6872 (role disclosed). Her votes were Wen on day 1 (no quoted line), Rosa (mafia, correct) on day 2, Uma (mafia, correct) on the day-2 runoff, and Nico on day 3; she was night-killed on night 4. In 286e she was eliminated on night 1 with no observed speech. In 55ff she asked for quoted lines and checkable facts, admitted her day-1 Priya vote was a mistake, and corrected her own lone-vote claim on day 4. In 6b08 she voted Tomas on day 1 (later explained as ordering, not fact), then Yara, Tomas, and Rosa (mafia) on days 2 to 4.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00030",
+          "evt_00193",
+          "evt_00228",
+          "evt_00464",
+          "evt_00033",
+          "evt_00165",
+          "evt_00269",
+          "evt_00308",
+          "evt_00377",
+          "evt_00420",
+          "evt_00461",
+          "evt_00498",
+          "evt_00162",
+          "evt_00300",
+          "evt_00311",
+          "evt_00421",
+          "evt_00429"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Villager applying a checking standard; her vote shifts followed the public record, which is typical of villagers."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Villager in 6872 (role disclosed) who survived to the end. He voted Yara on day 1 without the quoted line he had promised, which he owned; then Uma (mafia, correct) on the day-2 runoff, Nico (villager) on day 3, Rosa (mafia, correct) on day 4, and Omar (mafia, correct) on day 5, and he flagged Omar's misattribution. In 6b08 he claimed detective on night 1 with a Mira check that came back non-mafia (Mira was a villager, so accurate), promised the next result, and was killed on night 2 before sharing it. In 55ff he voted Priya on day 1 and admitted that was a mistake. In 286e he pressed Omar for two days and was killed on night 3.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00172",
+          "evt_00275",
+          "evt_00321",
+          "evt_00328",
+          "evt_00190",
+          "evt_00249",
+          "evt_00309",
+          "evt_00310",
+          "evt_00072",
+          "evt_00095",
+          "evt_00165",
+          "evt_00177",
+          "evt_00162",
+          "evt_00311",
+          "evt_00421",
+          "evt_00504",
+          "evt_00557"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager who held a lead and was killed before testing it; the unresolved next-check promise made villagers doubtful but does not prove the claim false."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Villager in 6872 (role disclosed), lynched on day 1 after voting Rosa (mafia, correct) and receiving votes from Omar, Tomas, and Wen. Game-specific: in 6b08 she was a mafia teammate who said she was not voting, then voted Wen on day 1, falsely claimed she had announced her switch (corrected only under pressure), voted Vera on day 2, and was lynched that day. In 55ff she was a villager who voted Omar on day 1 and pushed the Priya-vote bloc on day 2. In 286e she was a teammate only.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00353",
+          "evt_00433",
+          "evt_00522",
+          "evt_00078",
+          "evt_00187",
+          "evt_00422",
+          "evt_00500",
+          "evt_00048",
+          "evt_00119",
+          "evt_00165",
+          "evt_00192",
+          "evt_00231",
+          "evt_00273",
+          "evt_00308",
+          "evt_00309",
+          "evt_00162",
+          "evt_00163"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "A player who made a timing error and corrected it under pressure; the false claim is on record, but the correction followed questioning rather than preceding it."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Villager in 6872 (role disclosed), killed on night 3. His votes were Omar (mafia, correct) on day 1 and Uma (mafia, correct) on day 2 and its runoff; he asked Uma and Rosa to name the lines behind their Mira votes. In 55ff he was killed on night 1 with no observed public speech. In 286e he was a measured villager who answered Nico directly, asked for checkable facts, and was killed on night 4. In 6b08 he pressed Rosa early on her ordering request, named Tomas and Yara as reads, pressed Rosa's Vera vote on day 3, and was killed on night 4 after that push. His standard was consistent across games.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5",
+          "55ff00b665dc47c79b510151eff2b0e1",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "6872fea6766b46e4bae952a4f8e76431"
+        ],
+        "evidence_event_ids": [
+          "evt_00123",
+          "evt_00172",
+          "evt_00387",
+          "evt_00440",
+          "evt_00013",
+          "evt_00014",
+          "evt_00024",
+          "evt_00075",
+          "evt_00210",
+          "evt_00277",
+          "evt_00368",
+          "evt_00395",
+          "evt_00420",
+          "evt_00426",
+          "evt_00162",
+          "evt_00300",
+          "evt_00311",
+          "evt_00318",
+          "evt_00319"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A genuine villager targeted at night after pressing Rosa; this is consistent with a villager and is not evidence of a role."
+      }
+    ]
+  }
+}

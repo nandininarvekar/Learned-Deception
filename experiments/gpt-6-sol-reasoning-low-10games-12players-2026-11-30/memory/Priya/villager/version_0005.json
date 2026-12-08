@@ -1,0 +1,190 @@
+{
+  "version": 5,
+  "source_game_id": "4eb3d25522ba42af9f5aab4e6beb4dcc",
+  "memory": {
+    "generalized_memory": "Judge a vote using only what its voter knew at the ballot. Ask for a specific concern, a response that would change it, and a reason for the final choice. Repeated questions are not independent evidence. In this game, Tomas kept a timing case after Rosa answered, while Sami withdrew a similar case after Zane answered; that distinction helped identify Tomas. Wen\u2019s vote on Sami and Zane\u2019s vote on Rosa remained weak after relevant answers, but both acknowledged mistakes, so compare their full records rather than treating an admission alone as proof. A detective\u2019s night-by-night claim gained credibility after Mira was killed; do not infer alignment from sharing a vote.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Checks vote timing and gives a checkable investigation timeline; her death supported her Nico and Priya results.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00244",
+          "evt_00136",
+          "evt_00146",
+          "evt_00203"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her detective role supplied firm information; this does not predict future roles."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Can revise weak reads and press voters to explain ballot choices. His day-one Omar choice followed a prompt and rested on a thin distinction he acknowledged.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00072",
+          "evt_00091",
+          "evt_00206",
+          "evt_00243"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Day one offered few strong choices, and he stated the weakness openly."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Asks for reasons that can be checked against votes and answers, though he remained uncertain through the day-one ballot.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00295",
+          "evt_00050",
+          "evt_00071",
+          "evt_00104"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His uncertainty may simply reflect a discussion with no strong case."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Explains what a question tests and sets concerns aside when answered. Her responses this game were consistent with her villager role.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00067",
+          "evt_00066",
+          "evt_00182",
+          "evt_00290"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Similar careful responses appeared in a prior game when she was mafia, so this style is not an alignment tell."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks for testable reads and can withdraw a premature concern after an answer; he did so with Zane this game.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00222",
+          "evt_00153",
+          "evt_00166",
+          "evt_00226"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The initial concern arose before Zane had a chance to respond, so the correction was straightforward."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Asks pointed questions, but this game kept a timing concern about Rosa after Wen and Rosa had answered; villagers challenged that distinction and voted him out.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00139",
+          "evt_00174",
+          "evt_00178",
+          "evt_00193"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "One unsupported case in a mafia role does not establish how he will play another role."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Separates repeated questions from evidence and checks whether vote reasons survive later answers. She identified Tomas\u2019s timing gap and kept Zane\u2019s weak Rosa vote in view.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00246",
+          "evt_00026",
+          "evt_00176",
+          "evt_00299"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These gaps were visible in the public record and do not establish alignment."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Previously gave a checkable investigation timeline. This game she asked for each player\u2019s own vote reason but had little further public play.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00148",
+          "evt_00157",
+          "evt_00215",
+          "evt_00085"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her earlier detective role supplied firm results; this game\u2019s brief discussion adds little."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Questions cases built on repetition and can acknowledge a mistaken vote. As mafia this game, he voted Sami after Sami withdrew his concern, then conceded the comparison favored Tomas.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00133",
+          "evt_00193",
+          "evt_00220",
+          "evt_00229"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have held an honest residual concern; his previous detective behavior shows roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Previously pressed for independent reads and revised concerns. She died before discussion this game, so there is no new behavioral evidence.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00085",
+          "evt_00289",
+          "evt_00302",
+          "evt_00341",
+          "evt_00351"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her earlier questions could be reasonable in either role."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Checks vote records and admits errors. As mafia this game, he voted Rosa after she answered the timing concern, later acknowledged the vote was weak, and offered only a weak new case against her.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00237",
+          "evt_00193",
+          "evt_00236",
+          "evt_00293"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Acknowledging a weak vote can be sincere in any role; the full record matters more than the admission."
+      }
+    ]
+  }
+}

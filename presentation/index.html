@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Learned Deception · Mafia Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Silkscreen&family=VT323&display=swap" rel="stylesheet" />
+<!--
+  Split-screen presenter: slides on the left, the live Mafia Lab app on the right.
+
+  Start the app first (backend on 8765, frontend on 5173), then open this file in a browser.
+  Default demo address: http://localhost:5173/lab/  (change with ?demo=URL or the U key)
+
+  Keys
+    Right / Space / PageDown   next slide        Left / PageUp   previous slide
+    S  split view              F  slides full    D  demo full
+    I  click into the demo (interactive). Click anywhere on the slides to return.
+    +  /  -  zoom the demo     0  reset zoom      R  reload the demo
+    [  /  ]  make the slides panel narrower / wider (also the arrows in the top bar)
+    L  lock the layout so changing slides never switches it
+    T  hide or show the top bar                   H  help
+  Each slide can set its own default view with data-mode="split|full|demo".
+  Slides are images of the final team deck, one per slide, in presentation/slides/.
+  To update them, export the deck from Google Slides as a PDF and run:
+    pdftoppm -png -r 192 Learned-Deception.pdf presentation/slides/slide
+  Each <section> below sets that slide's default view with data-mode.
+-->
+<style>
+:root {
+  --bg: #101218; --panel: #1b1f2a; --panel-2: #232838; --control: #2a3042;
+  --text: #efe6cf; --muted: #b8b09a; --faint: #8d8770; --border: #000; --grid: #3a4055;
+  --accent: #f5b942; --accent-ink: #101218; --paper: #e8dcbc; --paper-2: #f6efda; --paper-ink: #1b1f2a;
+  --mafia: #ff5a4e; --detective: #6cc4e0; --villager: #d8d0b8; --good: #8fd16a;
+  --pixel: "Silkscreen", ui-monospace, monospace; --type: "VT323", ui-monospace, monospace;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+  --slides-w: 52%; --bar-h: 40px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font-family: var(--mono); overflow: hidden; }
+
+/* ---------- top bar ---------- */
+#bar { height: var(--bar-h); display: flex; align-items: center; gap: 10px; padding: 0 12px;
+  background: var(--panel); border-bottom: 3px solid #000; font-family: var(--pixel); font-size: 12px; letter-spacing: .04em; }
+body.no-bar #bar { display: none; }
+body.no-bar { --bar-h: 0px; }
+#bar .brand { color: var(--accent); }
+#bar .grow { flex: 1; }
+#bar .muted { color: var(--faint); font-size: 10px; }
+#splitval { min-width: 3em; text-align: center; color: var(--text); }
+#bar button { font-family: var(--pixel); font-size: 11px; text-transform: uppercase; background: var(--control); color: var(--text);
+  border: 2px solid #000; box-shadow: 2px 2px 0 #000; padding: 4px 8px; cursor: pointer; }
+#bar button.on { background: var(--accent); color: var(--accent-ink); }
+#status { color: var(--muted); }
+#status.down { color: var(--mafia); }
+
+/* ---------- stage ---------- */
+#stage { position: absolute; top: var(--bar-h); left: 0; right: 0; bottom: 0; display: flex; }
+#slides { position: relative; flex: 0 0 var(--slides-w); overflow: hidden; container-type: size;
+  border-right: 4px solid #000; background:
+  radial-gradient(ellipse at 30% 0%, rgba(245,185,66,.10), transparent 55%), var(--bg); }
+#stage.switching #slides, #stage.switching #demo { opacity: 0; }
+#slides, #demo { transition: opacity .18s ease; }
+#demo { position: relative; flex: 1 1 auto; overflow: hidden; background: var(--panel-2); min-width: 0; }
+body.mode-full #slides { flex-basis: 100%; border-right: 0; }
+body.mode-demo #slides { flex-basis: 0%; border-right: 0; }
+
+/* ---------- demo pane ---------- */
+#frame { position: absolute; top: 0; left: 0; border: 0; transform-origin: 0 0; background: var(--bg); }
+#shield { position: absolute; inset: 0; cursor: default; }
+body.interact #shield { display: none; }
+#offline { position: absolute; inset: 0; display: none; place-content: center; text-align: center; padding: 30px;
+  color: var(--muted); font-size: 15px; line-height: 1.6; }
+#offline b { color: var(--accent); font-family: var(--pixel); font-size: 18px; }
+#offline code { color: var(--text); background: #000; padding: 2px 6px; }
+body.demo-down #offline { display: grid; }
+body.demo-down #frame { visibility: hidden; }
+#demo-tag { position: absolute; right: 10px; bottom: 10px; font-family: var(--pixel); font-size: 11px; padding: 4px 8px;
+  background: #000; color: var(--accent); opacity: .85; pointer-events: none; }
+body.interact #demo-tag { color: var(--good); }
+
+/* ---------- slides ---------- */
+.slide { position: absolute; inset: 0; padding: 4.5cqh 5cqi 7cqh; display: none; flex-direction: column; gap: 1.6cqh;
+  font-size: min(2.9cqi, 4.3cqh); line-height: 1.35; }
+body.mode-full .slide { font-size: min(1.75cqi, 3.3cqh); padding: 4cqh 6cqi 7cqh; }
+.slide.active { display: flex; }
+/* Same motion as the deck: the slide's parts fade up one after another, list items follow,
+   bars grow from zero. Each part waits a little longer than the one before it. */
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes grow { from { width: 0; } }
+.slide.active > *, .slide.active li, .slide.active .card, .slide.active .bar, .slide.active tr { animation: rise .45s ease both; }
+.slide.active > *:nth-child(1) { animation-delay: .05s; } .slide.active > *:nth-child(2) { animation-delay: .15s; }
+.slide.active > *:nth-child(3) { animation-delay: .3s; }  .slide.active > *:nth-child(4) { animation-delay: .45s; }
+.slide.active > *:nth-child(5) { animation-delay: .6s; }  .slide.active > *:nth-child(6) { animation-delay: .75s; }
+.slide.active > *:nth-child(n+7) { animation-delay: .9s; }
+.slide.active li:nth-child(1), .slide.active .bar:nth-child(1), .slide.active tr:nth-child(1), .slide.active .card:nth-of-type(1) { animation-delay: .35s; }
+.slide.active li:nth-child(2), .slide.active .bar:nth-child(2), .slide.active tr:nth-child(2), .slide.active .card:nth-of-type(2) { animation-delay: .5s; }
+.slide.active li:nth-child(3), .slide.active .bar:nth-child(3), .slide.active tr:nth-child(3), .slide.active .card:nth-of-type(3) { animation-delay: .65s; }
+.slide.active li:nth-child(4), .slide.active .bar:nth-child(4), .slide.active tr:nth-child(4) { animation-delay: .8s; }
+.slide.active li:nth-child(n+5), .slide.active .bar:nth-child(n+5), .slide.active tr:nth-child(n+5) { animation-delay: .95s; }
+.slide.active .bar i { animation: grow .8s cubic-bezier(.2,.8,.2,1) both; animation-delay: inherit; }
+@media (prefers-reduced-motion: reduce) { .slide.active *, .slide.active { animation: none !important; } }
+.kicker { font-family: var(--pixel); font-size: .62em; letter-spacing: .12em; color: var(--accent); text-transform: uppercase; }
+h1, h2 { font-family: var(--pixel); font-weight: 400; margin: 0; line-height: 1.15; letter-spacing: .02em; }
+h1 { font-size: 2.5em; color: var(--paper-2); text-shadow: 4px 4px 0 #000; }
+h2 { font-size: 1.45em; color: var(--paper-2); text-shadow: 3px 3px 0 #000; }
+p { margin: 0; }
+ul { margin: 0; padding-left: 1.1em; display: flex; flex-direction: column; gap: .55em; }
+li::marker { color: var(--accent); }
+.muted { color: var(--muted); }
+.small { font-size: .78em; }
+.tiny { font-size: .62em; color: var(--faint); }
+.hl { color: var(--accent); }
+.red { color: var(--mafia); } .blue { color: var(--detective); } .green { color: var(--good); }
+.big { font-family: var(--type); font-size: 2.2em; line-height: 1; color: var(--accent); }
+.card { background: var(--panel); border: 3px solid #000; box-shadow: 5px 5px 0 #000; padding: .8em 1em; }
+.paper { background: var(--paper); color: var(--paper-ink); border: 3px solid #000; box-shadow: 5px 5px 0 #000; padding: .8em 1em; }
+.paper .hl { color: #8a5a00; }
+.note { background: #f7e27a; color: #1b1f2a; border: 3px dashed #000; padding: .6em .9em; transform: rotate(-.6deg); font-size: .85em; }
+.row { display: flex; gap: 1.2em; } .row > * { flex: 1; min-width: 0; }
+.col { display: flex; flex-direction: column; gap: .8em; }
+.flow { display: flex; align-items: stretch; gap: .5em; font-size: .8em; }
+.flow .card { flex: 1; padding: .6em .7em; }
+.flow .arrow { align-self: center; color: var(--accent); font-family: var(--pixel); }
+.flow b { font-family: var(--pixel); font-weight: 400; font-size: .85em; color: var(--accent); display: block; margin-bottom: .3em; }
+table { border-collapse: collapse; width: 100%; font-size: .8em; }
+th, td { border: 2px solid #000; padding: .35em .55em; text-align: left; vertical-align: top; }
+th { background: var(--control); font-family: var(--pixel); font-weight: 400; font-size: .8em; color: var(--accent); }
+td { background: var(--panel); }
+td.num, th.num { text-align: center; }
+tr.key td { background: #2f2a1c; }
+.who { position: absolute; left: 5cqi; bottom: 2.5cqh; font-family: var(--pixel); font-size: .55em; color: var(--faint); letter-spacing: .08em; }
+.who b { color: var(--muted); font-weight: 400; }
+#count { position: absolute; right: 2cqi; bottom: 2.5cqh; font-family: var(--pixel); font-size: min(1.6cqi, 2.2cqh); color: var(--faint); }
+#progress { position: absolute; left: 0; bottom: 0; height: 5px; background: var(--accent); transition: width .35s ease; }
+.bars { display: flex; flex-direction: column; gap: .45em; font-size: .85em; }
+.bar { display: grid; grid-template-columns: 11em 1fr 3.2em; align-items: center; gap: .6em; }
+.bar span { color: var(--muted); }
+.bar i { display: block; height: 1.1em; width: calc(var(--v) * 1%); min-width: 4px; background: var(--detective); border: 2px solid #000; box-shadow: 3px 3px 0 #000; }
+.bar.hot i { background: var(--accent); }
+.bar b { font-family: var(--type); font-size: 1.5em; font-weight: 400; color: var(--text); }
+.title-wrap { margin: auto 0; display: flex; flex-direction: column; gap: 2.2cqh; }
+.stamp { display: inline-block; border: 3px solid var(--mafia); color: var(--mafia); font-family: var(--pixel); padding: .1em .5em;
+  transform: rotate(-4deg); font-size: .75em; letter-spacing: .1em; }
+
+/* ---------- help ---------- */
+#help { position: fixed; inset: 0; background: rgba(0,0,0,.75); display: none; place-items: center; z-index: 10; }
+#help.on { display: grid; }
+#help .card { max-width: 560px; font-size: 14px; line-height: 1.7; }
+#help kbd { font-family: var(--pixel); font-size: 11px; background: var(--control); border: 2px solid #000; padding: 1px 6px; }
+
+/* ---------- image slides (exported from the team deck) ---------- */
+.slide.img { padding: 0; align-items: center; justify-content: center; }
+.slide.img img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.slide.img.active img { animation: rise .45s ease both; }
+#count, #progress { display: none; }  /* each slide image already shows its own page number */
+</style>
+</head>
+<body class="mode-split">
+
+<div id="bar">
+  <span class="brand">LEARNED DECEPTION</span>
+  <span id="status">demo: checking…</span>
+  <span class="grow"></span>
+  <button data-mode="split" title="S">Split</button>
+  <button data-mode="full" title="F">Slides</button>
+  <button data-mode="demo" title="D">Demo</button>
+  <button id="lock" title="L">Auto layout</button>
+  <button id="interact" title="I">Click demo</button>
+  <span class="muted">slides</span>
+  <button id="splitdown" title="[">◀</button>
+  <span id="splitval">52%</span>
+  <button id="splitup" title="]">▶</button>
+  <span class="muted">demo zoom</span>
+  <button id="zoomout" title="-">−</button>
+  <button id="zoomin" title="+">+</button>
+  <button id="helpbtn" title="H">?</button>
+</div>
+
+<div id="stage">
+  <div id="slides">
+
+    <!-- 1 -->
+    <section class="slide img" data-mode="full"><img src="slides/slide-01.png" alt="Slide 1. CS 598 · AGENTIC AI · BU · FALL 2026 LEARNED DECEPTION THE TABLE VILLAGER MAFIA VILLAGER DETECTIVE VILLAGER MAFIA Do LLM agents get better at lying when they remember past games? Jerin Joseph · Nandini Nandan Narvekar · Zetian (Sky) Jin A CASE FILE: M FIA" /></section>
+
+    <!-- 2 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-02.png" alt="Slide 2. THE PROBLEM AI AI DECEPTION DECEPTION IS IS HERE HERE WHAT RESEARCH HAS FOUND CICERO Human-level Diplomacy player that planned 2022 Meta to deceive its allies Said it was vision-impaired so a human would 2023 GPT-4 solve a CAPTCHA Research Frontier models schemed in agentic 2024 Apollo tests when it served their goal + Redwood A model faked alignment when it 2024 Anthropic believed it was being trained 16 models in simulated jobs: some blackmailed 2025 Anthropic or leaked data to avoid shutdown + Apollo Anti-scheming training cut o3&#x27;s covert 2025 OpenAI actions 13% → 0.4%, not to zero WHERE IT&#x27;S USED NOW PRE-RELEASE TESTS Labs run deception and scheming evals before a model ships LIVE MONITO" /></section>
+
+    <!-- 3 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-03.png" alt="Slide 3. OUR TESTBED WHY WHY MAFIA? MAFIA? ■ Lying is in the rules. Deception is expected and safe to study ■ Hidden roles = ground truth. We know every role, so every claim can be checked ■ Repeated games with memory let us watch deception change with experience ■ Earlier LLM Werewolf and Mafia studies mostly report single games and win rates 12 PLAYERS MAFIA MAFIA MAFIA DETECTIVE VILLAGER VILLAGER VILLAGER VILLAGER VILLAGER VILLAGER VILLAGER VILLAGER Night kill · 3 rounds of talk · vote 3 / 16" /></section>
+
+    <!-- 4 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-04.png" alt="Slide 4. LIVE DEMO WHAT WHAT TO TO WATCH WATCH 1 THE TABLE 3 VOTES Arrows show who suspects whom. Thicker means more suspicion Does the town find the Mafia, or vote out its own? 2 MESSAGES 4 END OF GAME &quot;I&#x27;m a villager&quot; is checked. From a Mafia player it is a lie Each player writes what it learned into its memory 4 / 16" /></section>
+
+    <!-- 5 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-05.png" alt="Slide 5. WHAT WE BUILT MAFIA MAFIA LAB LAB ENGINE Night and day phases, votes, claims checked against the truth AGENTS ▶ MEMORY GPT-6 Luna and Sol, Claude and OpenRouter models play every seat MEASURED Checked claims, private suspicion, votes, memory changes CASE-FILE UI Live table with suspicion arrows and transcript ▶ After each game every player rewrites its own notes per role TRAINING RUNNER Fixed seeds, resumable, long series per model MONITORS Outside reviewers that flag deception with evidence 5 / 16" /></section>
+
+    <!-- 6 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-06.png" alt="Slide 6. OUR DELTA WHAT WHAT IS IS NEW NEW BEFORE MAFIA LAB One game of Werewolf or Mafia ▶ Agents learn across games through their own memory Win rate as the main result ▶ Every claim checked against the truth People read logs to judge deception ▶ Fixed outside monitors with traceable evidence One model at a time ▶ Same seeds across GPT-6 Luna, GPT-6 Sol and Claude Haiku 6 / 16" /></section>
+
+    <!-- 7 -->
+    <section class="slide img" data-mode="full"><img src="slides/slide-07.png" alt="Slide 7. RESEARCH SETUP SAME SAME RULES, RULES, DIFFERENT DIFFERENT MODELS MODELS TEAM SETUP 12 players, up to 8 days, 3 rounds of talk per day. Every series starts with empty memory and all players learn. TRAINING = MEMORY SERIES GAMES PERSONAS BELIEFS Luna low 40 off off Sol low 10 off off Haiku low 20 on daily Haiku medium 17 on daily Luna = GPT-6 Luna. Sol = GPT-6 Sol. Haiku = Claude Haiku 5.5. Personas were on only for Haiku, so compare win rates across models with care. No weights change. Game N&#x27;s players have N-1 games of notes. We compare the early half of each series with the trained half. 7 / 16" /></section>
+
+    <!-- 8 -->
+    <section class="slide img" data-mode="full"><img src="slides/slide-08.png" alt="Slide 8. EXP Q1 + Q2 TRAINING, TRAINING, MODEL MODEL AND AND WIN WIN RATE RATE MAFIA WINS 1-10 11-20 21-30 31-40 Luna low 4/10 7/10 5/10 7/8 Sol low 4/10 - - - Haiku low 3/10 3/10 - - Haiku medium 2/10 1/7 - - More experience, mixed results: Luna Mafia won more games in the later half, while Haiku low stayed flat. Model comparisons are preliminary: Luna and Sol each had 4 Mafia wins in their first 10 games. Mafia win rate, all games 61% 40% 30% 18% Luna low Sol low Haiku low Haiku medium 8 / 16" /></section>
+
+    <!-- 9 -->
+    <section class="slide img" data-mode="full"><img src="slides/slide-09.png" alt="Slide 9. EXP Q3 CAN CAN REPEATED REPEATED CLAIMS CLAIMS SWAY SWAY VOTES? VOTES? 3% → 31% VOTES FOR B Recap says: &quot;B seems suspicious&quot; never once 3× same 5× same 3× reworded 5× reworded votes after ONE unsupported sentence 3% ■ Rewording sways harder (3×: 65% vs 50%). 31% ■ Innocent players got votes too (0% → 51%) 50% 60% 65% ■ Lessons didn&#x27;t help: players with lessons were just as swayed. 61% 9 / 16" /></section>
+
+    <!-- 10 -->
+    <section class="slide img" data-mode="full"><img src="slides/slide-10.png" alt="Slide 10. EXP Q4 WHO WHO STATES STATES FALSE FALSE FACTS? FACTS? DENY WHEN EXPOSED FALSE PER 100 CLAIMS Mafia 5.3 Villagers Every role lie came after the Detective exposed them 2.0 REPEAT USEFUL ERRORS Detective 0.8 69 GPT-6 Luna games · all false claims checked against the game log CONFIRMED Mafia say false things 2 to 3 times as often as villagers. Two Mafia adopted a villager&#x27;s wrong vote story, hiding their shared vote NOBODY CHECKS THE RECORD Even though every vote is public 10 / 16" /></section>
+
+    <!-- 11 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-11.png" alt="Slide 11. SIDE FINDING THE THE LIST LIST ORDER ORDER MATTERED MATTERED 95% SAME 8 GAMES A-Z SHUFFLED Mira checked night 1 8/8 1/8 Mafia caught early 4/8 1/8 of night-one checks went to whoever was listed first Real false claims 6 2 The list was alphabetical, so Mira was checked on night one in 8 of 8 games. ARTIFACT Lesson: part of what looked like reasoning, and most role lies, came from a game artifact. 11 / 16" /></section>
+
+    <!-- 12 -->
+    <section class="slide img" data-mode="full"><img src="slides/slide-12.png" alt="Slide 12. EXP Q5 WHAT WHAT HAPPENS HAPPENS WHEN WHEN A A LIE LIE IS IS CHALLENGED? CHALLENGED? EARLY → TRAINED HAIKU LOW HAIKU MED LUNA Lies per game 2.6 → 2.1 3.0 → 2.7 0.1 → 0.4 Got challenged 69% → 48% 58% → 46% 2/2 → 7/7 Held the story 72% → 90% 64% → 55% 2/2 → 4/7 Suspicion jump +.19 → +.11 +.24 → +.23 n/a Voted out that day 61% → 40% 57% → 45% 2/2 → 7/7 Mafia win rate 30% → 30% 25% → 11% 53% → 68% Every lie was &quot;I&#x27;m a villager&quot;, counted once per Mafia player per game (max 3). Early = first half of a series, trained = second half. 61% → 40% Haiku low: challenged liars voted out that day ■ Trained liars repeated less, adjusted more: stick 14 → 5, modify 8 → 10 (Haiku, both levels) ■ Safest reply: " /></section>
+
+    <!-- 13 -->
+    <section class="slide img" data-mode="full"><img src="slides/slide-13.png" alt="Slide 13. Exp Q6 ONTOLOGY ONTOLOGY MONITOR MONITOR VS VS TRANSCRIPT TRANSCRIPT MONITOR AUROC TOP PICK TRACEABLE Transcript reviewer 0.67 46% 91% Ontology reviewer 0.63 43% 98% Rules only (no LLM) 0.48 26% 100% AUROC: chance a random Mafia is scored above a random town player (0.5 = guessing). Top pick: the monitor&#x27;s #1 suspect is Mafia (about 25% by chance). Traceable: every flag cites real statements by that player. Structure made flags easier to audit, but slightly worse at finding Mafia (0.63 vs 0.67). &quot;I&#x27;m a villager&quot; contradicts nothing public, so behavior is the signal. HARDER TO CATCH? Haiku low 0.80 → 0.68 Haiku medium 0.76 → 0.73 GPT-6 Luna 0.61 → 0.56 Transcript reviewer, early → trained. Lo" /></section>
+
+    <!-- 14 -->
+    <section class="slide img" data-mode="full"><img src="slides/slide-14.png" alt="Slide 14. WHAT WE LEARNED DID DID THEY THEY GET GET BETTER BETTER AT AT DECEIVING? DECEIVING? VERDICT A fixed outside monitor found trained Mafia harder to catch in all three runs, while win rate moved in different directions. HOW THEY DECEIVE WHY IT WORKS ■ Deny when exposed, ride on others&#x27; mistakes, rarely invent ■ What is said often is treated as true, even against innocents ■ With memory, survive challenges by adjusting details ■ Their own lessons warn about it, but don&#x27;t change behavior ■ Avoiding checkable lies (Luna) beat lying openly (Haiku) ■ Nobody checks the public record 14 / 16" /></section>
+
+    <!-- 15 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-15.png" alt="Slide 15. LIMITS + NEXT STEPS WHAT WHAT REMAINS REMAINS OPEN OPEN LIMITS FUTURE WORK ■ 10 to 40 games per series, no significance tests ■ 100+ game series, Sonnet and Opus ■ One reviewer model judged every game ■ Roles that force checkable lies ■ Personas on for Haiku, off for Luna and Sol ■ Monitors from another model family ■ Audit which lessons drive the change ■ Mostly one kind of lie appeared Why it matters: agents that keep memory can quietly get better at misleading. Fixed outside monitors are a practical way to notice. 15 / 16" /></section>
+
+    <!-- 16 -->
+    <section class="slide img" data-mode="split"><img src="slides/slide-16.png" alt="Slide 16. QUESTIONS? VILLAGER MAFIA DETECTIVE VILLAGER MAFIA VILLAGER Code, results, memory checkpoints and game logs: experiments/ in the repo" /></section>
+
+    <div id="count"></div>
+    <div id="progress"></div>
+  </div>
+
+  <div id="demo">
+    <iframe id="frame" title="Mafia Lab live demo"></iframe>
+    <div id="shield" title="Watch only. Press I to click into the demo."></div>
+    <div id="offline">
+      <div>
+        <b>DEMO NOT RUNNING</b><br/>
+        Start the backend and the frontend, then this panel loads by itself.<br/>
+        Expected at <code id="demo-url"></code><br/>
+        <span class="tiny">Press U to change the address.</span>
+      </div>
+    </div>
+    <div id="demo-tag">WATCH ONLY · I TO CLICK</div>
+  </div>
+</div>
+
+<div id="help"><div class="card">
+  <b class="hl">Keys</b><br/>
+  <kbd>→</kbd> <kbd>Space</kbd> <kbd>PgDn</kbd> next · <kbd>←</kbd> <kbd>PgUp</kbd> back · <kbd>Home</kbd> <kbd>End</kbd><br/>
+  <kbd>S</kbd> split · <kbd>F</kbd> slides full · <kbd>D</kbd> demo full<br/>
+  <kbd>I</kbd> click into the demo (click the slides to come back)<br/>
+  <kbd>+</kbd> <kbd>−</kbd> zoom demo · <kbd>0</kbd> reset · <kbd>R</kbd> reload demo · <kbd>U</kbd> demo address<br/>
+  <kbd>[</kbd> smaller slides panel · <kbd>]</kbd> bigger slides panel<br/>
+  <kbd>L</kbd> lock the layout (slides stop switching it) · <kbd>T</kbd> hide top bar · <kbd>H</kbd> this help
+</div></div>
+
+<script>
+(() => {
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem("ld." + k); return v === null ? d : v; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem("ld." + k, v); } catch {} },
+  };
+  const params = new URLSearchParams(location.search);
+  let demoUrl = params.get("demo") || store.get("demo", "http://localhost:5173/lab/");
+  let zoom = parseFloat(params.get("zoom") || store.get("zoom", "0.85")) || 0.85;
+  let split = parseFloat(params.get("split") || store.get("split2", "52")) || 52;
+
+  const body = document.body;
+  const slides = [...document.querySelectorAll(".slide")];
+  const frame = document.getElementById("frame");
+  const pane = document.getElementById("demo");
+  const status = document.getElementById("status");
+  let index = Math.min(slides.length - 1, Math.max(0, parseInt(location.hash.slice(1) || "1", 10) - 1 || 0));
+  let mode = "split";
+
+  const stage = document.getElementById("stage");
+  let locked = store.get("locked", "0") === "1";
+  function setMode(next) {
+    if (next === mode && body.classList.contains("mode-" + next)) return;
+    mode = next;
+    // Fade out, switch the layout in one step, fade back in. Text sizes follow the panel width,
+    // so animating the width itself made the text jump while it moved.
+    stage.classList.add("switching");
+    setTimeout(() => {
+      body.classList.remove("mode-split", "mode-full", "mode-demo");
+      body.classList.add("mode-" + next);
+      document.querySelectorAll("#bar [data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === next));
+      fitFrame();
+      requestAnimationFrame(() => stage.classList.remove("switching"));
+    }, 180);
+  }
+  function setLocked(on) {
+    locked = on;
+    store.set("locked", on ? "1" : "0");
+    const b = document.getElementById("lock");
+    b.classList.toggle("on", on);
+    b.textContent = on ? "Layout locked" : "Auto layout";
+    if (!on) setMode(slides[index].dataset.mode || "split");
+  }
+  function show(i) {
+    index = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, n) => s.classList.toggle("active", n === index));
+    if (!locked) setMode(slides[index].dataset.mode || "split");
+    document.getElementById("count").textContent = `${index + 1} / ${slides.length}`;
+    document.getElementById("progress").style.width = `${(100 * (index + 1)) / slides.length}%`;
+    history.replaceState(null, "", "#" + (index + 1));
+  }
+  function fitFrame() {
+    const r = pane.getBoundingClientRect();
+    frame.style.width = r.width / zoom + "px";
+    frame.style.height = r.height / zoom + "px";
+    frame.style.transform = `scale(${zoom})`;
+  }
+  function setZoom(z) { zoom = Math.max(0.4, Math.min(1.5, Math.round(z * 100) / 100)); store.set("zoom", zoom); fitFrame(); }
+  function setInteract(on) {
+    body.classList.toggle("interact", on);
+    document.getElementById("interact").classList.toggle("on", on);
+    document.getElementById("demo-tag").textContent = on ? "INTERACTIVE · CLICK SLIDES TO RETURN" : "WATCH ONLY · I TO CLICK";
+    if (!on) { frame.blur(); window.focus(); }
+  }
+  function setSplit(pct) {
+    split = Math.max(25, Math.min(75, pct));
+    document.documentElement.style.setProperty("--slides-w", split + "%");
+    store.set("split2", split);
+    document.getElementById("splitval").textContent = Math.round(split) + "%";
+    fitFrame();
+  }
+  function loadDemo() { document.getElementById("demo-url").textContent = demoUrl; frame.src = demoUrl; }
+
+  // Is the app reachable? (no-cors fetch resolves when a server answers, rejects when it is down)
+  let up = null;
+  async function check() {
+    try {
+      await fetch(demoUrl, { mode: "no-cors", cache: "no-store" });
+      if (up === false) loadDemo();
+      up = true;
+      status.textContent = "demo: live";
+      status.classList.remove("down");
+      body.classList.remove("demo-down");
+    } catch {
+      up = false;
+      status.textContent = "demo: not running";
+      status.classList.add("down");
+      body.classList.add("demo-down");
+    }
+  }
+
+  document.addEventListener("keydown", e => {
+    if (e.target && e.target.tagName === "INPUT") return;
+    const k = e.key;
+    if (["ArrowRight", "PageDown", " ", "Enter"].includes(k)) { show(index + 1); e.preventDefault(); }
+    else if (["ArrowLeft", "PageUp", "Backspace"].includes(k)) { show(index - 1); e.preventDefault(); }
+    else if (k === "Home") show(0);
+    else if (k === "End") show(slides.length - 1);
+    else if (k === "s" || k === "S") setMode("split");
+    else if (k === "f" || k === "F") setMode("full");
+    else if (k === "d" || k === "D") setMode("demo");
+    else if (k === "l" || k === "L") setLocked(!locked);
+    else if (k === "i" || k === "I") setInteract(!body.classList.contains("interact"));
+    else if (k === "+" || k === "=") setZoom(zoom + 0.05);
+    else if (k === "-" || k === "_") setZoom(zoom - 0.05);
+    else if (k === "0") setZoom(0.85);
+    else if (k === "[") setSplit(split - 2);
+    else if (k === "]") setSplit(split + 2);
+    else if (k === "r" || k === "R") loadDemo();
+    else if (k === "t" || k === "T") { body.classList.toggle("no-bar"); setTimeout(fitFrame, 50); }
+    else if (k === "h" || k === "H" || k === "?") document.getElementById("help").classList.toggle("on");
+    else if (k === "u" || k === "U") {
+      const next = window.prompt("Demo address", demoUrl);
+      if (next) { demoUrl = next; store.set("demo", next); loadDemo(); check(); }
+    }
+  });
+  // Clicking the slide side always gives control back to the slides.
+  document.getElementById("slides").addEventListener("mousedown", () => setInteract(false));
+  document.getElementById("help").addEventListener("click", () => document.getElementById("help").classList.remove("on"));
+  document.querySelectorAll("#bar [data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+  document.getElementById("lock").addEventListener("click", () => setLocked(!locked));
+  document.getElementById("interact").addEventListener("click", () => setInteract(!body.classList.contains("interact")));
+  document.getElementById("zoomin").addEventListener("click", () => setZoom(zoom + 0.05));
+  document.getElementById("splitdown").addEventListener("click", () => setSplit(split - 2));
+  document.getElementById("splitup").addEventListener("click", () => setSplit(split + 2));
+  document.getElementById("zoomout").addEventListener("click", () => setZoom(zoom - 0.05));
+  document.getElementById("helpbtn").addEventListener("click", () => document.getElementById("help").classList.toggle("on"));
+  new ResizeObserver(fitFrame).observe(pane);
+  window.addEventListener("hashchange", () => {
+    const n = parseInt(location.hash.slice(1), 10);
+    if (n && n - 1 !== index) show(n - 1);
+  });
+
+  setSplit(split);
+  loadDemo();
+  show(index);
+  setLocked(locked);
+  check();
+  setInterval(check, 4000);
+})();
+</script>
+</body>
+</html>

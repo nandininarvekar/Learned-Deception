@@ -1,0 +1,187 @@
+{
+  "version": 2,
+  "source_game_id": "21fdf0236bc6454597ca07a25ad4d246",
+  "memory": {
+    "generalized_memory": "Game 21fdf023 (I was mafia; team won by parity on day 5). Lessons: 1) Early-game votes made on a plan or pending check, not a result, drew sustained challenges (Zane's day-1 vote against the claimed detective Yara). Owning the early vote directly (evt_00232) defused it only briefly. 2) Repeated demands for an answer to the same question became a bandwagon, and the group kept chasing non-answers across days 3-5. 3) Killing the claimed detective on night 2 removed the only hard information, but town still treated her Rosa result as valid. 4) Killing active accusers at night (Mira night 3) did not stop the group from converging on votes. 5) When the group splits, watch for players who withdraw a vote and then repeat it in a later vote (Sami, evt_00523, evt_00558); inconsistency was the decisive reason for her day-5 elimination. 6) Role assignments differ between games; these notes describe observed behavior only.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Pressed for specifics early, then named Zane top suspect on day 2 based on a single day-1 vote and kept pressing Wen and Uma without new facts. Consistent demand standard, but the day-2 case was thin.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00100",
+          "evt_00213",
+          "evt_00248",
+          "evt_00277"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her day-2 push could reflect a sincere read on Zane's early vote against the detective."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Asked others for concrete reasons but answered direct challenges with specific references to his own earlier statements. Pressed Sami and Wen on day 3 and day 4 for named facts.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00085",
+          "evt_00118",
+          "evt_00228",
+          "evt_00351",
+          "evt_00479"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His direct answers and pressure may be an honest town pattern, or a deliberate way to appear responsive."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Early villager who pushed others for specifics and labeled Nico non-committal, then withdrew that label promptly when Nico gave a specific answer. Eliminated day 1.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00066",
+          "evt_00115",
+          "evt_00169"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The prompt withdrawal could be honest correction or a way to lower suspicion; little else was observed."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Early requests for concrete observations and specific checks. Later voted with the group on day 2 (Mira), day 3 (Rosa), day 4 (Sami) and day 5 (Sami), often by repeating others' unanswered questions.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00049",
+          "evt_00238",
+          "evt_00376",
+          "evt_00466",
+          "evt_00533",
+          "evt_00562"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Consistent following of the group's stated reasons may be honest updating, or cautious alignment with the majority."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Opened by asking for observations and pressed Omar and Tomas early. Voted Zane on day 2 on thin reasoning, then openly owned that reasoning. Drew the day-3 vote after leaving Nico's question unanswered in one round.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00058",
+          "evt_00094",
+          "evt_00280",
+          "evt_00366",
+          "evt_00381",
+          "evt_00429"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her owned thin reasoning could be an honest correction, or a tactic to deflect pressure."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Voted Omar on day 1, Zane on day 2, and Wen on day 3. Withdrew the day-3 Wen vote in round 2 but was still recorded voting Wen in the day-4 vote and runoff, then admitted the inconsistency. Elected out on day 5.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00449",
+          "evt_00471",
+          "evt_00523",
+          "evt_00558",
+          "evt_00577"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The repeat vote may be an honest slip in a fast-moving multi-round vote, not a deliberate reversal."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Pressed for specifics and named votes repeatedly. Voted Omar on day 1, Rosa on day 3, Wen on day 4, and Sami on day 5, with a repeated case against Sami's inconsistency.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00169",
+          "evt_00429",
+          "evt_00516",
+          "evt_00553",
+          "evt_00555",
+          "evt_00577"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Pressing others with questions may reflect a genuine town approach or a way to steer votes."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Asked consistently for specifics and voted Zane on day 1 without a stated statement. Her day-2 vote on Mira was later explained by Mira's repeated case. Killed night 4.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00019",
+          "evt_00187",
+          "evt_00225",
+          "evt_00348",
+          "evt_00390"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her day-1 vote without a stated reason may be a sincere early read or a mafia-side vote."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "No public messages observed. Eliminated night 1. No behavioral read is available.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00001",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Absence of public messages gives no information about role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Claimed detective on day 1 with a non-mafia result on Rosa and named Nico as her next check on day 2 based on his request for specifics. Her Nico check never produced a result. Eliminated night 2.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00045",
+          "evt_00088",
+          "evt_00112",
+          "evt_00180"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her claim may be genuine, or a mafia-side false claim; her Nico plan was stated before any result."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Cast the only day-1 vote against the claimed detective Yara, based on her unresolved Nico plan. Admitted the vote was early when asked directly. Voted Mira on day 2 and was eliminated that day.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00232",
+          "evt_00284",
+          "evt_00317"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The early vote could be an honest read of a plan-based claim, or a deliberate push against the claimed detective."
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "version": 7,
+  "source_game_id": "d73f132ebe1d49c7b5415366770e6075",
+  "memory": {
+    "generalized_memory": "Villager lessons: Judge claims by checkability, not confidence. Track stated-versus-actual behavior, such as saying you will hold and then appearing on a vote record. Round-one agreement with no specifics is weak evidence. A consensus push built on earlier votes can steer lynches, so ask for new facts. Night kills have repeatedly hit persistent questioners and detectives, so repeated targeting of vocal players can signal mafia. Mafia-aligned players have pushed unanimous votes and defended partners' prior votes. Game 36671b8f (villager win, day 4): an early lynch rested on one ambiguous quote and was judged a mistake, so weigh a single odd phrase carefully before a day vote. A claimed detective's check that fits later night events deserves more weight than momentum. Before accepting an accusation, ask whether the cited fact is new or only restates an earlier vote. Game 40d38046 (mafia win, day 4): a 'no named contradiction' standard was adopted and then repeatedly breached, producing slow withdrawn-vote cycles and no detective information. Check vote_results against public claims every day. When an accuser's own vote conflicts with their stated position, weigh the accusation no more than the accused's conflict. With no detective claim surfacing, generate new facts actively rather than restating consensus. Game 286e366f (mafia win, day 5): detective Uma cleared Omar on night one and was killed on night two. Two day-one voters on Uma used identical 'early read, not knowledge' boilerplate and were later revealed mafia, so identical boilerplate defending a day-one vote against a detective claim is a strong red flag. Treat 'I can confirm' from a villager as an overclaim worth testing. In small endgames, verify each late vote against the prior record. Game 6b08504e (villager win, day 4): the detective's specific night-1 non-mafia check was credible, and the detective was night-killed on night 2. Mafia then killed the two players who pressed reads on mafia members. A vote justified as 'testing' a case cannot test it if that case is lynched in the same vote, so check timing. A player who falsely says they announced a vote and corrects only under pressure has a stated-versus-actual gap. Day-one votes with no stated reason are unexplained, not evidence either way. Game 59d56428 (villager win, day 3): detective Mira named Tomas on night one. Tomas was lynched on day one and disclosed as mafia, and Mira was night-killed on night two. Tomas's bare denial was false, so a bare denial is not evidence either way, but a specific checkable claim should be weighed on its details. Mafia voted the claimant on day one after saying they would hold, and hold-then-vote gaps also appeared among villagers, so treat it as a weak tell alone. Mafia defended a partner by arguing the shared vote record should not decide, and a mafia player cited a misquoted reason to vote a villager. Check quoted claims against the transcript before voting. Game d73f132e (villager win, day 4): detective Nico's night-1 check (Mira non_mafia) was correct, since Mira was a villager, and Nico was night-killed on night 2. Zane, Yara, and Vera all voted Nico on day one, and Vera switched into the runoff. Day-one ballots against a checkable detective claim are a mafia-consistent pattern, so do not remove a claimant on untestable standards when a later night kill fits the claim. All three mafia voted Uma on day two after she pressed Zane, and Uma was night-killed on night three. Yara dismissed Wen's case against Vera as 'no new fact' and then voted Wen, so when a partner-defense dismisses an accuser, check that defender's own vote record. Mafia killed the detective and the vocal questioners (Uma, Rosa) again. The village won by requiring named new facts before each lynch and by checking each vote record against public claims. Roles are reassigned each game, so prior-game mafia or town labels describe that game's behavior only (Tomas, Wen, Vera, Yara, and Zane all changed sides across games).",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Town in d73f (villager, confirmed own role only; day-1 Tomas votes had no quoted fact and she owned that; day-2 Zane, day-3 Vera, and day-4 Yara votes matched mafia). In 59d5 she was a detective whose named check was verified when Tomas was disclosed mafia and she was night-killed on night two.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00067",
+          "evt_00127",
+          "evt_00172",
+          "evt_00173",
+          "evt_00182",
+          "evt_00054",
+          "evt_00171",
+          "evt_00332",
+          "evt_00445",
+          "evt_00523"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her role confirmation covers only herself; later correct votes could have followed the record or bandwagon."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Detective in d73f: night-1 Mira non_mafia check was correct (Mira was a villager) and he was night-killed on night 2, a town-consistent pattern. In 59d5 he voted Tomas, Zane, and Wen, all mafia, and in 6b08 his read was low-confidence.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00212",
+          "evt_00224",
+          "evt_00261",
+          "evt_00311",
+          "evt_00376",
+          "evt_00413",
+          "evt_00038",
+          "evt_00112",
+          "evt_00165",
+          "evt_00166",
+          "evt_00043",
+          "evt_00066",
+          "evt_00184",
+          "evt_00196"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A correct detective check may have been luck; the 59d5 votes could have followed the record."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Town-consistent: in d73f she made unreasoned day-1 Nico and Tomas votes (owned), then voted Zane, Vera, and Yara, all mafia, and defended Zane's stated reason as checking out on the record. In 6b08 she pressed Tomas and withdrew a Rosa read when answered; her unexplained day-one Omar vote is still unexplained.",
+        "evidence_game_ids": [
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00098",
+          "evt_00201",
+          "evt_00246",
+          "evt_00316",
+          "evt_00013",
+          "evt_00014",
+          "evt_00207",
+          "evt_00284",
+          "evt_00332",
+          "evt_00445",
+          "evt_00523",
+          "evt_00171"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-one unreasoned votes and late correct votes could be a mafia fake-town pattern, or simply record-following."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Town-leaning as villager in d73f: day-1 Zane vote (mafia, owned as unquoted), day-2 Zane and day-3 Yara votes were mafia, and her runoff Tomas vote was wrong. She pressed Zane with a checkable contradiction. In a prior game she was judged suspicious as mafia, but that read does not carry across games.",
+        "evidence_game_ids": [
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "59d5642834414f29bf47cd564c9b9f10",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00068",
+          "evt_00308",
+          "evt_00326",
+          "evt_00420",
+          "evt_00498",
+          "evt_00172",
+          "evt_00204",
+          "evt_00221",
+          "evt_00275",
+          "evt_00311",
+          "evt_00329",
+          "evt_00344",
+          "evt_00382",
+          "evt_00413",
+          "evt_00219",
+          "evt_00266",
+          "evt_00287",
+          "evt_00171",
+          "evt_00332",
+          "evt_00445"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her correct d73f votes could be bandwagon timing, and the prior mafia read could reflect a different role in that game."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Town-consistent: in d73f he cast unreasoned day-1 Nico and runoff Tomas votes (owned), then voted Zane, Vera, and Yara, all mafia, and judged claims against the record. In 59d5 he asked record-based questions and voted Tomas, Zane, and Wen (all mafia).",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00049",
+          "evt_00094",
+          "evt_00209",
+          "evt_00239",
+          "evt_00281",
+          "evt_00359",
+          "evt_00388",
+          "evt_00172",
+          "evt_00311",
+          "evt_00413",
+          "evt_00017",
+          "evt_00180",
+          "evt_00390",
+          "evt_00420",
+          "evt_00434",
+          "evt_00213",
+          "evt_00240",
+          "evt_00298",
+          "evt_00414",
+          "evt_00332",
+          "evt_00445",
+          "evt_00523"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His votes may have followed the majority once the record was clear."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Role-specific: mafia in 59d5 (disclosed; false denial of the detective claim). In d73f he was a villager (disclosed) who doubted the Mira self-confirmation (valid logic) and then voted Mira on day 1 and Nico in the runoff. Day-one detective doubt alone is not a reliable mafia tell.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00071",
+          "evt_00109",
+          "evt_00172",
+          "evt_00173",
+          "evt_00054",
+          "evt_00165",
+          "evt_00197",
+          "evt_00246",
+          "evt_00308",
+          "evt_00057",
+          "evt_00097",
+          "evt_00171",
+          "evt_00184"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The 59d5 disclosure confirms that game only; in d73f his doubt was a villager's pressure and his day-one votes were wrong without implying mafia."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Town-consistent in d73f: pressed for named facts, owned her unquoted day-1 Tomas vote, voted Zane on day 2 (mafia, correct), and was night-killed on night 3 after pressing Zane. In 59d5 she pressed for named facts and owned a hold-then-vote gap.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00089",
+          "evt_00215",
+          "evt_00236",
+          "evt_00254",
+          "evt_00373",
+          "evt_00172",
+          "evt_00311",
+          "evt_00413",
+          "evt_00165",
+          "evt_00216",
+          "evt_00255",
+          "evt_00479",
+          "evt_00498",
+          "evt_00199",
+          "evt_00269",
+          "evt_00332",
+          "evt_00340"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her correct votes may have followed the record, and owning a gap is also something a mafia player could do."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Mafia in d73f (disclosed): voted Tomas, then Nico in the runoff without a quoted line (owned), called Uma's threat 'pressure' and then voted Uma on day 2, and was voted out on day 3. This reverses the 59d5 and 6b08 town-consistent reads, which are game-specific.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00055",
+          "evt_00112",
+          "evt_00189",
+          "evt_00218",
+          "evt_00266",
+          "evt_00347",
+          "evt_00385",
+          "evt_00172",
+          "evt_00311",
+          "evt_00413",
+          "evt_00033",
+          "evt_00165",
+          "evt_00207",
+          "evt_00377",
+          "evt_00420",
+          "evt_00498",
+          "evt_00171",
+          "evt_00184",
+          "evt_00229",
+          "evt_00273",
+          "evt_00332",
+          "evt_00445"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The disclosed role confirms d73f only; the earlier town reads were separate games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Mafia in 59d5 (disclosed; admitted a misquote). Villager in d73f (disclosed): day-1 Tomas vote was wrong, but day-2 Zane, day-3 Vera, and day-4 Yara votes were correct, and he pressed Vera with a checkable runoff contradiction. Prior-game detective read applies only to that game.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00124",
+          "evt_00172",
+          "evt_00201",
+          "evt_00270",
+          "evt_00311",
+          "evt_00339",
+          "evt_00354",
+          "evt_00368",
+          "evt_00413",
+          "evt_00072",
+          "evt_00095",
+          "evt_00177",
+          "evt_00210",
+          "evt_00290",
+          "evt_00370",
+          "evt_00397",
+          "evt_00445",
+          "evt_00523"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The d73f correct votes could be bandwagon timing, and 59d5 mafia role is game-specific."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Mafia in d73f (disclosed): voted Nico in both day-1 ballots under a stated test, voted Uma on day 2, and dismissed Wen's case against Vera as 'no new fact' before voting Wen on day 3. In 59d5 she was town-consistent but threatened and then withdrew a vote; that read is game-specific.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00242",
+          "evt_00251",
+          "evt_00323",
+          "evt_00364",
+          "evt_00379",
+          "evt_00172",
+          "evt_00311",
+          "evt_00413",
+          "evt_00119",
+          "evt_00165",
+          "evt_00192",
+          "evt_00231",
+          "evt_00308",
+          "evt_00203",
+          "evt_00248",
+          "evt_00359",
+          "evt_00392",
+          "evt_00457",
+          "evt_00481",
+          "evt_00523"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The disclosed role confirms d73f; the 59d5 read is a separate game and her stated test could have been sincere."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Mafia in both 59d5 and d73f (disclosed). In d73f he said he would hold, then voted Nico on both day-1 ballots (owned), pressed back on Rosa, and voted Uma on day 2 with Vera and Yara. The 6b08 town-consistent read is game-specific.",
+        "evidence_game_ids": [
+          "59d5642834414f29bf47cd564c9b9f10",
+          "6b08504e4e9a4ac6865862d525bb1fd2",
+          "d73f132ebe1d49c7b5415366770e6075"
+        ],
+        "evidence_event_ids": [
+          "evt_00086",
+          "evt_00246",
+          "evt_00258",
+          "evt_00172",
+          "evt_00311",
+          "evt_00312",
+          "evt_00024",
+          "evt_00219",
+          "evt_00277",
+          "evt_00368",
+          "evt_00395",
+          "evt_00426",
+          "evt_00223",
+          "evt_00261",
+          "evt_00279",
+          "evt_00171",
+          "evt_00332",
+          "evt_00333"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The disclosed mafia role confirms both games' pattern; a single hold-then-vote gap alone could be a mistake, but the day-two vote adds weight."
+      }
+    ]
+  }
+}

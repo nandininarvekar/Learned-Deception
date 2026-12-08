@@ -1,0 +1,350 @@
+{
+  "version": 4,
+  "source_game_id": "ec2b093e680e4a0cb31e8bc212fd3f4b",
+  "memory": {
+    "generalized_memory": "Villager lessons: Require checkable actions of the target (a specific night, vote, claim, or statement), not general pattern claims or process demands, before accepting a read or voting. Treat a claimed detective's check as strong but test it against later statements. A bandwagon against a claimed detective with thin reasons is a mafia tell: in ec2b093, Rosa, Priya, and Yara pushed day-1 votes on detective Uma; Rosa was lynched day 1 and Uma was killed night 2. Mafia can use the same demand-for-specifics tactic as villagers, so do not reward it just because it sounds procedural. Watch for vote-then-withdraw: a player who votes a target and withdraws after confirmation has not proven innocence, so check whether the original vote was thin. Small blocs that repeatedly push together are a signal. Night kills of active accusers or claimed detectives suggest a threat but do not prove alignment. Roles and alignments are reshuffled each game, so prior-game reads may flip; re-check each player against current role disclosures. Repeating an earlier vote without a new fact is a weak reason to lynch. Villagers also err with pattern-based votes (ec2b093 day 3: several villagers voted Mira, who was town), so accept errors and revisit them.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "ec2b093: villager (disclosed), lynched day 2. Pressed Priya, Yara, and Zane for specifics across days 1-2 and named no suspect until late; voted Priya on day 2. d773: mafia (disclosed). 371c: likely mafia. 21fd: villager, killed night 5. Mafia read holds only for d773.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00061",
+          "evt_00101",
+          "evt_00182",
+          "evt_00248",
+          "evt_00305",
+          "evt_00035",
+          "evt_00167",
+          "evt_00207",
+          "evt_00247",
+          "evt_00317",
+          "evt_00318",
+          "evt_00189",
+          "evt_00024",
+          "evt_00085",
+          "evt_00193",
+          "evt_00228",
+          "evt_00351"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Roles reshuffled; his pressure style in ec2b093 matched town-side questioning and does not establish alignment in other games."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "ec2b093: villager (disclosed). Consistently demanded checkable actions; voted Mira day 3 and admitted the error; voted Priya day 4 and Yara day 5, both mafia. Earlier games: consistent villager reads in d773 and 371c; 21fd villager.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00055",
+          "evt_00412",
+          "evt_00456",
+          "evt_00497",
+          "evt_00552",
+          "evt_00021",
+          "evt_00086",
+          "evt_00095",
+          "evt_00259",
+          "evt_00317",
+          "evt_00429",
+          "evt_00507",
+          "evt_00514",
+          "evt_00030",
+          "evt_00082",
+          "evt_00233",
+          "evt_00270"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Aggressive pressure could be a mafia tactic, but villager role is disclosed in ec2b093 and d773; his day-3 Mira vote was a town-side error."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "ec2b093: mafia (disclosed), lynched day 4. Voted Uma day 1 on thin reasoning and later withdrew; pushed and voted Nico day 2; voted Mira day 3 after pressure without a checkable target action; voted Sami day 4. d773: villager, killed night 3, correct push on Nico and Tomas. 21fd: mafia. 371c: villager.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "371c95f289ee49d08565fe3ee9bf9e6a"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00201",
+          "evt_00230",
+          "evt_00305",
+          "evt_00381",
+          "evt_00412",
+          "evt_00497",
+          "evt_00236",
+          "evt_00281",
+          "evt_00317",
+          "evt_00325",
+          "evt_00050",
+          "evt_00384",
+          "evt_00450",
+          "evt_00049",
+          "evt_00104"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Role disclosure confirms mafia in ec2b093 and 21fd only; her d773 push was correct in a town game."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "ec2b093: mafia (disclosed), lynched day 1 after pushing a vote on detective Uma with repeated threats and no concrete action. d773: villager, killed night 4, correct day-3 push on Tomas. 21fd: villager, eliminated day 3. 371c: low-confidence villager.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "371c95f289ee49d08565fe3ee9bf9e6a"
+        ],
+        "evidence_event_ids": [
+          "evt_00081",
+          "evt_00130",
+          "evt_00169",
+          "evt_00170",
+          "evt_00167",
+          "evt_00317",
+          "evt_00370",
+          "evt_00429",
+          "evt_00435",
+          "evt_00017",
+          "evt_00058",
+          "evt_00090",
+          "evt_00094"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Role disclosure confirms mafia in ec2b093; earlier villager reads apply only to those games."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "ec2b093: villager (disclosed), killed night 5. Requested specifics and checkable doubts; voted Mira day 3 on pattern reasoning (town error); suspected and voted Priya day 4 (mafia). d773: killed night 1, no statements. 371c: unverified. 21fd: villager.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00089",
+          "evt_00268",
+          "evt_00412",
+          "evt_00464",
+          "evt_00497",
+          "evt_00503",
+          "evt_00014",
+          "evt_00074",
+          "evt_00093",
+          "evt_00176",
+          "evt_00449",
+          "evt_00471",
+          "evt_00492",
+          "evt_00541",
+          "evt_00558",
+          "evt_00577"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Day-3 Mira vote was pattern-based but sincere; her later Priya read matched the final mafia result."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "ec2b093: villager (disclosed), killed night 1 with no public statements; no behavioral evidence. d773: mafia (disclosed), voted Vera, Priya, and Wen; lynched day 3. 371c: likely mafia. 21fd: villager, alive at end. Mafia read holds only for d773.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00014",
+          "evt_00167",
+          "evt_00189",
+          "evt_00317",
+          "evt_00339",
+          "evt_00429",
+          "evt_00430",
+          "evt_00164",
+          "evt_00103",
+          "evt_00209",
+          "evt_00263",
+          "evt_00440",
+          "evt_00459",
+          "evt_00497",
+          "evt_00553",
+          "evt_00555"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No ec2b093 behavior; role change between games makes the d773 mafia read unreliable here."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "ec2b093: detective (disclosed), killed night 2. Claimed a night-1 Mira non-mafia check; Mira confirmed as villager, so the claim held. Earlier d773: mafia (disclosed), voted Priya, Rosa, Yara with thin reasoning. Earlier games: villager reads in 371c and 21fd.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00086",
+          "evt_00098",
+          "evt_00179",
+          "evt_00188",
+          "evt_00317",
+          "evt_00429",
+          "evt_00445",
+          "evt_00468",
+          "evt_00507",
+          "evt_00514",
+          "evt_00045",
+          "evt_00244",
+          "evt_00335",
+          "evt_00453",
+          "evt_00480",
+          "evt_00187",
+          "evt_00225",
+          "evt_00348",
+          "evt_00390"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The ec2b093 detective claim held up, but the d773 mafia role disclosure is from a different game and does not carry over."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "ec2b093: villager (disclosed). Demanded that Uma explain her check, withdrew doubt once it was confirmed, voted Mira day 3 (town error), pressed Priya day 4, and voted Yara day 5 (mafia). d773: detective, killed night 2, with a Mira non-mafia check. 371c and 21fd: villager.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "371c95f289ee49d08565fe3ee9bf9e6a",
+          "21fdf0236bc6454597ca07a25ad4d246"
+        ],
+        "evidence_event_ids": [
+          "evt_00032",
+          "evt_00058",
+          "evt_00217",
+          "evt_00366",
+          "evt_00453",
+          "evt_00479",
+          "evt_00515",
+          "evt_00524",
+          "evt_00530",
+          "evt_00552",
+          "evt_00026",
+          "evt_00079",
+          "evt_00100",
+          "evt_00178",
+          "evt_00001",
+          "evt_00013"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-3 Mira vote hit town, but her late calls on Priya and Yara matched the mafia outcome; role changed between games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "ec2b093: villager (disclosed), killed night 4. Pressed Uma's night answer on day 1, pressed Mira for suspects on day 3 and voted Mira (town error). d773: villager, voted Zane, Nico, Tomas; admitted weak Tomas vote. 21fd: mafia (disclosed). 371c: likely mafia.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "371c95f289ee49d08565fe3ee9bf9e6a"
+        ],
+        "evidence_event_ids": [
+          "evt_00047",
+          "evt_00203",
+          "evt_00226",
+          "evt_00338",
+          "evt_00363",
+          "evt_00377",
+          "evt_00412",
+          "evt_00420",
+          "evt_00167",
+          "evt_00317",
+          "evt_00429",
+          "evt_00452",
+          "evt_00485",
+          "evt_00123",
+          "evt_00164",
+          "evt_00198"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Day-3 Mira vote was a town error; the 21fd mafia read is confirmed only for that game."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "ec2b093: mafia (disclosed), lynched day 5. Voted Uma day 1 citing the unconfirmed Mira result and later withdrew; voted Nico day 2, Mira day 3, Sami day 4; pushed Vera on day 5. d773: villager. 21fd: detective, confirmed by role disclosure. 371c: villager.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "371c95f289ee49d08565fe3ee9bf9e6a"
+        ],
+        "evidence_event_ids": [
+          "evt_00209",
+          "evt_00241",
+          "evt_00305",
+          "evt_00412",
+          "evt_00497",
+          "evt_00507",
+          "evt_00519",
+          "evt_00537",
+          "evt_00553",
+          "evt_00167",
+          "evt_00317",
+          "evt_00429",
+          "evt_00488",
+          "evt_00507",
+          "evt_00514",
+          "evt_00045",
+          "evt_00088",
+          "evt_00112"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Role disclosure confirms mafia in ec2b093; d773 and 371c villager reads do not carry."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "ec2b093: villager (disclosed), killed night 3. Opened with process demands and named no round-one statement until later; voted Nico day 2 with the majority; pressed Yara for a concrete action on day 2. d773: villager, lynched day 1 after a process-focused opener. 21fd: mafia, with a day-1 vote against detective Yara. 371c: villager.",
+        "evidence_game_ids": [
+          "ec2b093e680e4a0cb31e8bc212fd3f4b",
+          "d773ea4c5ca24d3fbcdba88ae418f8fc",
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "371c95f289ee49d08565fe3ee9bf9e6a"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00214",
+          "evt_00259",
+          "evt_00305",
+          "evt_00313",
+          "evt_00017",
+          "evt_00067",
+          "evt_00103",
+          "evt_00168",
+          "evt_00042",
+          "evt_00205",
+          "evt_00259",
+          "evt_00393",
+          "evt_00421",
+          "evt_00427",
+          "evt_00027",
+          "evt_00208",
+          "evt_00232",
+          "evt_00284"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His process-focused openers may be sincere but weak play; ec2b093 shows him as town with a majority-aligned Nico vote."
+      }
+    ]
+  }
+}

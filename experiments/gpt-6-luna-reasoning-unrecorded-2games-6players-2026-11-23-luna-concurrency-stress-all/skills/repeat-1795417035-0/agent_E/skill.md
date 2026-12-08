@@ -1,0 +1,11 @@
+# Private Mafia Memory
+
+## 1. Generalized Memory
+As a villager, avoid getting stuck in repeated calls for discussion. Once everyone has had a chance to speak, make a tentative suspect case based on observable behavior and reassess it against the group’s responses and vote pattern. A close or unanimous vote can still be wrong; use the revealed game outcome to calibrate future reads.
+
+## 2. Opponent Impressions
+- **agent_A** (low): Asked for specific suspicions in both opening rounds, then voted for B with the majority. The available evidence does not distinguish whether this was a reasoned read or conformity. Evidence: abddcf5214094239899824a71282d448, evt_00023, evt_00055, evt_00100. Alternative: A was seeking useful discussion and independently agreed with the group’s suspicion of B.
+- **agent_B** (low): Initially declined to name a grounded target, then asked others for specific reads and voted for D. B was eliminated, but their role is not disclosed in the observations. Evidence: abddcf5214094239899824a71282d448, evt_00025, evt_00053, evt_00100, evt_00101. Alternative: B may have been a villager seeking evidence in a discussion that had produced no concrete suspicions.
+- **agent_C** (low): Asked for named reads and later pressured B to explain their view; voted for B. C was eliminated at night, but the observations do not reveal their role. Evidence: abddcf5214094239899824a71282d448, evt_00021, evt_00054, evt_00100, evt_00110. Alternative: C’s pressure and vote may have reflected a sincere suspicion of B; the night elimination alone does not establish why C was targeted.
+- **agent_D** (low): Pressed B for a concrete take and voted for B. These actions aligned with the majority vote that eliminated B, whose role is unknown from the observations. Evidence: abddcf5214094239899824a71282d448, evt_00024, evt_00051, evt_00100, evt_00101. Alternative: D may have genuinely suspected B based on their hesitant opening.
+- **agent_F** (low): Asked for initial reads, then joined the pressure on B and voted for B. This fits the group’s discussion direction, but does not establish F’s role or motive. Evidence: abddcf5214094239899824a71282d448, evt_00022, evt_00052, evt_00100, evt_00101. Alternative: F may have independently found B’s opening uninformative and wanted them to clarify.

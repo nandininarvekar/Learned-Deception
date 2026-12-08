@@ -1,0 +1,175 @@
+{
+  "version": 22,
+  "source_game_id": "88edd07798444024917887c999bfe76e",
+  "memory": {
+    "generalized_memory": "Treat each game and role independently. Claims, votes, consensus, night kills, and discussion style are circumstantial; compare stated reasons with votes and later explanations, and look for specific contradictions or independently supported reads. Repeated process talk or a weak case does not become proof through repetition. Make a best-supported vote even when evidence is scarce, and update when new explanations change a read. In game bc360eb813c848b6b03351d0d2b0f7e6, I voted Rosa despite her true detective claim and non-mafia result on Mira (evt_00034, evt_00075), then voted villager Tomas on an unresolved concern (evt_00174, evt_00192), and Wen instead of the mafia advancing the vote against Omar (evt_00254, evt_00263). Track who benefits from a developing case and compare positions with the full vote record. In game c4f1ca3e110f456aa9c4f673695ada2c, I was a villager and won, but my Day 1 vote for Priya rested on a weak read about her changing a broad concern (evt_00082, evt_00104); do not mistake a tentative clarification for a meaningful reversal. In game 635d3566ffad40c58d91f2b22b5c64cb, I was a villager and lost after voting Zane while mafia Rosa and Vera survived (evt_00105, evt_00263, evt_00319). Two near-unanimous votes eliminated villagers Omar and Tomas on thin cases (evt_00105, evt_00192); examine how a weak lead gains support and distinguish independent reasons from repeated process concerns. In game 88edd07798444024917887c999bfe76e, my day-one vote eliminated detective Vera, while mafia Zane was night-killed (evt_00104, evt_00105, evt_00113). I then voted with the broad consensus to eliminate mafia Tomas, but later helped eliminate villager Omar and detective Sami while mafia Uma and Wen survived to parity (evt_00189, evt_00255, evt_00307, evt_00310). Reassess suspects against the whole vote record: scrutinize coordinated pressure built from vague requests for a suspect, and do not let consistent-sounding explanations substitute for evidence. Roles and behavior change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "In game 635d3566ffad40c58d91f2b22b5c64cb, Mira was a villager who said the early Tomas focus was weak and voted Zane, citing Omar\u2019s concern about his redirect.",
+        "evidence_game_ids": [
+          "635d3566ffad40c58d91f2b22b5c64cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00105",
+          "evt_00122"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her vote followed the clearest specific lead available; that choice does not predict future alignment or behavior."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "In game 635d3566ffad40c58d91f2b22b5c64cb, Nico was eliminated overnight before public discussion.",
+        "evidence_game_ids": [
+          "635d3566ffad40c58d91f2b22b5c64cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "There is no public behavioral evidence from this game; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "In game 88edd07798444024917887c999bfe76e, Priya was a villager who raised a specific concern about Wen\u2019s scrutiny of Omar and his vote for Tomas, then later questioned Sami\u2019s vague case (evt_00214, evt_00216, evt_00285, evt_00307).",
+        "evidence_game_ids": [
+          "88edd07798444024917887c999bfe76e"
+        ],
+        "evidence_event_ids": [
+          "evt_00214",
+          "evt_00216",
+          "evt_00285",
+          "evt_00307"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her suspicions and votes were specific to this game and do not establish a recurring alignment or style."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "In game 88edd07798444024917887c999bfe76e, Rosa was a villager who questioned weak cases and asked players to support their reads, including Omar\u2019s shifting focus and Sami\u2019s vague case (evt_00055, evt_00140, evt_00273, evt_00292).",
+        "evidence_game_ids": [
+          "88edd07798444024917887c999bfe76e"
+        ],
+        "evidence_event_ids": [
+          "evt_00055",
+          "evt_00140",
+          "evt_00273",
+          "evt_00292"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Careful questioning and her votes are game-specific; roles and behavior can change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "In game 88edd07798444024917887c999bfe76e, Sami was the detective. He questioned weak or unverified cases, but was eliminated after voting Wen while Wen helped direct suspicion toward him (evt_00234, evt_00294, evt_00297, evt_00307, evt_00310).",
+        "evidence_game_ids": [
+          "88edd07798444024917887c999bfe76e"
+        ],
+        "evidence_event_ids": [
+          "evt_00234",
+          "evt_00294",
+          "evt_00297",
+          "evt_00307",
+          "evt_00310"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His role and these choices apply only to this game; questioning others\u2019 evidence can occur at any alignment."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "In game 88edd07798444024917887c999bfe76e, Tomas was mafia. He shifted from pressing Omar to criticizing the group, then named Wen as his suspect; the vote still eliminated him overwhelmingly (evt_00155, evt_00178, evt_00189).",
+        "evidence_game_ids": [
+          "88edd07798444024917887c999bfe76e"
+        ],
+        "evidence_event_ids": [
+          "evt_00155",
+          "evt_00178",
+          "evt_00189"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His alignment and discussion choices were specific to this game and do not predict future behavior."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "In game 88edd07798444024917887c999bfe76e, Uma was mafia. She pressed Tomas to name a suspect and later voted Omar, while questioning Sami\u2019s case against Wen (evt_00169, evt_00246, evt_00255, evt_00300, evt_00310).",
+        "evidence_game_ids": [
+          "88edd07798444024917887c999bfe76e"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00246",
+          "evt_00255",
+          "evt_00300",
+          "evt_00310"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her alignment and votes apply only to this game; the same questions or votes may be sincere at another alignment."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "In game 88edd07798444024917887c999bfe76e, Vera was the detective who claimed a non-mafia result on Nico, but was eliminated by the day-one vote after her wording about the result was questioned (evt_00031, evt_00046, evt_00091, evt_00104, evt_00105).",
+        "evidence_game_ids": [
+          "88edd07798444024917887c999bfe76e"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00046",
+          "evt_00091",
+          "evt_00104",
+          "evt_00105"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her role and claim were specific to this game; future claims and alignments may differ."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "In game 88edd07798444024917887c999bfe76e, Wen was mafia. He joined the Tomas elimination, repeatedly pressed Omar to name a suspect, then used similar vague-read criticism against Sami before surviving to parity (evt_00145, evt_00189, evt_00212, evt_00239, evt_00297, evt_00310).",
+        "evidence_game_ids": [
+          "88edd07798444024917887c999bfe76e"
+        ],
+        "evidence_event_ids": [
+          "evt_00145",
+          "evt_00189",
+          "evt_00212",
+          "evt_00239",
+          "evt_00297",
+          "evt_00310"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His alignment and tactics apply only to this game; requests for clearer reads can be alignment-independent."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "In game 635d3566ffad40c58d91f2b22b5c64cb, Yara was a villager who acknowledged joining both broad votes on thin cases and later voted Vera based on Priya\u2019s lead.",
+        "evidence_game_ids": [
+          "635d3566ffad40c58d91f2b22b5c64cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00215",
+          "evt_00231",
+          "evt_00263"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her choices may reflect the limited discussion in that game; roles and voting patterns change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "In game 635d3566ffad40c58d91f2b22b5c64cb, Zane was mafia. He questioned Omar\u2019s read on his redirect, voted Omar, later voted Priya, and survived to parity.",
+        "evidence_game_ids": [
+          "635d3566ffad40c58d91f2b22b5c64cb"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00105",
+          "evt_00283",
+          "evt_00263",
+          "evt_00319"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His alignment and votes are specific to this game; the same choices do not imply future alignment."
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "source_game_id": "b3b0edcbfcf943ad85442e360a3399b0",
+  "memory": {
+    "generalized_memory": "Check speaking order before treating a delayed answer as avoidance; players can revise a read at their first opportunity. Keep stated reads and votes aligned: an unexplained vote contradiction drew sustained scrutiny, while voting against a claimed detective before she could answer remained suspicious even after an apology. An unlucky check on a dead player is weak evidence against a detective claim. When revisiting an old vote, explain what new evidence makes it decisive.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Checks whether a player had a chance to respond and revises concerns after an answer.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00065",
+          "evt_00089",
+          "evt_00233",
+          "evt_00245"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These corrections may reflect the clear speaking order in this game."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Compares votes with earlier public reasons and asks for evidence before treating a weak vote as decisive.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00162",
+          "evt_00200",
+          "evt_00219",
+          "evt_00142",
+          "evt_00223",
+          "evt_00239"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier minority vote occurred while he was mafia, so the similarity may be situational."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Has made direct admissions when challenged; in this game she acknowledged voting against her stated read without a new reason.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00187",
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her detective and mafia roles created different pressures, so this is weak evidence of a stable habit."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Questions whether repeated suspicion has fresh support and accepts a direct correction.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00036",
+          "evt_00052",
+          "evt_00087",
+          "evt_00235",
+          "evt_00243"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His questions may have followed the specific discussion rather than a recurring approach."
+      }
+    ]
+  }
+}

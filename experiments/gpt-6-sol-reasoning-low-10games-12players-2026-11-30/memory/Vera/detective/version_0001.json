@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "source_game_id": "d7b56e6427664ab0862067d9eca14942",
+  "memory": {
+    "generalized_memory": "State vote reasons before voting, especially when a suspect has answered and the read has weakened. Repeated agreement adds no evidence; compare each player's behavior against others who did the same thing. As detective, share useful results clearly and account for earlier votes. A player easing off a suspect has not necessarily cleared them, so ask what changed before treating a renewed concern as a contradiction.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "In this game, joined repeated pressure on Omar, then acknowledged it was thin and shifted attention to Priya's vote. His questions sounded measured while helping build the case against Priya.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00046",
+          "evt_00087",
+          "evt_00182",
+          "evt_00260",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The questions and reassessments could be sincere in a game where his role changes."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "In this game, opened the thin Omar case, later accepted answers and moved between suspects, then maintained a Priya vote after her clarification.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00080",
+          "evt_00221",
+          "evt_00233",
+          "evt_00265",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Changing reads after answers is also reasonable town behavior; the pattern is not a role tell by itself."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "In this game, warned that repeated agreement was weak evidence and defended Zane's weak vote, but later joined the Priya case and voted for her.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00058",
+          "evt_00179",
+          "evt_00240",
+          "evt_00255",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Priya's return to Tomas could reasonably have raised concern, regardless of Uma's role."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "In this game, explained and softened her Tomas read, then returned to him when asked for a suspect. She clarified that easing off had not cleared him, but the renewed read drew a unanimous vote from the other living players.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00248",
+          "evt_00262",
+          "evt_00275"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her wording made a continuing weak suspicion sound like a new case; that does not predict her behavior in another role."
+      }
+    ]
+  }
+}

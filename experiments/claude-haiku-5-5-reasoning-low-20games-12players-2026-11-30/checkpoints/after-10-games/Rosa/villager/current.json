@@ -1,0 +1,212 @@
+{
+  "version": 7,
+  "source_game_id": "d8a094e52cf64da3bfc3f786a3bbc464",
+  "memory": {
+    "generalized_memory": "Lessons from games 371c95f2, 21fdf0236bc6454597ca07a25ad4d246, d773ea4c5ca24d3fbcdba88ae418f8fc, 6b25d05f72cb491caac2232beaf50cd4, 625ea55c7c6d485b85647e4da8c8941f, f793a2075dc94ffd84d94cf49794b277, and d8a094e52cf64da3bfc3f786a3bbc464. 1) Press vague 'discussion pattern' reasons for specifics, and be wary of players who repeatedly deflect questions back at others. 2) A detective's night result is a strong lead even if the detective dies the next night; keep the claim and results on record. 3) When a claimed detective's only accuser is a lone voter acting on a plan rather than a result, treat that accuser as a serious suspect. 4) Require pre-death evidence before voting on someone whose death is used as proof, and avoid piling onto one target without a stated observation. 5) Track shifting explanations and repeated votes after a claimed withdrawal. 6) Mafia may cooperate in process-heavy discussion, so judge players by new facts, not by how often they ask others for specifics. 7) Don't let split votes between weakly supported targets decide the day. 8) Identical justifications from two accusers of a claimed detective are a pattern to test, not proof. 9) Players who push votes while demanding specifics without naming a concrete fact about the target's own play should be questioned, whether town or mafia. 10) A death after a push is weak evidence either way. 11) Avoid bandwagon votes that rest only on earlier votes or repeated pressure. 12) Do not publicly name your next night target before acting; a detective who did so in 6b25d0 was killed the next night. 13) When several players share one rationale, check whether each has an independent fact. 14) Before a vote, ask whether the target's own statements or actions, not group pressure, support it. 15) In 625ea5, a confirmed, uncontradicted detective check remained a strong anchor after the detective died. 16) Hold process demanders to the same standard they impose; in 625ea5 two such players voted without a checkable line of their own. 17) A repeated vote resting on a conceded basis is a mafia-leaning signal (625ea5). 18) Keep votes tied to a stated, quotable, self-consistent observation to avoid trading town votes away. 19) In f793a2, late disclosure of a detective check after a vote on the detective was a lead to test, not proof. 20) In f793a2, a day-1 lynch push on a detective resting only on process requests came from a player later revealed as mafia. 21) In f793a2, a vote kept after a confirmed result and then retracted without a reason was mafia. 22) Do not let withdrawn pushes set the day's target. 23) Votes anchored to confirmed results and quotable self-consistent statements were the most reliable signal. 24) In d8a094 (town win, day 3), a public day-1 detective claim (Nico, check on Omar) was confirmed by its target and never contradicted; the detective was killed on night 2. Treat that as an anchor. 25) In d8a094, mafia Yara attacked the detective with a process line ('untestable'), and two mafia voted the detective on a premise the record contradicted ('named no game action'), retracting only when pressed. Check accuser premises against the record before following. 26) A premise that is contradicted and retracted only under pressure is a warning sign, and the player who relied on it should be tested. 27) In d8a094 the town correctly lynched the process-attacker (Yara) on day 1 once the detective's confirmed check stood. 28) Roles change between games (Mira, Nico, Omar, Yara, Zane, Vera, Tomas); judge each game on its own record and treat cross-game impressions as weak.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "In d8a094 Nico was the detective. He claimed on day 1 that Omar was non-mafia, Omar confirmed it, and Nico was killed on night 2. Mafia Yara, Vera, and Zane targeted him with process-based votes. In f793a2 he was a villager who pressed for checkable points.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00071",
+          "evt_00086",
+          "evt_00107",
+          "evt_00177",
+          "evt_00187"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Omar's confirmation came from a player who could also be lying, but Omar was town and the check was never contradicted. Role differed in f793a2."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "In d8a094 Omar was a villager. He confirmed Nico's check on him and pressed Zane and Vera on checkable actions. In f793a2 he was mafia, so roles differ across games.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00086",
+          "evt_00131",
+          "evt_00196",
+          "evt_00223",
+          "evt_00268"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His confirmation of Nico's check could be false, but it was never contradicted and matched the town outcome."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "In d8a094 Mira was a villager. She credited Nico's check after Omar's confirmation, demanded quoted actions, and was killed on night 3. In f793a2 she claimed detective with checks that were confirmed and was killed the following night.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00056",
+          "evt_00092",
+          "evt_00134",
+          "evt_00208",
+          "evt_00226",
+          "evt_00323"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her role differed by game, and her claims in f793a2 were not verified beyond the Zane confirmation."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "In d8a094 Yara was mafia. She attacked the day-1 detective with a process line calling his claim untestable, and was lynched on day 1 after drawing most votes.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00066",
+          "evt_00120",
+          "evt_00177"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her process concern about an unverified claim was a reasonable question, but the attack rested only on process, and the town won without her."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "In d8a094 Zane was mafia. He voted the detective on day 1 on a premise the record contradicted, withdrew it only when pressed, then voted Wen on day 2 and was lynched that day. In f793a2 he was a villager who confirmed Mira's check.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00027",
+          "evt_00177",
+          "evt_00215",
+          "evt_00246",
+          "evt_00263",
+          "evt_00317",
+          "evt_00318"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His day-1 premise could have been an honest misread, but he retracted only under pressure and the vote on the detective was the basis of his later votes."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "In d8a094 Vera was mafia. She voted the detective on day 1 over a process line, revised only after Nico's death, pressed Wen and Uma without naming her own suspect with a quote, and was lynched on day 3. In f793a2 she was also mafia, which strengthens the read.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00096",
+          "evt_00177",
+          "evt_00242",
+          "evt_00275",
+          "evt_00317",
+          "evt_00341",
+          "evt_00356",
+          "evt_00420"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her day-1 vote on the detective may have been an honest misread, but the repeated pattern across two games makes mafia the stronger reading."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "In d8a094 Tomas was a villager who demanded quoted actions, voted Yara on day 1, and voted Vera on day 3 after Vera's day-1 vote on the detective was cited. In f793a2 he was mafia.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00101",
+          "evt_00177",
+          "evt_00256",
+          "evt_00392",
+          "evt_00420"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His role differed by game, and his d8a094 behavior was consistent with a townie."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "In d8a094 Sami was a villager. She asked for concrete actions from each accuser, voted Yara on day 1, Zane on day 2, and Vera on day 3. Her votes followed the record.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00078",
+          "evt_00177",
+          "evt_00283",
+          "evt_00317",
+          "evt_00356",
+          "evt_00420"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her shifts in f793a2 were updates after retraction, and in d8a094 her votes were consistent with town."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "In d8a094 Priya was a villager. She asked for quoted lines, voted Yara on day 1, pressed Zane after his premise was contradicted, and voted Vera on day 3 with a quoted record item. In f793a2 she voted Yara on day 3 and Vera on day 4.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00051",
+          "evt_00140",
+          "evt_00177",
+          "evt_00251",
+          "evt_00359",
+          "evt_00389",
+          "evt_00420"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her day-3 Yara vote in f793a2 could have been a mistake, but her overall stance was town-consistent."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "In d8a094 Uma was a villager. She voted Yara on day 1 on a process basis she later called weak, then identified the false Zane premise on day 2 and voted Vera on day 3 with a stated reason. Her behavior was town-consistent.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00137",
+          "evt_00177",
+          "evt_00220",
+          "evt_00259",
+          "evt_00368",
+          "evt_00386",
+          "evt_00420"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her day-1 vote on a process basis was weak, but she did not repeat it and moved to a checkable basis."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "In d8a094 Wen was a villager. He pressed Zane on the false premise on day 2 and voted Zane, which matched the mafia outcome. He then voted Vera on day 3. In f793a2 he was a villager killed on night 1 with no observed behavior.",
+        "evidence_game_ids": [
+          "d8a094e52cf64da3bfc3f786a3bbc464",
+          "f793a2075dc94ffd84d94cf49794b277"
+        ],
+        "evidence_event_ids": [
+          "evt_00089",
+          "evt_00104",
+          "evt_00280",
+          "evt_00317",
+          "evt_00371",
+          "evt_00395",
+          "evt_00420"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His day-2 vote on Zane rested partly on Zane's premise, but the premise was contradicted by the record and Zane was mafia."
+      }
+    ]
+  }
+}

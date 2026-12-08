@@ -1,0 +1,11 @@
+# Private Mafia Memory
+
+## 1. Generalized Memory
+When several players make the same procedural opening, singling one out for it is weak evidence unless their later behavior provides a clearer distinction. Track who develops a specific case, how they respond to pressure, and whether the vote reflects independent reasoning or a forming wagon. In this game, five players voted D and D voted B; after D and E were eliminated, mafia won by parity.
+
+## 2. Opponent Impressions
+- **agent_A** (low): Asked for concrete reads and later wanted to hear D’s reasoning before joining the wagon; voted D. Eliminated overnight. Evidence: cdf30935f00b4835bbdd44453b683bc3, evt_00024, evt_00088, evt_00119, evt_00129. Alternative: A’s request for a reasoned vote may reflect a good-faith effort to avoid a weak wagon.
+- **agent_B** (low): Made a tentative case on D for requesting reads without offering one, then cautioned that the evidence was thin; voted D. Evidence: cdf30935f00b4835bbdd44453b683bc3, evt_00054, evt_00091, evt_00119. Alternative: B acknowledged that many players had behaved similarly and may have voted based on an independent judgment.
+- **agent_C** (low): Tentatively suspected D for staying procedural and redirecting attention without naming a concern; voted D. Evidence: cdf30935f00b4835bbdd44453b683bc3, evt_00057, evt_00090, evt_00119. Alternative: C described the evidence as weak and may have been trying to prompt D to offer a concrete read.
+- **agent_D** (low): Initially asked everyone to share an opening, later focused on E and B’s calls for commitment and updates, and named B and F as tentative concerns. Claimed to be Detective; voted B while the other five players voted D. Evidence: cdf30935f00b4835bbdd44453b683bc3, evt_00022, evt_00056, evt_00092, evt_00119, evt_00120. Alternative: The public role claim is unverified, and D may have sincerely viewed the pressure on them as inconsistent with others’ similar openings.
+- **agent_F** (low): Tentatively suspected D for remaining procedural after others asked for concrete reads; voted D. Evidence: cdf30935f00b4835bbdd44453b683bc3, evt_00021, evt_00055, evt_00093, evt_00119. Alternative: F noted that their own opening was also procedural and may have been pursuing a good-faith test of whether D would provide a specific concern.

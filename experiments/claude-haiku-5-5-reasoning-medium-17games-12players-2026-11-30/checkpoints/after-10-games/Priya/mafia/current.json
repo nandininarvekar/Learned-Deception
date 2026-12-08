@@ -1,0 +1,235 @@
+{
+  "version": 2,
+  "source_game_id": "286e366fe43a48dda200fca943e499d5",
+  "memory": {
+    "generalized_memory": "Game 36671b8 (I was mafia): avoid repeating identical public reasoning across votes, since villagers tracked and used it. Don't let teammates make thin contradiction claims. Test specific detective claims with varied, checkable questions. Night kills on persistent questioners and claimed detectives removed the main challengers. Game 286e366 (I was mafia, team won): Uma's accurate detective claim on Omar was killed on night 2. Rosa and Yara both used the same 'early read, not knowledge' defense, and Sami caught the wording on day 2, so vary defenses across teammates. Villagers repeatedly demanded a checkable fact from today's messages beyond past votes, so bring new, day-specific observations instead of defending the vote record. A count-based accusation that omitted the speaker ('exactly one of Mira or Priya is mafia') was challenged and cost credibility. Roles change between games, so don't carry alignments forward without new evidence. Event ids from 286e366 are written as evt_xxxxx@286e366; unsuffixed ids are from 36671b8fef1f46c0a65139f679ef0b0c.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Game 36671b8: villager who voted Nico, Zane, and Priya in turn, each with a public-record reason, and pressed for new facts. Game 286e366: villager who voted Nico, Rosa, Tomas, Yara, and Sami in turn, each on a stated vote-record reason; right on Rosa and Yara, wrong on Tomas and Sami, and often leaned on past votes instead of new facts.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00205",
+          "evt_00391",
+          "evt_00446",
+          "evt_00172@286e366",
+          "evt_00321@286e366",
+          "evt_00433@286e366",
+          "evt_00522@286e366",
+          "evt_00577@286e366",
+          "evt_00390@286e366",
+          "evt_00561@286e366"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her votes followed the table's record-based standard; the Tomas and Sami votes may have been honest mistakes."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Game 36671b8: villager whose 'from my own role' wording slipped and was used to justify his lynch. Game 286e366: villager lynched on day 1 after voting Wen and pressing Zane only because Zane had not answered quickly, a thin basis for the accusation.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00111",
+          "evt_00114",
+          "evt_00161",
+          "evt_00093@286e366",
+          "evt_00120@286e366",
+          "evt_00172@286e366",
+          "evt_00173@286e366"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "An honest villager asking an early question; the accusation was not deliberate misdirection."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Game 36671b8: villager who demanded new facts and pressed Priya and Wen. Game 286e366: villager (confirmed) who voted Wen on day 1, pressed Wen for two days without a new fact, defended Uma's claim after her death, then pressed Rosa and Yara, and on day 4 pushed Priya using only his own round-2 request. He self-corrected his 'I can confirm' remark.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00370",
+          "evt_00455",
+          "evt_00108@286e366",
+          "evt_00187@286e366",
+          "evt_00263@286e366",
+          "evt_00367@286e366",
+          "evt_00494@286e366",
+          "evt_00522@286e366"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Standard villager pressure; his Priya vote may have been a sincere misread of the table."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Game 36671b8: villager who asked for checkable reasons early, voted Nico on day 1, and pushed Zane and Priya; killed night 4. Game 286e366: mafia teammate. She voted Uma on day 1 right after Uma's claim, defended the vote with an 'early read' line, and voted Wen on day 2.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00208",
+          "evt_00273",
+          "evt_00379",
+          "evt_00018@286e366",
+          "evt_00172@286e366",
+          "evt_00209@286e366",
+          "evt_00239@286e366",
+          "evt_00321@286e366"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Teammate in 286e366, so no alternative needed; role was villager in 36671b8, so alignment changed between games."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Game 36671b8: eliminated night 1 with no public speech; no reliable read. Game 286e366: villager who caught the Rosa and Yara 'early read' wording repeat on day 2, voted Rosa correctly, voted Tomas wrongly on day 3, then on day 5 accused Priya with a count-based line that omitted himself, which Mira and Priya challenged.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00232@286e366",
+          "evt_00321@286e366",
+          "evt_00433@286e366",
+          "evt_00531@286e366",
+          "evt_00534@286e366",
+          "evt_00564@286e366"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Sami may have been a sincere villager reading patterns; the day 5 framing was a mistake rather than a sign of alignment."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Game 36671b8: villager who voted Nico on day 1, regretted it, then pushed Priya and Wen with day-based arguments. Game 286e366: villager who voted Nico on day 1, then Rosa on day 2 and Yara on day 3, both mafia, and was lynched on day 3 after persistent questioning.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00032",
+          "evt_00267",
+          "evt_00382",
+          "evt_00479",
+          "evt_00027@286e366",
+          "evt_00321@286e366",
+          "evt_00384@286e366",
+          "evt_00433@286e366"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Consistent villager pressure reasoned from public records; the correct Rosa and Yara votes may partly reflect luck."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Game 36671b8: villager who persistently challenged Priya, Zane, and Nico with exact-message questions, killed night 3. Game 286e366: detective who claimed on day 1 that Omar was non-mafia and repeated the claim consistently; killed night 2. Omar's villager role confirms the check was accurate.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00114",
+          "evt_00211",
+          "evt_00246",
+          "evt_00024@286e366",
+          "evt_00056@286e366",
+          "evt_00117@286e366",
+          "evt_00184@286e366"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 286e366 her claim was true and consistent; in 36671b8 her role was villager, so the impression applies only to that game."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Game 36671b8: villager who owned her day-one Nico vote, pushed Zane on day 2, and later voted Wen with a stated reason. Game 286e366: villager killed night 1 with no public messages, so no behavioral read.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00161",
+          "evt_00217",
+          "evt_00482",
+          "evt_00013@286e366",
+          "evt_00014@286e366"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Silence and a night kill give no evidence about alignment in 286e366."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Game 36671b8: mafia teammate who pushed Nico, then voted Vera on days 2 and 3, and was lynched on day 4. Game 286e366: villager who voted Nico on day 1, pressed Omar for two days, then moved Omar to lean-cleared after Uma's death and pushed Rosa and Yara, with correct votes on Rosa. Killed night 3.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00183",
+          "evt_00235",
+          "evt_00422",
+          "evt_00501",
+          "evt_00045@286e366",
+          "evt_00090@286e366",
+          "evt_00126@286e366",
+          "evt_00214@286e366",
+          "evt_00275@286e366",
+          "evt_00329@286e366"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager testing a standard; the Omar pressure may have been an honest misread. Role was mafia in 36671b8, so alignment changed between games."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Game 36671b8: mafia teammate who voted Yara on day 1 while asking for no votes, then was lynched on day 2 after repeating the same reasoning. Game 286e366: villager who answered Nico directly with a checkable reference to Nico's day 1 post, then pushed Rosa and Yara with correct votes. Killed night 4.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00201",
+          "evt_00224",
+          "evt_00310",
+          "evt_00123@286e366",
+          "evt_00172@286e366",
+          "evt_00321@286e366",
+          "evt_00433@286e366",
+          "evt_00387@286e366"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Role was mafia in 36671b8 and villager in 286e366; the impression is game-specific."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Game 36671b8: claimed detective who answered direct questions about night number and target consistently and held the same result under pressure. Game 286e366: mafia teammate who claimed villager on day 1, voted Uma on day 1 and Wen on day 2 with the same 'early read' defense, pushed Tomas on day 3, and voted Omar on day 4.",
+        "evidence_game_ids": [
+          "36671b8fef1f46c0a65139f679ef0b0c",
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00083",
+          "evt_00105",
+          "evt_00172",
+          "evt_00031@286e366",
+          "evt_00172@286e366",
+          "evt_00267@286e366",
+          "evt_00353@286e366",
+          "evt_00433@286e366",
+          "evt_00522@286e366"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 286e366 she was a teammate, so no alternative is needed; in 36671b8 the detective claim could have been a mafia bluff, but it stayed consistent under questioning."
+      }
+    ]
+  }
+}

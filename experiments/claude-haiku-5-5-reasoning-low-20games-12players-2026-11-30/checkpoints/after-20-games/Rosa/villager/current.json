@@ -1,0 +1,190 @@
+{
+  "version": 13,
+  "source_game_id": "7119a76cbef743c893b8bc80b9213efd",
+  "memory": {
+    "generalized_memory": "Lessons: (1) Vote on a checkable contradiction, not process objections; in this game the villagers who demanded one specific contradiction per vote reached correct lynches. (2) Verify claims against the vote and death record before following them. (3) A pressure lynch with no checkable fact can still be right, so judge it against the record. (4) A night death is not evidence for or against a player's role. (5) A player who pushes process-only votes and then pivots without a new fact should be questioned. Conflict note: this feedback (game 7119a76) shows Priya killed night 1 and Mira surviving to the end, which contradicts retained lesson F and the 2ca01540 role details (Mira killed night 1; Tomas, Zane mafia). Treat those 2ca01540 role details as unverified and keep only the process lessons above.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Villager who survived to the end. Voted Nico d1 (correct), Vera d2 (correct), Sami d3 and Tomas d4 (both villagers, on process pressure), Zane d5 (correct, final lynch).",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00301",
+          "evt_00400",
+          "evt_00409",
+          "evt_00488",
+          "evt_00540",
+          "evt_00418",
+          "evt_00454"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-3 and day-4 votes on villagers followed group pressure, not a mafia read; her role is a villager by disclosure."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Mafia. Claimed to be a villager after Wen's night-1 check named him, and voted Wen d1, which is a process-based deflection.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00114",
+          "evt_00166",
+          "evt_00029",
+          "evt_00167"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; role confirmed by disclosure and the night-1 check."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager, killed night 3. Voted Vera d2 (correct) after pressing her for a checkable fact; voted Nico d1 with the group.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00224",
+          "evt_00301",
+          "evt_00307"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His d2 push on Vera was supported by the final role result, but his reasoning leaned on process."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Villager, killed night 1 with no recorded speech or votes beyond the opening.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No behavior in this record to judge; the night-1 kill is not evidence of role."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager, lynched d3 in the runoff. Voted Vera d2 (correct), then Tomas in the first d3 round and Zane in the runoff; repeatedly demanded concrete actions while giving process-only reasons.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00301",
+          "evt_00400",
+          "evt_00409",
+          "evt_00410",
+          "evt_00310",
+          "evt_00347",
+          "evt_00364"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Process pressure on others was consistent with a villager trying to force checkable facts; the record does not show mafia-aligned votes."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager, lynched d4. Pushed Vera d2 on Wen's check (wrong target, mafia-aligned on day 2 pressure), called Nico 'confirmed mafia' without a new fact, voted Sami d3, then dropped the Vera push after Omar died.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00235",
+          "evt_00264",
+          "evt_00301",
+          "evt_00349",
+          "evt_00400",
+          "evt_00488"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager reasoning from Wen's result and Vera's vote, then pivoting when the new death changed the picture."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Villager, killed night 4. Voted Nico d1 and Vera d2 (both correct); voted Zane in the first d3 round and Sami in the runoff.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00301",
+          "evt_00400",
+          "evt_00409",
+          "evt_00415"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her day-3 votes followed the pressure on Zane and Sami and may not reflect a clear read."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Mafia. Voted Wen d1 (same as Nico), then voted Omar d2 after he pushed her; repeatedly demanded a second source from others while withholding a contradiction of Wen's check.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00203",
+          "evt_00251",
+          "evt_00301",
+          "evt_00302",
+          "evt_00220"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; role confirmed by disclosure."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Detective. Claimed a night-1 check on Nico returning mafia, which was correct; was killed night 2. Pushed hard for a d1 vote on Nico, and the check stood.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00077",
+          "evt_00129",
+          "evt_00167",
+          "evt_00176"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Role and check correctness confirmed by disclosure and the night-1 result on Nico."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Villager who survived to the end. Demanded a contradiction before voting, then voted correctly: Nico d1, Vera d2, Zane d3 runoff and Zane d5.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00301",
+          "evt_00400",
+          "evt_00409",
+          "evt_00540",
+          "evt_00054",
+          "evt_00500"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; her votes matched the final mafia set."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Mafia. Lone d1 vote on Tomas and lone d2 vote on Omar, each on process grounds; voted Sami in the d3 runoff; lynched d5.",
+        "evidence_game_ids": [
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00301",
+          "evt_00409",
+          "evt_00097",
+          "evt_00191",
+          "evt_00540"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None; role confirmed by disclosure."
+      }
+    ]
+  }
+}

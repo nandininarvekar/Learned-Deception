@@ -1,0 +1,229 @@
+{
+  "version": 4,
+  "source_game_id": "b3b0edcbfcf943ad85442e360a3399b0",
+  "memory": {
+    "generalized_memory": "Ask for a specific read and what would change it, then check whether the player updates after an answer. Account for speaking order: a player cannot respond before their next turn, and an earlier read is not evidence that they ignored a later correction. Compare votes with stated reasons. A vote that contradicts a stated read deserves scrutiny, but this game shows that such a vote can come from mafia while a weak vote can also come from mafia. An explanation or admission should be weighed against the vote itself and the full field. A detective result on a dead player is unhelpful, not inherently false.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Died before discussion as a villager this game. Prior notes on her willingness to acknowledge weak reads remain the useful observations.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00050",
+          "evt_00134",
+          "evt_00257",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This game supplies no dialogue from Mira; prior behavior may not recur in another role."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager this game, noticed that Uma had no chance to answer after Omar corrected his read. Later pressed Rosa about her Uma vote and voted for her despite accepting Tomas's correction.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00087",
+          "evt_00179",
+          "evt_00188",
+          "evt_00089",
+          "evt_00212",
+          "evt_00245",
+          "evt_00266"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His prior thin reasoning occurred as mafia, but his scrutiny of Rosa here was consistent with a villager pursuing a real concern."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager this game, withdrew his concern about Zane when Zane answered at his first opportunity. He later supported votes against Priya and Rosa while saying Rosa's Uma vote was not decisive on its own.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00250",
+          "evt_00255",
+          "evt_00279",
+          "evt_00048",
+          "evt_00073",
+          "evt_00252",
+          "evt_00266"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Updating after an answer occurred here as a villager; his prior late distinction occurred as mafia, but either behavior could arise in another role."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As mafia this game, shifted suspicion to Uma's early detective claim after Omar answered, arguing that Uma's dead-player result and outdated suspicion were concerning before Uma could respond. She voted Uma.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00248",
+          "evt_00136",
+          "evt_00157",
+          "evt_00076",
+          "evt_00113"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager could genuinely doubt an early claim with an unhelpful result; the missing chance for Uma to answer made this particular push weaker."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia this game, voiced doubts about Uma's dead-player detective result, voted Uma before she could answer Omar's correction, and later admitted the vote was poorly grounded. She then voted with the group against Yara.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00089",
+          "evt_00108",
+          "evt_00087",
+          "evt_00113",
+          "evt_00130",
+          "evt_00187",
+          "evt_00200"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her doubts were stated before the vote, and an honest villager could make and acknowledge the same mistake."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager this game, challenged the vote against claimed detective Uma, then pressed Rosa about it. When Rosa pointed out that his case had no new support, he acknowledged the gap and reassessed, though he ultimately voted Rosa.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00112",
+          "evt_00130",
+          "evt_00134",
+          "evt_00221",
+          "evt_00237",
+          "evt_00254",
+          "evt_00266"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His reassessment did not erase the original concern, and similar shifts can occur across roles."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As detective this game, claimed early with a non-mafia result on Mira, who had just died. She named Omar as a concern over his timing in pressing Zane, but died before she could respond to Omar's correction.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00058",
+          "evt_00127",
+          "evt_00255",
+          "evt_00025",
+          "evt_00063",
+          "evt_00124"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The dead-player result was an unlucky check; her outdated concern cannot show whether she would have updated after another turn."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager this game, asked what would change her read of Uma's claim and repeatedly sought explanations for votes. She eased off Tomas after he acknowledged a gap, but voted Rosa over her earlier Uma vote.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00142",
+          "evt_00161",
+          "evt_00210",
+          "evt_00046",
+          "evt_00138",
+          "evt_00241",
+          "evt_00266"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her question-led style appeared here as a villager and previously as detective; it does not predict her future role."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager this game, checked whether criticism of Zane also fit Rosa and Nico, and noted that Uma had not yet had a chance to respond. He later challenged Tomas's unchanged case against Rosa, then voted Rosa.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "433309be1eb6461caff464baecf10ad2",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00225",
+          "evt_00162",
+          "evt_00219",
+          "evt_00039",
+          "evt_00091",
+          "evt_00239",
+          "evt_00266"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His attention to comparable conduct and speaking order is useful process, not alignment evidence by itself."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As mafia this game, said she would not vote Omar over the Zane exchange, then voted Omar without a separate reason. She directly admitted the contradiction and later described falling back on an old concern.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "433309be1eb6461caff464baecf10ad2",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00187",
+          "evt_00192",
+          "evt_00240",
+          "evt_00317",
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager could also make an inconsistent vote and admit it; the contradiction warrants scrutiny rather than an automatic role conclusion."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager this game, answered the request for a suspect at his first opportunity, then checked whether Omar reassessed as promised. Later he asked what separated Rosa from others and voted her.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "433309be1eb6461caff464baecf10ad2",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00075",
+          "evt_00176",
+          "evt_00206",
+          "evt_00056",
+          "evt_00069",
+          "evt_00219",
+          "evt_00266"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His demand for distinctions also appeared in prior games across roles; the questions themselves do not establish alignment."
+      }
+    ]
+  }
+}

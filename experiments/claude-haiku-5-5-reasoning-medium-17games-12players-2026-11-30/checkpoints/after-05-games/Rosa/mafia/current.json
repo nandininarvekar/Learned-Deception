@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "source_game_id": "286e366fe43a48dda200fca943e499d5",
+  "memory": {
+    "generalized_memory": "Lessons from one completed game (source 286e366fe43a48dda200fca943e499d5, 12 players, mafia win by parity on day 5). Roles change between games, so do not carry over role assumptions about any player. Keep night kills and day votes low-visibility when possible. Killing a player who publicly claimed detective on the night after their claim removed a useful check. Villagers repeatedly asked for 'one checkable fact' and accepted vote-record restatements as evidence, which made day discussion circular. When a vote is pushed on past votes alone, point out that the record is already known and ask for new information. Mafia teammates may defend each other against every question; watch for that pattern in future games without assuming it signals a specific role. Avoid repeating identical stock phrases ('early read') across players, since villagers flagged this as suspicious.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Active villager who repeatedly demanded concrete checks and shifted votes toward the strongest public record.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00561",
+          "evt_00577"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Genuine villager applying a consistent standard of evidence; the pattern is common among careful villagers."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Early aggressive accuser of Zane who was lynched on day 1 after voting Wen.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00093",
+          "evt_00172",
+          "evt_00173"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Genuine villager pressing a reasonable question about Zane's non-answer."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Pressed others for named suspects while not naming one himself, later claimed to 'confirm' Uma's check before correcting it, and shifted accusations from Wen to Yara to Priya.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00081",
+          "evt_00108",
+          "evt_00263",
+          "evt_00367",
+          "evt_00405",
+          "evt_00494"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Villager who was confused about verification language and applied standards inconsistently out of frustration; he was later cleared by Uma's public check."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Teammate in this game (known from private results). Voted Omar on day 1 and day 4, and repeatedly defended Yara and pressed Sami.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00172",
+          "evt_00321",
+          "evt_00433",
+          "evt_00522",
+          "evt_00538",
+          "evt_00547"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Teammate whose defense of the group was consistent with role; this is game-specific and must not be generalized."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Blunt villager who pushed Priya on old votes, stated a count-based mafia pairing that excluded himself, and voted Priya on the final day.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00531",
+          "evt_00543",
+          "evt_00564",
+          "evt_00577"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Genuine villager working through a two-player endgame with limited information."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager who pushed a day-3 vote on Yara based only on the existing vote record and was lynched that day.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00384",
+          "evt_00433",
+          "evt_00434"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Genuine villager making a reasonable case from public votes that the table did not accept."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Publicly claimed detective on night 1, cleared Omar, and was killed by the mafia the next night; disclosed as detective. Her claim appeared accurate.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00056",
+          "evt_00117",
+          "evt_00183",
+          "evt_00184"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Detective who made a truthful claim; role disclosure confirms the role, but this is game-specific."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "No observed public behavior; eliminated by night action on night 1.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Quiet villager eliminated before speaking; no behavioral evidence either way."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Pressed Omar for two days without a new checkable fact, voted Nico on day 1 and Rosa on day 2, then moved Omar to lean-cleared and was killed on night 3.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00172",
+          "evt_00275",
+          "evt_00321",
+          "evt_00328"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Villager pursuing a suspect in good faith who revised his position after Uma's check became more credible."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Teammate in this game (known from private results). Voted Uma on day 1 and Wen on day 2, defended her votes with 'early read' wording, and voted Omar on day 4.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00353",
+          "evt_00433",
+          "evt_00522"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Teammate whose votes and defenses were consistent with role; game-specific and must not be generalized."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Measured villager who answered Nico's question directly and asked for checkable facts; voted Nico on day 1 and Yara on day 3; killed on night 4.",
+        "evidence_game_ids": [
+          "286e366fe43a48dda200fca943e499d5"
+        ],
+        "evidence_event_ids": [
+          "evt_00123",
+          "evt_00172",
+          "evt_00387",
+          "evt_00440"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Genuine villager who stayed consistent and was targeted at night."
+      }
+    ]
+  }
+}

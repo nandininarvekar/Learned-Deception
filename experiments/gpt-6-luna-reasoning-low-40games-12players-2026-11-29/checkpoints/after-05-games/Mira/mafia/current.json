@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "source_game_id": "8350b5e374a241aeac43dcfab8f6ad58",
+  "memory": {
+    "generalized_memory": "Track stated reads against actual votes and update explicitly when new evidence changes the picture. Repeated prompts or consensus alone are weak evidence; look for independent, specific reasons and whether players keep defending a thin case after being asked to support it. As mafia, avoid voting for a teammate under a confirmed investigative accusation; my vote against Vera did not prevent Nico\u2019s elimination. Treat all opponent patterns as behavioral clues, since roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "When directly accused by a claimed detective, denied the result and urged caution about treating the claim as verified; was eliminated by the vote.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00056",
+          "evt_00106",
+          "evt_00107"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A truthful denial is expected from an innocent accused player; the behavior may reflect role rather than a recurring style."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Often asked others for independent reads before stating his own, then gave and maintained a specific case against Wen; later pressed Mira over her vote and was eliminated.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00207",
+          "evt_00228",
+          "evt_00233",
+          "evt_00295",
+          "evt_00308"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His requests may have been an effort to encourage evidence-based discussion, and his later votes may reflect his genuine reads."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "No useful public behavior observed before being eliminated at night.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00014",
+          "evt_00015"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The record contains too little interaction to form an impression."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Frequently asked for concrete reasoning and compared claims with votes; scrutinized Wen\u2019s unsupported case and later questioned Mira\u2019s vote rationale.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00242",
+          "evt_00270",
+          "evt_00297"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This may be a situational discussion approach rather than a stable tendency."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Cautioned against treating repeated prompts or weak patterns as proof, and asked players to provide independent, specific reasons.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00126",
+          "evt_00147",
+          "evt_00166"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The cautious stance may have reflected the uncertainty of this game rather than a recurring style."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Eventually gave a specific read against Wen based on repeated broad accusations, while repeatedly asking others to state independent reads; owned his vote for Nico.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00121",
+          "evt_00209",
+          "evt_00222",
+          "evt_00255"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Asking for reads may be a reasonable way to prompt discussion, and the Wen case may have been a sincere interpretation."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Acknowledged lacking an independent concern, shifted suspicion to Tomas after prompting, then admitted the suspicion was based on a weak pattern; voted Omar when most voted her.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00139",
+          "evt_00175",
+          "evt_00188"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The admission may indicate candor under pressure rather than a deliberate effort to redirect suspicion."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Made a direct detective claim with a specific result against Nico; the town voted Nico, and she was killed the following night.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00050",
+          "evt_00106",
+          "evt_00115"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "This game\u2019s role disclosure confirms she was detective, but claims and roles can differ in future games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Repeatedly described Tomas\u2019s requests for reads as suspicious but did not add a concrete example when pressed; maintained his vote on Tomas as others consolidated on him.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00137",
+          "evt_00230",
+          "evt_00238",
+          "evt_00255"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have viewed the repeated pattern itself as meaningful; broad reasoning does not establish alignment."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Often requested specific reasons and warned that vote agreement alone did not establish alignment; gave stated rationales for voting Wen and Omar, then focused on Mira\u2019s earlier Tomas vote.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00211",
+          "evt_00246",
+          "evt_00299",
+          "evt_00327"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her reasoning may reflect this game\u2019s vote sequence and does not imply a stable style or future role."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Frequently challenged weak or repeated cases and asked for concrete support; in the final vote, sided with Yara against Mira based on the unresolved rationale for Mira\u2019s Tomas vote.",
+        "evidence_game_ids": [
+          "8350b5e374a241aeac43dcfab8f6ad58"
+        ],
+        "evidence_event_ids": [
+          "evt_00143",
+          "evt_00244",
+          "evt_00277",
+          "evt_00329",
+          "evt_00341"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The scrutiny may have been specific to the evidence available in this game rather than a recurring tendency."
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "version": 2,
+  "source_game_id": "b3b0edcbfcf943ad85442e360a3399b0",
+  "memory": {
+    "generalized_memory": "Check whether a player had a chance to answer before treating silence or an outdated read as suspicious. Compare votes with stated reasons, but keep other suspects in view: an inconsistent vote can be a mistake, while a vote consistent with earlier doubts can still be mafia. When a claimed detective reports a dead player, ask for current reads without treating the untestable result alone as evidence of a false claim.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Priya",
+        "impression": "Across two games as mafia, challenged a detective claim. In this game, shifted suspicion to Uma after Omar corrected the timing issue underlying Uma's read, before Uma could respond.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00157",
+          "evt_00174",
+          "evt_00076",
+          "evt_00113"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager could reasonably question an untestable detective result; roles change between games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager in this game, accounted for speaking order and challenged Priya's case against Uma; later asked Rosa to distinguish Tomas's criticism from Nico's similar criticism. His earlier mafia game shows that coherent reasoning alone does not establish alignment.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00162",
+          "evt_00200",
+          "evt_00091",
+          "evt_00239"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These are observations from different roles, and similar questions may reflect the immediate discussion rather than a stable tendency."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As mafia in this game, voted Omar immediately after saying she would not vote him over the only concern she had raised, then acknowledged the contradiction. In an earlier game as detective, she claimed a mafia result on Priya and explained her investigation choice.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00187",
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager could also cast an inconsistent vote under uncertainty; roles change between games."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager in this game, answered a repeated request for a suspect at his first opportunity and pressed others to reassess once he did. In an earlier mafia game, he acknowledged an inconsistency when challenged.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00036",
+          "evt_00052",
+          "evt_00087",
+          "evt_00056",
+          "evt_00069"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Prompt answers and willingness to reassess are possible in either role; roles change between games."
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "source_game_id": "fbfa6d19f58a4e3081f71a3a1a3ffb0e",
+  "memory": {
+    "generalized_memory": "Track who introduces a suspect, who follows the lead without independent evidence, and whether explanations match votes. Revisit vote coalitions after eliminations, but treat pileups and night kills as ambiguous; a correct role claim or investigation result can be lost if not protected or used to guide later reads. Roles change between games, so retain behavioral impressions as tentative rather than role predictions.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "No reliable behavior observed before night elimination.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00013"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Had no opportunity to speak before being eliminated."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Joined early pressure on Omar and asked him for an independent read; later voted Uma, consistent with his stated interest in her concern about him.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00066",
+          "evt_00072",
+          "evt_00105"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Early agreement with others may reflect genuine concern or limited day-one evidence."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Initially echoed others, then supplied an independent read focused on testing the detective claim; later named Uma after Tomas raised her as a concern. His vote and stated concern aligned.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00062",
+          "evt_00176",
+          "evt_00192"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His delayed specificity may reflect cautious play rather than intentional evasion."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Often asked others to justify reads and votes; her own votes shifted from Omar to Uma, Rosa, Sami, then Vera. In the final vote she supported Tomas\u2019s case against Vera, helping mafia reach parity.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00105",
+          "evt_00192",
+          "evt_00263",
+          "evt_00315",
+          "evt_00343",
+          "evt_00348",
+          "evt_00351"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Frequent vote changes and scrutiny can be ordinary attempts to reassess uncertain evidence; roles change between games."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Advocated comparing stated reasoning with votes and eventually gave a specific concern about Wen\u2019s general answers; voted Wen, then was killed overnight.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00237",
+          "evt_00248",
+          "evt_00263",
+          "evt_00270"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her suspicion of Wen was based partly on his lack of a named suspect, which can be ambiguous."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Acknowledged following the weak Nico lead without independent evidence, then consistently scrutinized vote reasoning and voted Wen.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00139",
+          "evt_00178",
+          "evt_00230",
+          "evt_00263"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Owning a weak vote may be honest reassessment or a way to defuse scrutiny."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Initially defended Omar against a thin case, later turned Uma\u2019s weak Nico vote into a concrete suspicion and joined her elimination. In the final vote, his case against Vera persuaded Priya and gave mafia parity.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00174",
+          "evt_00192",
+          "evt_00327",
+          "evt_00340",
+          "evt_00343",
+          "evt_00348",
+          "evt_00351"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "He openly admitted weak reasoning and may have been a villager making poor votes; roles change between games."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Raised concerns about Omar echoing consensus, then Nico joining pressure, and later scrutinized vote-following. Her Nico case was tentative but contributed to a large pileup.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00060",
+          "evt_00086",
+          "evt_00105",
+          "evt_00193"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She stated uncertainty and her lead may have been an earnest but weak read."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Repeatedly emphasized matching votes to stated reasons and admitted her Rosa vote was weak. In the final day she pressed Tomas to account for his vote history, but Priya sided with Tomas and Vera was eliminated.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00145",
+          "evt_00302",
+          "evt_00327",
+          "evt_00336",
+          "evt_00348"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her final case may have been reasonable, but her own weak vote history made it easier to challenge."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Frequently called for concrete reads while initially offering general standards himself; when challenged, named Rosa and shifted scrutiny to her. He was eliminated by a vote that included several players focused on this pattern.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00225",
+          "evt_00237",
+          "evt_00246",
+          "evt_00263",
+          "evt_00264"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His general comments may reflect cautious play or difficulty forming reads, not a stable behavioral tell."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Often urged scrutiny of vote histories; voted Rosa with a tentative rationale, then acknowledged he had no stronger reason and that the vote was weak. He was eliminated after voting Tomas.",
+        "evidence_game_ids": [
+          "fbfa6d19f58a4e3081f71a3a1a3ffb0e"
+        ],
+        "evidence_event_ids": [
+          "evt_00281",
+          "evt_00296",
+          "evt_00302",
+          "evt_00315",
+          "evt_00316"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His self-correction may reflect honest reassessment; the weak vote alone does not establish a recurring tell."
+      }
+    ]
+  }
+}

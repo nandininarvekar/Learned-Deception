@@ -1,0 +1,256 @@
+{
+  "version": 4,
+  "source_game_id": "7119a76cbef743c893b8bc80b9213efd",
+  "memory": {
+    "generalized_memory": "As detective, publish each check promptly, including night results, and do not hold a check for a later day. In 8eb4 I held a night-2 non-mafia result on Tomas and died before revealing it. In 7119 my night-2 check on Vera (mafia) was made the same night I died, so it never reached the village; the day-2 Vera lynch was correct without it. An unrefuted check should carry weight unless a specific, quoted contradiction appears. In 7119 a day-1 vote demand on one unrefuted mafia check was followed, and the target (Nico) was mafia. Mafia players in both games used process-demand pressure (name a suspect, quote an exact action, 'no vote until X', 'second source') against a detective or a lone accuser, so check each quote against the record before voting. In 7119 two mafia (Vera, Zane) voted against the claimed detective or the only checked lead on day 1, and Zane cast a lone day-1 vote against the checked lead. Villagers also used process pressure, so this pattern is a signal, not proof. Do not withdraw a correct vote just because the detective died; in 8eb4 Tomas withdrew his correct Priya vote after Wen's death and was then lynched. Roles change between games, so carry forward behavior patterns, not role reads. Prior 2e6e and 055df reads are game-specific and superseded where disclosures contradict them.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "8eb4: villager (disclosed); voted the detective Wen on day 1 while her check was live and named Priya on day 1 round 3. 7119: villager (disclosed); day-1 Nico and day-2 Vera votes were correct, but day-3 Sami and day-4 Tomas votes were villagers, and day-5 Zane was correct. Mixed record that tracked the most recent accusation.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00064",
+          "evt_00109",
+          "evt_00160",
+          "evt_00166",
+          "evt_00301",
+          "evt_00400",
+          "evt_00488",
+          "evt_00540"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her votes may reflect honest skepticism and following the village majority."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Mafia in both games (disclosed). In 7119 he voted the detective Wen on day 1, disputed the result only with 'I am a villager' and no specific fact (evt_00114), and was lynched day 1. In 8eb4 he defended Priya, pressed Sami, and voted villagers Sami and Tomas.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00037",
+          "evt_00071",
+          "evt_00113",
+          "evt_00269",
+          "evt_00301",
+          "evt_00414",
+          "evt_00114",
+          "evt_00166",
+          "evt_00167"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "None strong after disclosure. Role changes between games, but both disclosed roles are mafia."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Villager in both games (disclosed). In 7119 his day-1 Nico and day-2 Vera votes were correct, and he pushed Vera with process requests before being night-killed on day 3. In 8eb4 Wen's night-1 non-mafia check on him was accurate, and he refused to vote on the untested check.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00106",
+          "evt_00160",
+          "evt_00205",
+          "evt_00234",
+          "evt_00301",
+          "evt_00349",
+          "evt_00381",
+          "evt_00166",
+          "evt_00224",
+          "evt_00306",
+          "evt_00307"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His caution and process pressure may be honest villager play, and his votes were on the correct side in 7119."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "8eb4: mafia (disclosed); her day-2 line that Wen's check 'shouldn't support a lynch' discounted the detective and was flagged by Sami. 7119: villager (disclosed) who was night-killed on night 1 with no public messages, so there is no observed 7119 behavior.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00176",
+          "evt_00215",
+          "evt_00241",
+          "evt_00265",
+          "evt_00301",
+          "evt_00414",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The 8eb4 mafia read is game-specific; in 7119 there was no observable behavior."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Villager in both games (disclosed). In 7119 her day-1 Nico and day-2 Vera votes were correct, but she voted Zane then Sami in the day-3 runoff, admitted the runoff vote was pressure rather than fact (evt_00430), and voted villager Tomas on day 4. In 8eb4 she voted Mira and Sami before voting Priya on day 3. Mixed record.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00051",
+          "evt_00104",
+          "evt_00160",
+          "evt_00301",
+          "evt_00378",
+          "evt_00414",
+          "evt_00166",
+          "evt_00400",
+          "evt_00409",
+          "evt_00430",
+          "evt_00488"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her mixed votes reflect honest uncertainty and pressure voting."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Villager in both games (disclosed). In 7119 his day-1 Nico and day-2 Vera votes were correct; he pressed Vera with 'vote you today' process demands (evt_00238), voted Tomas and then Zane in the day-3 votes, and was lynched day 3. In 8eb4 he pressed Priya for a named suspect and flagged her discounting of Wen's check.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00086",
+          "evt_00211",
+          "evt_00265",
+          "evt_00160",
+          "evt_00301",
+          "evt_00166",
+          "evt_00238",
+          "evt_00400",
+          "evt_00409",
+          "evt_00410"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Persistent pressure can be sincere villager play, and his early votes were correct."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Villager in both games (disclosed). In 7119 his day-1 Nico vote and day-2 Vera push were correct, but he dropped the Vera push after Omar died (evt_00349), voted villager Sami on day 3 and villager Rosa on day 4, and was lynched day 4. In 8eb4 he withdrew his correct Priya vote after Wen's death and was lynched day 3.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00046",
+          "evt_00180",
+          "evt_00301",
+          "evt_00319",
+          "evt_00357",
+          "evt_00370",
+          "evt_00414",
+          "evt_00166",
+          "evt_00235",
+          "evt_00349",
+          "evt_00400",
+          "evt_00488",
+          "evt_00489"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His early votes were correct; his later withdrawals may reflect reasonable reactions to deaths and pressure."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "8eb4: villager (disclosed), killed night 1 with no public messages. 7119: villager (disclosed), killed night 4; her day-1 Nico and day-2 Vera votes were correct, and she voted Sami in the day-3 runoff. Little observed behavior overall.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00166",
+          "evt_00301",
+          "evt_00409",
+          "evt_00415"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "There is little observable behavior to judge."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "8eb4: villager (disclosed); asked repeatedly for named suspects and concrete actions, with mixed votes. 7119: mafia (disclosed); voted the claimed detective Wen on day 1 while the check stood, demanded a second source without naming a contradiction (evt_00090, evt_00251), voted Omar on day 2, and was lynched day 2.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00053",
+          "evt_00160",
+          "evt_00243",
+          "evt_00301",
+          "evt_00389",
+          "evt_00414",
+          "evt_00166",
+          "evt_00090",
+          "evt_00203",
+          "evt_00251",
+          "evt_00302"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 7119 her process skepticism may look like honest villager play; role changed from 8eb4 to 7119."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "8eb4: mafia (disclosed); pressed Omar and Tomas for concrete facts while withholding votes. 7119: villager (disclosed); her votes tracked the mafia (Nico day 1, Vera day 2, Zane day 3 runoff and day 5), and she reached the final two. Process pressure is her recurring style.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00093",
+          "evt_00160",
+          "evt_00301",
+          "evt_00361",
+          "evt_00374",
+          "evt_00414",
+          "evt_00166",
+          "evt_00301",
+          "evt_00409",
+          "evt_00540"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her pressure may be sincere villager play; role changed between games."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Mafia in 7119 (disclosed): lone day-1 vote for Tomas against the checked lead, day-2 vote for Omar after Omar pushed Vera, day-3 vote for Sami, and day-5 vote for Yara in the final two. Repeatedly demanded checkable contradictions while avoiding concrete facts. 8eb4: villager (disclosed), killed night 3, with a correct Priya vote. Roles changed between games.",
+        "evidence_game_ids": [
+          "8eb4009211d74813b957e5d58cd999c3",
+          "7119a76cbef743c893b8bc80b9213efd"
+        ],
+        "evidence_event_ids": [
+          "evt_00097",
+          "evt_00191",
+          "evt_00262",
+          "evt_00160",
+          "evt_00301",
+          "evt_00311",
+          "evt_00098",
+          "evt_00194",
+          "evt_00166",
+          "evt_00400",
+          "evt_00409",
+          "evt_00540",
+          "evt_00541"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "In 8eb4 he was villager, so process caution may be honest; the 7119 mafia disclosure is the stronger signal."
+      }
+    ]
+  }
+}

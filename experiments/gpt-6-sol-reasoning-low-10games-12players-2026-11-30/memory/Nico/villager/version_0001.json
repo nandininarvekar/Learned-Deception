@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "source_game_id": "433309be1eb6461caff464baecf10ad2",
+  "memory": {
+    "generalized_memory": "Ask for independent reasons behind repeated reads, then update when players answer. Compare claim timing and investigation choices when detectives conflict. A vote that matches a player's earlier reasoning can still be wrong; examine the reasoning before treating the vote as evidence. Keep alternative suspects in view when a case is thin.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Priya",
+        "impression": "As mafia, counterclaimed detective after Yara named her and cited checks on Wen and Yara.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00157",
+          "evt_00174"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A real detective could also reveal a claim only after being accused; roles change between games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As mafia, publicly favored Priya's counterclaim, voted Yara, then gave an explanation consistent with his earlier statements.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2"
+        ],
+        "evidence_event_ids": [
+          "evt_00162",
+          "evt_00200",
+          "evt_00219",
+          "evt_00233"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager could sincerely overvalue a claimed check on themselves; roles change between games."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, echoed Tomas's concern, then challenged Nico for making a similar echo; acknowledged the inconsistency when pressed.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2"
+        ],
+        "evidence_event_ids": [
+          "evt_00036",
+          "evt_00052",
+          "evt_00087"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The timing of Nico's later echo could reasonably have seemed different; roles change between games."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As detective, claimed a mafia result on Priya and explained her choice of investigation when challenged.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00187"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A plausible explanation alone does not verify a claim in future games; roles change."
+      }
+    ]
+  }
+}

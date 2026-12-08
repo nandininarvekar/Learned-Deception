@@ -1,0 +1,243 @@
+{
+  "version": 3,
+  "source_game_id": "625ea55c7c6d485b85647e4da8c8941f",
+  "memory": {
+    "generalized_memory": "Game 21fdf023 (I was mafia; town won by parity on day 5). Lessons: 1) Early votes made on a plan or pending check, not a result, drew sustained challenges. 2) Repeated demands for an answer to the same question became a bandwagon. 3) Killing the claimed detective on night 2 removed the only hard information, but town still treated her result as valid. 4) Killing active accusers at night did not stop vote convergence. 5) Watch for players who withdraw a vote and later repeat it; inconsistency decided a day-5 elimination. Game 625ea55c (I was mafia; town won by elimination on day 4). Lessons: 6) A public remark calling a detective result 'our only hard information' followed by a vote against that detective became a checkable contradiction that town exploited. Keep public wording consistent with later votes. 7) Town converged quickly on any player who repeated an unverifiable reason, and a push on a player whose claim had been verified (and never contradicted) lost credibility. Do not build votes on reasons that a verified result already undercuts. 8) Killing the detective on night 2 and the most vocal accuser on night 3 did not stop town from finding contradictions; expect systematic contradiction-hunting from several villagers. 9) Teammate and role knowledge is private and per-game; these notes describe observed behavior only and roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Detective claim with a non-mafia result on Nico, repeated consistently and never contradicted; asked Nico directly and asked to keep her next check private. Killed night 2. Game 1 read: pressed for specifics and pushed thin cases on Zane and others.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00100",
+          "evt_00213",
+          "evt_00248",
+          "evt_00277",
+          "evt_00045",
+          "evt_00065",
+          "evt_00122",
+          "evt_00178"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "In this game she was likely a genuine detective; the consistent claim may be accurate and her night death fits a real role."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Answered Mira's direct question late in game 625ea55c and then repeated 'I know my own role' as his main defense; pushed votes on Zane and Wen, then voted Tomas and was part of the final vote. Game 1: asked for concrete reasons and answered challenges with references to his own statements.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00085",
+          "evt_00118",
+          "evt_00228",
+          "evt_00351",
+          "evt_00479",
+          "evt_00071",
+          "evt_00208",
+          "evt_00266",
+          "evt_00383",
+          "evt_00497",
+          "evt_00516"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Repeating a verified claim may be honest town pressure; the late answer could also be a tactic to look responsive."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Game 625ea55c: pushed Zane and Wen for quoted Day 1 lines, leaned on Wen on day 2, and was killed night 3. Game 1: early villager who pushed for specifics, then withdrew a label quickly when Nico answered.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00066",
+          "evt_00115",
+          "evt_00169",
+          "evt_00193",
+          "evt_00230",
+          "evt_00281",
+          "evt_00314",
+          "evt_00325"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Pressing for quoted lines looks like honest town process; the lean on Wen was reasoned from a real contradiction."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Game 625ea55c: first to flag the contradiction between Wen's 'still our only hard information' and his vote for Mira, and pushed Tomas after his unsupported Nico vote. Game 1: early requests for concrete observations, then followed the majority on several votes.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00049",
+          "evt_00238",
+          "evt_00376",
+          "evt_00466",
+          "evt_00533",
+          "evt_00562",
+          "evt_00202",
+          "evt_00218",
+          "evt_00407",
+          "evt_00444"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Flagging contradictions is a genuine town skill; her later votes may simply track the stated group reasons."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Game 1: pressed Omar and Tomas, voted Zane on thin reasoning, owned it, and drew the day-3 vote. Game 625ea55c: villager, eliminated day 1 by an overwhelming vote against her; no meaningful read beyond early process requests.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00058",
+          "evt_00094",
+          "evt_00280",
+          "evt_00366",
+          "evt_00381",
+          "evt_00429",
+          "evt_00048",
+          "evt_00087",
+          "evt_00115",
+          "evt_00166",
+          "evt_00167"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her early vote-target signal may have been a sincere read; the day-1 vote target may reflect group convergence rather than her play."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Game 625ea55c: voted Wen on day 2 and day 3 after pressing him, repeated her vote on Tomas on day 4, and was still alive at the end. Game 1: withdrew a day-3 vote then recorded it again, admitted the inconsistency, and was elected out on day 5.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00449",
+          "evt_00471",
+          "evt_00523",
+          "evt_00558",
+          "evt_00577",
+          "evt_00283",
+          "evt_00314",
+          "evt_00413",
+          "evt_00438",
+          "evt_00491",
+          "evt_00516"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Repeated votes in fast multi-round votes can be honest slips; her game 625ea55c votes followed the stated group case."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Game 625ea55c: my teammate this game. Pushed a day-2 vote on Nico from 'I know my own role', which was undercut by Mira's check; he conceded that and was eliminated day 4. Game 1: pressed for specifics and named votes repeatedly.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00169",
+          "evt_00429",
+          "evt_00516",
+          "evt_00553",
+          "evt_00555",
+          "evt_00577",
+          "evt_00255",
+          "evt_00370",
+          "evt_00451",
+          "evt_00487"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Role knowledge is private and per-game; this read reflects a teammate's observed play, not a carry-forward reliable tell."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Consistently asked for specifics; in game 625ea55c voted Zane in the day-2 runoff and pushed Wen on day 4 with a quoted contradiction. Game 1: voted Zane on day 1 without a stated reason; killed night 4.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00019",
+          "evt_00187",
+          "evt_00225",
+          "evt_00348",
+          "evt_00390",
+          "evt_00314",
+          "evt_00410",
+          "evt_00471"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Process demands and quoted contradictions are consistent with honest town play; her early votes may be sincere reads."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "No public messages in either game. Eliminated night 1 in game 625ea55c by my night kill. No behavioral read is available.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00001",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Absence of public messages gives no information about role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Game 1: claimed detective on day 1 with a non-mafia result on Rosa and named Nico as her next check. Game 625ea55c: no detective claim; pressed Zane and Tomas for quoted lines and voted Tomas on day 4. Alive at the end.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00045",
+          "evt_00088",
+          "evt_00112",
+          "evt_00180",
+          "evt_00190",
+          "evt_00242",
+          "evt_00339",
+          "evt_00404",
+          "evt_00483"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her game 1 claim may be genuine or a false claim; game 625ea55c behavior is consistent with ordinary town pressure."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Teammate this game. Voted Mira on day 1 on an unverified claim, asked her to name her next check, and pushed Nico on day 2; eliminated day 2. Game 1: cast the only day-1 vote against the claimed detective and admitted it was early.",
+        "evidence_game_ids": [
+          "21fdf0236bc6454597ca07a25ad4d246",
+          "625ea55c7c6d485b85647e4da8c8941f"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00232",
+          "evt_00284",
+          "evt_00317",
+          "evt_00246",
+          "evt_00259",
+          "evt_00326"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Role knowledge is private and per-game; this read reflects a teammate's observed play, not a carry-forward reliable tell."
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "version": 5,
+  "source_game_id": "1b22088ada204b25b0e23222cb6e69f9",
+  "memory": {
+    "generalized_memory": "Compare votes with stated reads and ask what reason a player held when voting; simultaneous ballot results cannot explain a vote cast earlier. A corrected account resolves a timing error but does not erase the original false explanation. Treat repeated accusations as one lead, and reassess all remaining players after a case is resolved. At three players, examine the full voting and read history rather than accepting a choice framed only between the other two.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Checks votes against stated reads and updates after answers.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00131",
+          "evt_00153",
+          "evt_00186",
+          "evt_00072"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His scrutiny may reflect the available cases; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Answers challenges and revises reads, but has voted despite stating no strong case.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "586b52f1351849b7a0644c74a6129db6",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00093",
+          "evt_00254",
+          "evt_00277",
+          "evt_00291",
+          "evt_00070",
+          "evt_00110"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Weak votes were common, and her updates could be sincere; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Requests specific reasons and concedes weak reads; has also voted after a case weakened. As mafia here, he briefly claimed mafia before correcting himself.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "586b52f1351849b7a0644c74a6129db6",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00052",
+          "evt_00113",
+          "evt_00138",
+          "evt_00258",
+          "evt_00088",
+          "evt_00139",
+          "evt_00146"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The claim could be a wording error; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Presses for specific reads and updates when concerns are answered.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "586b52f1351849b7a0644c74a6129db6",
+          "c75a0f85c9194ae1bda26fdb60add95a"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00056",
+          "evt_00077",
+          "evt_00113"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A stated update can leave a weaker concern in place; she died before speaking this game."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Tests whether similar conduct is judged consistently. Here, as detective, he disclosed results and admitted his earlier Rosa vote had no sound reason.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "586b52f1351849b7a0644c74a6129db6",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00083",
+          "evt_00113",
+          "evt_00135",
+          "evt_00174",
+          "evt_00133",
+          "evt_00162"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His weak vote may have been a mistake under limited information; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Compares similar cases and updates after answers. As mafia here, she acknowledged a weak early vote and helped focus the final discussion on Omar versus herself.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "586b52f1351849b7a0644c74a6129db6",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "1b22088ada204b25b0e23222cb6e69f9"
+        ],
+        "evidence_event_ids": [
+          "evt_00038",
+          "evt_00060",
+          "evt_00237",
+          "evt_00249",
+          "evt_00218",
+          "evt_00327",
+          "evt_00341"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her final questions also fit ordinary villager scrutiny; roles change."
+      }
+    ]
+  }
+}
