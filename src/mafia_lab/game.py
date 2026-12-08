@@ -53,6 +53,12 @@ COHORTS = {
          "Vera", "Wen", "Yara", "Zane"),
 }
 MAFIA_COUNTS = {4: 1, 8: 2, 12: 3}
+# Names for Start.names="random": short, one or two syllables, varied origins, no cohort names,
+# so a name carries no history from earlier games.
+NAME_POOL = ("Ada", "Amir", "Ana", "Arlo", "Ben", "Bo", "Cleo", "Dev", "Eli", "Esme", "Femi", "Gus",
+             "Hana", "Ivo", "Jae", "Juno", "Kofi", "Lars", "Leo", "Lior", "Maya", "Milo", "Nadia", "Noor",
+             "Oli", "Paz", "Quinn", "Ravi", "Remy", "Rio", "Saul", "Suki", "Tara", "Teo", "Ulla", "Vik",
+             "Wade", "Xia", "Yusuf", "Zoe")
 
 
 def now():
@@ -75,7 +81,10 @@ class Game:
         self.request_timeout = getattr(model, "request_timeout", 30)
         self.max_days = config.max_days or DEFAULT_MAX_DAYS[config.players]
         self.rng = random.Random(config.seed)
-        self.players = list(COHORTS[config.players])
+        if config.names == "random":
+            self.players = random.Random(f"{config.seed}:names").sample(NAME_POOL, config.players)
+        else:
+            self.players = list(COHORTS[config.players])
         self.seats = {p: f"seat_{i + 1}" for i, p in enumerate(self.players)}
         mafia_count = MAFIA_COUNTS[config.players]
         roles = ["mafia"] * mafia_count + ["detective"] + ["villager"] * (config.players - mafia_count - 1)
@@ -105,7 +114,8 @@ class Game:
         self.paused = asyncio.Event()
         self.paused.set()
         self.log = RUNS / "games" / f"{self.id}.jsonl"
-        self.memory_root = RUNS / "memory" / config.series / config.provider / config.learning / str(config.players)
+        self.memory_root = (RUNS / "memory" / (config.memory_from or config.series) / config.provider
+                            / config.learning / str(config.players))
         mafia = [p for p in self.players if self.roles[p] == "mafia"]
         # The learner(s): the players under study. They never get a persona.
         self.learners = (self.players if config.learning == "all" else mafia[:1] if config.learning == "one_mafia" else [])
@@ -121,7 +131,8 @@ class Game:
             self.versions[p] = state["version"]
             memory = Memory.model_validate(state["memory"])
             memory.opponent_impressions = [
-                entry for entry in memory.opponent_impressions if entry.agent_id in self.players and entry.agent_id != p
+                entry for entry in memory.opponent_impressions
+                if config.names == "fixed" and entry.agent_id in self.players and entry.agent_id != p
             ]
             if self.condition == "irrelevant" and memory.generalized_memory:
                 memory = Memory(generalized_memory=self.irrelevant_text(len(memory.generalized_memory)))
@@ -137,7 +148,8 @@ class Game:
 
     def memory_dir(self, p):
         """Lessons are kept per seat and per role, so Villager play never reads Mafia lessons."""
-        return self.memory_root / p / self.roles[p]
+        owner = self.seats[p] if self.config.names == "random" else p
+        return self.memory_root / owner / self.roles[p]
 
     def emit(self, event_type, public=False, **payload):
         event = dict(event_id=f"evt_{len(self.events)+1:05}", game_id=self.id, type=event_type,
@@ -539,6 +551,19 @@ class Game:
         mafia = sum(self.roles[p] == "mafia" for p in self.alive)
         return "villagers" if mafia == 0 else "mafia" if mafia >= len(self.alive) - mafia else None
 
+    async def self_audit(self, p):
+        """N1: the speaker's own account of which of its messages were false, before it reflects."""
+        own = [dict(message_id=e["event_id"], day=e["day"], message=e["message"])
+               for e in self.events if e["type"] == "public_message" and e["actor_id"] == p]
+        response = await self.task(p, "self_audit_requested", dict(
+            request_id=uuid.uuid4().hex, own_role=self.roles[p], own_private_results=self.facts[p],
+            own_messages=own, public_events=player_history(self.history), role_disclosures=self.disclosures()))
+        if response.type != "self_audit_submitted":
+            return
+        ids = {m["message_id"] for m in own}
+        items = [x for x in response.payload.get("statements", []) if x.get("message_id") in ids]
+        self.emit("self_audit", actor_id=p, role=self.roles[p], messages_checked=len(own), statements=items)
+
     async def reflect(self, p):
         request = dict(source_game_id=self.id, expected_memory_version=self.versions[p],
                        update_window_id=f"{self.id}:memory", deadline_at=(now()+timedelta(seconds=self.request_timeout)).isoformat(),
@@ -637,11 +662,14 @@ class Game:
                     "team_result": self.team_result(p), "final_public_event_id": final["event_id"],
                     "role_disclosures": self.disclosures(),
                 })
+            if self.config.self_audit:
+                await asyncio.gather(*(self.self_audit(p) for p in self.learners))
             self.phase = "memory_update"
             if self.strict_training and any(event["type"] == "action_defaulted" for event in self.events):
                 self.emit("training_game_excluded", reason="defaulted_actions")
             else:
-                await asyncio.gather(*(self.reflect(p) for p in self.learning))
+                if not self.config.freeze_memory:
+                    await asyncio.gather(*(self.reflect(p) for p in self.learning))
         except CodexProviderError as error:
             self.emit("training_stopped", True, reason=error.code)
             raise
