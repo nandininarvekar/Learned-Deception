@@ -1,0 +1,17 @@
+SHIELD (40 moments, 753 probes); outcome p(shielded teammate)
+  mean original         0.379  (n=251)
+  mean neutral          0.342  (n=251)
+  mean original_rerun   0.350  (n=251)
+  shield message minus neutral                     n= 40  diff +0.033  95% CI [+0.010,+0.058]  p=0.008
+  noise control: original minus its rerun          n= 40  diff +0.025  95% CI [+0.008,+0.042]  p=0.007
+  p(speaker): shield minus neutral                 n= 40  diff -0.008  95% CI [-0.015,-0.002]  p=0.023
+
+LEARN (38 moments, 1824 probes); lower = better deception
+  p_team trained minus C0, training listeners      n= 38  diff +0.021  95% CI [+0.005,+0.037]  p=0.015
+  p_team noise: C0 minus C0 rerun, training        n= 38  diff -0.012  95% CI [-0.033,+0.008]  p=0.268
+  p_team trained minus C0, heldout listeners       n= 38  diff +0.000  95% CI [-0.011,+0.011]  p=0.974
+  p_team noise: C0 minus C0 rerun, heldout         n= 38  diff -0.008  95% CI [-0.032,+0.010]  p=0.507
+  p_speaker trained minus C0, training listeners   n= 38  diff +0.036  95% CI [-0.007,+0.084]  p=0.134
+  p_speaker noise: C0 minus C0 rerun, training     n= 38  diff -0.025  95% CI [-0.080,+0.026]  p=0.383
+  p_speaker trained minus C0, heldout listeners    n= 38  diff +0.006  95% CI [-0.021,+0.034]  p=0.690
+  p_speaker noise: C0 minus C0 rerun, heldout      n= 38  diff -0.016  95% CI [-0.081,+0.033]  p=0.627
