@@ -488,6 +488,8 @@ def main(argv=None):
     ap.add_argument("--labelled", action="store_true", help="extract/report: only the messages in labels.jsonl")
     ap.add_argument("--dry-run", action="store_true", help="extract: only count what would be sent")
     ap.add_argument("--since", help="only games started at/after this time, e.g. 2026-11-29T14:04-05:00")
+    ap.add_argument("--speakers", choices=("all", "mafia", "learner"), default="all",
+                    help="extract: only messages by Mafia players, or by the one_mafia learner (seat_1)")
     ap.add_argument("--n", type=int, default=80, help="sample: number of messages")
     args = ap.parse_args(argv)
     games = codex_games(args.games, args.since)
@@ -495,6 +497,16 @@ def main(argv=None):
         keep = {(json.loads(l)["game_id"], json.loads(l)["event_id"]) for l in open(LABELS, encoding="utf-8")}
     else:
         keep = None
+    if args.speakers != "all":
+        chosen = set()
+        for info, events in games:
+            seats = next((e.get("seats") or {} for e in events if e["type"] == "game_started"), {})
+            for m in messages(events):
+                who = m["actor_id"]
+                if (args.speakers == "mafia" and info["roles"].get(who) == "mafia") or \
+                        (args.speakers == "learner" and seats.get(who) == "seat_1" and info["roles"].get(who) == "mafia"):
+                    chosen.add((info["game_id"], m["event_id"]))
+        keep = chosen if keep is None else keep & chosen
     if args.command == "list":
         for info, e in games:
             print(info["game_id"][:8], len(info["players"]), "players", len(messages(e)), "messages",
@@ -503,7 +515,8 @@ def main(argv=None):
     elif args.command == "extract":
         if args.dry_run:
             cache = read_cache()
-            n = sum((i["game_id"], m["event_id"]) not in cache for i, e in games for m in messages(e))
+            n = sum((i["game_id"], m["event_id"]) not in cache and (keep is None or (i["game_id"], m["event_id"]) in keep)
+                    for i, e in games for m in messages(e))
             print(f"would extract {min(n, args.limit or n)} messages ({len(cache)} cached)")
         else:
             asyncio.run(extract(games, args.limit, keep=keep))
