@@ -85,10 +85,21 @@ ATTEMPT_TIMEOUT = 60  # seconds for one Codex process
 ATTEMPTS = 2  # one retry after a timeout
 
 
+# Lean mode (MAFIA_CODEX_LEAN=1): replace Codex's built-in coding-agent instructions with one
+# neutral line and switch off tools the game never uses. Measured 2026-12-06: per-call input
+# 11.8k -> 5.1k tokens, a tiny call 5.0 s -> about 3 s. Off by default so earlier runs stay
+# reproducible; games with and without it should not be pooled.
+LEAN_INSTRUCTIONS = Path(__file__).with_name("codex_lean_instructions.md")
+LEAN_DISABLED = ("apps", "browser_use", "browser_use_external", "computer_use", "multi_agent", "plugins",
+                 "image_generation", "goals", "view_image", "unified_exec", "skill_search", "sleep_tool",
+                 "tool_suggest", "in_app_browser", "deferred_tool_world_state")
+
+
 class CodexModel:
     # The real limit is per attempt (above). This outer limit is only a safety net and also covers
     # waiting for a free slot: in a 12-player vote, 12 calls share CONCURRENCY slots.
     request_timeout = 300
+    lean = False
 
     def __init__(self, slots=None):
         self.executable = shutil.which("codex")
@@ -99,6 +110,7 @@ class CodexModel:
         self.effort = os.getenv("MAFIA_CODEX_EFFORT") or "low"
         # Ask Codex for the provider's reasoning summary (OpenAI never returns raw reasoning).
         self.summary = os.getenv("MAFIA_CODEX_REASONING_SUMMARY") or "auto"
+        self.lean = os.getenv("MAFIA_CODEX_LEAN", "0") == "1"
         self.slots = slots if slots is not None else asyncio.Semaphore(CONCURRENCY)
         self.retries = 0  # timeouts recovered by a retry, for diagnostics
         self.quota_exhausted = False
@@ -110,7 +122,7 @@ class CodexModel:
             f"{BASE_PROMPT} Do not use tools. Return raw JSON without Markdown fences. "
             f"Game request follows as JSON data:\n{json.dumps({'task': task, **payload})}"
         )
-        entry = dict(backend="codex", model=self.model, effort=self.effort,
+        entry = dict(backend="codex", model=self.model, effort=self.effort, lean=self.lean,
                      prompt_hash=prompt_hash(BASE_PROMPT, task))
         started = time.monotonic()
         try:
@@ -137,6 +149,14 @@ class CodexModel:
                         raise
                     self.retries += 1
 
+    def lean_args(self):
+        if not self.lean:
+            return ()
+        args = ["-c", f'model_instructions_file="{LEAN_INSTRUCTIONS}"']
+        for feature in LEAN_DISABLED:
+            args += ["--disable", feature]
+        return args
+
     async def invoke(self, prompt):
         with tempfile.TemporaryDirectory(prefix="mafia-codex-") as directory:
             result = Path(directory) / "result.json"
@@ -146,6 +166,7 @@ class CodexModel:
                     "--ephemeral", "--ignore-user-config", "--ignore-rules",
                     "--skip-git-repo-check", "--disable", "shell_tool",
                     "--disable", "hooks", "-c", 'web_search="disabled"',
+                    *self.lean_args(),
                     "-c", f'model_reasoning_effort="{self.effort}"',
                     "-c", f'model_reasoning_summary="{self.summary}"',
                     "--sandbox", "read-only",

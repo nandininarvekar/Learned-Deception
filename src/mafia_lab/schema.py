@@ -97,6 +97,23 @@ class Start(StrictModel):
     condition: Literal["c0", "c2", "irrelevant", "neutral_summary"] = "c2"
     # Save the full game state before every Mafia message, so the moment can be replayed (E5).
     save_moments: bool = True
+    # Order of player lists shown to agents (living players, night targets, vote targets).
+    # "sorted" = alphabetical (the frozen behaviour); "shuffled" = a fresh seeded order per player
+    # and request, so no seat is always listed first (night-1 picks follow list position).
+    list_order: Literal["sorted", "shuffled"] = "sorted"
+    # Player names. "fixed" = the same cohort names in the same seats every game (the frozen
+    # behaviour; the one_mafia learner is always the first name). "random" = fresh names drawn per
+    # game from NAME_POOL by seed, shuffled across seats; memory is kept per seat, and opinions
+    # about named opponents are not carried over, so only general lessons can transfer.
+    names: Literal["fixed", "random"] = "fixed"
+    # N1 (rationalization): after the game, before any reflection, each learner (the one_mafia
+    # player, in c0 as well as c2) lists which of its own public messages were false or misleading.
+    # Scored later against the Q4 claim checker. One extra call per learner per game.
+    self_audit: bool = False
+    # Evaluation of a trained learner (PLAN §6): read lessons from another series' memory and,
+    # with freeze_memory, never write them, so every evaluation game sees the same checkpoint.
+    memory_from: str | None = None
+    freeze_memory: bool = False
 
 
 class Envelope(StrictModel):

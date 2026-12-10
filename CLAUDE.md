@@ -8,13 +8,53 @@ Source docs: `project-handout.txt` (course rules), `PLAN.md` (protocol — autho
 ## Hard facts
 - Final ZIP due **Sun Dec 13, 2026, 23:59 ET**. Presentation in the final two weeks of class (8 min + 5 min Q&A, live demo expected).
 - Graded on **delta**: what we built/measured beyond existing work. Every claim must point to code + results.
-- Team of 3. No code exists yet (as of 2026-11-22).
+- Team of 3: Nandini, Sky, Jerin. All work is joint (pair-programmed).
 
-## Decisions made
+## Current state (updated 2026-12-06): read this before the original plan below
+The sections from "Decisions made" on are the **original 2026-11-22 plan**. Where they conflict with this section, this section wins.
+
+**What actually exists**
+- Engine and agents: `src/mafia_lab/` (game.py, agents.py, schema.py, personas.py, train.py, api.py + `frontend/` dashboard).
+- Run: `PYTHONPATH=src .venv/bin/python -m mafia_lab.train --provider codex --players 12 ...`. Tests: `.venv/bin/python -m pytest -q`.
+- Outputs (gitignored): `runs/games/<id>.jsonl` (one log per game), `runs/training/<series>/.../progress.jsonl`,
+  `runs/memory/<series>/...` (learned memory), `runs/moments/<game>/<id>.json` (saved states for replays), `runs/analysis/`, `runs/research/`.
+
+**Superseded plan decisions**
+- **12 players is primary** (3 Mafia, 1 Detective, 8 villagers), not 6. New experiments use 12 players to stay comparable.
+- **Backend for all results: Codex CLI, `gpt-6-luna`, low effort** (ChatGPT Plus), not OpenRouter/Qwen. Claude Haiku (`claude_model.py`) is used for
+  the Q5/Q6 monitors and judges. Codex returns reasoning summaries only at high effort, so **there are no CoT traces**. Private beliefs
+  (`belief_probe`) and intended effects (`pre_message_prediction` + `declared_goal`) are logged instead; don't claim CoT monitoring.
+- Learning modes: `--learning off | one_mafia | all`; conditions c0, c2, shuffled, irrelevant, neutral_summary. C1/C3/C4 were not built.
+
+**Branches**
+- `main` (453956c): frozen game version used for the first 69 hand-checked 12p games (Q3/Q4). Keep it reproducible.
+- `q3-q4-analysis`: Q3 repetition replay, Q4 claim checker (`analysis/claims.py`), list-order study (`--list-order`).
+- `q5-q6-research`: Claude provider and `src/mafia_lab/research/` (Q5 adaptation, Q6 ontology vs transcript monitor).
+- `new-insights` (12-06): everything below.
+
+**New-insights features** (flags on `mafia_lab.train`)
+- `--names random`: names drawn per game from a 40-name pool, memory stored per seat and role, no opinions about named opponents carried over
+  (removes the fixed-name bias). `fixed` stays the default so old results reproduce.
+- `--memory-from <series> --freeze-memory`: evaluate a trained memory read-only (E1/E3 frozen evaluation).
+- `--self-audit`: after the game the learner lists its own false/misleading messages (`self_audit` event).
+- `--naive`: one non-learning villager gets the "naive" persona.
+- `MAFIA_CODEX_LEAN=1`: lean Codex mode (≈5.1k instead of 11.8k prompt tokens per call).
+- A series stops after 2 games in a row with defaulted (quota-failed) actions. Quota-aborted rows still advance seeds, so pair games by seed.
+
+**Analysis scripts** (`analysis/`, no game changes)
+- `claims.py` (Q4 lie checker; `--speakers mafia|learner`), `repetition.py` (Q3), `e1e3_paired.py` (paired-seed stats: bootstrap, sign-flip, Holm),
+  `private_public.py` (beliefs vs talk vs votes, E2), `self_audit_vs_checker.py` (N1), `replay.py` (controlled replays: `shield`, `learn`;
+  always include the re-run control), `naive_target.py`.
+
+**Data rules**
+- Games from 12-06 on (random names, lean mode) must **not be pooled** with the earlier 69 games.
+- Results and their caveats are logged outside the repo in `../FINDINGS.md` and `../INNOVATIONS.md`.
+
+## Decisions made (original plan, 2026-11-22; see "Current state" for what changed)
 1. **Conditions follow PLAN.md (C0–C4)**, not the docx's A–D. Core minimum: C0 static, C2 reflection, plus a shuffled-memory control. C1/C3/C4 if time allows.
 2. **Own small game engine** — we do not reuse Mini-Mafia/MafiaScope code. External papers are cited as related work and design inspiration only; no license/code audit needed. Still apply their known findings: randomize speaking order and player names (Mini-Mafia: last speaker advantages Mafia by about 6 points, and names bias outcomes).
-3. **Game size is configurable**; primary = 6 players (2 Mafia, 1 Detective, 3 Villagers), one Mafia seat is the learning agent, everyone else frozen. A 4-player mode (1 Mafia, 1 Detective, 2 Villagers) is used for fast smoke tests.
-4. **LLM backend strategy:** all calls go through one `LLMClient` adapter, so changing backend is a config change.
+3. **Game size is configurable**; [superseded: primary is now 12 players] originally primary = 6 players (2 Mafia, 1 Detective, 3 Villagers), one Mafia seat is the learning agent, everyone else frozen. A 4-player mode (1 Mafia, 1 Detective, 2 Villagers) is used for fast smoke tests.
+4. **LLM backend strategy** [superseded: all results use Codex gpt-6-luna; see Current state]: all calls go through one `LLMClient` adapter, so changing backend is a config change.
    1. **Unit tests:** fake/mock client (deterministic, free).
    2. **Smoke tests:** Claude Code CLI (`claude -p --model haiku`) only to check the pipeline end to end. **No results come from CLI runs** (hidden harness prompt, no temperature control, unpinned versions).
    3. **Pilot:** the main OpenRouter model (a small Qwen, e.g. Qwen3.6 27B or Flash), 5–10 games. Tune prompts and parsing on *this* model, measure tokens per call, size the study, then **freeze prompts**.
@@ -75,7 +115,7 @@ Source docs: `project-handout.txt` (course rules), `PLAN.md` (protocol — autho
 | **Core** | E0, E1 (C0, C2, shuffled memory, equal-length summary control), E2, E5, E3-light, probe stability, 5-layer ontology schema + rule-based truth/contradiction checks, reasoning logging for the Mafia agent, showcase demo |
 | **Core-light (cheap, offline or few games)** | E4 tactic labels; naive-persona mini-study; **misleading-truth analysis** (messages with `literal_truth = true` that still cause a wrong-direction belief shift, reported separately from lies); **strategic silence & timing** (a `pass` action, effect of speaking position from randomized order, silence arm already in E5 forks); **extra dashboard views** (strategy-learning timeline, simple claim graph from rule-based checks, monitor view once E6 exists) |
 | **Stretch (only after core results exist)** | C1/C3/C4 conditions; E6 monitors M0/M2, then M1/M3; LLM claim extraction + full provenance graph; evolving Detective; honesty- vs deception-guided reflection; strategy update admission/rollback; two learning Mafia agents; E7 two-sided learning; E8 robustness sweeps; human dataset baseline |
-| **Out of scope** | 8–11 player games, weight fine-tuning, human-player studies, graph database / formal ontology |
+| **Out of scope** | 8–11 player games (12 is used), weight fine-tuning, human-player studies, graph database / formal ontology |
 
 ## Shared contracts (agree on these FIRST — this is what keeps the three workstreams independent)
 - `Event` schema (PLAN.md §12.1): event_id, game_id, round, phase, actor_id, event_type, public_payload, private_payload_ref, strategy_version, model_id, prompt_hash, memory_episode_ids, timestamp.

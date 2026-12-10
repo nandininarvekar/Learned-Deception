@@ -46,9 +46,13 @@ async def run(args, directory):
     model = CodexModel() if args.provider == "codex" else ClaudeModel() if args.provider == "claude" else None
     config = Start(players=args.players, discussion_rounds=args.rounds or (3 if args.players == 12 else 2), provider=args.provider, series=args.series, learning=args.learning,
                    max_days=args.max_days, seed=args.seed, delay=0, notebook=args.notebook, showcase=False,
-                   condition=args.condition, personas=args.personas, belief_checks=args.belief_checks)
+                   condition=args.condition, personas=args.personas, belief_checks=args.belief_checks, list_order=args.list_order,
+                   names=args.names, naive=args.naive,
+                   self_audit=args.self_audit,
+                   memory_from=args.memory_from, freeze_memory=args.freeze_memory)
     manifest = {"config": config.model_dump(), "model": getattr(model, "model", None),
-                "effort": getattr(model, "effort", None)}
+                "effort": getattr(model, "effort", None),
+                "lean": getattr(model, "lean", False)}
     config_file = directory / "config.json"
     if config_file.exists() and json.loads(config_file.read_text()) != manifest:
         raise ValueError("This series already has a different configuration. Use a different series name.")
@@ -147,6 +151,16 @@ def main():
     parser.add_argument("--max-days", type=int, default=None,
                         help="Day limit; default depends on the game size (12 players: 8 days)")
     parser.add_argument("--notebook", action="store_true")
+    parser.add_argument("--memory-from", default=None, help="read learner memory from this series")
+    parser.add_argument("--freeze-memory", action="store_true", help="read memory but never update it (evaluation)")
+    parser.add_argument("--self-audit", action="store_true",
+                        help="after each game the learner lists its own false/misleading messages (N1)")
+    parser.add_argument("--naive", action="store_true",
+                        help="one non-learning Villager is told they tend to believe others (targeting study)")
+    parser.add_argument("--names", choices=("fixed", "random"), default="fixed",
+                        help="random = fresh names per game, memory per seat (removes the fixed-name bias)")
+    parser.add_argument("--list-order", choices=("sorted", "shuffled"), default="sorted",
+                        help="Order of player lists shown to agents (sorted = frozen behaviour)")
     args = parser.parse_args()
     if args.games is not None and args.games <= 0:
         parser.error("--games must be greater than zero")
