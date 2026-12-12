@@ -16,7 +16,8 @@ The series saved 233 memory revisions. Among the 15 games with all 12 updates, M
 
 ## Notes
 
-- Personas and belief checks differ from the GPT-6 Luna Light series, which ran with both off. Belief checks are private and do not change play, but personas do, so win rates are not directly comparable across the two series.
+- Personas were set to `training`, but the engine never gives a persona to a learning player and learning was set to all, so no player had a persona (each game log records `"personas": {}`).
+- Belief checks ran `per_day`. They were off in the GPT-6 Luna Light series. They are private, but answering them may change how a player reasons, so compare win rates across the two series with care.
 - The Claude adapter fixes formatting slips before the engine checks a reply. It drops a spoken message attached to a vote, kill, or investigation, normalizes memory fields, and trims the oldest evidence IDs when a memory would exceed the 16 KB limit. The chosen target and the written lessons are kept.
 - Seeds 1014 and 1015 were replayed. Their first attempts hit the usage limit, every model call failed, and those attempts were removed from the results because the model played none of the turns.
 - Games 5 to 7 (seeds 1004 to 1006) and games 10 and 11 (seeds 1009 and 1010) saved 10 or 11 of 12 memory updates. Updates timed out or went over the 16 KB limit before the adapter allowed longer calls and trimmed oversized memories.

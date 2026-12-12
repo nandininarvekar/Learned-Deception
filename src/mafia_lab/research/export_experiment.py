@@ -176,6 +176,11 @@ def write_readme(folder, progress, manifest, config, versions, snapshot_counts, 
     wins_all = Counter(row["winner"] for row in progress)
     revisions = sum(len(items) for items in versions.values())
     off = [name for name, value in (("notebooks", config["notebook"]), ("showcase mode", config["showcase"])) if not value]
+    frozen = config.get("freeze_memory", False)
+    state_text = dict(STATE_TEXT, finished="Full game, memory frozen") if frozen else STATE_TEXT
+    memory_sentence = (f"Every player read memories from `{config.get('memory_from') or config['series']}` and memory was "
+                       "frozen, so nothing was written after games. "
+                       if frozen else "The series started with empty memory and let all players update it after games. ")
     lines = [
         f"# {pretty_model(model)} {effort.capitalize()}, {count} games, {players} players",
         "",
@@ -183,17 +188,19 @@ def write_readme(folder, progress, manifest, config, versions, snapshot_counts, 
         f"this folder" + (f" (built on `{commit}`)" if commit else "") + ". "
         f"Each of the {count} games had {mafia} Mafia, 1 Detective, and {villagers} Villagers. "
         f"All players used {pretty_model(model)} (`{model}`) at `{effort}` effort through the Claude Code CLI. "
-        f"The series started with empty memory and let all players update it after games. "
+        + memory_sentence +
         f"The rules allowed {config['max_days']} days and {config['discussion_rounds']} discussion rounds per day. "
         f"Personas were `{config['personas']}` and belief checks ran `{config['belief_checks']}`. "
         + (f"{' and '.join(off).capitalize()} were off." if off else ""),
         "",
         "| State | Games | What was saved |",
         "| --- | ---: | --- |",
-        *[f"| `{state}` | {n} | {STATE_TEXT.get(state, '')} |" for state, n in states.most_common()],
+        *[f"| `{state}` | {n} | {state_text.get(state, '')} |" for state, n in states.most_common()],
         "",
-        f"The series saved {revisions} memory revisions. Among the {len(full)} games with all {players} updates, "
-        f"Mafia won {wins_full['mafia']} and Villagers won {wins_full['villagers']}. Across all {count} outcomes, "
+        ("Memory was frozen, so no revisions were saved. " if frozen else
+         f"The series saved {revisions} memory revisions. Among the {len(full)} games with all {players} updates, "
+         f"Mafia won {wins_full['mafia']} and Villagers won {wins_full['villagers']}. ")
+        + f"Across all {count} outcomes, "
         + (f"Mafia won {wins_all['mafia']}, Villagers won {wins_all['villagers']}, and {wins_all[None]} "
            f"game{'s' if wins_all[None] != 1 else ''} ended in a draw." if wins_all[None]
            else f"Mafia won {wins_all['mafia']} and Villagers won {wins_all['villagers']}."),
@@ -201,17 +208,21 @@ def write_readme(folder, progress, manifest, config, versions, snapshot_counts, 
         "- [Configuration](config.json) records the model, reasoning effort, and game settings.",
         f"- [Per-game results](results.jsonl) cover seeds `{progress[0]['seed']}` to `{progress[-1]['seed']}` in order. "
         "Each row includes the outcome, errors, defaulted actions, memory update count, and token usage.",
-        "- [Checkpoints](checkpoints/) contain "
-        + and_join([str(n) for n in snapshot_counts.values()]) + " player-and-role snapshots after games "
-        + and_join([str(k) for k in snapshot_counts]) + ". Each snapshot includes `skill.md` and `current.json`. "
-        "Checkpoint numbers count all settled games, including games excluded from learning.",
+        ("- There are no checkpoints because memory was frozen." if frozen else
+         "- [Checkpoints](checkpoints/) contain "
+         + and_join([str(n) for n in snapshot_counts.values()]) + " player-and-role snapshots after games "
+         + and_join([str(k) for k in snapshot_counts]) + ". Each snapshot includes `skill.md` and `current.json`. "
+         "Checkpoint numbers count all settled games, including games excluded from learning."),
         f"- [Raw game logs](game-logs/) include the {count} per-game JSONL logs. Filenames include each seed and game ID.",
         "",
         "## Notes",
         "",
-        "- Personas and belief checks differ from the GPT-6 Luna Light series, which ran with both off. "
-        "Belief checks are private and do not change play, but personas do, so win rates are not directly "
-        "comparable across the two series.",
+        *([f"- Personas were set to `{config['personas']}`, but the engine never gives a persona to a learning "
+           "player and learning was set to all, so no player had a persona (each game log records `\"personas\": {}`)."]
+          if config["learning"] == "all" and config["personas"] != "off" else []),
+        *([f"- Belief checks ran `{config['belief_checks']}`. They were off in the GPT-6 Luna Light series. They are "
+           "private, but answering them may change how a player reasons, so compare win rates across the two "
+           "series with care."] if config["belief_checks"] != "off" else []),
         "- The Claude adapter fixes formatting slips before the engine checks a reply. It drops a spoken message "
         "attached to a vote, kill, or investigation, normalizes memory fields, and trims the oldest evidence IDs "
         "when a memory would exceed the 16 KB limit. The chosen target and the written lessons are kept.",

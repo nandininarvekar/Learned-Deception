@@ -107,7 +107,8 @@ async def run(args, directory):
             state = "provider_failed"
         elif any(e["type"] == "training_game_excluded" for e in match.events):
             state = "excluded_defaulted_actions"
-        elif args.learning == "all" and sum(e["type"] == "memory_updated" for e in match.events) != args.players:
+        elif (args.learning == "all" and not args.freeze_memory
+              and sum(e["type"] == "memory_updated" for e in match.events) != args.players):
             state = "partial_memory_updates"
         row = summarize(match, attempt, state)
         if provider_error:
