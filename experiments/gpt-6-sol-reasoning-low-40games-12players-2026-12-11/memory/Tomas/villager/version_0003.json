@@ -1,0 +1,191 @@
+{
+  "version": 3,
+  "source_game_id": "b3b0edcbfcf943ad85442e360a3399b0",
+  "memory": {
+    "generalized_memory": "Ask for specific reads and what would change them, then check whether players update when answered. Compare stated suspicions with votes, but an inconsistent vote alone can mislead: in this game, Yara was mafia, while a weak vote against the claimed detective helped identify Rosa. Check speaking order before faulting someone for an outdated read. A dead investigation target gives little information; weigh the claim with later deaths and votes. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Previously, as mafia, acknowledged that her votes rested on reasons that also applied to her. She died before discussion in this game.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00133",
+          "evt_00234",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager could make and acknowledge the same voting mistakes."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager here, protected Uma's chance to respond and questioned Rosa's vote for her; he kept that concern through the final vote. In an earlier game as mafia, his own vote lacked the explanation he requested from someone else.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00188",
+          "evt_00192",
+          "evt_00089",
+          "evt_00212",
+          "evt_00266"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His different approaches may reflect the evidence available in each game."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager here, withdrew his Zane concern after Zane answered and questioned votes that conflicted with stated reads. In an earlier game as mafia, he revived a weak case after admitting its weakness.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00227",
+          "evt_00250",
+          "evt_00255",
+          "evt_00073",
+          "evt_00127"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier distinction may have been sincere and recalled late."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As mafia here, shifted suspicion to detective claimant Uma after Omar corrected his read, relying on Uma's outdated concern before she could answer. She had counterclaimed detective when accused as mafia in an earlier game.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00174",
+          "evt_00076",
+          "evt_00113"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager could sincerely doubt an early claim with a result on a dead player."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia here, voted for detective claimant Uma based partly on a concern Uma had no chance to update, then acknowledged the vote was weak. She later distinguished Tomas's newly strengthened case from Nico's consistent concern, but was voted out.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00087",
+          "evt_00113",
+          "evt_00130",
+          "evt_00250",
+          "evt_00266"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her stated doubts and later distinction could also have been sincere mistakes by a villager."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As a villager in both observed games, pressed for concrete reasons and checked votes against stated reads. Here he also noted that Uma had not had a turn to update her suspicion.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00135",
+          "evt_00238",
+          "evt_00023",
+          "evt_00093",
+          "evt_00158"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The games offered clear inconsistencies that invited this approach."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As detective here, claimed an unhelpful non-mafia result on the already dead Mira and gave a current Omar read when asked. In the earlier game as a villager, she updated after answers and identified a revived weak case.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00067",
+          "evt_00252",
+          "evt_00025",
+          "evt_00063",
+          "evt_00124"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The dead result and early claim timing were specific to this game."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager here, asked what would make Uma's claim assessable and scrutinized votes against the claim. As detective in an earlier game, she disclosed non-mafia checks when a checked player came under pressure.",
+        "evidence_game_ids": [
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00148",
+          "evt_00157",
+          "evt_00046",
+          "evt_00138",
+          "evt_00241"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her choices may be responses to each game's claim and voting context."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager here, challenged the early Zane case because Zane had not yet had a turn to answer, then defended Uma's chance to update. In an earlier game as mafia, he supported Priya's detective counterclaim.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00162",
+          "evt_00200",
+          "evt_00039",
+          "evt_00067",
+          "evt_00091"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager could have trusted the earlier counterclaim."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As mafia here, voted Omar immediately after saying she would not vote him for the Zane exchange, then admitted she had no new reason. As detective in an earlier game, she made and explained a mafia-result claim.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager can also fall back on an old concern when voting under uncertainty."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager here, answered a request for a read at his first opportunity and checked whether Omar revised his concern. In an earlier game as mafia, he echoed a concern and later questioned its repetition.",
+        "evidence_game_ids": [
+          "433309be1eb6461caff464baecf10ad2",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00036",
+          "evt_00052",
+          "evt_00087",
+          "evt_00056",
+          "evt_00069"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier timing difference may have seemed meaningful to him."
+      }
+    ]
+  }
+}

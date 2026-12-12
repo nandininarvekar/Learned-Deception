@@ -1,0 +1,190 @@
+{
+  "version": 25,
+  "source_game_id": "c48156f4457a454f96e269e7365f407d",
+  "memory": {
+    "generalized_memory": "Compare votes with each player\u2019s latest stated read. An unstated vote reason is weaker evidence than a vote that contradicts a stated read. Ask what changed, then check whether the answer adds evidence, corrects the concern, or misstates another player\u2019s words. Respect speaking order and avoid counting repeated questions as independent evidence. A specific detective claim without a counterclaim can guide a vote, but check it against later role reveals; roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Previously, as detective, revealed two non-mafia results and asked voters to explain ballots that conflicted with stated reads.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00144"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her results made those questions natural; she died before speaking in the current game."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As villager, checks whether votes match stated reads while allowing players a turn to answer. In this game he pressed Vera after her ballot contradicted her stated read.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00103",
+          "evt_00212",
+          "evt_00227"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The current mismatch was visible to everyone."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As villager, reconsidered Vera after she answered on her turn. In this game he also withdrew concerns after answers and identified Rosa\u2019s misstatement of Wen\u2019s question.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00140",
+          "evt_00180",
+          "evt_00175",
+          "evt_00286",
+          "evt_00328"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The corrections were apparent in the public record."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As villager, sought concrete reads for vote comparisons and checked speaking order before judging an unanswered question.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00076",
+          "evt_00148"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Others made the same timing observation."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia in this game, revisited Wen\u2019s explained vote after previously voting with him, then mischaracterized his question when pressed for what changed.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00265",
+          "evt_00284",
+          "evt_00321",
+          "evt_00326",
+          "evt_00328"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "She may have sincerely reassessed Wen and misunderstood his question."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Previously, as mafia, kept pressing answered concerns. As detective in this game, made a specific night-one mafia claim against Zane, repeated his investigation history, and was killed the next night.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00053",
+          "evt_00239",
+          "evt_00259",
+          "evt_00035",
+          "evt_00052",
+          "evt_00117"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These actions arose in different roles and may not predict future play."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Previously, as mafia, pressed Vera before Vera\u2019s next turn. As villager in this game, acknowledged echoing a thin Omar concern but again asked Vera for a suspect before her next turn.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00151",
+          "evt_00171",
+          "evt_00136",
+          "evt_00144"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Vera had said she lacked a firm suspect, making the request understandable."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Previously, as villager, answered on her turn and distinguished explanations from new evidence. As mafia in this game, acknowledged a thin repeated point, then voted Omar after saying she had set that concern aside.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00180",
+          "evt_00295",
+          "evt_00128",
+          "evt_00178",
+          "evt_00189",
+          "evt_00208"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have retained a weak Omar concern without stating it clearly."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As villager, acknowledged an unstated vote reason and later explained it. In this game he distinguished that omission from Vera\u2019s vote contradicting her stated read and challenged Rosa when she revived his answered vote gap.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00215",
+          "evt_00236",
+          "evt_00237",
+          "evt_00273",
+          "evt_00281"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His own ballot gap gave him a reason to defend that distinction."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As villager, checked speaking order and asked what changed after an explanation. In this game she pressed Vera\u2019s vote mismatch, then accepted Rosa\u2019s answer about revisiting Wen.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00279",
+          "evt_00200",
+          "evt_00279",
+          "evt_00288"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The discrepancies and answers were public."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Previously, as mafia, reversed a stated read without new evidence. As mafia in this game, denied Sami\u2019s investigation claim without counterclaiming detective and asked players to check Sami against his eventual role reveal.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00254",
+          "evt_00286",
+          "evt_00310",
+          "evt_00039",
+          "evt_00061",
+          "evt_00094"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A falsely accused villager could make the same appeal."
+      }
+    ]
+  }
+}

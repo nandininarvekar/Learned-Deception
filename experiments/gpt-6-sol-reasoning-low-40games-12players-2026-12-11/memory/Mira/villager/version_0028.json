@@ -1,0 +1,167 @@
+{
+  "version": 28,
+  "source_game_id": "c48156f4457a454f96e269e7365f407d",
+  "memory": {
+    "generalized_memory": "Check speaking order before treating silence as evasion: Vera had not had a turn to answer Omar (c48156f4457a454f96e269e7365f407d: evt_00140, evt_00156). Compare ballots with stated reads, but distinguish an unstated reason from a vote that contradicts a withdrawn read (evt_00208, evt_00237). Reassess a case when its target answers; Rosa\u2019s final accusation mischaracterized Wen\u2019s question (evt_00323, evt_00326, evt_00328). A detective claim followed by the claimant\u2019s night death is strong evidence (evt_00035, evt_00117). A shared vote alone says little about partners.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, checked whether Vera had a chance to answer before judging Omar\u2019s case, then scrutinized her later vote mismatch.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00146",
+          "evt_00212",
+          "evt_00232"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Careful timing checks and vote scrutiny are possible in any role; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, withdrew cases when answers resolved them and challenged Rosa\u2019s final misstatement of Wen\u2019s question.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00286",
+          "evt_00318",
+          "evt_00328"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Updating a read can be sincere or strategic; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, pressed for specific suspects while allowing Vera her first chance to answer.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00148",
+          "evt_00166"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The same questioning can be used in any role."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia, used a valid speaking-order objection, later renewed a concern after Wen answered it, and mischaracterized Wen\u2019s final question.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00151",
+          "evt_00284",
+          "evt_00321",
+          "evt_00326",
+          "evt_00328"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her early timing point was valid; mistaken or changing reads also occur in villagers. Roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As detective, promptly reported a mafia result on Zane and confirmed his investigation history; he was killed the next night.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00052",
+          "evt_00117"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A specific claim can be bluffed in another game; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager, asked for concrete reads, checked the distinction between Wen\u2019s and Vera\u2019s votes, then named Yara late.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00277",
+          "evt_00295"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A late suspect can reflect uncertainty rather than alignment; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As a villager, acknowledged that her early Omar concern was thin and challenged Omar to explain why he ranked Vera above her.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00144"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Admitting a thin read can be sincere or tactical; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia, acknowledged echoing a thin case, then voted Omar after saying she had set that concern aside; her explanation supplied no new evidence.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00128",
+          "evt_00178",
+          "evt_00189",
+          "evt_00208"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager can cast a weak or inconsistent ballot; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, explained his previously unstated Uma vote, distinguished it from Vera\u2019s contradictory ballot, and corrected Rosa\u2019s final account of his question.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00237",
+          "evt_00273",
+          "evt_00323",
+          "evt_00330"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A coherent explanation can also be strategic; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, checked speaking order and pressed for updated reads, but did not name her own suspect on day four before the vote.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00153",
+          "evt_00271",
+          "evt_00288",
+          "evt_00295"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Not naming a suspect may reflect genuine uncertainty; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, denied Sami\u2019s true investigation without counterclaiming and asked players to revisit the claim after his role reveal.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00061",
+          "evt_00094"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A falsely accused villager could make the same appeal; roles change."
+      }
+    ]
+  }
+}

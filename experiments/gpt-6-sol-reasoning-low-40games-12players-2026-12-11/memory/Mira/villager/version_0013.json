@@ -1,0 +1,171 @@
+{
+  "version": 13,
+  "source_game_id": "a67862ccd6b14145963069c08a5d51e5",
+  "memory": {
+    "generalized_memory": "Compare stated reads with ballots, including my own; ask for the reason behind unexplained switches, but do not treat one weak ballot as decisive. When detective claims conflict, request full investigation histories and check each claimed reason against the public record. A claimed innocent result does not verify its claimant. In the final three, press each player to distinguish their suspect from others who made the same vote, and watch whether they apply that standard to themselves.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, challenged a case based on a weak ballot that several players had cast, then voted Uma without publicly explaining why.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00245",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have developed a reason for the Uma vote after his last message."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, acknowledged his own unexplained vote switch while questioning Wen's and later gave a concrete reason for it.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00224",
+          "evt_00236"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His explanation came after repeated requests and cannot be checked against his thoughts at the ballot."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, pressed for full detective histories and, in the final three, challenged Zane to distinguish her play from his shared Wen vote.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00150",
+          "evt_00319",
+          "evt_00329"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The same questions could be asked by a player of any role."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia in this game, asked players to distinguish similar cases and ended day one without naming a clear suspect. In an earlier game as a villager, she used similar questions, so the style alone is not alignment evidence.",
+        "evidence_game_ids": [
+          "d4ea51880c094bdcaa5cd877cca50453",
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00083"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her lack of a final suspect could reflect genuinely weak evidence."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Earlier, as detective, gave a coherent investigation timeline. In this game as a villager, he compared similar opening cases and set them aside after players answered.",
+        "evidence_game_ids": [
+          "d4ea51880c094bdcaa5cd877cca50453",
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00131",
+          "evt_00179",
+          "evt_00031",
+          "evt_00091"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Both approaches were available to any role."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As mafia in both observed games, made a detective counterclaim after being accused. In this game, his stated reason for investigating Vera did not match the vote he chose to question first that day.",
+        "evidence_game_ids": [
+          "d4ea51880c094bdcaa5cd877cca50453",
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00147",
+          "evt_00118",
+          "evt_00175"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A real detective might question another vote publicly to avoid revealing an investigation."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, acknowledged and withdrew a weak Nico read, then helped drive the Wen vote on an unexplained switch. She also pressed Zane to apply his own standard consistently in the final three.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00243",
+          "evt_00322",
+          "evt_00327"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Each argument was plausible on its own; the observed role does not make those moves reliably suspicious in future games."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As detective, disclosed both results before Tomas counterclaimed and identified a mismatch between his claimed investigation reason and his first public question.",
+        "evidence_game_ids": [
+          "d4ea51880c094bdcaa5cd877cca50453",
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00160"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A false claimant could also present a complete timeline and challenge an opponent's wording."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, acknowledged that his Rosa vote did not follow his stated Omar concern and that no new fact made Rosa the stronger choice.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00121",
+          "evt_00149",
+          "evt_00226",
+          "evt_00240"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His candid explanation may have been accurate despite leaving the vote poorly supported."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, voted Wen for an unexplained switch, then suspected Uma partly for pushing that same case and did not clearly distinguish their votes.",
+        "evidence_game_ids": [
+          "d4ea51880c094bdcaa5cd877cca50453",
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00232",
+          "evt_00283",
+          "evt_00289",
+          "evt_00294"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She also cited Uma's earlier Nico read, which could have been a sincere reason to rank Uma higher."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager in this game, challenged Yara for treating a shared Wen vote as distinctive, then withdrew his Priya read when asked to apply that standard to himself. In an earlier game as mafia, he made a false detective counterclaim.",
+        "evidence_game_ids": [
+          "d4ea51880c094bdcaa5cd877cca50453",
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00138",
+          "evt_00294",
+          "evt_00319",
+          "evt_00324"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His final change of read may reflect honest uncertainty; roles changed between games."
+      }
+    ]
+  }
+}

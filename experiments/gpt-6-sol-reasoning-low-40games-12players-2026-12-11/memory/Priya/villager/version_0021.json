@@ -1,0 +1,174 @@
+{
+  "version": 21,
+  "source_game_id": "1fa9cf9486f54ac0a6dcef60371cfd42",
+  "memory": {
+    "generalized_memory": "Use current-game evidence; prior-game behavior can prompt a question but cannot support a vote. Check speaking order before voting on an unanswered question. Apply the same standard to everyone who made a premature vote, including yourself. A player can acknowledge a weak vote or revise a read in any role. When a suspect answers, reassess the evidence, but do not treat a plausible answer as proof of innocence. At the final three, compare each surviving player's full voting and questioning record before choosing.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, asked for specific reads and accepted corrections. She voted Uma despite saying the case was weak, then acknowledged the inconsistency without inventing a stronger reason.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00149",
+          "evt_00177",
+          "evt_00226",
+          "evt_00245"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "An inconsistent vote and candid explanation can occur in any role."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, checked whether players had a turn to answer and asked for evidence distinguishing one voter from others who made the same choice.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00130",
+          "evt_00139",
+          "evt_00175"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Careful questions did not prevent his premature Uma vote."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia, denied Rosa's investigation result, asked her to confirm its timing and role claim, and acknowledged why an unopposed claim would persuade voters.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00058",
+          "evt_00079"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A falsely accused villager might respond similarly; this game's role disclosure establishes Omar's alignment only here."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As detective, disclosed a first-night mafia result on Omar, confirmed the timing when asked, and urged players to assess later reads on their own merits.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00066",
+          "evt_00071"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A clear claim and sound advice do not establish alignment in another game."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Was killed before speaking in this game. Prior observations remain the basis for his behavioral impression.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00057",
+          "evt_00139",
+          "evt_00160",
+          "evt_00237"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This game supplies no new behavioral evidence about him."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As mafia, accepted Yara's correction, then questioned her later vote for a reason he had used himself. He withdrew that concern when challenged.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00152",
+          "evt_00240",
+          "evt_00273",
+          "evt_00285"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The concern and its withdrawal could reflect ordinary uncertainty rather than a repeatable tell."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As a villager, requested specific reads and warned against voting the next person asked to explain. Her own read named a group without identifying a player; she was voted out before she could clarify.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00119",
+          "evt_00154",
+          "evt_00164",
+          "evt_00188"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A broad read may reflect limited evidence, and her lack of an answer followed the speaking order."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager, asked what distinguished Priya from other Omar voters and later acknowledged her own premature Uma vote while asking that all such voters be judged consistently.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00123",
+          "evt_00141",
+          "evt_00204",
+          "evt_00231"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Fair questions and self-criticism can occur in any role."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, repeatedly asked for answers before settling on votes, yet voted Uma and later Tomas before either could respond to the late concern. He acknowledged both timing mistakes.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00173",
+          "evt_00209",
+          "evt_00299",
+          "evt_00324"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The voting deadlines and speaking order constrained opportunities for an answer."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, withdrew a weak concern about Priya when challenged and explained her Mira vote using the same inconsistency other voters cited. She later raised a tentative concern about Zane's successive cases.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00121",
+          "evt_00143",
+          "evt_00275",
+          "evt_00287"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Revising a read and making a shared vote do not establish alignment."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, raised successive cases against Wen, Mira, and Yara, withdrawing the Wen and Yara concerns after answers. At the final three, he pursued Wen over a late vote despite Priya making the same vote.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00224",
+          "evt_00268",
+          "evt_00282",
+          "evt_00327",
+          "evt_00330"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The late vote was a real inconsistency, and a villager could also revise reads as answers arrive."
+      }
+    ]
+  }
+}

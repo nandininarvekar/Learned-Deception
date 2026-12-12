@@ -1,0 +1,165 @@
+{
+  "version": 19,
+  "source_game_id": "03880f1f13534f03925c82e7452fac98",
+  "memory": {
+    "generalized_memory": "Check speaking order before treating a missing answer as evasion: Omar and Priya were voted out before they could answer late questions. Compare a suspect\u2019s vote with their earlier stated reason and reassess after a reply. An uncontested detective result was reliable here, but a shared vote with known mafia did not identify a teammate. At parity, verify the remaining vote count before choosing a runoff target.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, repeated a concern about Omar before he had another turn to answer, then acknowledged the timing error.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00065",
+          "evt_00076",
+          "evt_00090",
+          "evt_00145"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The repeated question may have reflected speaking order confusion; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, asked Omar for a current read but voted him after Omar answered at his first opportunity.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00090",
+          "evt_00103"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "He may have found Omar\u2019s answer unpersuasive; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, challenged a resolved concern about Zane and answered the repeated request for his own read at his first available turn.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00057",
+          "evt_00090"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His late position in the speaking order created the apparent delay; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, repeatedly allowed players a chance to answer, but was eliminated before she could answer a late question about her own read.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00225",
+          "evt_00246",
+          "evt_00250",
+          "evt_00262"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her own read still might have been weak; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia, correctly challenged the premature Omar case, then did not counterclaim an accurate detective result against her.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00121",
+          "evt_00143",
+          "evt_00166"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her day-one objection was supported by the record and could occur in any role; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As detective, claimed two specific results on day two; his uncontested mafia result led to Rosa\u2019s elimination.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00194",
+          "evt_00203"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A future claim still needs its own timeline and counterclaim check; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, acknowledged voting Priya before she could answer, then pressed Wen for singling out Vera over a vote made for the same reason.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00288",
+          "evt_00306",
+          "evt_00313"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her criticism of Wen was factually grounded; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager, acknowledged that her Priya vote came before Priya could answer and asked others who cast the same vote to explain theirs.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00278",
+          "evt_00290",
+          "evt_00320"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The premature vote could occur in any role; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, initially singled out Vera\u2019s premature Priya vote, then admitted his own vote had the same basis; he was eliminated in the final runoff.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00273",
+          "evt_00285",
+          "evt_00320"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His opening question may have been a genuine attempt to compare reasons; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, withdrew a mistaken Wen read when corrected, then explained her Vera vote when challenged.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00227",
+          "evt_00248",
+          "evt_00299"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Correcting an error and explaining a vote are possible in any role; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, gave a day-one Mira vote reason that matched his earlier comments, later questioned Yara\u2019s Vera vote, and survived the final runoff.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00088",
+          "evt_00214",
+          "evt_00295",
+          "evt_00320"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His vote explanation was consistent with the public record; roles change."
+      }
+    ]
+  }
+}

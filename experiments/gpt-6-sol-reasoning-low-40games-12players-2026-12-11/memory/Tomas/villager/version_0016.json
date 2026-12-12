@@ -1,0 +1,200 @@
+{
+  "version": 16,
+  "source_game_id": "c75a82e87ca74e0898e62a32a4e79131",
+  "memory": {
+    "generalized_memory": "Track whether a suspect has answered before repeating a question; I missed Yara\u2019s answer, withdrew that concern, then offered no replacement read and was eliminated. Give a current, evidence-based read before the ballot, even when it is tentative. Compare the same behavior across players, and treat unanimous votes and unconfirmed flips cautiously. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, pressed for current reads and accepted an explanation that fit the vote record, but struggled to name a suspect after her earlier case ended.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00267",
+          "evt_00279",
+          "evt_00298",
+          "evt_00310"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Questioning, updating, and delayed reads can occur in either role."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Corrected a misread of Omar, challenged Zane\u2019s uneven comparison, and pressed for an answer to Sami\u2019s weak vote before setting it aside.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00103",
+          "evt_00142",
+          "evt_00149",
+          "evt_00171",
+          "evt_00286",
+          "evt_00300"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This reasoning style does not establish alignment in a future game."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia, repeatedly requested current reads while delaying his own, then supplied a specific concern when pressed. He also withdrew a Zane concern after an answer.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00263",
+          "evt_00325",
+          "evt_00154",
+          "evt_00277",
+          "evt_00303"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Asking others first and updating a read also occurred in his earlier villager games."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Earlier, as mafia, proposed a lead that did not fit the record, acknowledged the error, then named a tentative suspect before voting. She died before speaking in this game.",
+        "evidence_game_ids": [
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00121",
+          "evt_00149",
+          "evt_00167",
+          "evt_00189",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A mistaken recollection and candid correction can also occur as a villager."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As detective, promptly claimed a mafia result on Vera and repeated it through the vote. Her earlier villager play also sought reasons and accepted answers.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00146",
+          "evt_00228",
+          "evt_00031",
+          "evt_00078"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A specific, prompt claim could be fabricated in another game."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As mafia, gave a weak initial vote for Nico, then switched in the runoff and later candidly explained the mistake. Earlier he made a prompt genuine detective claim.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00053",
+          "evt_00188",
+          "evt_00199",
+          "evt_00291"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A vote correction and candid account can be genuine in any role."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Across roles, pressed for consistent comparisons. As a villager here, corrected a mistaken account of Omar\u2019s concern and explained her tentative votes for Tomas.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00267",
+          "evt_00316",
+          "evt_00137",
+          "evt_00228"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Fair comparisons did not reliably distinguish her roles."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia, denied Rosa\u2019s claimed result without counterclaiming and asked players to assess the later flip. Her earlier villager play also acknowledged weak concerns.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00234",
+          "evt_00053",
+          "evt_00093"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager facing a false claim might make the same denial."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Across roles, acknowledged weak or withdrawn vote reasons. As a villager here, identified that Zane\u2019s stated reason for suspecting Nico also applied to Tomas.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00215",
+          "evt_00250",
+          "evt_00173"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His scrutiny of uneven comparisons is possible in either role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, explained her tentative runoff switch, asked for current reasons, and accepted Sami\u2019s correction before requesting a new read.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00201",
+          "evt_00320",
+          "evt_00215",
+          "evt_00240",
+          "evt_00293"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The same questioning and updating can occur in either role."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager here, answered an early-read concern, then singled out Nico for a reason he acknowledged also applied to Tomas without explaining the difference before voting. In an earlier mafia game, he delayed a detective counterclaim.",
+        "evidence_game_ids": [
+          "efc889f0a30b485a8817871081e8deca",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00057",
+          "evt_00084",
+          "evt_00107",
+          "evt_00151",
+          "evt_00169"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His uneven comparison happened as a villager, so it is not a reliable mafia tell."
+      }
+    ]
+  }
+}

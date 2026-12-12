@@ -1,0 +1,205 @@
+{
+  "version": 4,
+  "source_game_id": "b3b0edcbfcf943ad85442e360a3399b0",
+  "memory": {
+    "generalized_memory": "Check claims against earlier reads and votes, including whether a player had a chance to answer before being criticized for silence. Ask what distinguishes a suspect from others who acted similarly, then reassess after the answer. A vote that contradicts a stated read deserves scrutiny; an admitted mistake alone does not establish role. An unverified detective result on a dead player is weak evidence, but that alone does not make the claim false.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Previously voted on concerns she had publicly eased and later acknowledged the gap. She died before speaking in this game.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00198",
+          "evt_00088",
+          "evt_00112",
+          "evt_00234",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have retained an unstated concern."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Revises reads after answers and asks others to distinguish similar conduct; some earlier cases applied unevenly to players who acted alike.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00152",
+          "evt_00188",
+          "evt_00089",
+          "evt_00233",
+          "evt_00245"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Time pressure may explain weak distinctions."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Asks for concrete reads and can withdraw a concern after an answer. Here he acknowledged that he had treated Zane's delay as telling before Zane had a chance to respond.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00250",
+          "evt_00255",
+          "evt_00048",
+          "evt_00073",
+          "evt_00252"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His initial concern may have been a hasty reading of the speaking order."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Has pressed a concern after its basis weakened. Here she shifted suspicion to a detective claim based on a dead result and an outdated read, before the claimant could answer.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00248",
+          "evt_00262",
+          "evt_00076"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "An unverified claim and weak current read can sincerely raise concern."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "States what would change her read and sometimes eases off after answers. Here she voted for the claimed detective on weak grounds, later acknowledged the mistake, and gave a concrete distinction between two similar critics.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00059",
+          "evt_00344",
+          "evt_00130",
+          "evt_00215",
+          "evt_00250"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her doubts about an unverified claim may have been sincere; player roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks for testable reasons and checks votes against stated reads. Here he recognized when repeating a question added little and kept Rosa's vote in view while examining Yara's.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00054",
+          "evt_00216",
+          "evt_00158",
+          "evt_00169"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote record offered concrete inconsistencies to examine."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Often asks for reads before giving his own. Here he made Rosa his strongest suspect without new evidence, then acknowledged the gap and revised his case.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00275",
+          "evt_00221",
+          "evt_00237",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have reconsidered an old vote before finding a better way to explain its weight."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Presses for specific reads and revisions. Here she claimed detective with a result on a dead player and named a concern based on speaking order; she died before responding to Omar's correction.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00285",
+          "evt_00255",
+          "evt_00025",
+          "evt_00063",
+          "evt_00124"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her check was made before discussion, and she had no later turn to revise her read."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asks for current, checkable reads and revises concerns after answers. Here she eased off Tomas after he acknowledged that his Rosa case had no new support.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00224",
+          "evt_00142",
+          "evt_00046",
+          "evt_00225",
+          "evt_00241"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The answers in this game directly addressed her questions."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Questions whether a case distinguishes its target from others and accepts corrections. Here he accounted for speaking order and asked why Rosa singled out Tomas over Nico for a similar concern.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00279",
+          "evt_00344",
+          "evt_00039",
+          "evt_00091",
+          "evt_00239"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These cases presented clear similarities for him to compare."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Usually checks whether reasons match votes and updates after answers. Here she voted Omar after publicly ruling out her reason for doing so, then candidly acknowledged having no new reason.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "586b52f1351849b7a0644c74a6129db6",
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00085",
+          "evt_00346",
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have fallen back on an old concern while voting hastily; player roles change."
+      }
+    ]
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "version": 23,
+  "source_game_id": "634f52b335f1455299b1a87c79481569",
+  "memory": {
+    "generalized_memory": "Compare ballots with each voter\u2019s latest stated read, especially votes against a detective\u2019s supported non-mafia result. Ask what changed, but a plausible explanation alone does not clear a voter. Check the order of events in investigation claims and allow players to correct mistakes; weigh both competing claims against the record. Repeated versions of one concern are not independent evidence. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, she pressed for current suspects and challenged Sami\u2019s vote for her after he had named Uma and Rosa had reported Mira non-mafia.",
+        "evidence_game_ids": [
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00222",
+          "evt_00277",
+          "evt_00299"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote mismatch was visible to everyone."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, he caught a timing error in Rosa\u2019s investigation explanation, then reconsidered when she gave a reason that fit the timeline.",
+        "evidence_game_ids": [
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00153",
+          "evt_00179",
+          "evt_00195"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Other players also examined both claims."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, he explained an unstated switch from leaning Rosa to voting Wen, then pressed Sami to account for a vote that conflicted with his stated read.",
+        "evidence_game_ids": [
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00229",
+          "evt_00275",
+          "evt_00297"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His explanation came after Uma questioned the switch."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, she compared competing detective claims and asked Sami for evidence behind his vote against Rosa\u2019s non-mafia result.",
+        "evidence_game_ids": [
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00148",
+          "evt_00281",
+          "evt_00303"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The claim and vote discrepancies were raised publicly."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As detective, she revealed a mafia result on Wen, made a timing error while explaining her choice, then corrected it and maintained her result. Earlier detective play also included revealing results when investigated players drew scrutiny.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00131",
+          "evt_00143",
+          "evt_00120",
+          "evt_00118",
+          "evt_00150",
+          "evt_00176"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Reveal timing and the explanation error may have been specific to the immediate pressure."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As mafia in two observed games, he pressed others for reads. In this game he named Uma as his concern, then voted Mira despite Rosa\u2019s non-mafia result and acknowledged having no evidence for the switch.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00245",
+          "evt_00263",
+          "evt_00292"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager could also make an inconsistent ballot, though this switch conflicted with both his read and the investigation."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia in two observed games, she delayed naming a current suspect and withdrew a tentative case after an answer addressed it. In this game she voted against Rosa after Rosa corrected her explanation.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00226",
+          "evt_00237",
+          "evt_00195",
+          "evt_00216",
+          "evt_00248"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A cautious villager could delay a read, accept a good answer, or still weigh Rosa\u2019s earlier error heavily."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager in two observed games, she corrected weak reads when challenged. In this game she moved from Omar to Wen using a mistaken timeline.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00135",
+          "evt_00295",
+          "evt_00054",
+          "evt_00069",
+          "evt_00071"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have misread the speaking order while trying to supply a current suspect."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As mafia in this game, he counterclaimed detective after Rosa named him mafia, repeated her Mira result, and corrected an inaccurate account of Rosa\u2019s earlier questions.",
+        "evidence_game_ids": [
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00134",
+          "evt_00146",
+          "evt_00170"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A real detective facing a false accusation could also counterclaim and correct an error."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As detective in an earlier game, she revealed a first-night mafia result on Nico immediately, explained the timing, and was killed the next night. She died before speaking in this game.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00067",
+          "evt_00116",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier reveal may have been specific to finding mafia immediately."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager, he checked speaking order and pointed out that Wen\u2019s second question preceded Vera\u2019s correction, exposing a mistaken reason to suspect Wen.",
+        "evidence_game_ids": [
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00071",
+          "evt_00069",
+          "evt_00115"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The timing was available in the public record."
+      }
+    ]
+  }
+}

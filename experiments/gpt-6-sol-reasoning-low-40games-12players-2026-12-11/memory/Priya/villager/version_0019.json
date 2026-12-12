@@ -1,0 +1,190 @@
+{
+  "version": 19,
+  "source_game_id": "03880f1f13534f03925c82e7452fac98",
+  "memory": {
+    "generalized_memory": "Check speaking order before calling a delayed answer evasive or voting before someone can respond. Compare each ballot with reasons stated before it; a shared vote or large majority is weak evidence by itself. An uncontested, timeline-consistent detective claim can guide a vote. After an answer resolves a concern, demand a new reason before keeping the same suspect. When several players make the same weak vote, examine who later singles out another voter for it and whether their own ballot matches their stated read.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Often asks for current reads. As a villager this game, she pressed Omar before his next turn, later acknowledged the timing error, and was cleared by Tomas's investigation.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00298",
+          "evt_00310",
+          "evt_00076",
+          "evt_00145"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Pressing for a read before a reply is available can be an ordinary timing mistake in any role."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager this game, noticed Zane's repeated question added no concern, then waited for Omar's answer before judging his delayed read.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00286",
+          "evt_00300",
+          "evt_00037",
+          "evt_00078"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier stale votes as mafia show that sound questions do not guarantee sound ballots."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Across games, asked others for reads before giving his own. As a villager this game, answered on his first available turn after repeated requests.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00129",
+          "evt_00303",
+          "evt_00057",
+          "evt_00090"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He has shown the same habit in different roles, so it does not indicate alignment."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia this game, gave a coherent reason for voting Mira before Tomas claimed a mafia result on her; she declined to counterclaim detective.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00078",
+          "evt_00121",
+          "evt_00143"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her vote reason fit the public timing, and her response to an investigation accusation was constrained."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Previously pressed for ballot reasons and, as mafia, acknowledged a weak initial vote. He was killed before speaking this game, adding no behavioral evidence.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00173",
+          "evt_00199",
+          "evt_00291"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Acknowledging a weak vote could be sincere in either role."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As detective this game, gave two timeline-consistent results and repeated his mafia result on Rosa through the vote. Earlier, as a villager, he sometimes revisited concerns after an answer.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00230",
+          "evt_00242",
+          "evt_00130",
+          "evt_00172"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A future investigation claim still needs independent evaluation because roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia this game, correctly challenged a mistaken read, admitted her Priya vote was too quick, then questioned Wen for singling out Vera over the same vote reason he had used.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00253",
+          "evt_00284",
+          "evt_00230",
+          "evt_00288",
+          "evt_00306"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her corrections were supported by the record and could have been made sincerely in any role."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager this game, asked for specific reads, explained her Priya vote, and acknowledged voting before Priya could answer. Her late switch to Wen followed a runoff between Wen and Zane.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00117",
+          "evt_00278",
+          "evt_00320"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The runoff constrained her choice, and her earlier behavior occurred in a different role."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager this game, checked Zane's explanation against earlier comments and dropped a Vera concern when she answered. He later singled out Vera's Priya vote despite having voted Priya for the same reason.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00139",
+          "evt_00215",
+          "evt_00221",
+          "evt_00273",
+          "evt_00285"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have been testing Vera's reasoning while reassessing his own mistaken vote."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager across games, requests current reads and revises concerns when answered. This game she overlooked Wen's stated read, then explicitly withdrew her accusation after correction.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00215",
+          "evt_00305",
+          "evt_00227",
+          "evt_00248"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The oversight and correction could occur in any role."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia this game, answered an early concern about repeating Omar's question and gave a Mira vote reason consistent with his earlier comments. Later challenged Yara's Vera vote, but the game ended after Wen won their runoff.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00169",
+          "evt_00188",
+          "evt_00050",
+          "evt_00138",
+          "evt_00295",
+          "evt_00320"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His explanations matched observable events; these behaviors alone do not establish alignment."
+      }
+    ]
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "version": 25,
+  "source_game_id": "ec8e9aac3a4a488e8d7b488504c43622",
+  "memory": {
+    "generalized_memory": "Check speaking order before treating a delayed answer as evasion. Repeated questions do not add evidence; weigh the answer when the player gets a turn. Compare votes with stated reads, then ask what changed. An explanation that only repeats evidence already considered leaves the reversal unresolved. Detective results remain claims until the role is supported. Past roles do not predict current roles.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As detective, reported Omar and Nico as non-mafia and kept those results distinct from Nico\u2019s unexplained vote. Earlier games showed her revising a weak concern after an answer.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "cae8d7f3b05242a2ad0531308082c7e8"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00144",
+          "evt_00040"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her careful handling of Nico may reflect having a confirmed result."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, voted Sami after saying he had set that concern aside, admitted the mismatch, and later applied the same standard to Wen and Zane.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00103",
+          "evt_00136",
+          "evt_00226",
+          "evt_00293"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The first vote may have reflected an unstated lingering concern rather than a deliberate inconsistency."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, accepted Nico\u2019s vote explanation, questioned Sami\u2019s current read, and changed his Vera concern after hearing her answer.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622"
+        ],
+        "evidence_event_ids": [
+          "evt_00138",
+          "evt_00140",
+          "evt_00217",
+          "evt_00234"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These updates may reflect the unusually direct answers available in this game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, sought specific reads and vote reasons, then explicitly allowed that Nico\u2019s concern preceded Sami\u2019s answer. Retain the earlier note that she asks for consistent standards.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "cae8d7f3b05242a2ad0531308082c7e8"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00055",
+          "evt_00076",
+          "evt_00042"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The discussion\u2019s repeated questions may have made speaking order unusually salient."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As a villager, asked for target-specific vote reasons but did not give a target before the day-one ballot; the group eliminated her on that thin case. Retain the earlier observation that, as detective, she corrected a mistaken timeline.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00078",
+          "evt_00083",
+          "evt_00103",
+          "evt_00176"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may simply have lacked a strong read before her next turn."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As mafia, withdrew an unsupported early suspicion and later kept a case against Vera after she answered, before shifting to Wen\u2019s explained vote. An earlier mafia game also showed a vote that conflicted with his stated read.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00053",
+          "evt_00239",
+          "evt_00259",
+          "evt_00292"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager could sincerely remain uneasy after an answer or reconsider an old vote."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Died before speaking in this game. Retain the earlier note that he checked competing claims as a villager and, in another game as mafia, revived an answered concern.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "634f52b335f1455299b1a87c79481569",
+          "cae8d7f3b05242a2ad0531308082c7e8"
+        ],
+        "evidence_event_ids": [
+          "evt_00014",
+          "evt_00155",
+          "evt_00269"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This game supplies no new behavioral evidence."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, pressed Vera for lacking a suspect before Vera\u2019s turn to answer and kept her vote after Vera named Uma. An earlier mafia game also showed hesitation after her case was answered.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00151",
+          "evt_00171",
+          "evt_00180",
+          "evt_00202",
+          "evt_00248"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have sincerely found Vera\u2019s late read insufficient."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, voted Sami after saying he had set that concern aside, acknowledged the unstated reason, and explained his runoff switch. He later pressed Zane to identify new evidence behind a similar reversal.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622"
+        ],
+        "evidence_event_ids": [
+          "evt_00088",
+          "evt_00191",
+          "evt_00215",
+          "evt_00236",
+          "evt_00297"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "An unstated lingering suspicion can produce an honest vote mismatch."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, protected players from judgment before their turn to answer and checked whether later votes matched earlier reads. She accepted Wen\u2019s explanation but asked Zane what new evidence justified his reversal.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00243",
+          "evt_00279",
+          "evt_00299"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The game\u2019s repeated vote mismatches gave her several clear occasions to apply that standard."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, accepted Wen\u2019s explanation publicly, then voted Wen after Sami repeated the same concern; when pressed, he said there was no new evidence. In an earlier villager game, he made a useful timeline correction.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "634f52b335f1455299b1a87c79481569"
+        ],
+        "evidence_event_ids": [
+          "evt_00254",
+          "evt_00270",
+          "evt_00286",
+          "evt_00310",
+          "evt_00071"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager could reconsider old evidence without receiving new information."
+      }
+    ]
+  }
+}

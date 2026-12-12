@@ -1,0 +1,185 @@
+{
+  "version": 18,
+  "source_game_id": "c75a82e87ca74e0898e62a32a4e79131",
+  "memory": {
+    "generalized_memory": "Check speaking order and whether a question was already answered before treating a delayed or repeated question as suspicious. Compare votes with the reasons given before each ballot, including runoff switches. Ask for a current read, but apply that standard equally: villagers and mafia both withheld reads, admitted weak votes, and corrected mistakes. A specific detective claim with no counterclaim can justify a vote, but a nearly unanimous vote gives little evidence about the voters. Night kills alone do not confirm a claim when eliminated roles are hidden.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Across two games, asked for specific current reads and acknowledged weak reasoning. As a villager in the latest game, delayed giving her own read, then named Omar.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00295",
+          "evt_00312",
+          "evt_00298",
+          "evt_00310"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier unsupported votes and later delayed read occurred in different roles; neither reliably indicates alignment."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Asked others to distinguish similar cases and accepted answers that resolved his concerns. As a villager in the latest game, pressed Sami about a weak vote, then set it aside after Sami explained his runoff switch.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00190",
+          "evt_00201",
+          "evt_00286",
+          "evt_00300"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier stale votes as mafia show that a sound question does not guarantee a sound ballot."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Asked others for reads before giving his own in both games. As mafia in the latest game, dropped his Zane concern after an answer, then eventually named Mira when pressed.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00129",
+          "evt_00158",
+          "evt_00154",
+          "evt_00303"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He showed the same habit as a villager in the earlier game, so it is not an alignment tell."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Asked for current vote reasons in the earlier game. As detective in the latest game, claimed a mafia result on Vera and repeated the claim through the vote.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00162",
+          "evt_00219",
+          "evt_00031",
+          "evt_00078"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A future specific investigation claim would still need evaluation; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Pressed for ballot reasons in both games. As mafia in the latest game, admitted his initial Nico vote was weak and withdrew that concern after switching in the runoff.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00173",
+          "evt_00199",
+          "evt_00291"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The correction matched his recorded switch and could be sincere in either role."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager in both games, questioned vote reasons and acknowledged when an answer resolved a concern. In the latest game, he lacked a current suspect and repeated a question Yara had already answered.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00286",
+          "evt_00307",
+          "evt_00230",
+          "evt_00242"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Missing Yara's answer may have been an ordinary oversight; the pattern may differ in another role."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As a villager in both games, challenged weak vote reasons. In the latest game, she clarified Omar's actual concern about Zane and gave a tentative reason for voting Tomas.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00253",
+          "evt_00284",
+          "evt_00137",
+          "evt_00228"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her earlier unsupported switch shows that careful discussion does not ensure a well-supported vote."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia in the latest game, denied Rosa's investigation result without counterclaiming detective and asked players to judge the claim after her elimination. Earlier, as detective, she asked for current vote reasons.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00090",
+          "evt_00117",
+          "evt_00053",
+          "evt_00093"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her response to a specific accusation was constrained, and her role differed between games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager in the latest game, asked for specific reasons and acknowledged that Zane's proposed reason applied to Tomas too. In the earlier game, as mafia, he admitted voting on withdrawn concerns.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00139",
+          "evt_00215",
+          "evt_00173",
+          "evt_00199"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His runoff vote for Zane may reflect a tentative choice rather than a stable pattern."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager in both games, asked for specific, current reads and explained her runoff switch when challenged. She later weighed Mira's missing read alongside Omar's similar behavior.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00081",
+          "evt_00126",
+          "evt_00215",
+          "evt_00305"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These are common discussion habits and may occur in any role."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager in both games, challenged accusations based on behavior shared by other players. In the latest game, he named Nico but did not explain why Nico stood out from Tomas before the vote.",
+        "evidence_game_ids": [
+          "90fc89ec26694deebace791e4287c89b",
+          "c75a82e87ca74e0898e62a32a4e79131"
+        ],
+        "evidence_event_ids": [
+          "evt_00187",
+          "evt_00240",
+          "evt_00169",
+          "evt_00188"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The incomplete distinction may reflect uncertainty or limited speaking opportunities rather than alignment."
+      }
+    ]
+  }
+}

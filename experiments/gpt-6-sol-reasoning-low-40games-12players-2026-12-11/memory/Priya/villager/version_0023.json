@@ -1,0 +1,192 @@
+{
+  "version": 23,
+  "source_game_id": "f8f45a6ab4c040998bad0c51536ac470",
+  "memory": {
+    "generalized_memory": "Check whether votes match stated reads, but compare similar mistakes across players before treating one as decisive. An answer that resolves a question does not erase earlier behavior or establish alignment. When a case becomes nearly unanimous, seek an independent reason to vote and revisit the players who steered attention toward it. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, kept voting Omar after he withdrew the read that prompted her concern. In an earlier game as mafia, she pressed Wen over a weak vote; neither pattern reliably indicates alignment.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00300",
+          "evt_00322",
+          "evt_00075",
+          "evt_00117"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have retained a broader concern about Omar despite his update."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Across two games as a villager, asked players to explain votes and compared ballots with stated reads. Here he acknowledged that his own runoff choice needed a clearer explanation.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00144",
+          "evt_00179",
+          "evt_00146",
+          "evt_00169"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This questioning style is available in any role."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia in both observed games, focused on a player's weak or inconsistent read, then softened his concern when challenged. Here he withdrew his Sami read before the vote and later helped focus the group on Wen.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00052",
+          "evt_00082",
+          "evt_00235",
+          "evt_00257"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Updating a read after an answer can be sincere; his questions also identified real gaps."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As a villager, questioned why Omar singled out Sami, explained her runoff vote, and sought fresh reasons after a nearly unanimous elimination. An earlier game supplied no behavioral evidence because she died before speaking.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00046",
+          "evt_00165",
+          "evt_00219"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Reasoned questions and vote explanations do not establish future alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As a villager here, answered an early request for a suspect, explained his runoff vote when asked, and withdrew a thin Zane read. In an earlier game as mafia, he also acknowledged weak votes, so responsiveness alone is not alignment evidence.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00268",
+          "evt_00303",
+          "evt_00048",
+          "evt_00167",
+          "evt_00232"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The two games gave him different speaking opportunities and pressure."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager here, voted Sami after explicitly withdrawing that concern, admitted he had no new reason, and was eliminated nearly unanimously. His earlier villager play also included questioning Sami and revising that concern.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00065",
+          "evt_00091",
+          "evt_00104",
+          "evt_00144",
+          "evt_00204"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The contradictory ballot was an admitted mistake, not a stable role tell."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As detective in both observed games, asked for reasons and cautioned against settling a thin, broadly supported case. In the earlier game she disclosed non-mafia investigations when asked.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00237",
+          "evt_00250",
+          "evt_00066",
+          "evt_00084"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her role and information may have shaped this approach; caution is possible in any role."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia here, repeatedly treated answered questions as resolved and helped move the group onto Tomas and then Wen. In an earlier game as a villager, she also waited for answers before judging, so that habit is not alignment evidence.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00074",
+          "evt_00172",
+          "evt_00242",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Tomas's ballot and Wen's selective Omar read gave her legitimate reasons for concern."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager in both observed games, cast votes on thin or stale reasons and later acknowledged the weakness. Here he singled out Omar for a question several players had asked and was eliminated after failing to distinguish it.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00268",
+          "evt_00313",
+          "evt_00137",
+          "evt_00251",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Limited evidence and speaking order can lead to weak votes in any role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager in both observed games, checked whether suspects had a chance to answer and asked for specific reasons before voting. Here she revised her Omar concern after his update.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00034",
+          "evt_00134",
+          "evt_00039",
+          "evt_00089",
+          "evt_00266"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Patient questioning and revising a read are possible in any role."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia here, compared similar behavior across players, accepted answers, and helped focus the group on Tomas and Wen. In an earlier game as a villager, he also examined mismatches between votes and stated reads, so that style is not alignment evidence.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00154",
+          "evt_00032",
+          "evt_00178",
+          "evt_00245",
+          "evt_00264"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Both Tomas's vote and Wen's selective accusation warranted questions."
+      }
+    ]
+  }
+}

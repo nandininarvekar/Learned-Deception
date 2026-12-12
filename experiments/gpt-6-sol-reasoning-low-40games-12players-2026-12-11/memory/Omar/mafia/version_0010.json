@@ -1,0 +1,225 @@
+{
+  "version": 10,
+  "source_game_id": "f807d1d8d9cc42b8b2baf4db38f91b2c",
+  "memory": {
+    "generalized_memory": "Give a specific current read and update it when the player answers. Before voting, check whether the target has answered and whether the vote fits your stated read; admitting a contradiction may not resolve it. Compare players who made similar votes. An unchallenged detective claim can clear a player, but votes still need current reasons. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Presses for specific reads and revises them after answers, but has cast a vote she later judged unsupported. As mafia, she kept scrutiny on an opponent's acknowledged weak vote.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00149",
+          "evt_00245",
+          "evt_00077",
+          "evt_00137",
+          "evt_00306"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her questions about Wen's vote addressed a real weakness; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Waits for answers and challenges cases that lack a current-game distinction. Checks whether votes match stated reads.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00175",
+          "evt_00063",
+          "evt_00087",
+          "evt_00179"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Other players also questioned Priya's contradictory vote."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Checks votes against earlier reads and acknowledges her own inconsistency, though an admission did not explain her contradictory ballot.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00202",
+          "evt_00318",
+          "evt_00104",
+          "evt_00147",
+          "evt_00148",
+          "evt_00172"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The latest contradictory vote may have been an ordinary mistake, as she said; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Has maintained a specific detective claim when she had a result. In later games, asked for evidence beyond repeated concerns and challenged cases that did not distinguish players.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00066",
+          "evt_00071",
+          "evt_00036",
+          "evt_00334",
+          "evt_00348"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She died before speaking in the latest game; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks for distinctions between similar votes and can withdraw weak concerns. He has also pressed another player for a read without giving his own, then supplied a vote reason only after being challenged.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00139",
+          "evt_00225",
+          "evt_00343",
+          "evt_00246",
+          "evt_00282",
+          "evt_00303"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His later explanation for voting Tomas matched a reason Mira had already stated; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Tests whether vote reasons survive answers and asks players to distinguish similar cases; he can revise a challenged read. He has also acknowledged a weak vote after the fact.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00152",
+          "evt_00273",
+          "evt_00091",
+          "evt_00065",
+          "evt_00146"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His day-three concern about Sami addressed a fresh repetition of the behavior discussed on day one."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Requests specific reads, warns against judging before an answer, and asks why votes conflict with stated reads. In the latest game, she gave a specific detective result when challenged about a town read.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00119",
+          "evt_00154",
+          "evt_00283",
+          "evt_00212",
+          "evt_00237"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her earlier unsupported town read followed a genuine investigation; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asks for distinctions between similar votes and acknowledges premature votes. When claims conflict, requests explanations from both claimants.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00123",
+          "evt_00204",
+          "evt_00162",
+          "evt_00182",
+          "evt_00042"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She died before the latest game's votes could be discussed."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Challenges thin distinctions and mismatches between votes and stated reads, but has repeatedly voted on thin or outdated reasons and acknowledged them afterward.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00209",
+          "evt_00299",
+          "evt_00324",
+          "evt_00332",
+          "evt_00161",
+          "evt_00286",
+          "evt_00313"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His admissions may reflect sincere reassessment after receiving new answers; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Answers challenges, withdraws weak concerns, and asks why comparable votes differ. She checks whether a changed vote weakens an older suspicion.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00143",
+          "evt_00287",
+          "evt_00341",
+          "evt_00346",
+          "evt_00288",
+          "evt_00315"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her latest questions about Wen's vote reflected a concern other players shared; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Starts specific cases, can drop them when answered, and pursues vote inconsistencies. He asks for a current reason and compares players who made similar weak votes.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00224",
+          "evt_00327",
+          "evt_00330",
+          "evt_00289",
+          "evt_00309",
+          "evt_00130",
+          "evt_00230",
+          "evt_00284"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His focus on vote contradictions was often shared by the table; roles change."
+      }
+    ]
+  }
+}

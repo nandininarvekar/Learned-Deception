@@ -1,0 +1,170 @@
+{
+  "version": 32,
+  "source_game_id": "1beb571e90844bd98b667a35d2567d2b",
+  "memory": {
+    "generalized_memory": "Check speaking order before treating an unanswered question as evasion. Compare votes with stated reads, and ask for a reason before voting. A specific investigation claim is strong evidence, but a claimant\u2019s death does not independently verify it when roles are hidden. Withdrawing a weak case is useful; also check whether the player gives a new reason for their eventual vote. Repeated questions and near-unanimous votes reveal little. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Previously scrutinized votes against stated reads; died before speaking in this game.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "634f52b335f1455299b1a87c79481569",
+          "cae8d7f3b05242a2ad0531308082c7e8",
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00144",
+          "evt_00277",
+          "evt_00299",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Vote scrutiny occurs across roles and is not a reliable role tell."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, corrected his Zane vote reasoning after checking speaking order and challenged cases that omitted a player's earlier qualification.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00129",
+          "evt_00229",
+          "evt_00292"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These corrections reflect the public record and could occur in any role."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, pressed Priya to distinguish Yara's vote from his own, then struggled to name a new suspect after Priya withdrew her case.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00220",
+          "evt_00222",
+          "evt_00249"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "There may have been no strong new suspect to name."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As a villager, explained her early question and set aside her concern about Tomas after he corrected his read.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00054",
+          "evt_00084"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her short time alive limits what this game shows."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As a villager, acknowledged his repeated question lacked an independent read and later corrected his account of why he voted Zane.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00047",
+          "evt_00136"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Both corrections followed direct challenges and are not role tells."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As mafia, withdrew an early suspicion of Rosa, then gave Zane's continued use of that corrected suspicion as his new concern. He denied Vera's true result without a counterclaim.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00080",
+          "evt_00145",
+          "evt_00170"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager falsely accused by a claimant could also deny the result without a counterclaim."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, repeatedly accepted answers and withdrew weak concerns, then voted Yara after asking for her current read.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00158",
+          "evt_00285",
+          "evt_00301",
+          "evt_00313"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Revising weak reads was reasonable; the supplied record does not state her reason for the final vote."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As detective, gave a true mafia result on Tomas and repeated it consistently through the vote.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00133",
+          "evt_00154",
+          "evt_00172"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A similarly specific claim in a future game could be false; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As mafia, gave a current read when pressed, accepted Priya's answer, and acknowledged applying a stricter vote standard to her than to himself; he later voted Yara.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00245",
+          "evt_00288",
+          "evt_00306",
+          "evt_00313"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His corrections may have been sincere, and the public record gives no reason for his Yara vote."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, explained her Zane vote using Tomas's earlier correction and later questioned Wen's inconsistent standard for explaining votes.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00215",
+          "evt_00303"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her late Wen concern left little time for others to assess his answer."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager, kept Tomas as his tentative suspect after Tomas corrected his early read; the final questions to him came after his last turn.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00065",
+          "evt_00077",
+          "evt_00090",
+          "evt_00129"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His concern may have persisted sincerely, and he had no chance to answer the final questions."
+      }
+    ]
+  }
+}

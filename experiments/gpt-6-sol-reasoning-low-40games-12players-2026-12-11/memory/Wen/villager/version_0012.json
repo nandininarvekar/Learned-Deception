@@ -1,0 +1,180 @@
+{
+  "version": 12,
+  "source_game_id": "707694b768134e829713c3f7f4598ac5",
+  "memory": {
+    "generalized_memory": "Give a current suspect and a reason before voting. Compare each ballot with the voter\u2019s stated read, but treat a single admitted guess cautiously: many villagers made weak votes here (evt_00118, evt_00122, evt_00127, evt_00130). Repeatedly asking others for reads without giving one was common across roles and produced a villager elimination (evt_00156, evt_00165, evt_00185). Check whether a claimed inconsistency also applies to the accuser. An uncounterclaimed detective claim helped narrow the field, but the final vote still required comparing the remaining players\u2019 actions (evt_00230, evt_00310).",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, pressed for specific reads, admitted her first Vera vote was a guess, then voted Vera again without a stated reason. Earlier grounded questioning remains a useful observation.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00127",
+          "evt_00185"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her second vote may also have been a guess; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As detective, acknowledged an early gap in his own reasoning, later explained a weak vote, and revealed results after being pressed to justify his trust reads. Earlier mafia play also used pointed questions.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00061",
+          "evt_00146",
+          "evt_00214",
+          "evt_00230"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Questioning and acknowledging weak votes occur in multiple roles."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, withdrew a weak Tomas concern, admitted his unsupported Zane vote, and challenged Nico\u2019s unexplained trust reads. Earlier notes on correcting weak distinctions still stand.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00079",
+          "evt_00122",
+          "evt_00220"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These corrections do not reliably establish alignment; he has played mafia before."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, asked others to explain votes but delayed explaining her own Uma vote until pressed; her final Uma case rested on Uma asking about her vote without giving a Yara read.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00291",
+          "evt_00303",
+          "evt_00310"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her weak vote and final read may have been sincere judgments under uncertainty."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As a villager, applied the same standard to Omar and Nico and asked for a distinction when Omar questioned Tomas\u2019s update. Earlier games showed that plausible, responsive answers can occur when she is mafia too.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00072",
+          "evt_00113"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Consistent questioning is not a role tell."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As a villager, admitted his Zane vote was a guess and later asked Tomas for a read after acknowledging the same lapse himself; Uma used that sequence to build the case that eliminated him.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00134",
+          "evt_00158",
+          "evt_00247",
+          "evt_00256"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The apparent inconsistency may reflect ordinary uncertainty, not a stable habit."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager, pressed others for reads while lacking one himself and drew a broad vote after failing to distinguish his Omar concern from his own behavior. Earlier similar surface behavior appeared under different roles.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00154",
+          "evt_00165",
+          "evt_00185"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The weak distinction could be an honest mistake."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, gave a specific case against Sami that turned his acknowledged lapse into a fresh inconsistency, then repeatedly pressed Priya to defend her Uma vote. Earlier she pressed weak distinctions as mafia and was detective in another game.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00247",
+          "evt_00277",
+          "evt_00289",
+          "evt_00294"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her Sami case had a concrete basis and could have been made sincerely; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager, acknowledged her weak Omar vote, questioned Nico\u2019s unexplained trust reads, and pressed Priya to explain her Uma vote. Earlier she also made grounded challenges while mafia.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00120",
+          "evt_00218",
+          "evt_00281"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This questioning style appears across roles."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As mafia, raised a specific concern about Nico\u2019s unexplained trust reads, accepted his detective claim, then used Uma\u2019s Sami case to justify her vote. Earlier she made unsupported ballots as a villager.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00242",
+          "evt_00256",
+          "evt_00274"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questions and vote explanation were plausible on the public evidence; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, asked for specific voting reasons, said Nico\u2019s initial concern weakened after an answer, then died in a five-vote ballot with little stated support. Earlier he acknowledged his own weak vote as a villager.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "707694b768134e829713c3f7f4598ac5"
+        ],
+        "evidence_event_ids": [
+          "evt_00020",
+          "evt_00077",
+          "evt_00103",
+          "evt_00104"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His process advice and updates could have been sincere in another role."
+      }
+    ]
+  }
+}

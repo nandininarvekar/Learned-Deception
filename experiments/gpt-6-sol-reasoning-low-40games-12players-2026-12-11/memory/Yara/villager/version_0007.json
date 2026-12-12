@@ -1,0 +1,249 @@
+{
+  "version": 7,
+  "source_game_id": "c5efd3cde53f4db08d95cf5f2225cacb",
+  "memory": {
+    "generalized_memory": "Compare votes with stated reads and what voters knew at the time. Ask why one player is more suspicious than others who acted similarly, and check whether a concern was resolved before it became a vote. A specific detective claim gains weight when the claimant dies after the accused player is eliminated. In this game, we correctly voted Omar after his delayed counterclaim and Tomas after he returned to a weakened case, but eliminated Mira on a weak late-read concern and lost at the final three. When no new evidence appears, an old vote can still matter as a comparison; accepting an explanation need not erase it. Evaluate late changes of suspect against the reason given, without treating willingness to revise as proof of innocence.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Can revise a weak read when challenged. As mafia this game, she delayed giving the read she requested from others, then named Wen on a concern that also applied to her.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00146",
+          "evt_00171",
+          "evt_00123",
+          "evt_00169",
+          "evt_00018",
+          "evt_00090",
+          "evt_00103"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her delay and vote may reflect a sincere weak read; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Checks whether others apply their standards consistently and gives a specific read when asked. He accepted Uma's distinction after she explained it.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00128",
+          "evt_00243",
+          "evt_00065",
+          "evt_00088",
+          "evt_00040",
+          "evt_00063",
+          "evt_00083"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His updates may reflect the particular answers available; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Can acknowledge weak votes and accept corrections. As mafia this game, he voted Wen after Mira's late answer, then counterclaimed detective only after Wen named him mafia and could not persuasively explain the delay.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00227",
+          "evt_00250",
+          "evt_00241",
+          "evt_00261",
+          "evt_00275",
+          "evt_00290",
+          "evt_00103",
+          "evt_00129",
+          "evt_00146",
+          "evt_00172"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A delayed claim or poor ballot can have an innocent explanation; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Questions thin distinctions and updates after answers. This game she pressed Tomas to explain why he returned to Uma's vote after saying its concern was weakened.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00178",
+          "evt_00090",
+          "evt_00230",
+          "evt_00252",
+          "evt_00208",
+          "evt_00242",
+          "evt_00251"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questions may reflect the evidence in those discussions; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Gives reasons and can weaken concerns after answers. This game she returned to Uma's Wen vote at the final three despite saying nothing about it had changed.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00155",
+          "evt_00182",
+          "evt_00245",
+          "evt_00279",
+          "evt_00285",
+          "evt_00233",
+          "evt_00274",
+          "evt_00318",
+          "evt_00322"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "At the final three, an old vote may remain the strongest available distinction; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks for specific reads and withdraws concerns after answers. This game he moved off Rosa after her explanation, then favored her at the final three because she renewed a previously weakened concern about Uma.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00153",
+          "evt_00166",
+          "evt_00058",
+          "evt_00069",
+          "evt_00103",
+          "evt_00262",
+          "evt_00320",
+          "evt_00327"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have weighed an old vote too lightly; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Asks others for reads while keeping choices flexible. This game he accepted Uma's explanation and said her vote left no further reason for suspicion, then returned to that vote at the ballot.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00174",
+          "evt_00193",
+          "evt_00078",
+          "evt_00133",
+          "evt_00146",
+          "evt_00216",
+          "evt_00238",
+          "evt_00251"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may sincerely have considered Uma's vote the best remaining clue; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Compares similar votes and asks what would change a read. As mafia this game, she acknowledged a mistaken Wen vote, then shifted from Sami to Rosa at the final three after Sami challenged her reason.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00176",
+          "evt_00250",
+          "evt_00017",
+          "evt_00086",
+          "evt_00277",
+          "evt_00296",
+          "evt_00103",
+          "evt_00163",
+          "evt_00311",
+          "evt_00316",
+          "evt_00332"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Those revisions can also be sincere responses to criticism; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asks for reasons and can acknowledge an answered challenge. She died before speaking this game.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00148",
+          "evt_00084",
+          "evt_00138",
+          "evt_00220",
+          "evt_00248",
+          "evt_00261",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her earlier votes may have reflected sincere uncertainty; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Accepts explanations and corrections, but has also voted against a stated read and acknowledged weak support. As detective this game, he claimed a mafia result on Omar before Omar counterclaimed, explained his target choice, and was killed after Omar's elimination.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "d7b56e6427664ab0862067d9eca14942",
+          "586b52f1351849b7a0644c74a6129db6",
+          "c75a0f85c9194ae1bda26fdb60add95a",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00279",
+          "evt_00298",
+          "evt_00342",
+          "evt_00164",
+          "evt_00166",
+          "evt_00229",
+          "evt_00125",
+          "evt_00148",
+          "evt_00196"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The credible claim was supported by this game's sequence; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Answers challenges and revises reads, though he has repeated cases without new evidence. This game he named Rosa after Priya raised the same concern, adding little independent reason.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00182",
+          "evt_00236",
+          "evt_00293",
+          "evt_00051",
+          "evt_00238",
+          "evt_00287",
+          "evt_00278",
+          "evt_00280",
+          "evt_00284",
+          "evt_00299"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Agreement with Priya may have been sincere; roles change."
+      }
+    ]
+  }
+}

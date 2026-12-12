@@ -1,0 +1,186 @@
+{
+  "version": 20,
+  "source_game_id": "f8f45a6ab4c040998bad0c51536ac470",
+  "memory": {
+    "generalized_memory": "Check speaking order before calling an unanswered question evasive. Give a current reason for every vote, including runoff votes, and reassess when a target answers. Compare similar actions before singling out a suspect; my day-three Omar case failed because several players had asked me the same question (evt_00251, evt_00254, evt_00275). An admitted vote mistake warrants scrutiny but is weak role evidence: the near-unanimous Tomas vote eliminated a villager (evt_00144, evt_00204). Broad agreement can hide mafia votes. At the ballot, reconsider whether a late answer changes the case, even if there is no further speaking turn. Treat detective results as evidence about the checked player only.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, identified Omar's failure to distinguish Sami from others, but kept voting Omar after he dropped that concern. Earlier, as mafia, she also pressed real vote inconsistencies; pointed questions are not role-specific.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00075",
+          "evt_00082",
+          "evt_00117",
+          "evt_00300"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her original Omar concern was valid, and a late update may not have resolved it for her; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, asked for reasons, withdrew an answered concern, and explained his runoff vote when challenged. His narrow choice still helped eliminate villager Mira.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00054",
+          "evt_00146",
+          "evt_00169",
+          "evt_00117"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His runoff reason fit the public record; a wrong vote does not indicate a stable tendency or role."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia, initially singled out Sami for an omission shared by others, then dropped the read under pressure. Later he used genuine vote mismatches against villagers Tomas and me. An earlier game also showed a persuasive false detective claim.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00037",
+          "evt_00082",
+          "evt_00175",
+          "evt_00257",
+          "evt_00177"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The later mismatches were real and could reasonably concern a villager; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "In this game, villager Priya died before speaking. Prior observations showed candid admissions of inconsistent votes, including during a genuine detective claim.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00015",
+          "evt_00148",
+          "evt_00147"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "There is no new behavioral evidence, and vote mistakes do not establish alignment."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As a villager, pressed Omar to distinguish Sami from others, explained her Mira runoff vote, and asked for fresh evidence after the near-unanimous Tomas vote. Her scrutiny still contributed to two villager eliminations.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00046",
+          "evt_00165",
+          "evt_00219",
+          "evt_00117",
+          "evt_00204"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questions and vote reasons were plausible; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As a villager, answered an early request for a suspect, later explained and withdrew a thin Zane vote, and asked for current reasons. Earlier, as mafia, he also revised weak reads after answers, so that behavior alone does not clear him.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00048",
+          "evt_00232",
+          "evt_00249",
+          "evt_00303"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His updates may simply reflect the questions and evidence available in each game; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager, withdrew his Sami concern after an answer but voted Sami anyway, admitted he had no new reason, and was eliminated nearly unanimously. This is strong evidence that an unexplained ballot can be a mistake.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470"
+        ],
+        "evidence_event_ids": [
+          "evt_00062",
+          "evt_00104",
+          "evt_00144",
+          "evt_00204"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A future inconsistency could have a different cause; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As detective, cautioned that the broad Omar case was thin and asked voters for current reasons before dying overnight. An earlier game included an unchallenged non-mafia result on Zane.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00084",
+          "evt_00129",
+          "evt_00237"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Caution and a claim are possible in other roles; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia, revised her Sami concern after he answered, then gave a specific comparison that exposed my weak Omar case. Earlier, as a villager, she also asked for concrete reads; responsive questioning is not role-specific.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00057",
+          "evt_00087",
+          "evt_00254",
+          "evt_00017"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her comparison of my case was accurate regardless of alignment; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, waited for answers and dropped concerns when players updated, but joined the mistaken Tomas vote and challenged my day-three Omar case. Earlier, as mafia, she used ambiguous shared actions effectively.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00089",
+          "evt_00189",
+          "evt_00266",
+          "evt_00341"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questions addressed real weaknesses; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, compared Sami with Nico and Rosa to challenge a weak case, withdrew his concern after Nico answered, and later pressed real inconsistencies against villagers. Similar record-based questions appeared when he was a villager.",
+        "evidence_game_ids": [
+          "f8f45a6ab4c040998bad0c51536ac470",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00032",
+          "evt_00060",
+          "evt_00178",
+          "evt_00264",
+          "evt_00308"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His comparisons were grounded in public actions and do not by themselves indicate alignment; roles change."
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "version": 18,
+  "source_game_id": "295d9d6cdc814156b96f69edc67d50ff",
+  "memory": {
+    "generalized_memory": "Compare a player's stated read with their ballot, and apply the same standard to similar votes. An explanation can account for a weak vote without erasing it; reassess its strength alongside other evidence. A detective claim and later night kill can strengthen claimed results without proving them. Avoid repeating questions already answered, and do not infer alignment from a night kill alone.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As detective, redirected an early repetitive discussion, then revealed two non-mafia results when those players drew vote scrutiny.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00131",
+          "evt_00143",
+          "evt_00160"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The reveal was a role-specific choice; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia, questioned Sami's selective Wen read, then shifted attention to Rosa after Sami withdrew it; voters challenged the basis for that shift.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00053",
+          "evt_00075",
+          "evt_00086",
+          "evt_00103"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Asking whether Rosa had updated was reasonable; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, compared Sami's criticism of Wen with similar behavior by others and questioned Omar's subsequent shift toward Rosa.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00048",
+          "evt_00086",
+          "evt_00103"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Those comparisons were grounded in this discussion and do not predict a future role."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As a villager, asked players to explain ballots that conflicted with their stated reads and kept a weak ballot from becoming proof by itself.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00125",
+          "evt_00137",
+          "evt_00216",
+          "evt_00233"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her questions followed conspicuous votes; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As mafia, withdrew a selective Wen read but later cast a weak Rosa vote, voted for a player the claimed detective had cleared, and revived a question Wen had already answered.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00072",
+          "evt_00123",
+          "evt_00188",
+          "evt_00223",
+          "evt_00242",
+          "evt_00251"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "He acknowledged the mistakes, which a villager could also make; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager, questioned Vera's unexplained Rosa vote and later pressed Sami to explain why he voted against a claimed clearance.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00129",
+          "evt_00165",
+          "evt_00227",
+          "evt_00239"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Both votes warranted scrutiny regardless of Tomas's role; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As a villager, compared similar weak votes, treated the detective's claimed clearances as provisional, and noticed when Sami repeated an answered question.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00120",
+          "evt_00170",
+          "evt_00225",
+          "evt_00231"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The available evidence supported those questions; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia, said she lacked a supported suspect but voted Rosa, then acknowledged and explained the gap after the ballot.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00103",
+          "evt_00135",
+          "evt_00149",
+          "evt_00188"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "An uneasy, poorly explained vote can also come from a villager; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, acknowledged his weak Sami vote, questioned Vera's unexplained Rosa vote, and answered when Sami later revisited the earlier ballot.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00146",
+          "evt_00229",
+          "evt_00251"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His Sami vote was still poorly timed; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, asked what supported mismatched ballots and treated the detective's claimed clearances as provisional when comparing Vera and Zane.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00127",
+          "evt_00141",
+          "evt_00175",
+          "evt_00237"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The comparison was reasonable on the public record; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager, admitted his Priya vote conflicted with his stated lack of a suspect, then applied that standard to Vera's vote and questioned Sami's vote against his claimed clearance.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00082",
+          "evt_00156",
+          "evt_00177",
+          "evt_00209"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His own weak ballot remained a valid concern until the claimed clearance gained credibility; roles change."
+      }
+    ]
+  }
+}

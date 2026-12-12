@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "source_game_id": "d7b56e6427664ab0862067d9eca14942",
+  "memory": {
+    "generalized_memory": "Track whether votes match stated reads, but do not treat a weakened concern as a cleared player. Repeated agreement adds no evidence; ask what distinguishes one player's conduct from others who did the same thing. In this game, the town repeatedly voted on thin cases while mafia players helped steer the discussion (evt_00107, evt_00198, evt_00275).",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Revised his stated read when challenged, then helped build the late case against Priya. Judge future revisions by the evidence behind them, not their cooperative tone.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00087",
+          "evt_00182",
+          "evt_00260",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Those revisions and questions could also reflect sincere reassessment in a future role."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Raised the first thin concern about Omar, later accepted answers and shifted targets; his final push against Priya survived her clarification.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00221",
+          "evt_00233",
+          "evt_00265",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Changing targets after answers is normal town play; this pattern alone does not identify his role."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Warned that repeated agreement was weak evidence, yet later joined the decisive Priya vote. Her measured language did not reliably indicate alignment.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00058",
+          "evt_00240",
+          "evt_00255",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The Priya vote had a stated reason and could have been a mistaken town judgment."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Eased off Tomas, then named him again without initially making clear that the old concern remained; she clarified when pressed.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00248",
+          "evt_00262"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Easing off a suspect does not mean clearing them; the apparent reversal may have been imprecise wording."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Disclosed two non-mafia investigation results with a coherent timeline; her subsequent night death strengthened those results in this game.",
+        "evidence_game_ids": [
+          "d7b56e6427664ab0862067d9eca14942"
+        ],
+        "evidence_event_ids": [
+          "evt_00142",
+          "evt_00161",
+          "evt_00210"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A similar claim in another game would still need independent evaluation because roles change."
+      }
+    ]
+  }
+}

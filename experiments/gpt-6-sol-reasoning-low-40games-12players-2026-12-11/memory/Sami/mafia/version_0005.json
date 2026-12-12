@@ -1,0 +1,198 @@
+{
+  "version": 5,
+  "source_game_id": "f030d446bd3b404cb4e8fb5391694a2b",
+  "memory": {
+    "generalized_memory": "State a current reason before voting and make the ballot match it. An admitted weak vote can be forgiven, but a vote that directly contradicts a recent challenge remains a stronger concern. When changing suspects, explain what distinguishes the new target from players who made similar mistakes. Check when information became public before judging an earlier vote. A detective\u2019s matching result and subsequent death strengthen a claimed clearance; night kills alone do not establish alignment. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Redirects repetitive discussion, checks ballots against stated reads, and explains investigation claims.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "295d9d6cdc814156b96f69edc67d50ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00067",
+          "evt_00131",
+          "evt_00143"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her detective information shaped her latest observed approach; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Asks for specific reasons and compares votes with stated reads, but in this game voted for Wen immediately after challenging that choice without a distinguishing reason.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00249",
+          "evt_00260",
+          "evt_00270",
+          "evt_00285"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The contradictory ballot could have been an unsupported mistake rather than a stable habit; he was mafia in this game."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Presses for distinctions between similar cases and updates a concern after an answer; in this game he identified Nico\u2019s immediate contradiction as different from Wen\u2019s weak vote.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00231",
+          "evt_00296"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The unusually clear ballot contradiction made the distinction easier to articulate."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Challenges accusations that apply equally to the accuser and asks for a reason when attention shifts.",
+        "evidence_game_ids": [
+          "1e9957ce29db43e7b6ed96144b6ded8e",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00048",
+          "evt_00124",
+          "evt_00023",
+          "evt_00053"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The questions she faced had clear comparisons available; earlier ballot inconsistencies may have been mistakes."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Gives specific reasons, allows answers, and revisits vote concerns; as detective in this game, she disclosed a correct mafia result and a claimed clearance.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00137",
+          "evt_00216",
+          "evt_00120",
+          "evt_00146"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her detective information and Uma\u2019s admission gave her unusually concrete grounds; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Allows responses before voting, but revisits weak or resolved concerns in some games.",
+        "evidence_game_ids": [
+          "1e9957ce29db43e7b6ed96144b6ded8e",
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00084",
+          "evt_00165",
+          "evt_00207",
+          "evt_00227",
+          "evt_00055",
+          "evt_00067"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Sparse alternatives can make an older concern remain the strongest available."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Checks whether accusations distinguish a target from others. In this game she accepted Wen\u2019s answer and dropped her concern; after a detective accusation, she admitted being mafia.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00225",
+          "evt_00231",
+          "evt_00085",
+          "evt_00124"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The admission followed a correct investigation claim and does not predict her behavior in other roles."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Requests current evidence and revises concerns; she has also cast an unsupported vote after saying the target gave her no reason for suspicion.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00103",
+          "evt_00149",
+          "evt_00046",
+          "evt_00103",
+          "evt_00229",
+          "evt_00298"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The unsupported ballot may reflect a last-minute choice; she was a villager in this game and mafia in an earlier one."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Reconsiders thin reads after answers and asks for distinguishing reasons. He has cast a weak ballot, but in this game explained why Nico\u2019s immediate contradiction differed from his own unsupported vote.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00229",
+          "evt_00057",
+          "evt_00217",
+          "evt_00300"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Nico\u2019s contradiction was unusually direct, and Wen was defending himself as the ballot target."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Asks for specific vote reasons, gives players time to answer, and checks whether a concern still distinguishes its target after an explanation.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00065",
+          "evt_00214",
+          "evt_00233",
+          "evt_00291"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The contradictory ballots in this game gave her clear questions to pursue."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Asks for supported suspicions and applies comparable standards to weak ballots, including his own; he drops a concern when its target answers.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00156",
+          "evt_00177",
+          "evt_00219",
+          "evt_00235",
+          "evt_00251"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His own weak ballot made a balanced comparison useful; the later contradiction was unusually clear."
+      }
+    ]
+  }
+}

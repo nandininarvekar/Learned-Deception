@@ -1,0 +1,94 @@
+{
+  "version": 4,
+  "source_game_id": "b3b0edcbfcf943ad85442e360a3399b0",
+  "memory": {
+    "generalized_memory": "Check whether votes match stated reads, but allow for sincere mistakes. A player who answers or revises a concern may still warrant scrutiny; compare their later vote with the revision. Do not treat repeated agreement or a near-unanimous vote as independent evidence. Check speaking order before calling a suspicion outdated: the player may not have had a chance to respond. A detective claim about a dead player is hard to test, but that alone does not make it false. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Acknowledges thin reads and revises them when challenged. This game he noticed that Uma had no turn to respond before Priya pressed her claim, then kept examining Rosa's vote for Uma.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00089",
+          "evt_00212",
+          "evt_00233"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The speaking order and vote gave him unusually concrete points to examine."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Asks for testable reasons and can distinguish similar cases. This game she explained her vote for Uma, questioned why Tomas's concern had grown without new evidence, and eased off when he acknowledged the gap.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00229",
+          "evt_00250"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "As mafia here, these explanations may have served her immediate defense; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "States concerns and revises them after answers. This game he acknowledged that his case against Rosa had no new support, yet later voted for her.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00237",
+          "evt_00254",
+          "evt_00266"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Acknowledging a weakness did not necessarily remove his underlying concern."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asks what evidence would change a read and presses for specific reasons. This game she questioned an untestable detective result and later eased off a concern after Tomas acknowledged its weakness.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00028",
+          "evt_00046",
+          "evt_00241"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The discussion structure may prompt this approach."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Checks speaking order and asks players to separate similar cases. This game he defended Uma's chance to respond and asked why Rosa suspected Tomas more than Nico.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00091",
+          "evt_00239",
+          "evt_00247"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Those distinctions were especially salient in this game's discussion."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Can directly admit a vote contradicted her stated read. This game she voted Omar after saying she would not vote him over the Zane exchange, then acknowledged she had no separate reason.",
+        "evidence_game_ids": [
+          "b3b0edcbfcf943ad85442e360a3399b0"
+        ],
+        "evidence_event_ids": [
+          "evt_00083",
+          "evt_00113",
+          "evt_00145",
+          "evt_00167"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She was mafia here, but a similar inconsistency in a future game could be a sincere mistake; roles change."
+      }
+    ]
+  }
+}

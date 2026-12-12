@@ -1,0 +1,197 @@
+{
+  "version": 18,
+  "source_game_id": "3c0b8acda4754f6cb6c34831f7d078f0",
+  "memory": {
+    "generalized_memory": "Check speaking order before calling an unanswered question evasive, and do not vote while saying the target deserves a chance to answer. Compare people who made the same vote, including who introduced the case and whether each vote matched their stated read. A vote cast before a claimed investigation cannot be explained by that result, but the inconsistency alone does not disprove a later result. In competing detective claims, examine both claim timing and the evidence for each result; Omar's plausible explanation helped eliminate the real detective (evt_00157, evt_00177, evt_00198, evt_00212). At three players, require a case that distinguishes the suspect from others who took the same action; Yara won after shifting between ambiguous or shared actions (evt_00332, evt_00341, evt_00346, evt_00353).",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, asked what would change a read, examined claim timing, and later treated Priya's result on Zane as the next lead.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00245",
+          "evt_00160",
+          "evt_00224"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her scrutiny did not prevent a mistaken vote for Priya; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, asked suspects for current reasons and set aside Zane's initial omission once he answered.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00139",
+          "evt_00063"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A mafia player can ask equally fair questions; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia, made a delayed false detective counterclaim and gave a plausible reason for both its timing and his claimed check, helping turn the vote against the real detective.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00079",
+          "evt_00157",
+          "evt_00177",
+          "evt_00198",
+          "evt_00212"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The timing questions and explanation could be reasonable in another game; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As detective, admitted that her Zane vote contradicted her stated read, then reported a mafia result on Zane; her unexplained earlier vote made her true claim vulnerable to Omar's counterclaim.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00147",
+          "evt_00334",
+          "evt_00087",
+          "evt_00104",
+          "evt_00121",
+          "evt_00147"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Admitting an unsound vote was candid, and the later result was genuine; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As a villager, questioned thin cases and claims; at three players she challenged Yara's ambiguous use of Zane's final vote, then voted Sami after he treated Yara's correction as suspicious.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00071",
+          "evt_00334",
+          "evt_00348",
+          "evt_00353"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her final comparison was plausible but wrong; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As a villager, revised an early Zane suspicion after an answer and later challenged Yara for singling out a vote switch Rosa had also made.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6",
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00067",
+          "evt_00160",
+          "evt_00014",
+          "evt_00076",
+          "evt_00343"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His comparison was fair, but treating Yara's correction as further suspicion was debatable; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Previously mafia and now a villager, questioned weak cases and withdrew his Zane concern after an answer; his late Omar concern could not be answered before the vote.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00133",
+          "evt_00152",
+          "evt_00240",
+          "evt_00054",
+          "evt_00091",
+          "evt_00104"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Revising a weak read and asking for a current one are reasonable in either role."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As a villager, asked for reasons behind inconsistent votes and conflicting claims, then acknowledged she had given Priya's reported result too little weight.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00119",
+          "evt_00154",
+          "evt_00164",
+          "evt_00228"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questions were fair even though her day-two vote was wrong; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager, sought answers before voting and compared conflicting detective claims, but accepted Omar's explanation and voted out Priya.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00141",
+          "evt_00204",
+          "evt_00162",
+          "evt_00182"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Omar's explanation was plausible; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Previously a villager and now mafia, readily conceded weak points when challenged; at three players she shifted from Zane's ambiguous final vote to a vote switch shared by Sami and Rosa, then criticized Sami after he identified that overlap.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00143",
+          "evt_00275",
+          "evt_00332",
+          "evt_00341",
+          "evt_00346",
+          "evt_00353"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Acknowledging weak evidence can be sincere; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, answered an early omission and had that concern dropped; after Priya named him mafia, repeatedly pointed to her earlier inconsistent vote while conceding he had no evidence her investigation was false.",
+        "evidence_game_ids": [
+          "1fa9cf9486f54ac0a6dcef60371cfd42",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00157",
+          "evt_00224",
+          "evt_00330",
+          "evt_00061",
+          "evt_00289",
+          "evt_00296"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Priya's earlier vote really was inconsistent; roles change."
+      }
+    ]
+  }
+}

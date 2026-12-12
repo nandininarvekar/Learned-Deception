@@ -1,0 +1,176 @@
+{
+  "version": 22,
+  "source_game_id": "fb9a08f2549a40c38577999ef7e14acd",
+  "memory": {
+    "generalized_memory": "Compare ballots with each voter\u2019s latest stated read, but account for statements made after their last chance to speak. Ask what changed and check whether the explanation fits the timeline. Repeated questions are not independent evidence, and asking for reads before giving one was common across roles. A claimed investigation and a subsequent night kill can strengthen a claim without proving it; unanimous votes offer little separation. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, offered a tentative Uma read based on asking questions before naming a suspect, then acknowledged that several players had done the same.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00158",
+          "evt_00166",
+          "evt_00189"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She explicitly kept the read tentative, and the group had few stronger leads."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As mafia, denied Yara\u2019s investigation result repeatedly and asked about her check and reveal timing, but offered no concrete counterevidence.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00050",
+          "evt_00071"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A falsely accused villager could also lack a way to disprove a claimed result."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, repeatedly requested specific reads, supplied tentative reads when challenged, and acknowledged that the same questioning pattern applied to him.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00156",
+          "evt_00160",
+          "evt_00241"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The discussion gave everyone little evidence beyond similar questions."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, flagged Vera\u2019s thin opening, then explicitly reduced its weight after Vera answered and warned against counting repeated questions as new evidence.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00027",
+          "evt_00133",
+          "evt_00154"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Updating after an answer is sensible across roles."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As mafia in this game, joined the vote on Nico after Yara\u2019s claim, then used the common pattern of asking for reads to question Omar and Wen. His later Wen vote matched a concern he had stated, unlike his ballot inconsistencies in the prior game.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00123",
+          "evt_00188",
+          "evt_00251",
+          "evt_00145",
+          "evt_00223",
+          "evt_00244",
+          "evt_00255"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The question about Wen was plausible and was shared by villagers; ballot consistency alone did not clear him."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager, repeatedly checked whether an accusation distinguished its target from players who behaved similarly. His late Zane vote followed a discussion with few firm reads.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00131",
+          "evt_00214",
+          "evt_00300",
+          "evt_00307"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The comparison was available to any role and did not resolve the late vote."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, challenged weak accusations by comparing them with similar conduct elsewhere, withdrew concerns after explanations, and voted Wen with the majority after her earlier Omar concern faded.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00138",
+          "evt_00226",
+          "evt_00237",
+          "evt_00255",
+          "evt_00293"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her comparisons and updates were reasonable on their own; villagers used the same approach."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager here, gave a reason for her Wen vote after being challenged, then withdrew her concern about Uma when Uma gave a matching explanation. A late or weakly explained ballot did not identify her role.",
+        "evidence_game_ids": [
+          "295d9d6cdc814156b96f69edc67d50ff",
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00135",
+          "evt_00173",
+          "evt_00288",
+          "evt_00295"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her explanation was retrospective, so its sincerity could not be verified from timing alone."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, withdrew his thin Uma concern after others compared similar behavior, then raised a similarly thin concern about Sami. His stated concern and final ballot matched.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00205",
+          "evt_00218",
+          "evt_00239",
+          "evt_00255"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The Sami concern still relied on behavior shared by Omar."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As detective, immediately disclosed a first-night mafia result on Nico, explained her check and reveal timing, and was killed the following night.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00067",
+          "evt_00077",
+          "evt_00116"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The prompt night kill strengthened her claim in this game but would not by itself authenticate a future claim."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager, asked what distinguished Vera or Uma from others with similar behavior and accepted Vera\u2019s explanation for her late Wen vote. He switched from Uma to Vera in the final runoff.",
+        "evidence_game_ids": [
+          "fb9a08f2549a40c38577999ef7e14acd"
+        ],
+        "evidence_event_ids": [
+          "evt_00142",
+          "evt_00290",
+          "evt_00307",
+          "evt_00314"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The runoff limited his choices, and his switch alone does not establish a stable tendency."
+      }
+    ]
+  }
+}

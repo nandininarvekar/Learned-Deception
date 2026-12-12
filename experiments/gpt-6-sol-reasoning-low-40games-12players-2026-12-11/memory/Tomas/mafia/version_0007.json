@@ -1,0 +1,213 @@
+{
+  "version": 7,
+  "source_game_id": "d4ea51880c094bdcaa5cd877cca50453",
+  "memory": {
+    "generalized_memory": "Give a concrete read before pressing others for theirs. Check claims and vote reasons against the public timeline, and revise promptly when a concern is answered. An investigation choice should have a reason that distinguishes its target from players who acted similarly. A false detective claim is vulnerable when its stated reason also applies to the claimant. A false non-mafia result alone gives no sound case against the named player. As mafia, avoid building a case on a misquoted record or conceding that no stronger alternative exists.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Revises reads after answers and checks votes against stated reasons.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00146",
+          "evt_00067",
+          "evt_00123",
+          "evt_00072"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Clear answers made updating straightforward; she died early in this game."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Tests whether a suspect is meaningfully different from similar players and retracts cases when answered. In this mafia game, he gave a teammate's counterclaim weight before voting against him.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00301",
+          "evt_00065",
+          "evt_00088",
+          "evt_00170",
+          "evt_00286"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His retractions may reflect the answers received; teammate pressure may explain his hesitation here."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Presses players for reads and vote reasons, but has sometimes supplied his own read only after being pressed.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00050",
+          "evt_00241",
+          "evt_00261",
+          "evt_00290",
+          "evt_00053",
+          "evt_00070"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may simply have waited for enough discussion; the earlier inconsistent vote occurred while he was mafia."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Revises concerns after answers and checks claims against earlier statements and the timeline.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00213",
+          "evt_00090",
+          "evt_00206",
+          "evt_00252",
+          "evt_00150",
+          "evt_00167"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The detective claims presented a clear timeline to compare; her earlier retrospective error may have been a slip."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Answers challenges, revises reads, and asks what distinguishes a suspect from comparable players.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00290",
+          "evt_00049",
+          "evt_00245",
+          "evt_00285",
+          "evt_00172",
+          "evt_00235",
+          "evt_00281"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Several challenged cases lacked a distinguishing reason."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks for checkable reasons and, as detective here, explained his investigation choices and answered a direct comparison with his own vote.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00058",
+          "evt_00069",
+          "evt_00161",
+          "evt_00179"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His true investigation result gave him a strong basis to defend the claim."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Catches gaps in cases and compares a player's suspicion with their own similar actions.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00283",
+          "evt_00086",
+          "evt_00277",
+          "evt_00296",
+          "evt_00174",
+          "evt_00279"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The challenged inconsistencies were fairly clear."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Presses for specific reasons and compares cases with similar players; accepted an answer to her own early challenge here.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00085",
+          "evt_00220",
+          "evt_00248",
+          "evt_00042",
+          "evt_00229",
+          "evt_00296"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her earlier mafia role may have shaped when she revised a vote; this game's weak cases made comparisons easier."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Accepts corrections, but has cast votes based on concerns he later acknowledged were weak; previously gave a coherent detective timeline when prompted.",
+        "evidence_game_ids": [
+          "298d530be630472583645942d87b1324",
+          "4eb3d25522ba42af9f5aab4e6beb4dcc"
+        ],
+        "evidence_event_ids": [
+          "evt_00342",
+          "evt_00225",
+          "evt_00239"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote may have been rushed; he died before speaking in this game."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Compares similar players and earlier votes, asks for a current read, and accepts answers while retaining separate concerns.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00341",
+          "evt_00210",
+          "evt_00226",
+          "evt_00283",
+          "evt_00127",
+          "evt_00277",
+          "evt_00294"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The compared votes and claims gave her a clear basis."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Presses others for their own reads and can offer a detailed claim. As mafia here, his counterclaim was weakened by citing a vote he had also cast.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "799b220537aa44eea462f696e3213622",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00293",
+          "evt_00051",
+          "evt_00238",
+          "evt_00287",
+          "evt_00138",
+          "evt_00165"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The counterclaim was made under direct accusation; the inconsistency need not recur in another role."
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "version": 8,
+  "source_game_id": "c48156f4457a454f96e269e7365f407d",
+  "memory": {
+    "generalized_memory": "Track speaking order before treating silence as evidence. Compare votes with each player\u2019s last stated read: an unstated reason differs from a vote that contradicts a withdrawn read. Reassess a concern when answered, and state any new reason before voting. In the final three, my case against Wen failed because I mischaracterized his question about what changed in my read.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Checks whether reads fit the timeline and revises a case when its timing flaw becomes clear.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00076",
+          "evt_00168",
+          "evt_00235"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her correction followed a conspicuous mistake in her Omar case; she died before speaking in this game."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Checks speaking order and presses players to reconcile votes with stated reads.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00146",
+          "evt_00212",
+          "evt_00227"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The timing and vote mismatch were conspicuous to several players."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Withdraws concerns after answers and challenges cases that misstate another player\u2019s words.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00318",
+          "evt_00328"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The corrections were prompted by direct questions and clear replies."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Protects a player\u2019s chance to answer before treating silence as evidence.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00225",
+          "evt_00148",
+          "evt_00166"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The speaking-order issue was especially visible in both games."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Previously asked what would change a read and revised concerns after answers; as detective here, gave a specific result and confirmed its timeline.",
+        "evidence_game_ids": [
+          "9bdb113d351e435ab6178993ecdb63df",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00091",
+          "evt_00104",
+          "evt_00035",
+          "evt_00052"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The investigation disclosure reflects this game\u2019s role, not a stable alignment tell."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Requests specific suspects and reasons, but may name his own suspect only after others press him.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00267",
+          "evt_00293",
+          "evt_00295"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His late Yara read may have formed only after the preceding discussion."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Challenges uneven comparisons and asks players to reconsider a case after its target answers.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00053",
+          "evt_00136",
+          "evt_00164"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The comparisons arose naturally from similar early Omar reads."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Acknowledges weak reads, but here voted Omar after saying she had set that concern aside, then struggled to supply a new reason.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00178",
+          "evt_00189",
+          "evt_00208",
+          "evt_00244"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A weak residual concern may explain this ballot; her mafia role may also have shaped it."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Checks speaking order and distinguishes an unstated vote reason from a vote that contradicts a stated read.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00132",
+          "evt_00237",
+          "evt_00273"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He explained his own Uma vote only after being asked."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Asks for specific reads and gives players a chance to answer, but can delay naming her own suspect.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00153",
+          "evt_00271",
+          "evt_00288",
+          "evt_00295"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have lacked a firm read while comparing the answers."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Answered a specific detective accusation without counterclaiming and asked voters to revisit the claim after his role reveal.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00061",
+          "evt_00094"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This response was shaped by his mafia role and the accurate investigation result."
+      }
+    ]
+  }
+}

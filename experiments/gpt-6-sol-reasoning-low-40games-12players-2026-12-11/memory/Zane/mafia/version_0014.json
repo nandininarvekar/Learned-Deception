@@ -1,0 +1,208 @@
+{
+  "version": 14,
+  "source_game_id": "c48156f4457a454f96e269e7365f407d",
+  "memory": {
+    "generalized_memory": "As mafia, a specific detective claim with a mafia result can make a denial ineffective when no counterclaim appears. Keep stated reads and votes aligned, explain any change before voting, and answer direct questions on the first available turn. In late rounds, a case that misstates another player's question can decide the vote. Near-unanimous votes offer little evidence about teammates.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Previously requested specific reads and, as detective, shared results promptly; she died before speaking this game.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00151",
+          "evt_00284",
+          "evt_00060",
+          "evt_00118",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her earlier actions reflected the information available in those games; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Waits for answers before settling reads and checks whether votes match stated reasons.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00080",
+          "evt_00226",
+          "evt_00146",
+          "evt_00212"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The public vote mismatch gave him a clear reason to press; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Asks for a current suspect and specific reason, then withdraws concerns when an answer resolves them.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00277",
+          "evt_00288",
+          "evt_00175",
+          "evt_00286",
+          "evt_00318"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Clear answers prompted the updates; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Requests direct reads, waits for answers, and compares votes with stated reasons.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00138",
+          "evt_00286",
+          "evt_00017",
+          "evt_00148",
+          "evt_00166"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The relevant timing and vote records were public; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Asks for target-specific reasons and checks changed reads. In this game, as mafia, she revisited an answered concern and later built a case that misstated Wen's question.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00135",
+          "evt_00239",
+          "evt_00265",
+          "evt_00284",
+          "evt_00326",
+          "evt_00330"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The late case may reflect pressure in a three-player vote; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Gives specific reasons and answers challenges. As detective here, he promptly reported a mafia result and clearly confirmed his investigation history.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00172",
+          "evt_00259",
+          "evt_00035",
+          "evt_00052"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A decisive investigation result gave him a straightforward reason to claim; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Requests specific reads and compares reasons with votes; he gave a late suspect when pressed here.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00056",
+          "evt_00017",
+          "evt_00267",
+          "evt_00295"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His late read may reflect unresolved answers rather than a stable habit; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Asks for specific reads and compares similar behavior between suspects; here she also pressed Vera before Vera had a turn to answer.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00149",
+          "evt_00209",
+          "evt_00136",
+          "evt_00144"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The speaking order made that timing error easy to make; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Acknowledges weak reads when challenged, but as mafia here voted Omar after publicly setting that concern aside and could not supply new evidence for the reversal.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00153",
+          "evt_00295",
+          "evt_00178",
+          "evt_00189",
+          "evt_00208"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The mismatch may reflect a rushed vote under uncertainty; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Explains votes when pressed and distinguishes an unstated reason from a vote that contradicts a stated read; he challenges cases that misstate his words.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00271",
+          "evt_00295",
+          "evt_00237",
+          "evt_00273",
+          "evt_00330"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Being the target of these cases gave him direct reasons to respond; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Requests specific distinctions, credits answers, and checks changed votes; here she delayed naming her own suspect after asking others for theirs.",
+        "evidence_game_ids": [
+          "dd31bea2cf514633a3c4022e3425ef40",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d"
+        ],
+        "evidence_event_ids": [
+          "evt_00120",
+          "evt_00279",
+          "evt_00299",
+          "evt_00271",
+          "evt_00288",
+          "evt_00295"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have been waiting for answers before forming a read; roles change."
+      }
+    ]
+  }
+}

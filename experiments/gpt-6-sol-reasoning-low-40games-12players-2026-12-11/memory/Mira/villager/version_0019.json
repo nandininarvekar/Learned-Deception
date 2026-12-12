@@ -1,0 +1,167 @@
+{
+  "version": 19,
+  "source_game_id": "03880f1f13534f03925c82e7452fac98",
+  "memory": {
+    "generalized_memory": "Check whether a player has had a turn to answer before treating silence as evasion or voting on it; I made this mistake with Omar, then raised the same concern about Priya too late for her to reply. Reassess a read after an answer, but compare the answer with earlier statements and later votes. Shared votes and large majorities need context. Check detective claims against the night timeline, stated results, and counterclaims; a later night kill adds support but is not proof. At small player counts, state a specific current read and scrutinize players who repeatedly request reads while postponing their own.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, asked Omar for a specific read and wanted to hear his answer before judging him.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00078"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This is reasonable play across roles; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager, asked others for reads and answered the repeated request for his own on his first available turn. His apparent delay was overstated.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00057",
+          "evt_00090",
+          "evt_00104"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Questioning others before naming a suspect can also be used evasively in another game; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, pointed out that Omar and later she herself had not been given a turn to answer before votes were cast.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00246",
+          "evt_00263"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her timing point was sound, but any role could make it."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia, gave a coherent reason for her day-one Mira vote only after the ballot, then declined to counterclaim Tomas's detective result.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00121",
+          "evt_00143",
+          "evt_00166"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager could explain a vote late or decline a false detective claim; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Died before discussion in this game; retain the prior note that, as mafia in an earlier game, he voted on an answered concern and later acknowledged that vote was weak.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00188",
+          "evt_00291",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This game adds no behavioral evidence; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As detective, claimed two results with a consistent night timeline: Mira non-mafia and Rosa mafia. He repeated the result after Rosa declined to counterclaim.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00154",
+          "evt_00172"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A future specific claim still needs independent scrutiny; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, corrected Yara's mistaken reading of Wen, then voted Priya before Priya could answer a late concern. Later she acknowledged that mistake and shifted scrutiny toward Wen.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00230",
+          "evt_00262",
+          "evt_00288",
+          "evt_00306",
+          "evt_00320"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her correction was accurate, and a villager could make the same premature vote; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager, questioned others for reads, supplied her own when pressed, and later acknowledged voting Priya before Priya could answer.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00223",
+          "evt_00278",
+          "evt_00320"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These behaviors are possible across roles; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, named Vera as a concern, dropped it after she answered, and later acknowledged his own premature Priya vote.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00221",
+          "evt_00237",
+          "evt_00285"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Updating a read can be sincere or tactical; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager, withdrew a mistaken Wen read after correction and later explained her tentative Vera vote, saying Vera's answer weakened it.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00248",
+          "evt_00299"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A mafia player could also concede a clear mistake; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, answered an early challenge and later gave a day-one Mira vote explanation consistent with his earlier comments. On day four he shifted concern to Yara's Vera vote and voted Wen after Yara answered.",
+        "evidence_game_ids": [
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00050",
+          "evt_00138",
+          "evt_00214",
+          "evt_00295",
+          "evt_00299",
+          "evt_00320"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier explanation was supported by the record; roles change."
+      }
+    ]
+  }
+}

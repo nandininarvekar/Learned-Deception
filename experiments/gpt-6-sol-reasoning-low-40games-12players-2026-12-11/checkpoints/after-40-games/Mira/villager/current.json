@@ -1,0 +1,177 @@
+{
+  "version": 29,
+  "source_game_id": "1beb571e90844bd98b667a35d2567d2b",
+  "memory": {
+    "generalized_memory": "Check speaking order before treating an unanswered question as evasion: the group voted out Zane after questions he had no turn to answer (1beb571e90844bd98b667a35d2567d2b: evt_00090, evt_00129). Compare votes with stated reads, but allow for tentative reads and explanations given later (evt_00215, evt_00280). Reassess a case after its target answers; mafia can also withdraw weak cases convincingly (evt_00288, evt_00301). A specific investigation claim deserves weight, especially when its claimant dies overnight, while a night kill alone does not identify its maker (evt_00133, evt_00202, evt_00272). A shared vote says little about partners.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "Checks speaking order and corrects his own reasoning; in this game he recognized that Zane could not answer the final questions.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00146",
+          "evt_00129"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Careful timing checks are possible in any role; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Withdraws concerns after answers, but struggled to name a new suspect once his Priya concern was resolved.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00249"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The delay may reflect genuine uncertainty; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Presses for specific reasons and withdrew her Yara suspicion when its premise failed.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00148",
+          "evt_00211",
+          "evt_00236"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her initial case may have been a sincere mistake; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Challenged weak cases and, as a villager in this game, set aside her Tomas concern after he answered. In the prior game, as mafia, she later renewed an answered concern.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00284",
+          "evt_00326",
+          "evt_00054",
+          "evt_00084"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Updating or renewing a read can be sincere or strategic; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Explains and corrects weak reasoning. He was a detective who reported a true result in the prior game, but a villager here.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00047",
+          "evt_00136"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A specific claim or a correction can be strategic in another role."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Corrected his early Rosa read, then as mafia in this game kept suspecting Tomas after that correction.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00277",
+          "evt_00052",
+          "evt_00124"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The later Yara vote question may have reflected a genuine concern; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia in this game, withdrew unsupported concerns when challenged, including her case against Nico. She also acknowledged a thin read in the prior game as a villager.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00285",
+          "evt_00301"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Withdrawing a weak read is also reasonable villager behavior; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Her mafia vote contradicted a withdrawn concern in the prior game; as detective here she reported a mafia result on Tomas and was killed the next night.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00178",
+          "evt_00208",
+          "evt_00133",
+          "evt_00202"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "These actions reflect different roles and circumstances, not a fixed alignment."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As mafia here, asked for fresh reads, answered pressure with a suspect, and withdrew his Priya case after her explanation. He gave similarly coherent explanations as a villager previously.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00237",
+          "evt_00245",
+          "evt_00278",
+          "evt_00288"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Coherent answers and changed reads occur in either role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Checks whether cases survive their targets' answers and offered a consistent explanation for changing her tentative Tomas read before voting Zane.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00153",
+          "evt_00058",
+          "evt_00215",
+          "evt_00282"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The same questioning could be used strategically; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager here, acknowledged repeating a question without an independent read, then became the target of final questions he could not answer. In the prior game, as mafia, he denied a true investigation result.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00065",
+          "evt_00090",
+          "evt_00129"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "An unanswered question or a denial alone cannot establish alignment; roles change."
+      }
+    ]
+  }
+}

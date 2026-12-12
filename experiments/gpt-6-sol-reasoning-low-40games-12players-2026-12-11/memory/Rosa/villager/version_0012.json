@@ -1,0 +1,177 @@
+{
+  "version": 12,
+  "source_game_id": "d4ea51880c094bdcaa5cd877cca50453",
+  "memory": {
+    "generalized_memory": "Check whether a suspicion distinguishes its target from players who acted similarly, and reassess when the target answers. Compare ballots with stated reads, but treat a single mismatch as a question rather than proof. When detective claims conflict, request full investigation timelines and compare their reasons with the public record. A false claimant\u2019s result on another player does not establish that player\u2019s role. A player\u2019s death can strengthen a claim without identifying teammates. Before voting, require a current case; a retracted weak case can still matter alongside an earlier pattern.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Presses for specific reads and checks votes against stated reasons. This game she accepted Omar\u2019s explanation but still voted for him.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00072",
+          "evt_00103"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have found Omar the strongest remaining concern despite the weak case; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Acknowledges challenges and retracts weak reads. As mafia here, he gave Zane\u2019s counterclaim extra weight, then singled out Yara for actions he had also taken; he retracted that case but voted Yara.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00170",
+          "evt_00275",
+          "evt_00286",
+          "evt_00301",
+          "evt_00310"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His uncertainty and retraction could also occur as a villager; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Answers challenges and asks for fair comparisons. Here he explained his late Tomas read, then voted Sami despite naming no public case against him.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00070",
+          "evt_00103"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have changed his mind after speaking; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Checks whether reasons distinguish suspects and whether claims fit the record. Here she challenged Zane\u2019s investigation rationale and rejected an unsupported inference from his Rosa claim.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00150",
+          "evt_00167",
+          "evt_00231"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Those were clear public inconsistencies; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Gives specific answers to challenges. As detective here, he supplied a full investigation timeline and distinguished Zane\u2019s role in driving the Omar vote from other voters.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00131",
+          "evt_00161",
+          "evt_00179"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His confirmed result supported this account; a future claim needs independent scrutiny because roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Can correct a misread and concede a weak case. As mafia here, he leaned toward voting the real detective, then suspected Rosa solely because the false claimant had named her.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00177",
+          "evt_00227",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Both errors are possible for a villager; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Checks claim timelines and asks for distinctions between similar behavior. Here she separated Tomas\u2019s stated Sami lean from Nico\u2019s questions and challenged the unsupported Rosa case.",
+        "evidence_game_ids": [
+          "1e9957ce29db43e7b6ed96144b6ded8e",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00143",
+          "evt_00218",
+          "evt_00233"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The distinctions were visible in the public record; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "States what would change her read and withdraws answered concerns. Here she pressed Zane on his investigation rationale and Nico on a comparison he could not sustain.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00156",
+          "evt_00272",
+          "evt_00288"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Others raised similar questions from the same public record; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Can answer challenges and withdraw a weak concern. In an earlier game as detective, he gave a consistent account of his investigations; here he died before speaking.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00089",
+          "evt_00121",
+          "evt_00149",
+          "evt_00013"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier account was supported by that game\u2019s circumstances; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Asks for specific reasons and fair comparisons. Here she distinguished Tomas\u2019s stated lean toward Sami from Nico\u2019s questions and defended her Omar vote with her prior stated read.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00220",
+          "evt_00277",
+          "evt_00292"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her distinctions followed the public record; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Can name a suspect when pressed and question a growing case. As mafia here, he counterclaimed detective after Sami accused him, but his reason for investigating Sami relied partly on an Omar vote Zane had also cast and helped drive.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065",
+          "d4ea51880c094bdcaa5cd877cca50453"
+        ],
+        "evidence_event_ids": [
+          "evt_00138",
+          "evt_00153",
+          "evt_00165",
+          "evt_00051",
+          "evt_00103"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A future counterclaim could be genuine, and shared votes can carry different meanings; roles change."
+      }
+    ]
+  }
+}

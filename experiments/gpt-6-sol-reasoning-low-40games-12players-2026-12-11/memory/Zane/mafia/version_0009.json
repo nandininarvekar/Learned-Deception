@@ -1,0 +1,232 @@
+{
+  "version": 9,
+  "source_game_id": "1fa9cf9486f54ac0a6dcef60371cfd42",
+  "memory": {
+    "generalized_memory": "As mafia, answer direct questions promptly and give a specific current read when asking others for one. Check whether a target had a chance to answer before voting, and whether the same criticism applies to other voters. Acknowledging a weak read and withdrawing it after an answer can defuse suspicion. An unopposed detective result is difficult to challenge; shared votes reveal little without each voter's stated reason. Night deaths can strengthen a claim but do not confirm the prior day's target. A vote that contradicts a stated read gives others a concrete case, even when the voter candidly admits the mistake.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Asks for direct reads and updates after answers, but can vote against someone despite saying the case is weak.",
+        "evidence_game_ids": [
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00125",
+          "evt_00140",
+          "evt_00065",
+          "evt_00076",
+          "evt_00177",
+          "evt_00188",
+          "evt_00226",
+          "evt_00245"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The weak-case vote may reflect having no better option at the ballot."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Checks whether a case distinguishes its target and waits for an answer before judging it.",
+        "evidence_game_ids": [
+          "d4ea51880c094bdcaa5cd877cca50453",
+          "707694b768134e829713c3f7f4598ac5",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00170",
+          "evt_00275",
+          "evt_00063",
+          "evt_00130",
+          "evt_00139",
+          "evt_00175"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These were straightforward public comparisons; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Presses for precise reasons and answers direct challenges when his turn comes.",
+        "evidence_game_ids": [
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00207",
+          "evt_00032",
+          "evt_00057",
+          "evt_00030",
+          "evt_00058"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Speaking order explains some apparent delays; his defense here followed a genuine adverse result."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Requests specific current reads, acknowledges weak earlier reasoning, and scrutinizes votes made before a target could answer, including her own.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00231",
+          "evt_00121",
+          "evt_00246",
+          "evt_00050",
+          "evt_00147",
+          "evt_00202",
+          "evt_00318"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The ballot timing can cause a premature vote despite her stated standard; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Checks whether concerns survive an answer; when detective here, she stated and repeated a clear investigation result.",
+        "evidence_game_ids": [
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00228",
+          "evt_00045",
+          "evt_00121",
+          "evt_00021",
+          "evt_00066",
+          "evt_00071"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her clear claim here was supported by a genuine result; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Gives direct reasons and repeated, consistent investigation claims when holding a mafia result; he died before speaking in this game.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca"
+        ],
+        "evidence_event_ids": [
+          "evt_00134",
+          "evt_00233",
+          "evt_00035",
+          "evt_00053",
+          "evt_00078"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A genuine detective result justified the earlier claim; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Withdraws answered concerns and asks for specific reads, though he can press a voter over a reason he used himself.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00132",
+          "evt_00279",
+          "evt_00074",
+          "evt_00130",
+          "evt_00152",
+          "evt_00273",
+          "evt_00285"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His mafia role here may have shaped the Yara challenge; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Compares similar votes and asks for specific reads, but can give a broad group concern when asked to name her own suspect.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00154",
+          "evt_00294",
+          "evt_00230",
+          "evt_00119",
+          "evt_00154"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her broad answer may have reflected genuine uncertainty; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asks others to distinguish similar conduct and acknowledges when her own vote falls short of that standard.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00120",
+          "evt_00218",
+          "evt_00223",
+          "evt_00278",
+          "evt_00123",
+          "evt_00204",
+          "evt_00231"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote weaknesses and comparisons were public."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Explains votes when pressed and compares similar voters, but twice voted before someone could answer a concern he raised.",
+        "evidence_game_ids": [
+          "bcbd2893ca8142429d58f4cf084c0b7b",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00205",
+          "evt_00221",
+          "evt_00173",
+          "evt_00188",
+          "evt_00209",
+          "evt_00299",
+          "evt_00324"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Late speaking positions and ballot deadlines limited opportunities for replies."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Presses for specific distinctions, withdraws weak reads when corrected, and asks that targets get a chance to answer.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "1fa9cf9486f54ac0a6dcef60371cfd42"
+        ],
+        "evidence_event_ids": [
+          "evt_00274",
+          "evt_00297",
+          "evt_00227",
+          "evt_00248",
+          "evt_00121",
+          "evt_00143",
+          "evt_00275",
+          "evt_00297"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The corrections and vote comparisons were visible to everyone; roles change."
+      }
+    ]
+  }
+}

@@ -1,0 +1,205 @@
+{
+  "version": 3,
+  "source_game_id": "e3dec63fe661425db9dec88d08865065",
+  "memory": {
+    "generalized_memory": "As detective, reveal a mafia result clearly and repeat earlier clear results. A vote that contradicts a player's stated read is useful evidence, especially when they cannot explain it, but compare it with the investigation rather than treating it as proof alone. Check vote records even after players say they will abstain; several villagers and mafia made unexplained votes in this game, so seek a reason that distinguishes a suspect. Reassess withdrawn accusations and compare all players at the final three, including whoever frames the choice.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Acknowledged withholding her own read, then dropped her Wen concern after he answered. Later admitted her unexplained Priya vote; this game she was a villager.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00090",
+          "evt_00103",
+          "evt_00235",
+          "evt_00051",
+          "evt_00082",
+          "evt_00124"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her delays and corrections may reflect ordinary uncertainty; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As mafia, pressed Wen for a read while withholding his own, later said he had dropped the concern but voted Wen. He admitted the inconsistency and disputed the investigation without counterclaiming.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00033",
+          "evt_00085",
+          "evt_00104",
+          "evt_00136",
+          "evt_00155"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "An inconsistent vote or decision not to counterclaim can occur in other roles."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Previously counterclaimed detective after an accusation, with timing that drew scrutiny. This game, as a villager, admitted an unexplained Priya vote and pressed others to compare similar votes.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00125",
+          "evt_00129",
+          "evt_00146",
+          "evt_00117",
+          "evt_00202",
+          "evt_00221"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Claim timing and vote explanations depend on the game state; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Previously scrutinized a detective counterclaim's timing and corrected a retrospective vote explanation. This game, as mafia, withdrew a weak Wen suspicion in discussion but still voted Wen.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00150",
+          "evt_00233",
+          "evt_00250",
+          "evt_00068",
+          "evt_00104"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier mismatch may have been confusion, and the later vote may reflect a private change of mind; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Previously framed a final-three choice around the other two players. This game, as a villager, applied the same standard to similar behavior, asked for distinguishing reasons, and abstained when she found none.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00308",
+          "evt_00318",
+          "evt_00322",
+          "evt_00026",
+          "evt_00077",
+          "evt_00230",
+          "evt_00252"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her approach may reflect the evidence available rather than a stable alignment tell."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As a villager, said he leaned toward abstaining but voted Priya without a public reason. He later acknowledged the inconsistency and challenged a suspicion that failed to distinguish his vote from similar ones.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00091",
+          "evt_00104",
+          "evt_00131",
+          "evt_00211",
+          "evt_00217"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A vote can change for reasons a player fails to state; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Previously revisited a vote after accepting its explanation and corrected an explicit mafia claim. This game, as a villager, admitted his unexplained Priya vote and asked whether Nico was counterclaiming detective.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00216",
+          "evt_00238",
+          "evt_00139",
+          "evt_00146",
+          "evt_00119",
+          "evt_00138"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier claim may have been a wording error, and his votes may reflect uncertainty; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Previously voted with Omar against Wen, then repeatedly explained the vote, acknowledged error, and revised suspicions when challenged. She died before discussion in this game.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb"
+        ],
+        "evidence_event_ids": [
+          "evt_00103",
+          "evt_00163",
+          "evt_00316",
+          "evt_00325"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her corrections could be sincere villager play; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager, raised a weak Wen concern while applying the same standard to Mira and Nico, then dropped it after Wen answered. She later admitted voting Priya without a sound reason.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00075",
+          "evt_00104",
+          "evt_00129",
+          "evt_00215"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her unexplained vote may reflect a private change of mind; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Pressed for concrete reasons and sometimes updated after answers across games. This game, as mafia, withdrew a Sami suspicion when challenged but then voted Rosa after saying she had no new case.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00121",
+          "evt_00138",
+          "evt_00062",
+          "evt_00085",
+          "evt_00289",
+          "evt_00302",
+          "evt_00354",
+          "evt_00209",
+          "evt_00228",
+          "evt_00235",
+          "evt_00252"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Questioning and updating are discussion habits across roles; the final vote may reflect an unstated read."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager, noticed that the repeated weak Wen suspicion was becoming more informative than its basis, then dropped his concern when Wen answered.",
+        "evidence_game_ids": [
+          "e3dec63fe661425db9dec88d08865065"
+        ],
+        "evidence_event_ids": [
+          "evt_00061",
+          "evt_00073"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "These comments may be specific to this discussion; roles change."
+      }
+    ]
+  }
+}

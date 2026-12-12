@@ -1,0 +1,167 @@
+{
+  "version": 13,
+  "source_game_id": "5c89168a3f9b458182f5cf0ca0f310b6",
+  "memory": {
+    "generalized_memory": "Check whether votes still match the reasons players gave after concerns were answered. In this game, several villagers admitted unsupported votes, so that pattern alone did not identify mafia. Compare players who made the same votes by the same standard, and examine who turns a shared weakness into a case against one person. Speaking order matters: give players a chance to answer before treating silence as evasive. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager, admitted two unsupported votes and challenged others to explain why her similar votes were treated differently.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00128",
+          "evt_00203",
+          "evt_00223"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her votes were genuinely weak; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia, acknowledged a weak Vera vote, then helped make villager Mira's comparable voting pattern the decisive case.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00216",
+          "evt_00250",
+          "evt_00259"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Mira's initiation of the Zane concern gave him a plausible distinction; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager, asked for reasons, challenged the selective Vera case, and admitted her own unsupported Uma vote.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00019",
+          "evt_00149",
+          "evt_00175"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questions were useful, but her vote was still a guess; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Was killed before speaking in this game. Prior observed behavior remains the basis for the earlier note.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "efc889f0a30b485a8817871081e8deca"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00078",
+          "evt_00106",
+          "evt_00228"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This game adds no behavioral evidence; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As a villager, withdrew a selective Vera concern when challenged and later weighed Mira's repeated unsupported votes.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00139",
+          "evt_00160",
+          "evt_00225",
+          "evt_00259"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His revised read still led to a villager's elimination; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As mafia, waited for answers to early concerns, then helped push Mira on two unsupported votes despite noting that Yara had cast the same ballots.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00230",
+          "evt_00247",
+          "evt_00259"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Mira also initiated the Zane concern, a real difference; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As a villager, acknowledged her own unsupported Mira vote and explained her later votes when asked.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00218",
+          "evt_00244"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her explanation did not establish that Mira was mafia; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager, admitted an unsupported Zane vote and pressed Sami and Omar to distinguish it from similar votes.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00135",
+          "evt_00144",
+          "evt_00158"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her original vote remained inconsistent with her stated read; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As a villager, asked voters to explain contradictions, then favored Mira after identifying that she initiated the Zane concern.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00126",
+          "evt_00227",
+          "evt_00242"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The distinction was real but did not establish alignment; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As mafia, admitted two unsupported votes shared with Mira, then pointed to Mira's initiation of the Zane concern as the clearest difference.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00213",
+          "evt_00233",
+          "evt_00240",
+          "evt_00259"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her admissions were accurate and the distinction was observable; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As detective, acknowledged an early omission, gave a tentative Omar read, and withdrew it after Omar answered; he was then voted out by players who had said that concern weakened.",
+        "evidence_game_ids": [
+          "5c89168a3f9b458182f5cf0ca0f310b6"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00090",
+          "evt_00103"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His read was tentative, and roles change."
+      }
+    ]
+  }
+}

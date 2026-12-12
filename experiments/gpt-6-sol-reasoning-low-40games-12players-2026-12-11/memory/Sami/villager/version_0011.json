@@ -1,0 +1,215 @@
+{
+  "version": 11,
+  "source_game_id": "eda78b90318e4b72abb4662128923cf0",
+  "memory": {
+    "generalized_memory": "Judge each vote using information visible when it was cast, and check speaking order before treating matching explanations as coordination. An impossible explanation deserves scrutiny, but several villagers made the same timing error here. An answered concern can still carry some weight; compare it with current behavior and other candidates rather than letting the group converge on one old vote. Mafia can acknowledge mistakes, ask fair questions, and lead a plausible case. When detective claims conflict, compare reveal timing and target choices; a later death does not reveal eliminated players\u2019 roles.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Previously, as mafia, delayed giving her own read. Here, as a villager, gave an impossible explanation for her Nico vote, corrected it, and questioned whether that error distinguished Tomas or Vera.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00090",
+          "evt_00103",
+          "evt_00139",
+          "evt_00160",
+          "evt_00178"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier delay and this game\u2019s timing error may each reflect uncertainty; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Previously challenged repeated questions and supplied a read when pressed. Here, as a villager, asked for independent reads, then voted Vera after saying he was inclined to abstain.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00040",
+          "evt_00063",
+          "evt_00083",
+          "evt_00051",
+          "evt_00091",
+          "evt_00104"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He said he was inclined to abstain, leaving room to change his mind; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Previously, as mafia, counterclaimed detective after being named. Here, as a villager, acknowledged a repeated question, gave a read, and pressed the vote-timing issue.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00125",
+          "evt_00129",
+          "evt_00172",
+          "evt_00042",
+          "evt_00155"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His behavior differed across roles and game situations; neither style identifies his future role."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Previously pressed for distinct reasons. Here, as mafia, acknowledged her own weak vote, corrected a timing detail about Zane\u2019s admission, and helped make his answered concern the leading case.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00222",
+          "evt_00278",
+          "evt_00299",
+          "evt_00135",
+          "evt_00158",
+          "evt_00244",
+          "evt_00260"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her timing correction was accurate, and a villager could also have weighed Zane\u2019s vote heavily; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Previously asked for independent reads and revised concerns after answers. Here, as detective, first challenged Priya\u2019s repeated prompt and later voted her; she died before the next discussion.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00233",
+          "evt_00274",
+          "evt_00318",
+          "evt_00322",
+          "evt_00332",
+          "evt_00025",
+          "evt_00104",
+          "evt_00129"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her detective information in this game is undisclosed, so the reason for her Priya vote is unknown; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Previously adopted another player\u2019s concern without an independent reason. Here, as a villager, repeated an impossible explanation for his Nico vote, corrected it, and was eliminated after others treated the sequence as distinguishing him.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00136",
+          "evt_00216",
+          "evt_00238",
+          "evt_00251",
+          "evt_00146",
+          "evt_00167",
+          "evt_00204"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have reused a recent explanation through ordinary recall error; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Previously, as mafia, made plausible revisions that persuaded others. Here, as a villager, caught that first-round voters could not have seen Nico\u2019s vote and pressed them for reasons available at the time.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00311",
+          "evt_00316",
+          "evt_00325",
+          "evt_00151",
+          "evt_00172"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her accurate timing point does not predict her role in another game."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Previously retained a vote after its stated concern was answered. Here, as mafia, gave an impossible explanation for her Nico vote, admitted it was unsupported, then helped lead the vote against Zane over his answered concern.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "2a4178efd5824f99a4b82e149a193dd1",
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00220",
+          "evt_00191",
+          "evt_00242",
+          "evt_00276",
+          "evt_00014",
+          "evt_00149",
+          "evt_00163",
+          "evt_00257"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Villagers made the same timing error, and a sincere player could still suspect Zane; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Previously, as detective, disclosed results and explained target choices. Here, as mafia, pressed for concrete reads, accepted corrections to the vote-timing error, and made Zane\u2019s answered Priya concern his leading case.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00077",
+          "evt_00125",
+          "evt_00148",
+          "evt_00195",
+          "evt_00018",
+          "evt_00170",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Requests for reasons and updates were reasonable on their face; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Previously updated after answers and cautioned against overreading a death. Here, as a villager, acknowledged her repeated question, dropped the answered concern, and pressed voters to explain what they knew when voting.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00121",
+          "evt_00218",
+          "evt_00062",
+          "evt_00132",
+          "evt_00165"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Direct questions from others prompted some of her updates; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Previously pressed for independent reasons but later adopted another player\u2019s point. Here, as a villager, admitted he had kept voting Priya on an answered concern and was eliminated after that became the leading case.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00079",
+          "evt_00212",
+          "evt_00280",
+          "evt_00299",
+          "evt_00141",
+          "evt_00246",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His admission may reflect sincere reconsideration; roles change."
+      }
+    ]
+  }
+}

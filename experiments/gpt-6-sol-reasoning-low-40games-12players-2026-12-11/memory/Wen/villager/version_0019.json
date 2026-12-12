@@ -1,0 +1,181 @@
+{
+  "version": 19,
+  "source_game_id": "f807d1d8d9cc42b8b2baf4db38f91b2c",
+  "memory": {
+    "generalized_memory": "Check speaking order before calling an unanswered question evasive. State a reason for each vote before casting it, and reassess when the target answers; my unexplained, repeated Yara vote became the case that eliminated me (evt_00268, evt_00286, evt_00322). Compare similar weak votes and ask what distinguishes the suspect. A nearly unanimous vote can eliminate a villager without revealing who coordinated it (evt_00199). Treat an unchallenged detective claim and its result as strong evidence, while remembering that a non-mafia result clears only the checked player (evt_00237). At three players, require a case that distinguishes the suspect from others who took the same action.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As mafia this game, pressed vote inconsistencies, acknowledged her own weak vote, and later kept focus on my stale Yara vote until I was eliminated. Earlier, as a villager, she also asked pointed questions, so that style is not role-specific.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00137",
+          "evt_00291",
+          "evt_00300",
+          "evt_00322",
+          "evt_00245"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "My vote was genuinely weak, and her questions were reasonable; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As a villager, asked for reasons behind votes and explained his own runoff choice; he later treated Priya's unexplained ballot as his strongest concern.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00144",
+          "evt_00156",
+          "evt_00179"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The ballot concern was plausible but led to a wrong vote; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia this game, questioned Sami for withholding a read, then shifted suspicion to Tomas for pressing Sami. That tension helped others identify and eliminate him; in an earlier game he made a persuasive false detective claim.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00025",
+          "evt_00052",
+          "evt_00117",
+          "evt_00177"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His later Tomas concern could have been sincere in another role; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As a villager this game, openly admitted voting Tomas after dropping that read and offered no new reason. The inconsistency drew a nearly unanimous vote; in an earlier game her genuine detective claim was similarly weakened by an earlier inconsistent vote.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00148",
+          "evt_00172",
+          "evt_00199",
+          "evt_00147"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Admitting a mistake can be candid, and a poor vote does not establish alignment; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Prior observations showed her questioning thin cases and claims. She died before speaking in this game, so there is no new behavioral evidence.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00334",
+          "evt_00348",
+          "evt_00353"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her prior final comparison was plausible but wrong; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "As mafia this game, pressed Tomas twice for a current suspect without naming his own, voted Tomas after an answer, then supplied his reason the next day and acknowledged that his criticism also applied to himself. Earlier, as a villager, he revised weak reads after answers.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00243",
+          "evt_00246",
+          "evt_00268",
+          "evt_00303",
+          "evt_00076"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His stated concern about Tomas matched Mira's and could have been sincere; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager, withdrew an early concern after Sami answered. Later he renewed concern about Sami's failure to give a read and was eliminated; he also acknowledged his own weak Wen vote.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00065",
+          "evt_00146",
+          "evt_00256",
+          "evt_00268"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The later omission was a new occurrence, though it resembled the resolved day-one dispute; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As detective, questioned inconsistent votes and revealed an unchallenged non-mafia result on Zane after being asked to justify her town read. She also admitted her own Tomas vote was a mistake.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00132",
+          "evt_00212",
+          "evt_00237"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A claim and admission are not inherently trustworthy in future games; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As a villager, asked for concrete reads, waited for Tomas to answer, and voted Omar in both ballots.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00074",
+          "evt_00104",
+          "evt_00117"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her Omar vote was correct this game, but that approach is possible in either role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager this game, challenged Omar's shift and voted him twice. She later pressed for explanations of my repeated Yara vote and Sami's delayed Tomas reason; an earlier game showed her using ambiguous, shared actions to win as mafia.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00134",
+          "evt_00117",
+          "evt_00288",
+          "evt_00315",
+          "evt_00341"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her questions this game addressed real weaknesses in the votes; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager, compared votes with stated reads, questioned Uma's unexplained town read on him, then accepted her detective result and pressed Sami for his delayed vote reason. In an earlier game, as mafia, he also used a real voting inconsistency against Priya.",
+        "evidence_game_ids": [
+          "f807d1d8d9cc42b8b2baf4db38f91b2c",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00216",
+          "evt_00252",
+          "evt_00308",
+          "evt_00289"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His questions were grounded in the record in both roles; roles change."
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "version": 9,
+  "source_game_id": "f030d446bd3b404cb4e8fb5391694a2b",
+  "memory": {
+    "generalized_memory": "Track speaking order and give players a chance to answer. Reassess answered concerns and compare similar votes by the same standard. Before voting, state a current reason that distinguishes the target; an unexplained ballot that contradicts a recent challenge can remain suspicious even after it is acknowledged. A specific detective result, especially one supported by an admission and the detective\u2019s later death, can guide later votes. Shared weak votes alone do not identify teammates. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Presses for specific reads and usually reassesses answers, but can repeat a concern before its target gets another turn.",
+        "evidence_game_ids": [
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98"
+        ],
+        "evidence_event_ids": [
+          "evt_00125",
+          "evt_00140",
+          "evt_00076",
+          "evt_00145"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Speaking order may explain the repeated concern."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Compares similar votes and asks for a distinguishing reason, but this game voted Wen immediately after criticizing Sami for choosing Wen without one.",
+        "evidence_game_ids": [
+          "49837eafd55a4700882e6dafd599b887",
+          "707694b768134e829713c3f7f4598ac5",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00046",
+          "evt_00214",
+          "evt_00037",
+          "evt_00078",
+          "evt_00249",
+          "evt_00260",
+          "evt_00270"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The contradictory ballot may have been a game-specific mistake or mafia choice."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Asks for reasoned comparisons and challenges concerns that have already been answered; this game he distinguished Nico\u2019s contradictory vote from other weak ballots.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00224",
+          "evt_00167",
+          "evt_00032",
+          "evt_00057",
+          "evt_00090",
+          "evt_00296"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The immediate contradiction was unusually clear."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Presses for distinctions, checks speaking order, and corrects or withdraws weak concerns.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00269",
+          "evt_00149",
+          "evt_00118",
+          "evt_00246",
+          "evt_00023",
+          "evt_00053"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Some corrections followed clear prompts from others."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Asks for independent reasons and notices premature votes; this game she gave a specific detective timeline and a correct mafia result.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00209",
+          "evt_00290",
+          "evt_00045",
+          "evt_00121",
+          "evt_00120",
+          "evt_00146"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her firm result reflected her detective role this game; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asks whether a concern distinguishes its target and often updates after an answer; this game he shifted to Wen using a weak vote he had also made.",
+        "evidence_game_ids": [
+          "338206162ddc47c1993d860d603455fe",
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00125",
+          "evt_00163",
+          "evt_00156",
+          "evt_00158",
+          "evt_00246",
+          "evt_00249"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "That shift may have served his mafia role this game."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Often withdraws answered concerns and asks for independent reasons; he gave a specific detective timeline in an earlier game.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00285",
+          "evt_00074",
+          "evt_00130",
+          "evt_00172",
+          "evt_00040",
+          "evt_00067"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier firm claim reflected his role in that game."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Checks vote reasons against earlier statements and acknowledges her own unsupported vote; this game she distinguished Nico\u2019s immediate contradiction from other weak ballots.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00218",
+          "evt_00234",
+          "evt_00209",
+          "evt_00278",
+          "evt_00290",
+          "evt_00229",
+          "evt_00298"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her acknowledgment followed a direct challenge, and Nico\u2019s contradiction was clear."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Acknowledges weak votes and drops answered concerns; this game he distinguished Nico\u2019s immediate contradiction from his own unsupported vote.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00226",
+          "evt_00241",
+          "evt_00237",
+          "evt_00273",
+          "evt_00285",
+          "evt_00217",
+          "evt_00300"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The contrast may have become clear only after others pressed Nico."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Requests current reasons and withdraws mistaken concerns when corrected; this game she pressed Nico to explain a vote that contradicted his prior challenge.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00274",
+          "evt_00311",
+          "evt_00227",
+          "evt_00248",
+          "evt_00299",
+          "evt_00272",
+          "evt_00291"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote contradiction was visible to several players."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Asks for specific reasons and updates when a player answers; this game he dropped his concern about Vera\u2019s unsupported vote, then challenged Sami to distinguish Wen\u2019s similar vote.",
+        "evidence_game_ids": [
+          "707694b768134e829713c3f7f4598ac5",
+          "efc889f0a30b485a8817871081e8deca",
+          "03880f1f13534f03925c82e7452fac98",
+          "f030d446bd3b404cb4e8fb5391694a2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00317",
+          "evt_00324",
+          "evt_00050",
+          "evt_00214",
+          "evt_00295",
+          "evt_00219",
+          "evt_00235",
+          "evt_00251"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His earlier claim timing was role dependent, and this game\u2019s vote comparison was prompted by others."
+      }
+    ]
+  }
+}

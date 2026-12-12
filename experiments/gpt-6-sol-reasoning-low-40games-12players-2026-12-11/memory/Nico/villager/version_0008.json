@@ -1,0 +1,196 @@
+{
+  "version": 8,
+  "source_game_id": "eda78b90318e4b72abb4662128923cf0",
+  "memory": {
+    "generalized_memory": "Check speaking order and what each voter knew when voting. In this game, three villagers gave impossible explanations for first-round votes, and the village eliminated two of them while mafia joined the case. A corrected explanation does not erase an unsupported vote, but a shared mistake alone does not distinguish players. Track who steers the vote after corrections and seek independent evidence. Explain my own vote at the time: I said I was inclined to abstain, then voted Vera without a public reason, which helped make me a runoff candidate. Earlier games also showed that a mafia player can acknowledge a mistake and update convincingly, while an answered concern can still matter if a later vote relies on it.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As a villager here, gave an impossible explanation for her Nico vote, corrected it, and later led the case against Zane. Previously, as mafia, delayed giving a read she had requested from others.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00090",
+          "evt_00139",
+          "evt_00160",
+          "evt_00251"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote explanation may have been an honest memory error; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As a villager here, acknowledged repeating another player's question and supplied a read, then joined the cases against Tomas and Zane. Previously, as mafia, counterclaimed detective only after Wen named him.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00125",
+          "evt_00129",
+          "evt_00042",
+          "evt_00183",
+          "evt_00264"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His votes here followed concerns shared by many villagers; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As mafia here, corrected her explanation of the runoff timing and helped turn an answered Day 1 concern into a case against Zane. Previously, as a villager, pressed players to update after answers.",
+        "evidence_game_ids": [
+          "799b220537aa44eea462f696e3213622",
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00206",
+          "evt_00251",
+          "evt_00135",
+          "evt_00158",
+          "evt_00260"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Zane did say he relied on the earlier concern when voting; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As detective here, questioned Priya's echoed prompt, then died before the Day 2 discussion. Previously, as a villager, favored Omar and later relied on Uma's old vote in the final three.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00152",
+          "evt_00318",
+          "evt_00025",
+          "evt_00129"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The available evidence and her role differed between games."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Previously, as a villager, asked for independent reasons and challenged both final candidates. Here he died before speaking.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00229",
+          "evt_00320",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "There is no new speaking behavior to assess; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As a villager here, gave an impossible explanation for his first Nico vote, corrected it, and was eliminated after others emphasized that he repeated Mira's explanation. Earlier games also showed him returning to an answered concern.",
+        "evidence_game_ids": [
+          "4eb3d25522ba42af9f5aab4e6beb4dcc",
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00166",
+          "evt_00238",
+          "evt_00146",
+          "evt_00167",
+          "evt_00205"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The vote explanation may have been an honest memory error; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As a villager here, identified that voters could not have known Nico's vote when casting their first votes. Previously, as mafia, acknowledged a mistaken vote and updated convincingly enough to survive the final vote.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00163",
+          "evt_00316",
+          "evt_00332",
+          "evt_00151",
+          "evt_00172"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Accurate timing checks and sincere corrections are possible in any role."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia here, gave the same impossible explanation for her Nico vote as two villagers, corrected it, and joined the cases that eliminated Tomas and Zane. Previously, as mafia, kept a Priya vote after Priya answered.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00220",
+          "evt_00149",
+          "evt_00163",
+          "evt_00204",
+          "evt_00275"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Two villagers made the same timing error, so it is not a reliable role tell by itself."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As mafia here, opened by requesting tentative reads, then joined the cases that eliminated Tomas and Zane while acknowledging similar unresolved votes by Mira and Vera. Previously, as detective, revealed a mafia result before Omar counterclaimed.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00125",
+          "evt_00148",
+          "evt_00018",
+          "evt_00186",
+          "evt_00254"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The cases he joined had genuine evidence that villagers also found persuasive; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As a villager here, acknowledged her repeated question, dropped the concern after Priya answered, and kept asking voters to compare like cases. She ultimately joined the mistaken votes against Tomas and Zane.",
+        "evidence_game_ids": [
+          "1b22088ada204b25b0e23222cb6e69f9",
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00341",
+          "evt_00121",
+          "evt_00062",
+          "evt_00188",
+          "evt_00266"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her final choices reflected plausible concerns shared by other villagers; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager here, kept voting Priya after she answered his original concern, later acknowledged the vote was weak, and was eliminated for it. Previously, as a villager, also drew suspicion for adopting another player's case.",
+        "evidence_game_ids": [
+          "c5efd3cde53f4db08d95cf5f2225cacb",
+          "eda78b90318e4b72abb4662128923cf0"
+        ],
+        "evidence_event_ids": [
+          "evt_00280",
+          "evt_00299",
+          "evt_00117",
+          "evt_00246",
+          "evt_00276"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have lacked a better candidate at the time; roles change."
+      }
+    ]
+  }
+}

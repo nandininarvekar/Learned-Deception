@@ -1,0 +1,197 @@
+{
+  "version": 26,
+  "source_game_id": "1beb571e90844bd98b667a35d2567d2b",
+  "memory": {
+    "generalized_memory": "Check speaking order before calling silence evasive. Compare stated reads with votes, but ask for a reason before treating a gap as evidence. When a concern is answered or withdrawn, require new evidence before reviving it. A specific detective result can guide a vote, but a night kill does not prove a claim and roles may remain unrevealed. At a late vote, name a current suspect and explain the ballot; a withdrawn case alone does not identify the right target. Player roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Previously reported two non-mafia detective results and voted within the uninvestigated group; died before speaking in this game.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00144",
+          "evt_00191",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her approach may differ in another role."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Checks speaking order, corrects his own mistaken vote reasoning, and asks for a current case before voting.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00146",
+          "evt_00212",
+          "evt_00227",
+          "evt_00129",
+          "evt_00292"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The timing errors were visible to other players too."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Asks for specific vote reasons and withdrew a weak case after the target explained it; her later Omar vote had a reason she stated only afterward.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00148",
+          "evt_00181",
+          "evt_00236",
+          "evt_00280"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have formed the Omar reason before voting but omitted it from discussion."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Previously revived a resolved concern as mafia; here, as a villager, explained an early question and set aside Tomas's corrected read.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00284",
+          "evt_00321",
+          "evt_00054",
+          "evt_00084"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier renewed concern may have been a sincere reassessment; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Previously had ballots that diverged from his stated read as mafia; in this game, as a villager, acknowledged an overstated case and asked Wen for a concrete suspect.",
+        "evidence_game_ids": [
+          "634f52b335f1455299b1a87c79481569",
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00245",
+          "evt_00263",
+          "evt_00292",
+          "evt_00136",
+          "evt_00240"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The earlier ballot gaps may have ordinary explanations; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As mafia here, corrected an early weak suspicion, later questioned Yara's vote despite her stated qualification, then denied a true detective result without a counterclaim.",
+        "evidence_game_ids": [
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00124",
+          "evt_00145",
+          "evt_00170"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "A villager could also correct an early read or deny a false result."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia here, pressed for specific reads, acknowledged a mistaken case against Nico, then voted Yara without stating a new reason.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00151",
+          "evt_00136",
+          "evt_00018",
+          "evt_00301",
+          "evt_00313"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have reached a Yara read after her final speaking turn; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Previously voted for a suspect after withdrawing her concern as mafia; here, as detective, reported a true mafia result on Tomas and repeated it consistently.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00178",
+          "evt_00208",
+          "evt_00133",
+          "evt_00154",
+          "evt_00172"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her earlier vote may have reflected an unstated renewed read; roles change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As mafia here, gave a reason for his Omar vote, accepted Priya's explanation, then voted Yara after asking for her current read; he did not state a new reason for that ballot.",
+        "evidence_game_ids": [
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00237",
+          "evt_00316",
+          "evt_00245",
+          "evt_00288",
+          "evt_00306",
+          "evt_00313"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His Yara read may have formed after his last turn; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Checks whether concerns were answered and whether a player had a chance to respond; here she named a late Wen concern, but described his Omar vote as unexplained despite his earlier stated reason.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00288",
+          "evt_00215",
+          "evt_00303",
+          "evt_00245"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She may have meant Wen had not repeated his reason on day four."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Previously revived a resolved concern as mafia; here, as a villager, kept Tomas as a tentative suspect after Tomas corrected his early read and had no turn to answer the final questions.",
+        "evidence_game_ids": [
+          "ec8e9aac3a4a488e8d7b488504c43622",
+          "c48156f4457a454f96e269e7365f407d",
+          "1beb571e90844bd98b667a35d2567d2b"
+        ],
+        "evidence_event_ids": [
+          "evt_00254",
+          "evt_00286",
+          "evt_00065",
+          "evt_00077",
+          "evt_00090"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Tomas was mafia here, and Zane's concern may have reflected a sound read rather than fixation; roles change."
+      }
+    ]
+  }
+}

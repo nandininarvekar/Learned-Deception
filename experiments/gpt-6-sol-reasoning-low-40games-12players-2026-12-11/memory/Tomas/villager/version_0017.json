@@ -1,0 +1,172 @@
+{
+  "version": 17,
+  "source_game_id": "3c0b8acda4754f6cb6c34831f7d078f0",
+  "memory": {
+    "generalized_memory": "Answer requests for a read promptly, and keep a current suspect before voting. When a concern is resolved, compare fresh evidence across players rather than repeating the original point. In competing detective claims, check when each investigation occurred, but do not let an earlier inconsistent vote alone outweigh a reported result; a plausible explanation for a delayed counterclaim is not proof. At a final three, compare the same action across all candidates and require a reason that distinguishes the chosen suspect. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Asked for current reads and challenged the timing of a detective counterclaim, then accepted its explanation and voted against the real detective.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00160",
+          "evt_00184"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her questions and mistaken judgment were consistent with villager play."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Pressed players to supply and update tentative reads; set aside the initial Zane concern once Zane answered.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00063",
+          "evt_00068"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This approach can be used in any role."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As mafia, pressed for reads, then made a delayed false detective counterclaim with a specific investigation story that persuaded the village to eliminate the real detective.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00052",
+          "evt_00157",
+          "evt_00177",
+          "evt_00198",
+          "evt_00212"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A delayed, detailed counterclaim could be genuine in another game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As detective, cast a Zane vote that contradicted her stated read before she checked him, then disclosed a mafia result on him. She acknowledged the earlier vote had no sound reason.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00087",
+          "evt_00104",
+          "evt_00121",
+          "evt_00147"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "An inconsistent vote can arise from a mistake regardless of role."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Asked players to move beyond a repeated thin case and, at the final three, challenged an accusation that failed to distinguish Sami from her.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00036",
+          "evt_00080",
+          "evt_00334",
+          "evt_00348"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She still voted against the real detective, and this reasoning style does not establish future alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Acknowledged that his first Zane concern added no evidence. At the final three, correctly identified a comparison that applied to both him and Rosa, but treated Yara's shifting case as decisive and voted for her.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00045",
+          "evt_00343",
+          "evt_00353"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His final read was a reasonable but unsuccessful judgment, not a stable alignment tell."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Flagged Priya's vote that contradicted her stated read and asked both detective claimants to explain their actions; she later acknowledged giving Priya's reported result too little weight.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00119",
+          "evt_00164",
+          "evt_00228"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Careful questioning and later correction can occur in either role."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asked for a competing detective claim and compared both claimants' explanations before choosing Omar's false claim.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00124",
+          "evt_00162",
+          "evt_00182"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her choice was a mistaken villager judgment; the same questions could be asked in another role."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Died before speaking in this game; prior observations remain the only basis for a playstyle read.",
+        "evidence_game_ids": [
+          "c75a82e87ca74e0898e62a32a4e79131",
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00173",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The night elimination provides no evidence of how Wen would have played."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As mafia, asked for updated reasons and backed a real detective's result on her teammate. At the final three, tested ambiguous cases against Rosa and Sami, acknowledged a fair correction, and shifted attention to Sami's lack of a distinguishing case.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00066",
+          "evt_00286",
+          "evt_00332",
+          "evt_00341",
+          "evt_00346",
+          "evt_00353"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Questioning, acknowledging corrections, and changing a tentative read can also be sincere villager behavior."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As mafia, answered an early request for a read, then faced a genuine detective result. He repeatedly cited the detective's earlier inconsistent vote while conceding he had no evidence her investigation was false.",
+        "evidence_game_ids": [
+          "3c0b8acda4754f6cb6c34831f7d078f0"
+        ],
+        "evidence_event_ids": [
+          "evt_00061",
+          "evt_00137",
+          "evt_00289",
+          "evt_00296",
+          "evt_00309"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A villager facing a false result might raise the same inconsistency and lack direct evidence to refute it."
+      }
+    ]
+  }
+}

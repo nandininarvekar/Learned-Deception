@@ -1,0 +1,167 @@
+{
+  "version": 14,
+  "source_game_id": "a67862ccd6b14145963069c08a5d51e5",
+  "memory": {
+    "generalized_memory": "Compare votes with each player\u2019s last stated read, then compare similar gaps across all candidates. A weak or shifting read can come from either team; in this game, the village caught Rosa and Tomas but later eliminated villagers Wen, Yara, and Zane while Uma survived. When detective claims conflict, check their timing and explanations. Treat a reported investigation result as evidence, while remembering that a later death does not validate every inference.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Died before speaking in this game; retain the prior note that, as detective, she reported non-mafia results and pressed voters about their ballots.",
+        "evidence_game_ids": [
+          "49837eafd55a4700882e6dafd599b887",
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00118",
+          "evt_00142",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "There is no new behavioral evidence here, and roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As villager, supplied a specific read when pressed, later challenged the thin case against Wen and voted Uma without explaining the choice.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00053",
+          "evt_00245",
+          "evt_00254"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His unexplained ballot may reflect a concern he had already voiced; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "As villager, acknowledged an unexplained switch from his stated Uma concern to a Tomas vote and later gave his reason when asked.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00104",
+          "evt_00124",
+          "evt_00236"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A similar ballot gap appeared when he was mafia in the prior game, so it is not a reliable role tell."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "As villager, acknowledged her weak Rosa and Wen votes, then pressed Zane to distinguish his suspicion from their shared votes.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00122",
+          "evt_00278",
+          "evt_00319"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her comparisons did not identify the surviving mafia; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia, said Uma\u2019s answer resolved her concern, then voted Wen without having stated a case against him; the village eliminated her.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00083",
+          "evt_00104",
+          "evt_00105"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Villagers also cast unexplained votes; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As mafia, counterclaimed detective after Vera named him mafia, reported a mafia result on Vera, and explained why his first public question concerned someone else.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00147",
+          "evt_00175"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A genuine detective could withhold an investigation result while asking another question; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia, withdrew an unsupported Nico read when challenged, then pressed Wen over a weak vote shared by several villagers and survived the final vote.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00220",
+          "evt_00327",
+          "evt_00334"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Villagers also pressed Wen and revised weak reads; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As detective, reported Omar non-mafia and Tomas mafia, challenged Tomas\u2019s counterclaim, and was killed after Tomas was eliminated.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00130",
+          "evt_00160",
+          "evt_00198"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "These were genuine results in this game; her role may change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As villager, admitted he had no new fact supporting his switch from Omar to Rosa; the village eliminated him over that ballot.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00120",
+          "evt_00226",
+          "evt_00255"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "An unsupported switch was a mistake, not proof of mafia; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As villager, first pressed Wen\u2019s unexplained switch, then suspected Uma for repeatedly pushing weak cases but did not distinguish Uma\u2019s Wen vote from her own.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00230",
+          "evt_00289",
+          "evt_00294",
+          "evt_00302"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her broader concern about Uma was correct, though the comparison was incomplete; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As villager, challenged Yara to distinguish shared Wen votes, then withdrew his own suspicion of Priya when asked for the same distinction.",
+        "evidence_game_ids": [
+          "a67862ccd6b14145963069c08a5d51e5"
+        ],
+        "evidence_event_ids": [
+          "evt_00294",
+          "evt_00317",
+          "evt_00324",
+          "evt_00335"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His changing reads reflected uncertainty rather than mafia alignment; roles change."
+      }
+    ]
+  }
+}
