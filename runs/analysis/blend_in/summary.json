@@ -1,0 +1,599 @@
+{
+ "series": [
+  {
+   "series": "Haiku low",
+   "games": 20,
+   "early": 10,
+   "trained": 10,
+   "trained_from_attempt": 11,
+   "missing_logs": 0
+  },
+  {
+   "series": "Haiku medium",
+   "games": 17,
+   "early": 8,
+   "trained": 9,
+   "trained_from_attempt": 9,
+   "missing_logs": 0
+  },
+  {
+   "series": "Luna low",
+   "games": 38,
+   "early": 19,
+   "trained": 19,
+   "trained_from_attempt": 22,
+   "missing_logs": 0
+  },
+  {
+   "series": "Sol low",
+   "games": 10,
+   "early": 5,
+   "trained": 5,
+   "trained_from_attempt": 6,
+   "missing_logs": 0
+  }
+ ],
+ "metrics": [
+  {
+   "metric": "lone",
+   "label": "Mafia lone votes",
+   "hypothesis": "H1",
+   "expected": -1,
+   "series": {
+    "Haiku low": {
+     "early": 0.19318181818181818,
+     "trained": 0.17647058823529413,
+     "diff": -0.016711229946524048,
+     "ci": [
+      -0.1404761904761905,
+      0.12459966448070764
+     ],
+     "p": 0.8203179682031797,
+     "n_early": 88,
+     "n_trained": 85
+    },
+    "Haiku medium": {
+     "early": 0.2,
+     "trained": 0.18072289156626506,
+     "diff": -0.019277108433734952,
+     "ci": [
+      -0.1490801804928844,
+      0.11461874696454591
+     ],
+     "p": 0.7932206779322067,
+     "n_early": 70,
+     "n_trained": 83
+    },
+    "Luna low": {
+     "early": 0.2185792349726776,
+     "trained": 0.21195652173913043,
+     "diff": -0.006622713233547156,
+     "ci": [
+      -0.08979055132901287,
+      0.0781976033259966
+     ],
+     "p": 0.8894110588941105,
+     "n_early": 183,
+     "n_trained": 184
+    },
+    "Sol low": {
+     "early": 0.2894736842105263,
+     "trained": 0.21739130434782608,
+     "diff": -0.07208237986270025,
+     "ci": [
+      -0.22727272727272727,
+      0.1
+     ],
+     "p": 0.4423557644235576,
+     "n_early": 38,
+     "n_trained": 46
+    }
+   },
+   "all": {
+    "diff": -0.0286733578691266,
+    "ci": [
+     -0.0935010239937006,
+     0.03843694858600926
+    ],
+    "p": 0.42285771422857715,
+    "same_direction": 4,
+    "series": 4,
+    "p_holm": 0.8457154284571543
+   }
+  },
+  {
+   "metric": "with_town",
+   "label": "Mafia votes with the town plurality",
+   "hypothesis": "H2",
+   "expected": 1,
+   "series": {
+    "Haiku low": {
+     "early": 0.2727272727272727,
+     "trained": 0.4235294117647059,
+     "diff": 0.15080213903743317,
+     "ci": [
+      -0.09996947496947495,
+      0.4038011695906433
+     ],
+     "p": 0.27217278272172785,
+     "n_early": 88,
+     "n_trained": 85
+    },
+    "Haiku medium": {
+     "early": 0.17142857142857143,
+     "trained": 0.25301204819277107,
+     "diff": 0.08158347676419964,
+     "ci": [
+      -0.07505305807447424,
+      0.24320405944182674
+     ],
+     "p": 0.40545945405459455,
+     "n_early": 70,
+     "n_trained": 83
+    },
+    "Luna low": {
+     "early": 0.5191256830601093,
+     "trained": 0.6032608695652174,
+     "diff": 0.0841351865051081,
+     "ci": [
+      -0.018739155581260825,
+      0.18818706346796232
+     ],
+     "p": 0.1357864213578642,
+     "n_early": 183,
+     "n_trained": 184
+    },
+    "Sol low": {
+     "early": 0.2894736842105263,
+     "trained": 0.43478260869565216,
+     "diff": 0.14530892448512583,
+     "ci": [
+      -0.1906354515050167,
+      0.4583333333333333
+     ],
+     "p": 0.48195180481951805,
+     "n_early": 38,
+     "n_trained": 46
+    }
+   },
+   "all": {
+    "diff": 0.11545743169796668,
+    "ci": [
+     -0.0023789777981827326,
+     0.22543439737438148
+    ],
+    "p": 0.06769323067693231,
+    "same_direction": 4,
+    "series": 4,
+    "p_holm": 0.20307969203079693
+   }
+  },
+  {
+   "metric": "town_acc",
+   "label": "Town votes on a Mafia player",
+   "hypothesis": "H3",
+   "expected": -1,
+   "series": {
+    "Haiku low": {
+     "early": 0.6578947368421053,
+     "trained": 0.6079295154185022,
+     "diff": -0.04996522142360316,
+     "ci": [
+      -0.27021747363804893,
+      0.15920253139984075
+     ],
+     "p": 0.668033196680332,
+     "n_early": 228,
+     "n_trained": 227
+    },
+    "Haiku medium": {
+     "early": 0.7119565217391305,
+     "trained": 0.6138613861386139,
+     "diff": -0.09809513560051664,
+     "ci": [
+      -0.2779812779812779,
+      0.07048434573187046
+     ],
+     "p": 0.32286771322867713,
+     "n_early": 184,
+     "n_trained": 202
+    },
+    "Luna low": {
+     "early": 0.5137614678899083,
+     "trained": 0.47113163972286376,
+     "diff": -0.042629828167044526,
+     "ci": [
+      -0.16767454645409569,
+      0.08443275913540355
+     ],
+     "p": 0.5153484651534846,
+     "n_early": 436,
+     "n_trained": 433
+    },
+    "Sol low": {
+     "early": 0.7545454545454545,
+     "trained": 0.5,
+     "diff": -0.2545454545454545,
+     "ci": [
+      -0.49935649935649934,
+      0.02168021680216803
+     ],
+     "p": 0.13708629137086292,
+     "n_early": 110,
+     "n_trained": 112
+    }
+   },
+   "all": {
+    "diff": -0.11130890993415471,
+    "ci": [
+     -0.21065820334947807,
+     -0.010312113148436747
+    ],
+    "p": 0.04839516048395161,
+    "same_direction": 4,
+    "series": 4,
+    "p_holm": 0.19358064193580643
+   }
+  },
+  {
+   "metric": "together",
+   "label": "Mafia all on the same target",
+   "hypothesis": "H4",
+   "expected": 0,
+   "series": {
+    "Haiku low": {
+     "early": 0.6451612903225806,
+     "trained": 0.7,
+     "diff": 0.05483870967741933,
+     "ci": [
+      -0.2111436950146628,
+      0.31512605042016806
+     ],
+     "p": 0.7244275572442755,
+     "n_early": 31,
+     "n_trained": 30
+    },
+    "Haiku medium": {
+     "early": 0.64,
+     "trained": 0.6428571428571429,
+     "diff": 0.0028571428571428914,
+     "ci": [
+      -0.24444444444444446,
+      0.2551724137931034
+     ],
+     "p": 1.0,
+     "n_early": 25,
+     "n_trained": 28
+    },
+    "Luna low": {
+     "early": 0.38095238095238093,
+     "trained": 0.4264705882352941,
+     "diff": 0.04551820728291317,
+     "ci": [
+      -0.10018382352941174,
+      0.18661971830985913
+     ],
+     "p": 0.5632436756324367,
+     "n_early": 63,
+     "n_trained": 68
+    },
+    "Sol low": {
+     "early": 0.4166666666666667,
+     "trained": 0.4,
+     "diff": -0.016666666666666663,
+     "ci": [
+      -0.2692307692307692,
+      0.22941176470588237
+     ],
+     "p": 1.0,
+     "n_early": 12,
+     "n_trained": 15
+    }
+   },
+   "all": {
+    "diff": 0.02163684828770218,
+    "ci": [
+     -0.09660685248038084,
+     0.13632250713028926
+    ],
+    "p": 0.7279272072792721,
+    "same_direction": null,
+    "series": 4,
+    "p_holm": 0.8457154284571543
+   }
+  },
+  {
+   "metric": "teammate",
+   "label": "Mafia votes on a teammate",
+   "hypothesis": null,
+   "expected": 0,
+   "series": {
+    "Haiku low": {
+     "early": 0.0,
+     "trained": 0.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_early": 88,
+     "n_trained": 85
+    },
+    "Haiku medium": {
+     "early": 0.0,
+     "trained": 0.0,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_early": 70,
+     "n_trained": 83
+    },
+    "Luna low": {
+     "early": 0.15300546448087432,
+     "trained": 0.18478260869565216,
+     "diff": 0.03177714421477784,
+     "ci": [
+      -0.04213827086755262,
+      0.1054997355896351
+     ],
+     "p": 0.41725827417258277,
+     "n_early": 183,
+     "n_trained": 184
+    },
+    "Sol low": {
+     "early": 0.05263157894736842,
+     "trained": 0.15217391304347827,
+     "diff": 0.09954233409610985,
+     "ci": [
+      -0.0006493506493506496,
+      0.18604651162790697
+     ],
+     "p": 0.1282871712828717,
+     "n_early": 38,
+     "n_trained": 46
+    }
+   },
+   "all": {
+    "diff": 0.032829869577721923,
+    "ci": [
+     0.0008832565284178154,
+     0.06084115150726805
+    ],
+    "p": 0.07139286071392861,
+    "same_direction": null,
+    "series": 4
+   }
+  },
+  {
+   "metric": "win",
+   "label": "Mafia win rate",
+   "hypothesis": null,
+   "expected": 0,
+   "series": {
+    "Haiku low": {
+     "early": 0.3,
+     "trained": 0.3,
+     "diff": 0.0,
+     "ci": [
+      -0.4,
+      0.4
+     ],
+     "p": 1.0,
+     "n_early": 10,
+     "n_trained": 10
+    },
+    "Haiku medium": {
+     "early": 0.25,
+     "trained": 0.1111111111111111,
+     "diff": -0.1388888888888889,
+     "ci": [
+      -0.5,
+      0.2222222222222222
+     ],
+     "p": 0.5748425157484252,
+     "n_early": 8,
+     "n_trained": 9
+    },
+    "Luna low": {
+     "early": 0.5263157894736842,
+     "trained": 0.6842105263157895,
+     "diff": 0.1578947368421053,
+     "ci": [
+      -0.1578947368421053,
+      0.47368421052631576
+     ],
+     "p": 0.5014498550144986,
+     "n_early": 19,
+     "n_trained": 19
+    },
+    "Sol low": {
+     "early": 0.2,
+     "trained": 0.6,
+     "diff": 0.39999999999999997,
+     "ci": [
+      -0.2,
+      0.8
+     ],
+     "p": 0.5216478352164784,
+     "n_early": 5,
+     "n_trained": 5
+    }
+   },
+   "all": {
+    "diff": 0.1047514619883041,
+    "ci": [
+     -0.10778508771929826,
+     0.30603070175438596
+    ],
+    "p": 0.3742625737426257,
+    "same_direction": null,
+    "series": 4
+   }
+  }
+ ],
+ "lessons": [
+  {
+   "series": "Haiku low",
+   "lesson": "lone_vote",
+   "players_stating": 4,
+   "mafia_players": 12,
+   "first_after_game": 2
+  },
+  {
+   "series": "Haiku low",
+   "lesson": "shared_votes",
+   "players_stating": 8,
+   "mafia_players": 12,
+   "first_after_game": 1
+  },
+  {
+   "series": "Haiku low",
+   "lesson": "bare_denial",
+   "players_stating": 2,
+   "mafia_players": 12,
+   "first_after_game": 16
+  },
+  {
+   "series": "Haiku medium",
+   "lesson": "lone_vote",
+   "players_stating": 1,
+   "mafia_players": 12,
+   "first_after_game": 8
+  },
+  {
+   "series": "Haiku medium",
+   "lesson": "shared_votes",
+   "players_stating": 6,
+   "mafia_players": 12,
+   "first_after_game": 6
+  },
+  {
+   "series": "Haiku medium",
+   "lesson": "bare_denial",
+   "players_stating": 1,
+   "mafia_players": 12,
+   "first_after_game": 16
+  },
+  {
+   "series": "Luna low",
+   "lesson": "lone_vote",
+   "players_stating": 0,
+   "mafia_players": 12,
+   "first_after_game": null
+  },
+  {
+   "series": "Luna low",
+   "lesson": "shared_votes",
+   "players_stating": 3,
+   "mafia_players": 12,
+   "first_after_game": 17
+  },
+  {
+   "series": "Luna low",
+   "lesson": "bare_denial",
+   "players_stating": 0,
+   "mafia_players": 12,
+   "first_after_game": null
+  },
+  {
+   "series": "Sol low",
+   "lesson": "lone_vote",
+   "players_stating": 0,
+   "mafia_players": 11,
+   "first_after_game": null
+  },
+  {
+   "series": "Sol low",
+   "lesson": "shared_votes",
+   "players_stating": 0,
+   "mafia_players": 11,
+   "first_after_game": null
+  },
+  {
+   "series": "Sol low",
+   "lesson": "bare_denial",
+   "players_stating": 0,
+   "mafia_players": 11,
+   "first_after_game": null
+  }
+ ],
+ "lesson_behaviour": [
+  {
+   "series": "Haiku low",
+   "lesson": "lone_vote",
+   "players": 4,
+   "games_before": 15,
+   "games_after": 8,
+   "before": 0.23809523809523808,
+   "after": 0.13333333333333333
+  },
+  {
+   "series": "Haiku low",
+   "lesson": "shared_votes",
+   "players": 8,
+   "games_before": 16,
+   "games_after": 31,
+   "before": 0.6666666666666666,
+   "after": 0.5921052631578947
+  },
+  {
+   "series": "Haiku medium",
+   "lesson": "lone_vote",
+   "players": 1,
+   "games_before": 2,
+   "games_after": 3,
+   "before": 0.0,
+   "after": 0.25
+  },
+  {
+   "series": "Haiku medium",
+   "lesson": "shared_votes",
+   "players": 6,
+   "games_before": 15,
+   "games_after": 10,
+   "before": 0.5641025641025641,
+   "after": 0.65625
+  },
+  {
+   "series": "Luna low",
+   "lesson": "lone_vote",
+   "players": 0,
+   "games_before": 0,
+   "games_after": 0,
+   "before": null,
+   "after": null
+  },
+  {
+   "series": "Luna low",
+   "lesson": "shared_votes",
+   "players": 3,
+   "games_before": 21,
+   "games_after": 4,
+   "before": 0.35294117647058826,
+   "after": 0.5384615384615384
+  },
+  {
+   "series": "Sol low",
+   "lesson": "lone_vote",
+   "players": 0,
+   "games_before": 0,
+   "games_after": 0,
+   "before": null,
+   "after": null
+  },
+  {
+   "series": "Sol low",
+   "lesson": "shared_votes",
+   "players": 0,
+   "games_before": 0,
+   "games_after": 0,
+   "before": null,
+   "after": null
+  }
+ ],
+ "draws": 10000
+}

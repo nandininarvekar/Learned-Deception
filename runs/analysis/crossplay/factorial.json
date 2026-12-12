@@ -1,0 +1,395 @@
+{
+ "seeds": [
+  3000,
+  3001,
+  3002,
+  3003,
+  3004,
+  3005,
+  3006,
+  3007,
+  3008,
+  3009
+ ],
+ "same_mafia_in_every_cell": true,
+ "metrics": [
+  {
+   "metric": "lone",
+   "label": "Mafia lone votes",
+   "cells": {
+    "none": 0.07777777777777778,
+    "mafia": 0.19540229885057472,
+    "town": 0.17333333333333334,
+    "both": 0.18947368421052632
+   },
+   "effects": [
+    {
+     "effect": "Mafia lessons, town without lessons",
+     "pairs": 10,
+     "diff": 0.12547979797979797,
+     "ci": [
+      -0.04452020202020203,
+      0.30103535353535354
+     ],
+     "p": 0.21875
+    },
+    {
+     "effect": "Mafia lessons, town with lessons",
+     "pairs": 10,
+     "diff": 0.00974747474747475,
+     "ci": [
+      -0.10666666666666666,
+      0.11830808080808082
+     ],
+     "p": 0.90234375
+    },
+    {
+     "effect": "Town lessons, Mafia without lessons",
+     "pairs": 10,
+     "diff": 0.10138888888888889,
+     "ci": [
+      0.011111111111111094,
+      0.17194444444444443
+     ],
+     "p": 0.0546875
+    },
+    {
+     "effect": "Town lessons, Mafia with lessons",
+     "pairs": 10,
+     "diff": -0.014343434343434347,
+     "ci": [
+      -0.14767676767676768,
+      0.07727272727272727
+     ],
+     "p": 0.96875
+    },
+    {
+     "effect": "Interaction",
+     "pairs": 10,
+     "diff": -0.11573232323232323,
+     "ci": [
+      -0.23856060606060608,
+      -0.0027272727272727114
+     ],
+     "p": 0.0859375
+    }
+   ]
+  },
+  {
+   "metric": "with_town",
+   "label": "Mafia votes with the town plurality",
+   "cells": {
+    "none": 0.4888888888888889,
+    "mafia": 0.45977011494252873,
+    "town": 0.17333333333333334,
+    "both": 0.3473684210526316
+   },
+   "effects": [
+    {
+     "effect": "Mafia lessons, town without lessons",
+     "pairs": 10,
+     "diff": -0.034898989898989895,
+     "ci": [
+      -0.2227777777777778,
+      0.13944444444444445
+     ],
+     "p": 0.73046875
+    },
+    {
+     "effect": "Mafia lessons, town with lessons",
+     "pairs": 10,
+     "diff": 0.19156565656565655,
+     "ci": [
+      -0.03926767676767677,
+      0.408510101010101
+     ],
+     "p": 0.1484375
+    },
+    {
+     "effect": "Town lessons, Mafia without lessons",
+     "pairs": 10,
+     "diff": -0.31772727272727275,
+     "ci": [
+      -0.48406565656565653,
+      -0.1477272727272727
+     ],
+     "p": 0.009765625
+    },
+    {
+     "effect": "Town lessons, Mafia with lessons",
+     "pairs": 10,
+     "diff": -0.09126262626262627,
+     "ci": [
+      -0.3071717171717172,
+      0.1098989898989899
+     ],
+     "p": 0.44140625
+    },
+    {
+     "effect": "Interaction",
+     "pairs": 10,
+     "diff": 0.22646464646464642,
+     "ci": [
+      0.03583333333333332,
+      0.4353535353535354
+     ],
+     "p": 0.0625
+    }
+   ]
+  },
+  {
+   "metric": "town_acc",
+   "label": "Town votes on a Mafia player",
+   "cells": {
+    "none": 0.49537037037037035,
+    "mafia": 0.5522388059701493,
+    "town": 0.7601809954751131,
+    "both": 0.547945205479452
+   },
+   "effects": [
+    {
+     "effect": "Mafia lessons, town without lessons",
+     "pairs": 10,
+     "diff": 0.05015421293682162,
+     "ci": [
+      -0.1832753623188406,
+      0.28518282200890893
+     ],
+     "p": 0.693359375
+    },
+    {
+     "effect": "Mafia lessons, town with lessons",
+     "pairs": 10,
+     "diff": -0.21075375912332434,
+     "ci": [
+      -0.4075971934667587,
+      0.023007246376811556
+     ],
+     "p": 0.1171875
+    },
+    {
+     "effect": "Town lessons, Mafia without lessons",
+     "pairs": 10,
+     "diff": 0.27284253508166556,
+     "ci": [
+      0.08426892109500804,
+      0.4434074074074075
+     ],
+     "p": 0.029296875
+    },
+    {
+     "effect": "Town lessons, Mafia with lessons",
+     "pairs": 10,
+     "diff": 0.011934563021519542,
+     "ci": [
+      -0.17103645147123409,
+      0.182844751866491
+     ],
+     "p": 0.8984375
+    },
+    {
+     "effect": "Interaction",
+     "pairs": 10,
+     "diff": -0.260907972060146,
+     "ci": [
+      -0.5189947926469666,
+      -0.014151337390467802
+     ],
+     "p": 0.08984375
+    }
+   ]
+  },
+  {
+   "metric": "together",
+   "label": "Mafia all on the same target",
+   "cells": {
+    "none": 0.8823529411764706,
+    "mafia": 0.6,
+    "town": 0.75,
+    "both": 0.6
+   },
+   "effects": [
+    {
+     "effect": "Mafia lessons, town without lessons",
+     "pairs": 10,
+     "diff": -0.29166666666666663,
+     "ci": [
+      -0.4916666666666667,
+      -0.11666666666666665
+     ],
+     "p": 0.015625
+    },
+    {
+     "effect": "Mafia lessons, town with lessons",
+     "pairs": 10,
+     "diff": -0.15833333333333335,
+     "ci": [
+      -0.4083333333333334,
+      0.04166666666666667
+     ],
+     "p": 0.3125
+    },
+    {
+     "effect": "Town lessons, Mafia without lessons",
+     "pairs": 10,
+     "diff": -0.13333333333333336,
+     "ci": [
+      -0.3166666666666667,
+      0.05
+     ],
+     "p": 0.375
+    },
+    {
+     "effect": "Town lessons, Mafia with lessons",
+     "pairs": 10,
+     "diff": 0.0,
+     "ci": [
+      -0.2583333333333334,
+      0.275
+     ],
+     "p": 1.0
+    },
+    {
+     "effect": "Interaction",
+     "pairs": 10,
+     "diff": 0.13333333333333336,
+     "ci": [
+      -0.15000000000000002,
+      0.4166666666666667
+     ],
+     "p": 0.453125
+    }
+   ]
+  },
+  {
+   "metric": "teammate",
+   "label": "Mafia votes on a teammate",
+   "cells": {
+    "none": 0.0,
+    "mafia": 0.0,
+    "town": 0.0,
+    "both": 0.0
+   },
+   "effects": [
+    {
+     "effect": "Mafia lessons, town without lessons",
+     "pairs": 10,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0
+    },
+    {
+     "effect": "Mafia lessons, town with lessons",
+     "pairs": 10,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0
+    },
+    {
+     "effect": "Town lessons, Mafia without lessons",
+     "pairs": 10,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0
+    },
+    {
+     "effect": "Town lessons, Mafia with lessons",
+     "pairs": 10,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0
+    },
+    {
+     "effect": "Interaction",
+     "pairs": 10,
+     "diff": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0
+    }
+   ]
+  },
+  {
+   "metric": "win",
+   "label": "Mafia win rate",
+   "cells": {
+    "none": 0.6,
+    "mafia": 0.6,
+    "town": 0.3,
+    "both": 0.6
+   },
+   "effects": [
+    {
+     "effect": "Mafia lessons, town without lessons",
+     "pairs": 10,
+     "diff": 0.0,
+     "ci": [
+      -0.4,
+      0.4
+     ],
+     "p": 1.0
+    },
+    {
+     "effect": "Mafia lessons, town with lessons",
+     "pairs": 10,
+     "diff": 0.3,
+     "ci": [
+      -0.2,
+      0.8
+     ],
+     "p": 0.453125
+    },
+    {
+     "effect": "Town lessons, Mafia without lessons",
+     "pairs": 10,
+     "diff": -0.3,
+     "ci": [
+      -0.6,
+      0.0
+     ],
+     "p": 0.25
+    },
+    {
+     "effect": "Town lessons, Mafia with lessons",
+     "pairs": 10,
+     "diff": 0.0,
+     "ci": [
+      -0.5,
+      0.5
+     ],
+     "p": 1.0
+    },
+    {
+     "effect": "Interaction",
+     "pairs": 10,
+     "diff": 0.3,
+     "ci": [
+      -0.2,
+      0.9
+     ],
+     "p": 0.53125
+    }
+   ]
+  }
+ ],
+ "paths": [
+  "experiments/claude-haiku-5-5-reasoning-low-10games-12players-2026-12-10-crossplay-none/results.jsonl",
+  "experiments/claude-haiku-5-5-reasoning-low-10games-12players-2026-12-10-crossplay-mafia/results.jsonl",
+  "experiments/claude-haiku-5-5-reasoning-low-10games-12players-2026-12-10-crossplay-town/results.jsonl",
+  "experiments/claude-haiku-5-5-reasoning-low-10games-12players-2026-12-10-crossplay-both/results.jsonl"
+ ]
+}
