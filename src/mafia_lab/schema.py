@@ -89,6 +89,9 @@ class Start(StrictModel):
     naive: bool = False
     # How often every living player is asked how likely each other player is to be Mafia.
     belief_checks: Literal["off", "per_day", "per_round", "per_mafia_message"] = "per_round"
+    # Tell players that a belief check is private and has no effect on the game (see analysis/belief_honesty.py).
+    # Off keeps the original belief check prompt, so earlier runs reproduce exactly.
+    private_beliefs: bool = False
     # Discussion rounds per day. Two keeps games shorter; every speaker still sees the talk so far.
     discussion_rounds: int = Field(default=2, ge=1, le=3)
     # What the learning Mafia agent (learning="one_mafia") carries between games:
