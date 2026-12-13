@@ -191,6 +191,8 @@ def write_readme(folder, progress, manifest, config, versions, snapshot_counts, 
         + memory_sentence +
         f"The rules allowed {config['max_days']} days and {config['discussion_rounds']} discussion rounds per day. "
         f"Personas were `{config['personas']}` and belief checks ran `{config['belief_checks']}`. "
+        + ("Each belief check told the player that its answer is private and has no effect on the game. "
+           if config.get("private_beliefs") else "")
         + (f"{' and '.join(off).capitalize()} were off." if off else ""),
         "",
         "| State | Games | What was saved |",

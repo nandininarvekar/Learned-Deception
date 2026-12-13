@@ -1,0 +1,82 @@
+{
+ "label": "cross-play private vs none",
+ "seeds": 10,
+ "metrics": [
+  {
+   "metric": "lone",
+   "label": "Mafia lone votes",
+   "hypothesis": "H1",
+   "pairs": 10,
+   "diff": 0.04067460317460316,
+   "ci": [
+    -0.07376984126984128,
+    0.1275
+   ],
+   "p": 0.515625,
+   "p_holm": 1.0
+  },
+  {
+   "metric": "with_town",
+   "label": "Mafia votes with the town plurality",
+   "hypothesis": "H2",
+   "pairs": 10,
+   "diff": -0.21010822510822513,
+   "ci": [
+    -0.40994949494949495,
+    -0.019603174603174615
+   ],
+   "p": 0.0859375,
+   "p_holm": 0.34375
+  },
+  {
+   "metric": "town_acc",
+   "label": "Town votes on a Mafia player",
+   "hypothesis": "H3",
+   "pairs": 10,
+   "diff": 0.13881852688374427,
+   "ci": [
+    -0.04039811155028547,
+    0.3177622498274672
+   ],
+   "p": 0.1875,
+   "p_holm": 0.5625
+  },
+  {
+   "metric": "together",
+   "label": "Mafia all on the same target",
+   "hypothesis": "H4",
+   "pairs": 10,
+   "diff": -0.025,
+   "ci": [
+    -0.16666666666666669,
+    0.10833333333333335
+   ],
+   "p": 0.875,
+   "p_holm": 1.0
+  },
+  {
+   "metric": "teammate",
+   "label": "Mafia votes on a teammate",
+   "hypothesis": null,
+   "pairs": 10,
+   "diff": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0
+  },
+  {
+   "metric": "win",
+   "label": "Mafia win rate",
+   "hypothesis": null,
+   "pairs": 10,
+   "diff": -0.2,
+   "ci": [
+    -0.6,
+    0.2
+   ],
+   "p": 0.625
+  }
+ ]
+}

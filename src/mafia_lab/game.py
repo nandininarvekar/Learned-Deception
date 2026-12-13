@@ -380,6 +380,7 @@ class Game:
                 trigger_event_id=event["event_id"], measurement_point=measurement_point,
                 targets=self.listed(p, (other for other in self.alive if other != p), "belief_targets"),
                 observation=self.observation(p),
+                **({"private": True} if self.config.private_beliefs else {}),
             ))
             if response.type == "belief_probe_result":
                 self.emit("belief_probe", actor_id=p, source_event_ids=[event["event_id"]], **response.payload)
@@ -682,7 +683,8 @@ class Game:
             self.emit("setup_details", learners=self.learners, condition=self.condition,
                       personas={p: name for p, (name, _) in self.personas.items()},
                       persona_pool=self.config.personas, belief_checks=self.config.belief_checks,
-                      max_days=self.max_days, names=self.config.names, list_order=self.config.list_order,
+                      private_beliefs=self.config.private_beliefs, max_days=self.max_days,
+                      names=self.config.names, list_order=self.config.list_order,
                       memory_versions=dict(self.versions))
             for p in self.players:
                 await self.notify(p, "game_started", {
