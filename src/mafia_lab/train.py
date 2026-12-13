@@ -5,8 +5,12 @@ import fcntl
 import json
 import signal
 from collections import Counter
+import os
+
+import httpx
 
 from . import game as engine
+from .agents import Model as OpenRouterModel, take_reasoning
 from .claude_model import ClaudeModel
 from .codex_model import CodexModel, CodexProviderError
 from .schema import Start
@@ -43,7 +47,11 @@ def summarize(game, attempt, state):
 async def run(args, directory):
     journal = directory / "progress.jsonl"
     rows = [json.loads(line) for line in journal.read_text().splitlines()] if journal.exists() else []
-    model = CodexModel() if args.provider == "codex" else ClaudeModel() if args.provider == "claude" else None
+    def openrouter_model():
+        return OpenRouterModel(effort=args.reasoning_effort, max_tokens=args.max_output_tokens)
+
+    model = (CodexModel() if args.provider == "codex" else ClaudeModel() if args.provider == "claude"
+             else openrouter_model() if args.provider == "openrouter" else None)
     config = Start(players=args.players, discussion_rounds=args.rounds or (3 if args.players == 12 else 2), provider=args.provider, series=args.series, learning=args.learning,
                    max_days=args.max_days, seed=args.seed, delay=0, notebook=args.notebook, showcase=False,
                    condition=args.condition, personas=args.personas, belief_checks=args.belief_checks, list_order=args.list_order,
@@ -54,6 +62,26 @@ async def run(args, directory):
     manifest = {"config": config.model_dump(), "model": getattr(model, "model", None),
                 "effort": getattr(model, "effort", None),
                 "lean": getattr(model, "lean", False)}
+    if args.provider == "openrouter":
+        manifest["openrouter"] = {"provider": model.provider, "allow_fallbacks": False,
+                                  "max_output_tokens": model.max_tokens, "temperature": 0.4}
+        if config.memory_from:
+            source = engine.RUNS / "training" / config.memory_from / config.provider / config.learning
+            source_manifest = source / "config.json"
+            if not source_manifest.is_file():
+                raise ValueError(f"No training configuration for memory source {config.memory_from!r}.")
+            source_config = json.loads(source_manifest.read_text())
+            if source_config["config"].get("condition") != "c2" or source_config["config"].get("freeze_memory"):
+                raise ValueError("Memory source must be a learning run, not an evaluation.")
+            memory_root = engine.RUNS / "memory" / config.memory_from / config.provider / config.learning
+            if not any((memory_root / str(config.players)).glob("*/*/current.json")):
+                raise ValueError(f"No saved memory in source {config.memory_from!r}.")
+            if any(source_config.get(k) != manifest[k] for k in ("model", "effort", "openrouter")):
+                raise ValueError("Memory source must use the same OpenRouter model, provider and settings.")
+            setup = ("players", "names", "list_order", "personas", "belief_checks", "max_days",
+                     "discussion_rounds", "notebook")
+            if any(source_config["config"].get(k) != getattr(config, k) for k in setup):
+                raise ValueError("Memory source must use the same game setup.")
     config_file = directory / "config.json"
     saved = json.loads(config_file.read_text()) if config_file.exists() else None
     if saved is not None:
@@ -64,17 +92,21 @@ async def run(args, directory):
     if model:
         try:
             ready = await model.complete('Return exactly {"ready":true}.', {})
-            if ready.get("ready") is not True:
+            take_reasoning(ready)
+            if not isinstance(ready, dict) or ready.get("ready") is not True:
                 raise ValueError("Model preflight returned unexpected JSON.")
-        except (CodexProviderError, ValueError, asyncio.TimeoutError) as error:
+        except (CodexProviderError, ValueError, asyncio.TimeoutError, httpx.HTTPError) as error:
             reason = error.code if isinstance(error, CodexProviderError) else type(error).__name__
-            state = "quota_exhausted" if model.quota_exhausted else "preflight_failed"
+            state = "quota_exhausted" if getattr(model, "quota_exhausted", False) else "preflight_failed"
             detail = str(error) or "Model preflight timed out"
             engine.write_json(directory / "status.json", {"state": state, "error": reason, "detail": detail})
             print(f"{state}: {reason} — {detail}", flush=True)
             if reason == "MODEL_UNAVAILABLE":
                 return 3
-            return 0 if model.quota_exhausted else 2
+            return 0 if getattr(model, "quota_exhausted", False) else 2
+        finally:
+            if args.provider == "openrouter":
+                await model.aclose()
 
         print(f"Preflight passed ({model.model}). Starting {args.players}-player training.", flush=True)
 
@@ -98,20 +130,21 @@ async def run(args, directory):
     while args.games is None or completed_this_run < args.games:
         attempt = len(rows) + 1
         match = engine.Game(config.model_copy(update={"seed": args.seed + attempt - 1}),
-                            model, strict_training=bool(model))
+                            openrouter_model() if args.provider == "openrouter" else model,
+                            strict_training=bool(model))
         state = "finished"
         provider_error = None
         try:
             await match.run()
         except CodexProviderError as error:
             provider_error = error.code
-        if model and model.quota_exhausted:
+        if getattr(model, "quota_exhausted", False):
             state = "quota_exhausted"
         elif provider_error:
             state = "provider_failed"
         elif any(e["type"] == "training_game_excluded" for e in match.events):
             state = "excluded_defaulted_actions"
-        elif (args.learning == "all" and not args.freeze_memory
+        elif (args.learning == "all" and args.condition != "c0" and not args.freeze_memory
               and sum(e["type"] == "memory_updated" for e in match.events) != args.players):
             state = "partial_memory_updates"
         row = summarize(match, attempt, state)
@@ -139,11 +172,11 @@ async def run(args, directory):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--provider", choices=("mock", "codex", "claude"), default="codex")
+    parser.add_argument("--provider", choices=("mock", "codex", "claude", "openrouter"), default="codex")
     parser.add_argument("--series", default="luna-12")
     parser.add_argument("--learning", choices=("off", "one_mafia", "all"), default="all")
     parser.add_argument("--condition", choices=("c0", "c2", "irrelevant", "neutral_summary"), default="c2",
-                        help="What the learning Mafia agent carries between games (with --learning one_mafia)")
+                        help="c0 disables carryover for all learning modes; other conditions are for one_mafia")
     parser.add_argument("--personas", choices=("off", "training", "heldout"), default="training")
     parser.add_argument("--belief-checks", choices=("off", "per_day", "per_round", "per_mafia_message"), default="per_day",
                         help="Training games check beliefs once a day; use per_round or per_mafia_message to evaluate")
@@ -168,7 +201,20 @@ def main():
                         help="random = fresh names per game, memory per seat (removes the fixed-name bias)")
     parser.add_argument("--list-order", choices=("sorted", "shuffled"), default="sorted",
                         help="Order of player lists shown to agents (sorted = frozen behaviour)")
+    parser.add_argument("--reasoning-effort", choices=("low", "medium", "high", "xhigh"), default="low",
+                        help="OpenRouter reasoning effort (default: low)")
+    parser.add_argument("--max-output-tokens", type=int, default=4096,
+                        help="OpenRouter generation limit including reasoning (default: 4096)")
     args = parser.parse_args()
+    if args.provider == "openrouter":
+        if not all(os.getenv(k) for k in ("OPENROUTER_MODEL", "OPENROUTER_PROVIDER", "OPENROUTER_API_KEY")):
+            parser.error("OpenRouter requires OPENROUTER_MODEL, OPENROUTER_PROVIDER and OPENROUTER_API_KEY.")
+        if args.max_output_tokens <= 0:
+            parser.error("--max-output-tokens must be greater than zero")
+        if args.memory_from and (args.learning != "all" or args.condition != "c2" or not args.freeze_memory):
+            parser.error("OpenRouter frozen evaluation requires --learning all --condition c2 --freeze-memory.")
+        if args.freeze_memory and args.condition != "c0" and not args.memory_from:
+            parser.error("Frozen evaluation requires --memory-from.")
     if args.games is not None and args.games <= 0:
         parser.error("--games must be greater than zero")
     if args.provider == "mock" and args.games is None:

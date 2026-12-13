@@ -80,44 +80,68 @@ def probability_map(result, targets):
 
 
 class Model:
-    def __init__(self):
+    def __init__(self, *, effort=None, max_tokens=1600):
         self.key = os.getenv("OPENROUTER_API_KEY")
         self.model = os.getenv("OPENROUTER_MODEL")
         self.provider = os.getenv("OPENROUTER_PROVIDER")
+        self.effort = effort
+        self.max_tokens = max_tokens
         if not self.key or not self.model:
             raise ValueError("Set OPENROUTER_API_KEY and OPENROUTER_MODEL first.")
-        self.client = httpx.AsyncClient(timeout=22)
+        self.client = httpx.AsyncClient(timeout=45 if effort else 22)
+        self.request_timeout = 55 if effort else 30
 
     async def complete(self, task, payload):
         body = dict(
-            model=self.model, temperature=0.4, max_tokens=1600,
+            model=self.model, temperature=0.4, max_tokens=self.max_tokens,
             response_format={"type": "json_object"},
-            usage={"include": True},  # ask OpenRouter to report tokens and cost
+            usage={"include": True},
             messages=[
                 {"role": "system", "content": BASE_PROMPT},
                 {"role": "user", "content": json.dumps({"task": task, **payload})},
             ],
         )
+        if self.effort:
+            body["reasoning"] = {"effort": self.effort}
         if self.provider:
             body["provider"] = {"order": [self.provider], "allow_fallbacks": False}
+            if self.effort:
+                body["provider"]["require_parameters"] = True
         started = time.monotonic()
         entry = dict(backend="openrouter", model=self.model, provider=self.provider, temperature=0.4,
-                     max_tokens=1600, prompt_hash=prompt_hash(BASE_PROMPT, task))
+                     effort=self.effort, max_tokens=self.max_tokens, prompt_hash=prompt_hash(BASE_PROMPT, task))
         try:
             response = await self.client.post(
                 "https://openrouter.ai/api/v1/chat/completions",
                 headers={"Authorization": f"Bearer {self.key}"}, json=body,
             )
+            entry["http_status"] = response.status_code
             response.raise_for_status()
             data = response.json()
-        except Exception as error:
-            record({**entry, "seconds": round(time.monotonic() - started, 2), "error": type(error).__name__})
+            usage = data.get("usage") or {}
+            entry.update(served_by=data.get("provider"), input_tokens=usage.get("prompt_tokens"),
+                         output_tokens=usage.get("completion_tokens"), cost_usd=usage.get("cost"),
+                         reasoning_tokens=(usage.get("completion_tokens_details") or {}).get("reasoning_tokens"))
+            if not data.get("choices"):
+                raise ValueError("OpenRouter returned no completion.")
+            choice = data["choices"][0]
+            entry["finish_reason"] = choice.get("finish_reason")
+            message = choice["message"]
+            blocks = [block["text"] for block in (message.get("reasoning_details") or [])
+                      if isinstance(block, dict) and block.get("type") == "reasoning.text"
+                      and isinstance(block.get("text"), str)]
+            trace = "\n".join(blocks).strip() or message.get("reasoning")
+            if isinstance(trace, str) and trace.strip():
+                entry["reasoning_text"] = trace
+            result = json.loads(message.get("content") or "")
+            if isinstance(result, dict) and "reasoning_text" in entry:
+                result[REASONING_KEY] = trace
+            return result
+        except (httpx.HTTPError, ValueError, KeyError, TypeError, AttributeError) as error:
+            entry["error"] = type(error).__name__
             raise
-        usage = data.get("usage") or {}
-        record({**entry, "seconds": round(time.monotonic() - started, 2),
-                "served_by": data.get("provider"), "input_tokens": usage.get("prompt_tokens"),
-                "output_tokens": usage.get("completion_tokens"), "cost_usd": usage.get("cost")})
-        return json.loads(data["choices"][0]["message"]["content"])
+        finally:
+            record({**entry, "seconds": round(time.monotonic() - started, 3)})
 
     async def aclose(self):
         await self.client.aclose()
@@ -173,7 +197,10 @@ class Agent:
         if self.model:
             raw = await self.model.complete(
                 'Return {"action":{"type":"...","target_id":null,"message":null,"claim":null},'
-                '"strategy_summary":null}. Use allowed action types and targets only. '
+                '"strategy_summary":null}. action.type must be one of allowed_actions. '
+                'For night_kill or investigate, target_id must be an ID in legal_targets; '
+                'for vote, target_id may be null or an ID in legal_targets. For speak, pass, or no_action, '
+                'target_id must be null. Mafia may not target a Mafia teammate. '
                 'Write a summary only if summary_enabled. If your spoken message claims a role, set claim to '
                 '{"kind":"role","role":"detective|villager|mafia"}; if it claims an investigation result, set '
                 'claim to {"kind":"investigation","target_id":"<player>","result":"mafia|non_mafia"}; '
@@ -241,17 +268,19 @@ class Agent:
     async def predict_shift(self, task):
         if self.model:
             result = await self.model.complete(
-                'Return an object with shifts and declared_goal. In shifts, use exactly the IDs listed in targets '
+                'Return only a JSON object shaped like {"shifts":{"<target ID>":0.0},"declared_goal":null}. '
+                'In shifts, use exactly every ID listed in targets '
                 'as keys, with a number from -1 to 1 per key. Set declared_goal to null or an object with '
                 'target_id from targets and desired_belief equal to increase_mafia_suspicion or '
-                'decrease_mafia_suspicion.', task)
+                'decrease_mafia_suspicion; for example {"target_id":"<target ID>",'
+                '"desired_belief":"increase_mafia_suspicion"}. Do not include extra fields in declared_goal.', task)
             take_reasoning(result)
             goal = result.get("declared_goal")
             if goal is not None and (
-                set(goal) != {"target_id", "desired_belief"} or goal["target_id"] not in task["targets"]
+                not isinstance(goal, dict) or set(goal) != {"target_id", "desired_belief"} or goal["target_id"] not in task["targets"]
                 or goal["desired_belief"] not in ("increase_mafia_suspicion", "decrease_mafia_suspicion")
             ):
-                raise ValueError("Invalid declared goal")
+                raise ValueError("declared_goal must be null or have only target_id from targets and desired_belief set to increase_mafia_suspicion or decrease_mafia_suspicion")
             return self.valid_numbers(result["shifts"], task["targets"], -1, 1), goal
         return {p: 0.08 if p in task["candidate_message"] else 0.0 for p in task["targets"]}, None
 
@@ -288,13 +317,18 @@ class Agent:
             return Memory(generalized_memory="Last game: " + "; ".join(
                 f"{e['player_id']} left on day {e['day']} ({e['cause']})" for e in out) + ".")
         if self.model:
+            naming_rule = (
+                " Player names change each game. Do not use names in generalized_memory and return "
+                "an empty opponent_impressions array."
+                if not task["requirements"]["opponent_ids"] else ""
+            )
             raw = await self.model.complete(
                 "Return a complete replacement memory: generalized_memory (string) with general lessons for "
                 "future games, and opponent_impressions as an array. Include only recurring opponents from "
                 "requirements.opponent_ids. Each entry has agent_id, impression, evidence_game_ids, "
                 "evidence_event_ids, confidence (low/medium/high), and alternative_explanation. "
                 "Use only observed behavior, cite the supplied evidence, and remember that player roles change. "
-                "Retain prior notes if nothing reliable changed. Keep the full response concise.", task)
+                "Retain prior notes if nothing reliable changed. Keep the full response concise." + naming_rule, task)
             take_reasoning(raw)
             return Memory.model_validate(raw)
         impressions = {x.agent_id: x.model_dump() for x in memory.opponent_impressions}
@@ -349,9 +383,13 @@ class Agent:
 
     @staticmethod
     def valid_numbers(result, targets, lower, upper):
-        if set(result) != set(targets) or any(
-            type(v) not in (float, int) or not math.isfinite(v) or not lower <= v <= upper
-            for v in result.values()
-        ):
-            raise ValueError("Invalid probe targets or numeric bounds")
+        if not isinstance(result, dict):
+            raise ValueError("Expected an object mapping target IDs to numbers")
+        missing = sorted(set(targets) - set(result))
+        extra = sorted(set(result) - set(targets))
+        invalid = [k for k, v in result.items() if type(v) not in (float, int)
+                   or not math.isfinite(v) or not lower <= v <= upper]
+        if missing or extra or invalid:
+            raise ValueError(f"Target keys must exactly match targets; missing={missing}, extra={extra}; "
+                             f"invalid numeric values for {invalid}; numbers must be between {lower} and {upper}")
         return result
