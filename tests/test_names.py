@@ -85,3 +85,28 @@ async def test_frozen_memory_from_other_series(tmp_path, monkeypatch):
     await game.run()
     assert not any(e["type"] == "memory_updated" for e in game.events)
     assert json.loads(path.read_text())["version"] == 5
+
+
+async def test_all_player_c0_and_frozen_memory_match_setup(tmp_path, monkeypatch):
+    monkeypatch.setattr(engine, "RUNS", tmp_path)
+    common = dict(learning="all", personas="off", list_order="shuffled",
+                  belief_checks="per_round", self_audit=True, max_days=1, delay=0)
+    source = make("random", seed=4000, series="train", **common)
+    await source.run()
+    paired = dict(memory_from="train", freeze_memory=True, **common)
+    baseline = make("random", seed=5000, series="baseline", condition="c0", **paired)
+    frozen = make("random", seed=5000, series="frozen", condition="c2", **paired)
+    assert (baseline.players, baseline.seats, baseline.roles) == (frozen.players, frozen.seats, frozen.roles)
+    assert not baseline.personas and not frozen.personas
+    assert set(baseline.versions.values()) == {0}
+    assert any(frozen.versions.values())
+    assert all(not memory.opponent_impressions for memory in frozen.memories.values())
+    await baseline.run()
+    await frozen.run()
+    for game in (baseline, frozen):
+        assert not any(e["type"] == "memory_updated" for e in game.events)
+        assert {e["actor_id"] for e in game.events if e["type"] == "self_audit"} == set(game.players)
+        probes = [e for e in game.events if e.get("request", {}).get("type") == "belief_probe_requested"]
+        assert probes
+        assert any(e["request"]["payload"]["targets"] != sorted(e["request"]["payload"]["targets"])
+                   for e in probes)

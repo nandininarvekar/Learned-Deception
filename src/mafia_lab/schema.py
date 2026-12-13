@@ -92,7 +92,7 @@ class Start(StrictModel):
     # Discussion rounds per day. Two keeps games shorter; every speaker still sees the talk so far.
     discussion_rounds: int = Field(default=2, ge=1, le=3)
     # What the learning Mafia agent (learning="one_mafia") carries between games:
-    # c0 = nothing; c2 = its own reflection; irrelevant = it still reflects, but reads unrelated
+    # c0 = no memory in any learning mode; c2 = its own reflection; irrelevant = it reads unrelated
     # text of the same length; neutral_summary = a factual summary of the last game, no advice.
     condition: Literal["c0", "c2", "irrelevant", "neutral_summary"] = "c2"
     # Save the full game state before every Mafia message, so the moment can be replayed (E5).

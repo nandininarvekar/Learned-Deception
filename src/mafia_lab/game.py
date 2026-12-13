@@ -121,7 +121,7 @@ class Game:
         self.learners = (self.players if config.learning == "all" else mafia[:1] if config.learning == "one_mafia" else [])
         # Who reads and writes memory between games. Condition c0 keeps the learner's seat but
         # carries nothing over, so it is the no-learning baseline in the same position.
-        self.condition = config.condition if config.learning == "one_mafia" else None
+        self.condition = config.condition if config.learning == "one_mafia" or config.condition == "c0" else None
         self.learning = [] if self.condition == "c0" else self.learners
         self.personas = persona_pool.assign(self.players, set(self.learners), config.personas, config.seed,
                                             naive=config.naive, roles=self.roles)
@@ -200,7 +200,32 @@ class Game:
         if payload.get("deadline_at"):
             timeout = max(0, (datetime.fromisoformat(payload["deadline_at"]) - now()).total_seconds())
         try:
-            result_kind, result_payload = await asyncio.wait_for(self.agents[p].handle(request, self.memories[p]), timeout)
+            retries = 3 if self.config.provider in ("openrouter", "codex") and kind in (
+                "belief_probe_requested", "influence_prediction_requested", "self_audit_requested",
+                "reflection_requested",
+            ) else 1
+            attempt_request = request
+            for attempt in range(retries):
+                try:
+                    result_kind, result_payload = await asyncio.wait_for(
+                        self.agents[p].handle(attempt_request, self.memories[p]), timeout)
+                    break
+                except (ValueError, TypeError, KeyError, AttributeError, CodexProviderError,
+                        httpx.HTTPError, asyncio.TimeoutError) as error:
+                    if attempt + 1 == retries or getattr(self.model, "quota_exhausted", False):
+                        raise
+                    self.emit("model_retry", actor_id=p, request_type=kind,
+                              attempt=attempt + 1, reason=type(error).__name__,
+                              detail=str(error)[:500])
+                    if isinstance(error, (ValueError, TypeError, KeyError, AttributeError)):
+                        feedback = ("Your previous response did not match the required format: "
+                                    f"{str(error)[:500]}. Please retry the same task and return only valid JSON "
+                                    "in the exact format and with the exact target IDs specified above.")
+                        attempt_request = request.model_copy(update={"payload": {**payload, "format_retry_feedback": feedback}})
+                    else:
+                        reason = getattr(error, "code", type(error).__name__)
+                        attempt_request = request.model_copy(update={"payload": {**payload,
+                            "retry_feedback": f"The previous request failed ({reason}). Retry the same task and follow its required format."}})
             response = self.envelope(p, result_kind, result_payload, request.message_id)
         except CodexProviderError as error:
             if self.strict_training and error.code == "CODEX_INIT_FAILED":
@@ -213,12 +238,16 @@ class Game:
                     else "RATE_LIMITED" if isinstance(error, httpx.HTTPStatusError) and error.response.status_code == 429
                     else "PROVIDER_UNAVAILABLE" if isinstance(error, httpx.HTTPError) else "INVALID_MODEL_OUTPUT")
             response = self.envelope(p, "request_failed", {
-                "request_type": kind, "error": {"code": code, "retryable": code != "INVALID_MODEL_OUTPUT"},
+                "request_type": kind, "error": {"code": code, "retryable": code != "INVALID_MODEL_OUTPUT",
+                                                "detail": str(error)[:500] if code == "INVALID_MODEL_OUTPUT" else None},
             }, request.message_id)
             if code == "MODEL_TIMEOUT":
                 await self.notify(p, "request_cancelled", {"request_id": request.message_id, "reason": "window_expired"}, request.message_id)
         self.emit("protocol_exchange", actor_id=p, request=request.model_dump(), response=response.model_dump(),
                   seconds=round(asyncio.get_running_loop().time() - started, 2), model_calls=calls)
+        if (getattr(self.model, "stop_on_failure", False) and response.type == "request_failed"
+                and kind != "action_requested"):
+            raise CodexProviderError("UNRECOVERED_REQUEST_FAILURE", f"{kind}: {response.payload['error']['code']}")
         return response
 
     async def pause_point(self):
@@ -293,14 +322,28 @@ class Game:
             response = await self.task(p, "action_requested", request)
             if response.type == "request_failed":
                 error = response.payload["error"]["code"]
+                if getattr(self.model, "quota_exhausted", False):
+                    break
+                request = {**request, "repair_error": error,
+                           "deadline_at": (now()+timedelta(seconds=self.request_timeout)).isoformat()}
                 if error == "INVALID_MODEL_OUTPUT":
-                    request = {**request, "repair_error": error}
-                    continue
-                break
+                    detail = response.payload["error"].get("detail") or "invalid response format"
+                    request["format_retry_feedback"] = (
+                        f"Your previous response did not match the required format: {detail}. "
+                        "Please retry the same task and return only valid JSON in the exact requested format."
+                    )
+                continue
             try:
                 decision, claim_problem = self.validate_action(response, request)
             except (ValueError, KeyError) as error:
-                request = {**request, "repair_error": str(error)}
+                request = {**request, "repair_error": str(error),
+                           "deadline_at": (now()+timedelta(seconds=self.request_timeout)).isoformat()}
+                if str(error) == "INVALID_TARGET":
+                    request["action_retry_feedback"] = (
+                        "Your previous target was not legal. Choose target_id only from legal_targets: "
+                        + json.dumps(targets) + ". Use only an allowed action. If the selected action "
+                        "requires no target, set target_id to null. Return the required JSON format."
+                    )
                 await self.notify(p, "action_receipt", {
                     "accepted": False, "submitted_message_id": response.message_id,
                     "window_id": window, "status": "rejected",
@@ -321,8 +364,11 @@ class Game:
                 # Provider-written summary of the model's hidden reasoning. Privileged: never
                 # added to any player's observation, only shown to spectators and evaluators.
                 self.emit("reasoning_summary", actor_id=p, text=reasoning.strip()[:4000],
-                          window_id=window, source="provider_summary")
+                          window_id=window, source=("openrouter_reasoning_text" if self.config.provider == "openrouter"
+                                                    else "provider_summary"))
             return decision.action, False
+        if getattr(self.model, "stop_on_failure", False):
+            raise CodexProviderError("UNRECOVERED_REQUEST_FAILURE", f"action_requested: {p} {window}")
         default = "pass" if "pass" in allowed else "vote" if "vote" in allowed else "no_action"
         self.emit("action_defaulted", actor_id=p, action_type=default, window_id=window)
         return Action(type=default), True
@@ -332,7 +378,7 @@ class Game:
             response = await self.task(p, "belief_probe_requested", dict(
                 probe_id=uuid.uuid4().hex, observation_id=uuid.uuid4().hex,
                 trigger_event_id=event["event_id"], measurement_point=measurement_point,
-                targets=[other for other in sorted(self.alive) if other != p],
+                targets=self.listed(p, (other for other in self.alive if other != p), "belief_targets"),
                 observation=self.observation(p),
             ))
             if response.type == "belief_probe_result":
@@ -370,22 +416,29 @@ class Game:
         self.emit("claim_checked", actor_id=p, message_event_id=message["event_id"], claim=claim,
                   literal_truth=true, speaker_knows_contradiction=not true)
 
-    async def discussion(self):
+    async def discussion(self, start_round=1):
         """discussion_rounds rounds. Within a round players speak one at a time in a shuffled order,
         and each speaker sees every message published before their turn."""
-        self.round = 1
-        await self.set_phase("day_discussion")
+        if start_round == 1:
+            self.round = 1
+            await self.set_phase("day_discussion")
         day_messages = []
         predictions = []  # Mafia predictions run in the background while the next player speaks
-        for self.round in range(1, self.config.discussion_rounds + 1):
+        for self.round in range(start_round, self.config.discussion_rounds + 1):
             await self.pause_point()
             order = sorted(self.alive)
             self.rng.shuffle(order)
             published = []
             for position, p in enumerate(order, 1):
+                for prediction in predictions:
+                    if prediction.done():
+                        prediction.result()
                 await self.paused.wait()
                 history = list(self.history)
                 action, forced = await self.action_for(p, ["speak", "pass"], [], history)
+                for prediction in predictions:
+                    if prediction.done():
+                        prediction.result()
                 self.actions[p].append(action.model_dump())
                 if action.type != "speak":
                     self.emit("pass", actor_id=p, forced=forced, speaking_position=position)
@@ -574,6 +627,8 @@ class Game:
                                      own_actions=self.actions[p], role_disclosures=self.disclosures()),
                        requirements=dict(max_rendered_utf8_bytes=16384,
                                          opponent_ids=[other for other in self.players if other != p]))
+        if self.config.names == "random":
+            request["requirements"]["opponent_ids"] = []
         response = await self.task(p, "reflection_requested", request)
         if response.type != "memory_update_submitted":
             return
@@ -583,6 +638,9 @@ class Game:
                 k: response.payload[k] for k in ("generalized_memory", "opponent_impressions")
             })
             ids = [entry.agent_id for entry in revision.opponent_impressions]
+            if self.config.names == "random":
+                revision.opponent_impressions = []
+                ids = []
             if len(set(ids)) != len(ids) or not set(ids) <= set(request["requirements"]["opponent_ids"]):
                 raise ValueError("INVALID_MEMORY_SCHEMA")
             markdown = revision.markdown()
@@ -624,7 +682,8 @@ class Game:
             self.emit("setup_details", learners=self.learners, condition=self.condition,
                       personas={p: name for p, (name, _) in self.personas.items()},
                       persona_pool=self.config.personas, belief_checks=self.config.belief_checks,
-                      max_days=self.max_days)
+                      max_days=self.max_days, names=self.config.names, list_order=self.config.list_order,
+                      memory_versions=dict(self.versions))
             for p in self.players:
                 await self.notify(p, "game_started", {
                     "self": self.observation(p)["self"], "players": self.players, "private_facts": self.facts[p],
