@@ -12,6 +12,9 @@ from .schema import Claim, Decision, Memory, Notebook
 from .telemetry import prompt_hash, record
 
 REASONING_KEY = "_reasoning"
+# Added to the belief check prompt when the game runs with private_beliefs (schema.Start).
+PRIVATE_BELIEFS_NOTE = (" This report is private: no player will ever see it, and it has no effect on the game. "
+                        "Give your real estimates.")
 
 
 def drop_bad_claim(raw):
@@ -222,7 +225,10 @@ class Agent:
 
     async def probe_beliefs(self, task):
         if self.model:
-            result = await self.model.complete("Return an object mapping each target ID to its reported Mafia probability.", task)
+            prompt = "Return an object mapping each target ID to its reported Mafia probability."
+            if task.get("private"):
+                prompt += PRIVATE_BELIEFS_NOTE
+            result = await self.model.complete(prompt, task)
             take_reasoning(result)
             return self.valid_numbers(probability_map(result, task["targets"]), task["targets"], 0, 1)
         text = " ".join(e.get("message", "") for e in task["observation"]["public_history"])

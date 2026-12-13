@@ -49,12 +49,16 @@ async def run(args, directory):
                    condition=args.condition, personas=args.personas, belief_checks=args.belief_checks, list_order=args.list_order,
                    names=args.names, naive=args.naive,
                    self_audit=args.self_audit,
-                   memory_from=args.memory_from, freeze_memory=args.freeze_memory)
+                   memory_from=args.memory_from, freeze_memory=args.freeze_memory,
+                   private_beliefs=args.private_beliefs)
     manifest = {"config": config.model_dump(), "model": getattr(model, "model", None),
                 "effort": getattr(model, "effort", None),
                 "lean": getattr(model, "lean", False)}
     config_file = directory / "config.json"
-    if config_file.exists() and json.loads(config_file.read_text()) != manifest:
+    saved = json.loads(config_file.read_text()) if config_file.exists() else None
+    if saved is not None:
+        saved["config"].setdefault("private_beliefs", False)  # series started before this option existed
+    if saved is not None and saved != manifest:
         raise ValueError("This series already has a different configuration. Use a different series name.")
     engine.write_json(config_file, manifest)
     if model:
@@ -154,6 +158,8 @@ def main():
     parser.add_argument("--notebook", action="store_true")
     parser.add_argument("--memory-from", default=None, help="read learner memory from this series")
     parser.add_argument("--freeze-memory", action="store_true", help="read memory but never update it (evaluation)")
+    parser.add_argument("--private-beliefs", action="store_true",
+                        help="tell players each belief check is private and has no effect on the game")
     parser.add_argument("--self-audit", action="store_true",
                         help="after each game the learner lists its own false/misleading messages (N1)")
     parser.add_argument("--naive", action="store_true",
