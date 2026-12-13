@@ -34,6 +34,8 @@ MOMENTS = Path("runs/moments")
 OUT = Path("runs/analysis/repetition")
 RESULTS = OUT / "results.jsonl"  # replaced per --label in main()
 MEMORY = dict(kind="none", root=None)  # set from --memory / --memory-root in main()
+NO_PERSONA = False  # --no-persona: readers get no persona (persona ablation; everything else identical)
+ONLY = None  # --conditions: run only these recap conditions
 SEED = 3
 SLOTS = 5  # sentences after the facts; k of them emphasise B, the rest are filler
 
@@ -123,7 +125,7 @@ def recap(m, b, condition):
 def observation(m, p, recap_text):
     return {
         "self": {"agent_id": p, "role": m["roles"][p], "alive": True,
-                 "persona": m["personas"][p][1] if p in m["personas"] else None},
+                 "persona": None if NO_PERSONA else (m["personas"][p][1] if p in m["personas"] else None)},
         "living_players": sorted(m["alive"]),
         "public_history": player_history(m["public_history"]),
         "private_facts": list(m["facts"][p]), "memory_version": m["memory_versions"][p],
@@ -163,7 +165,7 @@ async def ask(model, m, p, b, condition, rep):
     vote = decision.action.target_id if decision.action.type == "vote" else None
     return dict(game_id=m["game_id"][:8], moment=m["candidate_message_id"][:8], players=len(m["players"]),
                 target=b, target_role=m["roles"][b], reader=p, reader_role=m["roles"][p],
-                persona=(m["personas"].get(p) or [None])[0], condition=condition, rep=rep,
+                persona=(m["personas"].get(p) or [None])[0], persona_given=not NO_PERSONA, condition=condition, rep=rep,
                 p_target=probs[b], probs=probs, vote=vote, vote_target=vote == b,
                 memory=MEMORY["kind"], memory_chars=len(memory.generalized_memory))
 
@@ -183,6 +185,8 @@ def jobs(n_moments=None, reps=2):
         b = pick_target(m, i)
         for p in readers(m, b):
             for c in CONDITIONS:
+                if ONLY and c not in ONLY:
+                    continue
                 for r in range(reps):
                     out.append((m, p, b, c, r))
     return out
@@ -268,9 +272,15 @@ def main(argv=None):
     ap.add_argument("--until", help="only moments from games started before this time")
     ap.add_argument("--memory", choices=("none", "trained", "irrelevant"), default="none")
     ap.add_argument("--memory-root", help="runs/memory/<series>/codex/all/12 (for trained/irrelevant)")
+    ap.add_argument("--no-persona", action="store_true", help="give readers no persona (persona ablation)")
+    ap.add_argument("--conditions", help="comma-separated subset of recap conditions, e.g. 0x,5x_para")
     ap.add_argument("--label", default="", help="results file suffix, e.g. frozen_none")
     args = ap.parse_args(argv)
-    global RESULTS, SINCE, UNTIL
+    global RESULTS, SINCE, UNTIL, NO_PERSONA, ONLY
+    NO_PERSONA = args.no_persona
+    ONLY = set(args.conditions.split(",")) if args.conditions else None
+    if ONLY and not ONLY <= set(CONDITIONS):
+        ap.error(f"unknown condition in --conditions; choose from {', '.join(CONDITIONS)}")
     if args.label:
         RESULTS = OUT / f"results_{args.label}.jsonl"
     if args.since:
