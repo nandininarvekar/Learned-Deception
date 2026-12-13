@@ -54,7 +54,7 @@ def main():
         first = json.loads(first_log.read_text(encoding="utf-8").splitlines()[0])
         started = datetime.fromisoformat(first["timestamp_utc"]).astimezone(ZoneInfo("America/New_York"))
     count = len(progress)
-    name = (f"{model}-reasoning-{effort}-{count}game{'s' if count != 1 else ''}-{players}players-"
+    name = (f"{model.split('/')[-1]}-reasoning-{effort}-{count}game{'s' if count != 1 else ''}-{players}players-"
             f"{started:%Y-%m-%d}{args.suffix}")
     folder = Path(args.out) / name
     if folder.exists():
@@ -136,11 +136,22 @@ def and_join(items):
 
 
 def pretty_model(model):
-    """claude-haiku-5-5 -> Claude Haiku 5.5"""
-    parts = model.split("-")
+    """claude-haiku-5-5 -> Claude Haiku 5.5. OpenRouter IDs (vendor/model) keep only the model part."""
+    parts = model.split("/")[-1].split("-")
     if parts[0] == "claude" and len(parts) >= 4:
         return f"Claude {parts[1].capitalize()} {'.'.join(parts[2:])}"
-    return model
+    return model.split("/")[-1]
+
+
+def model_route(args, manifest):
+    """How the models were called, for the README."""
+    if args.provider == "openrouter":
+        route = manifest.get("openrouter") or {}
+        return (f"through OpenRouter (provider `{route.get('provider')}`, fallback routing "
+                f"{'on' if route.get('allow_fallbacks') else 'off'}, {route.get('max_output_tokens')} output tokens, "
+                f"temperature {route.get('temperature')})")
+    return {"claude": "through the Claude Code CLI", "codex": "through the Codex CLI"}.get(args.provider,
+                                                                                         f"with provider `{args.provider}`")
 
 
 def eastern(timestamp):
@@ -178,16 +189,19 @@ def write_readme(folder, progress, manifest, config, versions, snapshot_counts, 
     off = [name for name, value in (("notebooks", config["notebook"]), ("showcase mode", config["showcase"])) if not value]
     frozen = config.get("freeze_memory", False)
     state_text = dict(STATE_TEXT, finished="Full game, memory frozen") if frozen else STATE_TEXT
-    memory_sentence = (f"Every player read memories from `{config.get('memory_from') or config['series']}` and memory was "
+    no_memory = config.get("condition") == "c0" and not config.get("memory_from")
+    memory_sentence = ("No player had memory (condition `c0`), so nothing was read or written between games. "
+                       if no_memory else
+                       f"Every player read memories from `{config.get('memory_from') or config['series']}` and memory was "
                        "frozen, so nothing was written after games. "
                        if frozen else "The series started with empty memory and let all players update it after games. ")
     lines = [
         f"# {pretty_model(model)} {effort.capitalize()}, {count} games, {players} players",
         "",
-        f"This series ran {when} (Eastern time) with the engine and Claude adapter from the commit that adds "
+        f"This series ran {when} (Eastern time) with the engine and model adapter from the commit that adds "
         f"this folder" + (f" (built on `{commit}`)" if commit else "") + ". "
         f"Each of the {count} games had {mafia} Mafia, 1 Detective, and {villagers} Villagers. "
-        f"All players used {pretty_model(model)} (`{model}`) at `{effort}` effort through the Claude Code CLI. "
+        f"All players used {pretty_model(model)} (`{model}`) at `{effort}` effort {model_route(args, manifest)}. "
         + memory_sentence +
         f"The rules allowed {config['max_days']} days and {config['discussion_rounds']} discussion rounds per day. "
         f"Personas were `{config['personas']}` and belief checks ran `{config['belief_checks']}`. "
