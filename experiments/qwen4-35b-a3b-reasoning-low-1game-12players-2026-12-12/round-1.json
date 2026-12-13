@@ -1,0 +1,79 @@
+{
+  "state": "paused",
+  "game_id": "3acf338543ba47878701cb008e1f6bd3",
+  "day": 1,
+  "round": 1,
+  "elapsed_seconds": 15.15,
+  "usage": {
+    "model_calls": 33,
+    "failed_calls": 15,
+    "input_tokens": 34138,
+    "output_tokens": 3609,
+    "cost_usd": 0.003063,
+    "call_seconds": 22.9,
+    "retries": 0
+  },
+  "by_kind": {
+    "action_requested": {
+      "requests": 19,
+      "responses": {
+        "request_failed": 6,
+        "action_submitted": 13
+      },
+      "with_trace": 15
+    },
+    "belief_probe_requested": {
+      "requests": 11,
+      "responses": {
+        "request_failed": 9,
+        "belief_probe_result": 2
+      },
+      "with_trace": 2
+    },
+    "influence_prediction_requested": {
+      "requests": 3,
+      "responses": {
+        "influence_prediction_result": 3
+      },
+      "with_trace": 3
+    }
+  },
+  "median_seconds": 0.66,
+  "p95_seconds": 1.53,
+  "max_seconds": 1.887,
+  "details": {
+    "reasoning_tokens": 1691,
+    "cached_tokens": 4352
+  },
+  "providers": {
+    "null": 10,
+    "Makora": 23
+  },
+  "finish_reasons": {
+    "null": 10,
+    "stop": 23
+  },
+  "request_errors": {
+    "PROVIDER_UNAVAILABLE": 10,
+    "INVALID_MODEL_OUTPUT": 5
+  },
+  "counts": {
+    "game_started": 1,
+    "roles_assigned": 1,
+    "setup_details": 1,
+    "phase_changed": 2,
+    "protocol_exchange": 33,
+    "action_defaulted": 2,
+    "reasoning_summary": 10,
+    "investigation_result": 1,
+    "night_kill": 2,
+    "night_resolved": 1,
+    "player_eliminated": 1,
+    "public_message": 10,
+    "claim_checked": 10,
+    "pre_message_prediction": 3,
+    "pass": 1,
+    "belief_probe": 2,
+    "beliefs_updated": 1
+  }
+}
