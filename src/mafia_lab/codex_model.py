@@ -203,7 +203,10 @@ class CodexModel:
 
             if not result.is_file():
                 raise ValueError("Missing final JSON response from Codex")
-            response = json.loads(result.read_text(encoding="utf-8"))
+            from .telemetry import record_raw_message
+            raw_message = result.read_text(encoding="utf-8")
+            record_raw_message(raw_message)
+            response = json.loads(raw_message)
             if not isinstance(response, dict):
                 raise ValueError("Codex response must be a JSON object")
             reasoning = reasoning_text(events)

@@ -9,6 +9,13 @@ import hashlib
 from contextvars import ContextVar
 
 CALLS: ContextVar[list | None] = ContextVar("mafia_lab_calls", default=None)
+RAW_MESSAGE: ContextVar[dict | None] = ContextVar("mafia_lab_raw_message", default=None)
+
+
+def record_raw_message(message):
+    holder = RAW_MESSAGE.get()
+    if holder is not None:
+        holder["text"] = message
 
 
 def record(entry):

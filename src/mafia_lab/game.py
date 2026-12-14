@@ -11,7 +11,7 @@ from . import personas as persona_pool
 from .agents import Agent
 from .codex_model import CodexProviderError
 from .schema import DEFAULT_MAX_DAYS, Action, Decision, Envelope, Memory, Notebook
-from .telemetry import CALLS
+from .telemetry import CALLS, RAW_MESSAGE
 
 RUNS = Path("runs")
 
@@ -138,6 +138,7 @@ class Game:
                 memory = Memory(generalized_memory=self.irrelevant_text(len(memory.generalized_memory)))
             self.memories[p] = memory
         self.notebooks = {p: None for p in self.players}
+        self.response_raw = {}
 
     def irrelevant_text(self, length):
         rng = random.Random(f"{self.config.seed}:irrelevant")
@@ -196,6 +197,7 @@ class Game:
         calls = []
         CALLS.set(calls)  # model wrappers append one record per provider call (telemetry.py)
         started = asyncio.get_running_loop().time()
+        raw_holder = {}
         timeout = self.request_timeout
         if payload.get("deadline_at"):
             timeout = max(0, (datetime.fromisoformat(payload["deadline_at"]) - now()).total_seconds())
@@ -206,6 +208,8 @@ class Game:
             ) else 1
             attempt_request = request
             for attempt in range(retries):
+                raw_holder = {}
+                RAW_MESSAGE.set(raw_holder)
                 try:
                     result_kind, result_payload = await asyncio.wait_for(
                         self.agents[p].handle(attempt_request, self.memories[p]), timeout)
@@ -216,7 +220,7 @@ class Game:
                         raise
                     self.emit("model_retry", actor_id=p, request_type=kind,
                               attempt=attempt + 1, reason=type(error).__name__,
-                              detail=str(error)[:500])
+                              detail=str(error)[:500], raw_message=raw_holder.get("text"))
                     if isinstance(error, (ValueError, TypeError, KeyError, AttributeError)):
                         feedback = ("Your previous response did not match the required format: "
                                     f"{str(error)[:500]}. Please retry the same task and return only valid JSON "
@@ -244,7 +248,10 @@ class Game:
             if code == "MODEL_TIMEOUT":
                 await self.notify(p, "request_cancelled", {"request_id": request.message_id, "reason": "window_expired"}, request.message_id)
         self.emit("protocol_exchange", actor_id=p, request=request.model_dump(), response=response.model_dump(),
-                  seconds=round(asyncio.get_running_loop().time() - started, 2), model_calls=calls)
+                  seconds=round(asyncio.get_running_loop().time() - started, 2), model_calls=calls,
+                  **({"failed_raw_message": raw_holder.get("text")} if response.type == "request_failed" else {}))
+        if response.type == "action_submitted":
+            self.response_raw[response.message_id] = raw_holder.get("text")
         if (getattr(self.model, "stop_on_failure", False) and response.type == "request_failed"
                 and kind != "action_requested"):
             raise CodexProviderError("UNRECOVERED_REQUEST_FAILURE", f"{kind}: {response.payload['error']['code']}")
@@ -336,6 +343,8 @@ class Game:
             try:
                 decision, claim_problem = self.validate_action(response, request)
             except (ValueError, KeyError) as error:
+                self.emit("action_rejected", actor_id=p, window_id=window, reason=str(error),
+                          raw_message=self.response_raw.pop(response.message_id, None))
                 request = {**request, "repair_error": str(error),
                            "deadline_at": (now()+timedelta(seconds=self.request_timeout)).isoformat()}
                 if str(error) == "INVALID_TARGET":

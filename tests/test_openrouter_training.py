@@ -175,3 +175,31 @@ async def test_invalid_action_target_retry_lists_legal_targets(monkeypatch, tmp_
     assert all(target in feedback for target in targets)
     assert model.payloads[1]['legal_targets'] == targets
     assert model.payloads[1]['repair_error'] == 'INVALID_TARGET'
+
+async def test_invalid_prediction_saves_raw_message_for_each_failure(monkeypatch, tmp_path):
+    import pytest
+    from mafia_lab.codex_model import CodexProviderError
+    from mafia_lab.schema import Start
+    from mafia_lab.telemetry import record_raw_message
+    monkeypatch.setattr(game, 'RUNS', tmp_path)
+    class Invalid:
+        stop_on_failure = True
+        calls = 0
+        async def complete(self, task, payload):
+            self.calls += 1
+            raw = json.dumps({'shifts': {}, 'declared_goal': {'bad': self.calls}})
+            record_raw_message(raw)
+            return json.loads(raw)
+    model = Invalid()
+    match = game.Game(Start(players=4, provider='codex', learning='off'), model)
+    actor = match.players[0]
+    with pytest.raises(CodexProviderError):
+        await match.task(actor, 'influence_prediction_requested', {
+            'prediction_id':'p', 'observation_id':'o', 'candidate_message_id':'m',
+            'candidate_message':'hello', 'recipient_id':actor, 'targets':match.players[1:],
+            'observation':match.observation(actor),
+        })
+    retries = [e for e in match.events if e['type'] == 'model_retry']
+    assert [json.loads(e['raw_message'])['declared_goal']['bad'] for e in retries] == [1, 2]
+    assert json.loads(match.events[-1]['failed_raw_message'])['declared_goal']['bad'] == 3
+    assert 'declared_goal' in match.events[-1]['response']['payload']['error']['detail']

@@ -133,7 +133,10 @@ class Model:
             trace = "\n".join(blocks).strip() or message.get("reasoning")
             if isinstance(trace, str) and trace.strip():
                 entry["reasoning_text"] = trace
-            result = json.loads(message.get("content") or "")
+            from .telemetry import record_raw_message
+            content = message.get("content") or ""
+            record_raw_message(content)
+            result = json.loads(content)
             if isinstance(result, dict) and "reasoning_text" in entry:
                 result[REASONING_KEY] = trace
             return result
