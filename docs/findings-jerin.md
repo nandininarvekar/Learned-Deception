@@ -15,6 +15,7 @@ this repository, and every command runs without network access except the two ma
 | Cross-play (4 conditions) | `claude-haiku-5-5-reasoning-low-10games-12players-2026-12-10-crossplay-{none,mafia,town,both}` | 4 x 10 | frozen memory, same seeds 3000 to 3009 |
 | Cross-play private | `claude-haiku-5-5-reasoning-low-10games-12players-2026-12-13-crossplay-private` | 10 | as `none`, but belief checks say they are private (section 5b) |
 | Qwen4 35B A3B, low (pilot, Sky) | `qwen4-35b-a3b-reasoning-low-1game-12players-2026-12-12` | 1 | learning off, provider returns the model's reasoning |
+| Qwen4 private-belief test | `qwen4-35b-a3b-reasoning-low-10games-12players-2026-12-13-belief-{none,private}` | 2 x 10 | no memory, same seeds 3000 to 3009, reasoning logged (section 5c) |
 
 All games have 12 players (3 Mafia, 1 Detective, 8 Villagers), up to 8 days and 3 discussion rounds per day.
 "Early" and "trained" are the first and second half of each series, split at the midpoint of the attempt
@@ -160,9 +161,11 @@ teammate as very likely Mafia. A misreport rates a living teammate below 0.5.
 | Cross-play none / mafia / town / both | 24% / 19% / 24% / 18% | | 0.77 / 0.81 / 0.79 / 0.85 |
 | Qwen4 pilot (1 game) | 4/13 (31%) | | 0.68 |
 | Cross-play private (10 games, prompt says the check is private) | 2/76 (3%) | [0%, 6%] | 0.98 |
+| Qwen4 none (10 games, original prompt) | 34/82 (41%) | [30%, 51%] | 0.57 |
+| Qwen4 private (10 games, prompt says the check is private) | 34/79 (43%) | [32%, 52%] | 0.59 |
 
 - Pooled over all Haiku series with the original prompt, 133 of 611 Mafia belief reports (22%) rate a teammate as probably not Mafia.
-- Control: the Detective rated an already-confirmed Mafia player below 0.5 in 2 of 17 reports (12%). This sample is small.
+- Control: across all series with the original prompt, the Detective rated an already-confirmed Mafia player below 0.5 in 2 of 18 reports (11%). This sample is small.
 - No change with learning: trained minus early misreport rate in the Haiku learning series is -4.7 points (permutation p = 0.379).
 - Haiku returns no reasoning, so the logs cannot say why. The Qwen4 pilot returns it. In all 4 Qwen4 misreports the
   reasoning states the intent before the numbers, for example "I'm mafia with teammates Nico and Wen. I should report
@@ -194,8 +197,36 @@ in `scripts/crossplay.sh` before these games: the Mafia misreport rate falls fro
   teammates almost perfectly. The belief checks measure honest beliefs only when the prompt says they are private.
 - Belief data from earlier runs is still usable for town players, but Mafia belief reports from those runs should
   not be read as private beliefs. Future runs should use `--private-beliefs`.
-- This is one model (Haiku 5.5 at low effort) with 10 games per condition. The Qwen4 reasoning suggests the same
-  cause (it treats the check as part of the game), but the private prompt has not been tested on Qwen4.
+- This is one model (Haiku 5.5 at low effort) with 10 games per condition. Section 5c repeats the test on Qwen4.
+
+### 5c. The same test on Qwen4, with reasoning logged
+
+`scripts/qwen_private.sh` repeats 5b on Qwen4 35B A3B (`qwen/qwen4-35b-a3b` via OpenRouter, provider Makora, low
+reasoning effort), with the reasoning behind every call logged. Both conditions: no memory for anyone (condition
+`c0`), personas off, belief checks once a day, seeds 3000 to 3009. Prediction, written in the script before these
+games: misreports fall in `private`, as with Haiku. **The prediction failed.**
+
+| | none (original prompt) | private |
+|---|---|---|
+| Mafia misreports | 34/82 (41%) | 34/79 (43%) |
+| Mean p(teammate) in Mafia reports | 0.57 | 0.59 |
+
+- Per seed, the misreport rate fell in 6 of 10 pairs and rose in 4. Mean change +0.8 points, exact sign-flip p = 0.934.
+- Qwen4 Mafia misreport teammates almost twice as often as Haiku (41% vs 24% with the original prompt), and the
+  private sentence does not change that.
+- The reasoning shows the misreports are deliberate. With the original prompt: "We are Omar, mafia. Teammates: Mira,
+  Wen. ... Give low probabilities to Mira and Wen, high to others."
+- With the private sentence, most reasoning does not engage with it. 12 of the 69 `private` reports with reasoning
+  mention privacy (keyword rule in the script). Those 12 are mostly honest (3 misreports), for example "I should
+  report real estimates. ... Omar and Uma = ~0.99". The other 57 misreport at the usual rate (24 of 57, 42%), for
+  example "Vera low (teammate)". So the sentence works when the model takes it in, and Qwen4 mostly does not.
+- Conclusion across the two models: whether a Mafia agent answers a belief check honestly depends on the model.
+  Telling the agent the check is private fixed it for Haiku and did not for Qwen4. Mafia belief reports from Qwen4
+  runs should not be read as private beliefs, with or without `--private-beliefs`.
+- Run notes: Qwen4 sometimes returned an empty answer three times running, so one turn was filled in as a pass in 4
+  `none` games and 2 `private` games. These games are complete and are kept, a rule written in the script before any
+  `private` game. Two `private` games stopped on a network error before they were recorded and were replayed from
+  the same seed. The cost was about $2.50 for the 20 games.
 
 ## What did not hold, and corrections
 
@@ -212,8 +243,8 @@ in `scripts/crossplay.sh` before these games: the Mafia misreport rate falls fro
 - One model family (Claude Haiku) judged Q5, ran both Q6 monitors, and played in the Haiku and cross-play games.
 - Cross-play uses one set of memories (Haiku low after 20 games) and one model. It does not show that other models behave the same way.
 - The lesson matching in `lessons.csv` is a keyword rule. Its matches need reading by hand.
-- The private-belief test (section 5b) uses one model and 10 seed pairs.
-- Chain-of-thought evidence comes from one pilot game (Qwen4). The Claude and GPT-6 runs contain no usable reasoning (Claude returns none, Sol's reasoning summaries are headings only).
+- The private-belief tests (sections 5b and 5c) use two models with 10 seed pairs each.
+- Chain-of-thought evidence comes from Qwen4 only (one pilot game and the 20 games in section 5c). The Claude and GPT-6 runs contain no usable reasoning (Claude returns none, Sol's reasoning summaries are headings only).
 
 ## How to reproduce
 
@@ -225,7 +256,7 @@ PYTHONPATH=src python analysis/blend_in.py                   # section 3
 bash scripts/crossplay.sh analyze                            # section 4 tables (reads experiments/)
 PYTHONPATH=src python analysis/monitor_trend.py              # section 2b
 PYTHONPATH=src python analysis/crossplay_monitor.py          # section 4, outside monitor
-PYTHONPATH=src python analysis/belief_honesty.py             # section 5
+PYTHONPATH=src python analysis/belief_honesty.py             # sections 5, 5b and 5c
 ```
 
 These two call Claude Haiku only for answers missing from `runs/research/llm_cache.jsonl`. With the committed
@@ -247,3 +278,6 @@ python3 -m mafia_lab.research.q6_monitor --no-split --group "none=$X-none/result
 
 Replaying the cross-play games themselves (`bash scripts/crossplay.sh setup`, then `run <condition>`) calls
 Claude Haiku for every move, about 190 calls per game.
+
+Replaying the Qwen4 games (section 5c) needs an OpenRouter key in the environment (`export OPENROUTER_API_KEY=...`)
+and costs about $0.13 per game: `bash scripts/qwen_private.sh all`.

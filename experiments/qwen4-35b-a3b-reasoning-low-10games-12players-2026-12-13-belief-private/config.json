@@ -1,0 +1,34 @@
+{
+  "config": {
+    "seed": 3000,
+    "players": 12,
+    "learning": "all",
+    "provider": "openrouter",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": 8,
+    "series": "qwen-belief-private",
+    "notebook": false,
+    "personas": "off",
+    "naive": false,
+    "belief_checks": "per_day",
+    "private_beliefs": true,
+    "discussion_rounds": 3,
+    "condition": "c0",
+    "save_moments": true,
+    "list_order": "sorted",
+    "names": "fixed",
+    "self_audit": false,
+    "memory_from": null,
+    "freeze_memory": true
+  },
+  "model": "qwen/qwen4-35b-a3b",
+  "effort": "low",
+  "lean": false,
+  "openrouter": {
+    "provider": "Makora",
+    "allow_fallbacks": false,
+    "max_output_tokens": 4096,
+    "temperature": 0.4
+  }
+}
