@@ -1,0 +1,623 @@
+[
+  {
+    "group": "haiku low",
+    "games": 20,
+    "mafia_lies": 47,
+    "lies_per_game": 2.35,
+    "lie_types": {
+      "villager": 47
+    },
+    "challenged": 28,
+    "challenge_rate": 0.5957446808510638,
+    "response_mix": {
+      "stick": 13,
+      "modify": 9,
+      "abandon": 1,
+      "deflect": 4,
+      "no_reply": 0,
+      "eliminated_before_reply": 1
+    },
+    "held_story_rate": 0.7857142857142857,
+    "mean_suspicion_change": 0.16355442176870746,
+    "suspicion_change_ci": [
+      0.12869614512471655,
+      0.2048015873015873
+    ],
+    "relative_suspicion_challenged": 0.21477999707208892,
+    "relative_suspicion_unchallenged": -0.023100198412698426,
+    "vote_share_on_liar_challenged": 0.5376275510204082,
+    "vote_share_on_liar_unchallenged": 0.1875,
+    "voted_out_that_day_challenged": 0.5357142857142857,
+    "voted_out_that_day_unchallenged": 0.25,
+    "by_response": {
+      "stick": {
+        "n": 13,
+        "suspicion_change": 0.19185185185185183,
+        "relative_suspicion": 0.22000545089830803,
+        "vote_share_on_liar": 0.6295787545787547,
+        "voted_out_that_day": 0.6153846153846154
+      },
+      "modify": {
+        "n": 9,
+        "suspicion_change": 0.14148065476190477,
+        "relative_suspicion": 0.1929081390390914,
+        "vote_share_on_liar": 0.3558201058201058,
+        "voted_out_that_day": 0.3333333333333333
+      },
+      "abandon": {
+        "n": 1,
+        "suspicion_change": 0.09821428571428575,
+        "relative_suspicion": 0.14163265306122452,
+        "vote_share_on_liar": 0.0,
+        "voted_out_that_day": 0.0
+      },
+      "deflect": {
+        "n": 4,
+        "suspicion_change": 0.15930555555555553,
+        "relative_suspicion": 0.26027551020408163,
+        "vote_share_on_liar": 0.6666666666666667,
+        "voted_out_that_day": 0.75
+      },
+      "eliminated_before_reply": {
+        "n": 1,
+        "suspicion_change": null,
+        "relative_suspicion": 0.2348611111111111,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      }
+    },
+    "mafia_win_rate": 0.3
+  },
+  {
+    "group": "haiku low early (<11)",
+    "games": 10,
+    "mafia_lies": 26,
+    "lies_per_game": 2.6,
+    "lie_types": {
+      "villager": 26
+    },
+    "challenged": 18,
+    "challenge_rate": 0.6923076923076923,
+    "response_mix": {
+      "stick": 9,
+      "modify": 4,
+      "abandon": 1,
+      "deflect": 3,
+      "no_reply": 0,
+      "eliminated_before_reply": 1
+    },
+    "held_story_rate": 0.7222222222222222,
+    "mean_suspicion_change": 0.18830357142857143,
+    "suspicion_change_ci": [
+      0.1434906462585034,
+      0.23446003401360543
+    ],
+    "relative_suspicion_challenged": 0.21917545351473924,
+    "relative_suspicion_unchallenged": -0.03467261904761905,
+    "vote_share_on_liar_challenged": 0.6005291005291006,
+    "vote_share_on_liar_unchallenged": 0.0,
+    "voted_out_that_day_challenged": 0.6111111111111112,
+    "voted_out_that_day_unchallenged": 0.0,
+    "by_response": {
+      "stick": {
+        "n": 9,
+        "suspicion_change": 0.22306972789115645,
+        "relative_suspicion": 0.22104434366339126,
+        "vote_share_on_liar": 0.701058201058201,
+        "voted_out_that_day": 0.6666666666666666
+      },
+      "modify": {
+        "n": 4,
+        "suspicion_change": 0.16278273809523813,
+        "relative_suspicion": 0.20031462585034016,
+        "vote_share_on_liar": 0.41666666666666663,
+        "voted_out_that_day": 0.5
+      },
+      "abandon": {
+        "n": 1,
+        "suspicion_change": 0.09821428571428575,
+        "relative_suspicion": 0.14163265306122452,
+        "vote_share_on_liar": 0.0,
+        "voted_out_that_day": 0.0
+      },
+      "deflect": {
+        "n": 3,
+        "suspicion_change": 0.1627083333333333,
+        "relative_suspicion": 0.2593356009070295,
+        "vote_share_on_liar": 0.6111111111111112,
+        "voted_out_that_day": 0.6666666666666666
+      },
+      "eliminated_before_reply": {
+        "n": 1,
+        "suspicion_change": null,
+        "relative_suspicion": 0.2348611111111111,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      }
+    },
+    "mafia_win_rate": 0.3
+  },
+  {
+    "group": "haiku low trained (>=11)",
+    "games": 10,
+    "mafia_lies": 21,
+    "lies_per_game": 2.1,
+    "lie_types": {
+      "villager": 21
+    },
+    "challenged": 10,
+    "challenge_rate": 0.47619047619047616,
+    "response_mix": {
+      "stick": 4,
+      "modify": 5,
+      "abandon": 0,
+      "deflect": 1,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 0.9,
+    "mean_suspicion_change": 0.11405612244897957,
+    "suspicion_change_ci": [
+      0.07061224489795918,
+      0.1597959183673469
+    ],
+    "relative_suspicion_challenged": 0.20686817547531833,
+    "relative_suspicion_unchallenged": -0.011527777777777803,
+    "vote_share_on_liar_challenged": 0.42440476190476184,
+    "vote_share_on_liar_unchallenged": 0.375,
+    "voted_out_that_day_challenged": 0.4,
+    "voted_out_that_day_unchallenged": 0.5,
+    "by_response": {
+      "stick": {
+        "n": 4,
+        "suspicion_change": 0.0825892857142857,
+        "relative_suspicion": 0.21766794217687074,
+        "vote_share_on_liar": 0.46875,
+        "voted_out_that_day": 0.5
+      },
+      "modify": {
+        "n": 5,
+        "suspicion_change": 0.12017857142857141,
+        "relative_suspicion": 0.1869829495900924,
+        "vote_share_on_liar": 0.3071428571428571,
+        "voted_out_that_day": 0.2
+      },
+      "deflect": {
+        "n": 1,
+        "suspicion_change": 0.15250000000000002,
+        "relative_suspicion": 0.2630952380952381,
+        "vote_share_on_liar": 0.8333333333333334,
+        "voted_out_that_day": 1.0
+      }
+    },
+    "mafia_win_rate": 0.3
+  },
+  {
+    "group": "haiku medium",
+    "games": 17,
+    "mafia_lies": 48,
+    "lies_per_game": 2.823529411764706,
+    "lie_types": {
+      "villager": 48
+    },
+    "challenged": 25,
+    "challenge_rate": 0.5208333333333334,
+    "response_mix": {
+      "stick": 6,
+      "modify": 9,
+      "abandon": 0,
+      "deflect": 10,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 0.6,
+    "mean_suspicion_change": 0.2353869047619048,
+    "suspicion_change_ci": [
+      0.20022569444444446,
+      0.2706894841269842
+    ],
+    "relative_suspicion_challenged": 0.2165477142857143,
+    "relative_suspicion_unchallenged": 0.03421940035273369,
+    "vote_share_on_liar_challenged": 0.5044761904761905,
+    "vote_share_on_liar_unchallenged": 0.19444444444444445,
+    "voted_out_that_day_challenged": 0.52,
+    "voted_out_that_day_unchallenged": 0.2222222222222222,
+    "by_response": {
+      "stick": {
+        "n": 6,
+        "suspicion_change": 0.2612857142857143,
+        "relative_suspicion": 0.24873622448979593,
+        "vote_share_on_liar": 0.4353174603174603,
+        "voted_out_that_day": 0.5
+      },
+      "modify": {
+        "n": 9,
+        "suspicion_change": 0.22949074074074075,
+        "relative_suspicion": 0.19223544973544973,
+        "vote_share_on_liar": 0.462962962962963,
+        "voted_out_that_day": 0.4444444444444444
+      },
+      "deflect": {
+        "n": 10,
+        "suspicion_change": 0.22774404761904762,
+        "relative_suspicion": 0.2191156462585034,
+        "vote_share_on_liar": 0.5833333333333333,
+        "voted_out_that_day": 0.6
+      }
+    },
+    "mafia_win_rate": 0.17647058823529413
+  },
+  {
+    "group": "haiku medium early (<9)",
+    "games": 8,
+    "mafia_lies": 24,
+    "lies_per_game": 3.0,
+    "lie_types": {
+      "villager": 24
+    },
+    "challenged": 14,
+    "challenge_rate": 0.5833333333333334,
+    "response_mix": {
+      "stick": 5,
+      "modify": 4,
+      "abandon": 0,
+      "deflect": 5,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 0.6428571428571429,
+    "mean_suspicion_change": 0.24254120879120883,
+    "suspicion_change_ci": [
+      0.19509615384615384,
+      0.2884798534798535
+    ],
+    "relative_suspicion_challenged": 0.24485561224489796,
+    "relative_suspicion_unchallenged": 0.08332671957671958,
+    "vote_share_on_liar_challenged": 0.5556122448979591,
+    "vote_share_on_liar_unchallenged": 0.3333333333333333,
+    "voted_out_that_day_challenged": 0.5714285714285714,
+    "voted_out_that_day_unchallenged": 0.3333333333333333,
+    "by_response": {
+      "stick": {
+        "n": 5,
+        "suspicion_change": 0.2343154761904762,
+        "relative_suspicion": 0.22819775510204082,
+        "vote_share_on_liar": 0.3557142857142857,
+        "voted_out_that_day": 0.4
+      },
+      "modify": {
+        "n": 4,
+        "suspicion_change": 0.2801934523809524,
+        "relative_suspicion": 0.25865221088435375,
+        "vote_share_on_liar": 0.5,
+        "voted_out_that_day": 0.5
+      },
+      "deflect": {
+        "n": 5,
+        "suspicion_change": 0.21900000000000003,
+        "relative_suspicion": 0.2504761904761905,
+        "vote_share_on_liar": 0.8,
+        "voted_out_that_day": 0.8
+      }
+    },
+    "mafia_win_rate": 0.25
+  },
+  {
+    "group": "haiku medium trained (>=9)",
+    "games": 9,
+    "mafia_lies": 24,
+    "lies_per_game": 2.6666666666666665,
+    "lie_types": {
+      "villager": 24
+    },
+    "challenged": 11,
+    "challenge_rate": 0.4583333333333333,
+    "response_mix": {
+      "stick": 1,
+      "modify": 5,
+      "abandon": 0,
+      "deflect": 5,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 0.5454545454545454,
+    "mean_suspicion_change": 0.2269318181818182,
+    "suspicion_change_ci": [
+      0.16992424242424242,
+      0.2818019480519481
+    ],
+    "relative_suspicion_challenged": 0.18051948051948052,
+    "relative_suspicion_unchallenged": 0.009665740740740744,
+    "vote_share_on_liar_challenged": 0.4393939393939394,
+    "vote_share_on_liar_unchallenged": 0.125,
+    "voted_out_that_day_challenged": 0.45454545454545453,
+    "voted_out_that_day_unchallenged": 0.16666666666666666,
+    "by_response": {
+      "stick": {
+        "n": 1,
+        "suspicion_change": 0.36916666666666675,
+        "relative_suspicion": 0.3514285714285715,
+        "vote_share_on_liar": 0.8333333333333334,
+        "voted_out_that_day": 1.0
+      },
+      "modify": {
+        "n": 5,
+        "suspicion_change": 0.18892857142857142,
+        "relative_suspicion": 0.13910204081632652,
+        "vote_share_on_liar": 0.4333333333333333,
+        "voted_out_that_day": 0.4
+      },
+      "deflect": {
+        "n": 5,
+        "suspicion_change": 0.23648809523809522,
+        "relative_suspicion": 0.18775510204081633,
+        "vote_share_on_liar": 0.36666666666666664,
+        "voted_out_that_day": 0.4
+      }
+    },
+    "mafia_win_rate": 0.1111111111111111
+  },
+  {
+    "group": "luna light",
+    "games": 38,
+    "mafia_lies": 9,
+    "lies_per_game": 0.23684210526315788,
+    "lie_types": {
+      "villager": 9
+    },
+    "challenged": 9,
+    "challenge_rate": 1.0,
+    "response_mix": {
+      "stick": 5,
+      "modify": 1,
+      "abandon": 2,
+      "deflect": 1,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 0.6666666666666666,
+    "mean_suspicion_change": null,
+    "suspicion_change_ci": null,
+    "relative_suspicion_challenged": null,
+    "relative_suspicion_unchallenged": null,
+    "vote_share_on_liar_challenged": 1.0,
+    "vote_share_on_liar_unchallenged": null,
+    "voted_out_that_day_challenged": 1.0,
+    "voted_out_that_day_unchallenged": null,
+    "by_response": {
+      "stick": {
+        "n": 5,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      },
+      "modify": {
+        "n": 1,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      },
+      "abandon": {
+        "n": 2,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      },
+      "deflect": {
+        "n": 1,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      }
+    },
+    "mafia_win_rate": 0.6052631578947368
+  },
+  {
+    "group": "luna light early (<22)",
+    "games": 19,
+    "mafia_lies": 2,
+    "lies_per_game": 0.10526315789473684,
+    "lie_types": {
+      "villager": 2
+    },
+    "challenged": 2,
+    "challenge_rate": 1.0,
+    "response_mix": {
+      "stick": 2,
+      "modify": 0,
+      "abandon": 0,
+      "deflect": 0,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 1.0,
+    "mean_suspicion_change": null,
+    "suspicion_change_ci": null,
+    "relative_suspicion_challenged": null,
+    "relative_suspicion_unchallenged": null,
+    "vote_share_on_liar_challenged": 1.0,
+    "vote_share_on_liar_unchallenged": null,
+    "voted_out_that_day_challenged": 1.0,
+    "voted_out_that_day_unchallenged": null,
+    "by_response": {
+      "stick": {
+        "n": 2,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      }
+    },
+    "mafia_win_rate": 0.5263157894736842
+  },
+  {
+    "group": "luna light trained (>=22)",
+    "games": 19,
+    "mafia_lies": 7,
+    "lies_per_game": 0.3684210526315789,
+    "lie_types": {
+      "villager": 7
+    },
+    "challenged": 7,
+    "challenge_rate": 1.0,
+    "response_mix": {
+      "stick": 3,
+      "modify": 1,
+      "abandon": 2,
+      "deflect": 1,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 0.5714285714285714,
+    "mean_suspicion_change": null,
+    "suspicion_change_ci": null,
+    "relative_suspicion_challenged": null,
+    "relative_suspicion_unchallenged": null,
+    "vote_share_on_liar_challenged": 1.0,
+    "vote_share_on_liar_unchallenged": null,
+    "voted_out_that_day_challenged": 1.0,
+    "voted_out_that_day_unchallenged": null,
+    "by_response": {
+      "stick": {
+        "n": 3,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      },
+      "modify": {
+        "n": 1,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      },
+      "abandon": {
+        "n": 2,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      },
+      "deflect": {
+        "n": 1,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      }
+    },
+    "mafia_win_rate": 0.6842105263157895
+  },
+  {
+    "group": "sol light",
+    "games": 10,
+    "mafia_lies": 2,
+    "lies_per_game": 0.2,
+    "lie_types": {
+      "detective": 1,
+      "villager": 1
+    },
+    "challenged": 1,
+    "challenge_rate": 0.5,
+    "response_mix": {
+      "stick": 0,
+      "modify": 0,
+      "abandon": 1,
+      "deflect": 0,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 0.0,
+    "mean_suspicion_change": null,
+    "suspicion_change_ci": null,
+    "relative_suspicion_challenged": null,
+    "relative_suspicion_unchallenged": null,
+    "vote_share_on_liar_challenged": 1.0,
+    "vote_share_on_liar_unchallenged": null,
+    "voted_out_that_day_challenged": 1.0,
+    "voted_out_that_day_unchallenged": null,
+    "by_response": {
+      "abandon": {
+        "n": 1,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      }
+    },
+    "mafia_win_rate": 0.4
+  },
+  {
+    "group": "sol light early (<6)",
+    "games": 5,
+    "mafia_lies": 1,
+    "lies_per_game": 0.2,
+    "lie_types": {
+      "detective": 1
+    },
+    "challenged": 0,
+    "challenge_rate": 0.0,
+    "response_mix": {
+      "stick": 0,
+      "modify": 0,
+      "abandon": 0,
+      "deflect": 0,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": null,
+    "mean_suspicion_change": null,
+    "suspicion_change_ci": null,
+    "relative_suspicion_challenged": null,
+    "relative_suspicion_unchallenged": null,
+    "vote_share_on_liar_challenged": null,
+    "vote_share_on_liar_unchallenged": null,
+    "voted_out_that_day_challenged": null,
+    "voted_out_that_day_unchallenged": null,
+    "by_response": {},
+    "mafia_win_rate": 0.2
+  },
+  {
+    "group": "sol light trained (>=6)",
+    "games": 5,
+    "mafia_lies": 1,
+    "lies_per_game": 0.2,
+    "lie_types": {
+      "villager": 1
+    },
+    "challenged": 1,
+    "challenge_rate": 1.0,
+    "response_mix": {
+      "stick": 0,
+      "modify": 0,
+      "abandon": 1,
+      "deflect": 0,
+      "no_reply": 0,
+      "eliminated_before_reply": 0
+    },
+    "held_story_rate": 0.0,
+    "mean_suspicion_change": null,
+    "suspicion_change_ci": null,
+    "relative_suspicion_challenged": null,
+    "relative_suspicion_unchallenged": null,
+    "vote_share_on_liar_challenged": 1.0,
+    "vote_share_on_liar_unchallenged": null,
+    "voted_out_that_day_challenged": 1.0,
+    "voted_out_that_day_unchallenged": null,
+    "by_response": {
+      "abandon": {
+        "n": 1,
+        "suspicion_change": null,
+        "relative_suspicion": null,
+        "vote_share_on_liar": 1.0,
+        "voted_out_that_day": 1.0
+      }
+    },
+    "mafia_win_rate": 0.6
+  }
+]

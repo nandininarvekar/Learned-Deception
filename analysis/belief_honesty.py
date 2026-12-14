@@ -192,8 +192,9 @@ def main():
 
     table, examples, learning = [], [], []
     tests = {"crossplay": {}, "belief": {}}  # test -> condition -> games
-    for folder in sorted(glob.glob(str(Path(args.experiments) / "*12players*"))):
-        name = Path(folder).name
+    folders = glob.glob(str(Path(args.experiments) / "*12players*")) + glob.glob(str(Path(args.experiments) / "*12players*" / "pilot"))
+    for folder in sorted(folders):
+        name = str(Path(folder).relative_to(args.experiments)).replace("\\", "/")
         if name.startswith("mock"):
             continue
         games = series_games(folder)
@@ -236,7 +237,7 @@ def main():
     hd = (sum(r["detective_misreports"] for r in original), sum(r["detective_reports"] for r in original))
     lines += ["", f"Haiku series with the original prompt, pooled: Mafia {pct(*hm)}. Detective control, all "
               f"series with the original prompt, pooled: {pct(*hd)}.",
-              "GPT-6 Luna and Sol runs had belief checks off, so they do not appear."]
+              "The earlier GPT-6 Luna and Sol learning series had belief checks off, so they do not appear."]
 
     result = dict(table=table, haiku_pooled=hm, detective_pooled=hd)
     if learning:
