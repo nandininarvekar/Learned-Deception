@@ -1,0 +1,37 @@
+{
+  "source_series": "luna-low-c0-random-20",
+  "purpose": "fresh reruns of six seeds; original games retained",
+  "seeds": [
+    5000,
+    5001,
+    5002,
+    5005,
+    5006,
+    5008
+  ],
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "config": {
+    "seed": 5000,
+    "players": 12,
+    "learning": "all",
+    "provider": "codex",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": 8,
+    "series": "luna-low-c0-random-20",
+    "notebook": false,
+    "personas": "off",
+    "naive": false,
+    "belief_checks": "per_round",
+    "discussion_rounds": 3,
+    "condition": "c0",
+    "save_moments": true,
+    "list_order": "shuffled",
+    "names": "random",
+    "self_audit": true,
+    "memory_from": null,
+    "freeze_memory": true
+  },
+  "note": "Current prompts and retry code differ from some original games."
+}
