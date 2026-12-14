@@ -1,0 +1,160 @@
+{
+  "version": 8,
+  "source_game_id": "b575ba79915f4a1bbc8c44e3b455be01",
+  "memory": {
+    "generalized_memory": "Track whether players offer independent reasons, update when new evidence arrives, and keep votes aligned with stated reads. Repeated consensus or a single ballot can raise questions but does not establish coordination; assess investigation claims in context. Roles and behavior are game-specific.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "No behavior observed in this game; retain prior notes.",
+        "evidence_game_ids": [
+          "bd8882c67e8543359b8ea480de84016a",
+          "554abcec29544969aab14ebcb0a07e24",
+          "095598fc70be42c6a4693e639688803b"
+        ],
+        "evidence_event_ids": [
+          "evt_00246",
+          "evt_00362",
+          "evt_00393",
+          "evt_00394"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Prior evidence was limited and game-specific."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "He questioned Sami\u2019s claim, then focused on Zane\u2019s delayed read and voted Zane; his vote was the only one against Zane. He was eliminated at night afterward.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00056",
+          "evt_00199",
+          "evt_00283",
+          "evt_00292"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His questions and vote may reflect a sincere read; the night elimination does not establish alignment."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "She cautioned against treating the near-unanimous Sami vote as proof, then evaluated Zane and Omar\u2019s explanations. She was later revealed as mafia.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00191",
+          "evt_00247",
+          "evt_00348"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her reasoning may have been sincere; this game\u2019s role does not predict future alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "He claimed an investigation clearing Omar, explained the timing, and later expressed concern about Zane and Wen. He was revealed as detective after elimination.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00035",
+          "evt_00080",
+          "evt_00143"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The claim and role were specific to this game and do not predict future behavior."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "He called the Zane case thin but voted Zane; later he cited Wen\u2019s quick shift from Priya to Vera and voted Wen. He was revealed as villager.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00065",
+          "evt_00237",
+          "evt_00353",
+          "evt_00400"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These votes and reads may reflect sincere assessments; his role applies only to this game."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "She repeatedly urged weighing explanations alongside ballots, questioned Zane\u2019s justification for voting Sami, and later scrutinized Wen\u2019s shifting pressure. She was revealed as mafia.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00202",
+          "evt_00231",
+          "evt_00360",
+          "evt_00403"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her scrutiny may reflect a sincere discussion style; this game\u2019s role does not predict future alignment."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "She asked for concrete independent reads, flagged Zane\u2019s incomplete explanation of his Sami vote, and later identified Wen\u2019s shift in pressure. She was revealed as villager.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00030",
+          "evt_00251",
+          "evt_00345",
+          "evt_00403"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her focus on specific reasoning may be compatible with multiple strategies; her role is game-specific."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "He pressed for independent reads, raised concerns about Zane joining the Sami vote, then shifted suspicion from Priya to Vera and admitted he lacked a distinct case. He was revealed as villager.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00228",
+          "evt_00333",
+          "evt_00369",
+          "evt_00401"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He acknowledged the quick shift; process-focused discussion and this game\u2019s role do not predict future alignment."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "She questioned Sami\u2019s unverified claim, later focused on comparing votes with reasons, and scrutinized Wen\u2019s shifting pressure. She was revealed as mafia.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00041",
+          "evt_00178",
+          "evt_00365",
+          "evt_00403"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her public reasoning may be sincere; this game\u2019s role does not predict future alignment."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "He questioned Sami\u2019s investigation claim, voted Sami with the large wagon, and later voted Omar while nearly everyone else voted him. He was revealed as villager.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00067",
+          "evt_00143",
+          "evt_00215",
+          "evt_00283"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His stated concern about the claim could sincerely explain his vote; the vote patterns and role are specific to this game."
+      }
+    ]
+  }
+}

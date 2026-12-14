@@ -1,0 +1,195 @@
+{
+  "version": 10,
+  "source_game_id": "7ff7919c610648d69823bcc67ae43c38",
+  "memory": {
+    "generalized_memory": "Track who introduces a suspicion, the evidence they add, and whether their vote follows their stated reasoning. Repeated claims are not independent evidence; neither a majority nor a night kill establishes alignment. Ask for distinct reads, then reassess against new discussion and ballots. After flips, revisit earlier votes while separating new evidence from recycled theories. Check factual claims against the vote record. A weak read that is acknowledged or dropped should not remain evidence without new support. Consistent explanations can still rest on weak reasoning; ask why the target was more suspicious than alternatives. Roles and behavior can change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "As mafia, explained her vote for Nico with a thin timing concern about Rosa, then later struggled to give a concrete suspicion of Zane and shifted scrutiny to Priya before voting Zane.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00206",
+          "evt_00419",
+          "evt_00425",
+          "evt_00442",
+          "evt_00464"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These choices may reflect the pressure and information in these specific games; roles and behavior can change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "In one game, questioned Rosa\u2019s early investigation claim based on its timing, then voted against the consensus on Vera. In another, eventually criticized players echoing a weak case against him and cast a dissenting vote.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00036",
+          "evt_00144",
+          "evt_00083",
+          "evt_00143"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His challenges and dissenting votes may be specific to those discussions and roles."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Asked for independent suspicions and later voted Zane based on repeated process-focused comments. In another game, was eliminated on day one without discussion behavior to assess.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00303",
+          "evt_00320",
+          "evt_00379",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The observed suspicion and vote are limited to one game; the other game provides no behavioral evidence."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Acknowledged weak or circular cases, asked for independent evidence, and scrutinized whether votes matched stated reasons. In one game she also quickly joined a suspicion of Sami, later explaining it as a distinct lead.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00228",
+          "evt_00274",
+          "evt_00340",
+          "evt_00425",
+          "evt_00085",
+          "evt_00347"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her reasoning and vote choices may reflect game-specific evidence and circumstances."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As detective, claimed an investigation clearing Omar while keeping the result provisional, and questioned Vera\u2019s delayed, weak suspicion before voting her.",
+        "evidence_game_ids": [
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00031",
+          "evt_00069",
+          "evt_00144"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "These actions were specific to her role and this game."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asked players to connect votes to reasons and flagged that repeated focus on Mira added no evidence; later voted Omar based on a concern about his quick agreement with Priya\u2019s case.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00218",
+          "evt_00232",
+          "evt_00274",
+          "evt_00185",
+          "evt_00255"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His process focus and vote may have been specific to these games and roles."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As mafia in the latest game, identified Mira\u2019s shift from explaining her Zane concern to questioning Priya, then voted Mira; she had earlier joined the vote against Omar while citing his reliance on group support. In a prior game she admitted relying on a repeated case before raising a broad process concern.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00334",
+          "evt_00345",
+          "evt_00428",
+          "evt_00516",
+          "evt_00092",
+          "evt_00187"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The observations span different roles, and her reasoning may be specific to each game."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "As mafia, repeatedly asked others for specific reads before eventually naming Nico, relying on a weak concern about Rosa\u2019s claim timing; the group voted her out.",
+        "evidence_game_ids": [
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00050",
+          "evt_00086",
+          "evt_00088",
+          "evt_00144"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This reflects one game and her role there; future roles and behavior can differ."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Asked players to explain dissenting votes, cautioned against treating consensus as proof, and pressed Omar to support his case against Zane with independent evidence.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00185",
+          "evt_00310",
+          "evt_00324",
+          "evt_00379",
+          "evt_00183",
+          "evt_00219"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "These comments may reflect the specific discussions and her role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Asked for independent reasons and compared explanations with ballots. In the latest game she tied her suspicion of Zane to his vote for Omar, but was eliminated after the runoff vote split between her and Uma.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00314",
+          "evt_00351",
+          "evt_00495",
+          "evt_00521",
+          "evt_00030",
+          "evt_00391"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her read and elimination do not establish a stable approach or future accuracy."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "As a villager in the latest game, acknowledged that his vote for Omar came from defending himself against Omar\u2019s case and did not independently establish Omar as the more suspicious target. In a prior game, his stated concern and vote did not align and he acknowledged the mismatch; he was revealed as mafia there.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00500",
+          "evt_00504",
+          "evt_00192",
+          "evt_00334",
+          "evt_00355",
+          "evt_00391"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The observed vote issues occurred in different games and roles; roles and behavior can change."
+      }
+    ]
+  }
+}

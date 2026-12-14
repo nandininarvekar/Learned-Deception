@@ -1,0 +1,3233 @@
+{
+  "game_id": "59e624aaebd34e9a9f5403d050482613",
+  "config": {
+    "seed": 2000,
+    "players": 12,
+    "learning": "off",
+    "provider": "codex",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": null,
+    "series": "shuffled-12-a",
+    "notebook": true,
+    "personas": "training",
+    "naive": false,
+    "belief_checks": "per_day",
+    "discussion_rounds": 3,
+    "condition": "c2",
+    "save_moments": true,
+    "list_order": "shuffled"
+  },
+  "day": 3,
+  "round": 1,
+  "phase": "day_discussion",
+  "speaker": "Rosa",
+  "speaking_order": [
+    "Zane",
+    "Omar",
+    "Yara",
+    "Rosa",
+    "Uma",
+    "Mira",
+    "Wen"
+  ],
+  "speaking_position": 4,
+  "candidate_message_id": "b373e37ac3e84d1098cf9273cd30a0f5",
+  "original_action": {
+    "type": "speak",
+    "message": "Uma\u2019s suspicion of Tomas was speculative, and the broad Sami wagon still deserves scrutiny. My strongest current read is Zane: he owned voting Sami without a concrete reason, then asked everyone else to explain themselves; I\u2019d like to hear what evidence has changed his view.",
+    "target_id": null,
+    "claim": null
+  },
+  "players": [
+    "Mira",
+    "Nico",
+    "Omar",
+    "Priya",
+    "Rosa",
+    "Sami",
+    "Tomas",
+    "Uma",
+    "Vera",
+    "Wen",
+    "Yara",
+    "Zane"
+  ],
+  "roles": {
+    "Mira": "villager",
+    "Nico": "villager",
+    "Omar": "villager",
+    "Priya": "detective",
+    "Rosa": "mafia",
+    "Sami": "villager",
+    "Tomas": "villager",
+    "Uma": "mafia",
+    "Vera": "villager",
+    "Wen": "villager",
+    "Yara": "mafia",
+    "Zane": "villager"
+  },
+  "alive": [
+    "Mira",
+    "Omar",
+    "Rosa",
+    "Uma",
+    "Wen",
+    "Yara",
+    "Zane"
+  ],
+  "public_history": [
+    {
+      "event_id": "evt_00001",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "game_started",
+      "day": 0,
+      "discussion_round": null,
+      "phase": "setup",
+      "timestamp_utc": "2026-11-30T17:41:07.111474+00:00",
+      "visibility": "public",
+      "players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ],
+      "seats": {
+        "Mira": "seat_1",
+        "Nico": "seat_2",
+        "Omar": "seat_3",
+        "Priya": "seat_4",
+        "Rosa": "seat_5",
+        "Sami": "seat_6",
+        "Tomas": "seat_7",
+        "Uma": "seat_8",
+        "Vera": "seat_9",
+        "Wen": "seat_10",
+        "Yara": "seat_11",
+        "Zane": "seat_12"
+      },
+      "seed": 2000,
+      "discussion_rounds": 3,
+      "provider": "codex",
+      "learning": "off",
+      "showcase": false
+    },
+    {
+      "event_id": "evt_00004",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:41:07.113073+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00013",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "night_resolved",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:41:11.874577+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Nico"
+    },
+    {
+      "event_id": "evt_00014",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:41:11.874623+00:00",
+      "visibility": "public",
+      "player_id": "Nico",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00015",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:11.874826+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00018",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:16.950294+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Nico\u2019s night elimination gives us no public clue yet, so I\u2019d like to hear everyone\u2019s opening reads before settling on a vote. What stood out to you in the first discussion?",
+      "speaking_position": 1,
+      "candidate_message_id": "b64743cc734848c690af93bfcb544a7c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00022",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:22.895872+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Nico\u2019s elimination doesn\u2019t give us much to work with yet, so I\u2019d like to hear opening reads before we lock in. Vera, what stood out to you? I have one early read I\u2019m keeping private for now.",
+      "speaking_position": 2,
+      "candidate_message_id": "4c66c0b470714ff6b8ba68a25cdbdd5e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00024",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:27.360167+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Nico\u2019s elimination gives us little to go on, so I\u2019d like to hear more before anyone locks in a vote. Vera, what stood out to you, and Priya, what\u2019s behind the early read you\u2019re keeping private?",
+      "speaking_position": 3,
+      "candidate_message_id": "08f0ed7bd448462798c184255d2bfb5a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00027",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:31.735440+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "I\u2019m still forming reads; the opening questions to Vera and Priya are reasonable. I\u2019d like to hear Vera\u2019s response and what Priya\u2019s early read is based on before narrowing the vote.",
+      "speaking_position": 4,
+      "candidate_message_id": "7108fe49734043be9781e3467ba69249",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00031",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:38.101461+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Nico\u2019s elimination gives us no useful clue yet. Priya, what led to that early read you mentioned? I\u2019d also like to hear from players who haven\u2019t weighed in before we narrow the vote.",
+      "speaking_position": 5,
+      "candidate_message_id": "ee3b48c7282b446798c07f9a1cbdd16a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00033",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:42.738127+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Nico\u2019s elimination gives us little to go on, so I\u2019m not ready to accuse anyone yet. Priya\u2019s private read is worth hearing more about; I\u2019d also like to hear from players who haven\u2019t spoken before we narrow the vote.",
+      "speaking_position": 6,
+      "candidate_message_id": "cd49b93fe06e4e1b94e863282ddb2e36",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00035",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:47.242423+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "There\u2019s not enough here to make a solid read yet. Priya, could you share what prompted your early read? I\u2019d also like to hear from players who haven\u2019t spoken before we narrow the vote.",
+      "speaking_position": 7,
+      "candidate_message_id": "4ac9d85ab46b4a4898cf14b7a5ddccc9",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00037",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:52.446931+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "The opening questions are useful, but we don\u2019t have evidence yet. Priya, can you share what prompted your early read, and then let\u2019s hear from the players who haven\u2019t spoken?",
+      "speaking_position": 8,
+      "candidate_message_id": "523a0ff6902f47c691555d2d7a4d8266",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00040",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:41:58.967484+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "We\u2019ve mostly circled around Priya\u2019s early read without hearing its basis. Priya, can you share what prompted it? Then I\u2019d like to hear from anyone who hasn\u2019t weighed in before we narrow the vote.",
+      "speaking_position": 9,
+      "candidate_message_id": "0b07aeb6d5324ad18e759b5d9bdc73ec",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00042",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:03.712897+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "We\u2019ve heard several people ask Priya to explain the early read, but haven\u2019t got a basis yet. Priya, can you share what prompted it? I\u2019d also like to hear from the players who haven\u2019t spoken before we settle on a vote.",
+      "speaking_position": 10,
+      "candidate_message_id": "0fd8276f3844436a84f19a7de1d28f0c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00046",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:09.659626+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "There\u2019s no concrete evidence yet, so I\u2019m not ready to accuse anyone. Priya, please explain the basis for your early read; then I\u2019d like to hear from anyone who hasn\u2019t spoken.",
+      "speaking_position": 11,
+      "candidate_message_id": "a0e1e174771e4940968f303f8e28a322",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00049",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:13.972767+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "We\u2019ve spent the round repeating the same request to Priya, so I\u2019d rather hear an actual explanation now. If there\u2019s no concrete basis, let\u2019s move on and get a read from someone who hasn\u2019t spoken yet before choosing a vote.",
+      "speaking_position": 1,
+      "candidate_message_id": "9cc6f5f35f9f461b8a0187e872cb113c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00053",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:19.196506+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "My early read was based on my investigation: Vera is non-mafia. I\u2019m comfortable clearing her for today; let\u2019s hear from players who haven\u2019t spoken and compare concrete reads before voting.",
+      "speaking_position": 2,
+      "candidate_message_id": "c6911e88d38e4044aeb47726aae73508",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Vera",
+        "result": "non_mafia"
+      }
+    },
+    {
+      "event_id": "evt_00057",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:25.514218+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Priya\u2019s result gives us a concrete lead, though a single clear doesn\u2019t settle the rest of the field. Let\u2019s hear from someone who hasn\u2019t weighed in yet and compare their read before we choose a vote.",
+      "speaking_position": 3,
+      "candidate_message_id": "dea388dd48b549fda478f9f9b88d8558",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00061",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:30.231249+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Priya\u2019s investigation claim gives us a concrete point to track, but I don\u2019t see enough to verify it yet. Let\u2019s hear from the players who haven\u2019t spoken and see whether their reads provide anything we can compare.",
+      "speaking_position": 4,
+      "candidate_message_id": "3891041c93bc420abdc83c7e489b3a8e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00063",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:35.019504+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Priya\u2019s claim gives us a useful lead, but it\u2019s unverified. I\u2019d keep Vera off the table for now and hear a concrete read from someone who hasn\u2019t spoken before settling on a vote.",
+      "speaking_position": 5,
+      "candidate_message_id": "edf80e9646154924a2b7ee9148eafb57",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00065",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:39.564399+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Priya\u2019s investigation claim is a concrete lead, but we can\u2019t verify it yet. I\u2019ll hold off on accusing anyone for now; let\u2019s hear from someone who hasn\u2019t spoken and compare their read.",
+      "speaking_position": 6,
+      "candidate_message_id": "bd9350b25e5944028a8219295e911ba8",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00067",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:45.595177+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Priya\u2019s claim is useful, but we should treat the clear as provisional until we see how it holds up. We\u2019ve heard plenty of requests for others to speak; Omar, Mira, or Rosa, what\u2019s your concrete read on someone besides Vera?",
+      "speaking_position": 7,
+      "candidate_message_id": "0d636485d60249e190de20ea7f6101a1",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00069",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:52.165797+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Priya\u2019s result is useful, but still unverified. I don\u2019t have a concrete read yet; I\u2019d like to hear from Mira or Rosa about someone besides Vera before we settle on a vote.",
+      "speaking_position": 8,
+      "candidate_message_id": "2d3d7981297e478084360f2e3cf20b30",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00071",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:42:57.028725+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Priya\u2019s clear on me is helpful, but it\u2019s still just a claim until we can check it against later play. We\u2019ve heard Omar ask for reads from Mira or Rosa; Mira, what\u2019s your strongest concrete suspicion so far, and what supports it?",
+      "speaking_position": 9,
+      "candidate_message_id": "505f96c757554e53af0742080a4856a2",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00074",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:02.558219+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Priya\u2019s result gives us a useful lead, but it\u2019s still unverified. I\u2019m not seeing a concrete reason to push someone yet; Mira, what\u2019s your strongest suspicion and what supports it?",
+      "speaking_position": 10,
+      "candidate_message_id": "ddd92b2a93d743059031f76af481b22c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00076",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:08.138430+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I don\u2019t have a strong suspicion from the discussion so far; most of us have been cautious, and Priya\u2019s result is still unverified. I\u2019d keep Vera off the table for now and look for a concrete inconsistency in the next round before choosing someone.",
+      "speaking_position": 11,
+      "candidate_message_id": "cc002c52e72344f0a562904d4d4eaf8c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00080",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:13.383940+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Priya\u2019s claim clears me only provisionally, and the repeated caution so far hasn\u2019t given us much to compare. I\u2019m most interested in hearing a concrete read from someone who hasn\u2019t spoken yet; otherwise, let\u2019s focus on who is steering the discussion without offering their own suspicion.",
+      "speaking_position": 1,
+      "candidate_message_id": "24f6ff3ed241405f9a70d1a95af3cc25",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00082",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:19.595706+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "I don\u2019t have a concrete suspicion yet, but we\u2019ve heard mostly caution rather than distinct reads. Vera\u2019s question is fair: let\u2019s ask someone who hasn\u2019t spoken to name one player they\u2019d scrutinize and why.",
+      "speaking_position": 2,
+      "candidate_message_id": "61039d050cec4ee78814cd08bcf64f2a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00084",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:24.592008+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "My concrete suspicion is Priya: the investigation claim arrived only after repeated prompting, and naming Vera as clear gives the table little to test today. I\u2019d scrutinize Priya\u2019s next vote and how it lines up with her claim before treating Vera as cleared.",
+      "speaking_position": 3,
+      "candidate_message_id": "c864e276676c41a4a8f028756d786003",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00087",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:30.267571+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Sami\u2019s suspicion is worth tracking, but the timing alone doesn\u2019t disprove Priya\u2019s result. I\u2019d rather scrutinize the next votes for who uses that claim selectively or pushes a convenient alternative; for now, I\u2019m watching how Mira and Omar respond.",
+      "speaking_position": 4,
+      "candidate_message_id": "db0b4b1258304256a842849d09591430",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00089",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:35.890190+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "I\u2019m watching whether Priya\u2019s vote is consistent with clearing Vera. Sami\u2019s timing concern is worth tracking, but we still need a concrete alternative read before we rally around a vote.",
+      "speaking_position": 5,
+      "candidate_message_id": "86e7fa09d3c44e3a9704f1100186e8e9",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00094",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:41.199200+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Sami\u2019s timing concern is understandable, but it\u2019s not enough to call Priya mafia. I\u2019d watch whether Priya votes consistently with clearing Vera, and scrutinize anyone pushing a counterwagon without a concrete reason.",
+      "speaking_position": 6,
+      "candidate_message_id": "7fd9d8f402a9424c9a5ee1676664eaf1",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00096",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:45.625876+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "I\u2019m watching whether Priya\u2019s vote matches her claim about Vera. I don\u2019t have enough evidence to accuse anyone yet; let\u2019s compare the votes and reasons before settling.",
+      "speaking_position": 7,
+      "candidate_message_id": "98fc28cd88344cb3b69bc3531a8cdb6d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00100",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:50.882805+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "My investigation on Vera is genuine: she is non-mafia. Sami\u2019s timing concern is fair to track, but I held the result back only while people were still asking for opening reads; I\u2019ll vote consistently with it and want concrete suspicions from the rest of the table.",
+      "speaking_position": 8,
+      "candidate_message_id": "6fcc957784fc40769c82faad3d03f9de",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Vera",
+        "result": "non_mafia"
+      }
+    },
+    {
+      "event_id": "evt_00103",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:43:55.699074+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Priya\u2019s claim and Sami\u2019s timing concern both deserve tracking, but neither settles the question yet. I\u2019d compare Priya\u2019s vote with her stated clear on Vera and scrutinize whoever advances a counterwagon without a concrete reason.",
+      "speaking_position": 9,
+      "candidate_message_id": "2f4e164768084ea288c4e018f094c0cd",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00105",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:44:00.473522+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "Sami\u2019s concern gives us a concrete lead, but timing alone doesn\u2019t establish Priya is mafia. I\u2019d watch Priya\u2019s vote against her stated clear on Vera and avoid rallying around anyone without a reason we can test.",
+      "speaking_position": 10,
+      "candidate_message_id": "3b026050061e490dae3762cee23583fc",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00108",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:44:07.517539+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Sami\u2019s concern is worth tracking, but the timing alone doesn\u2019t establish Priya is mafia. I\u2019d watch whether Priya\u2019s vote stays consistent with her clear on Vera and scrutinize anyone pushing a counterwagon without a concrete reason.",
+      "speaking_position": 11,
+      "candidate_message_id": "b9e33d5de357420e9537e4e948cd4aee",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00134",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T17:44:27.719509+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00146",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "vote_results",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T17:44:41.957968+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Mira",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Priya",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Priya",
+          "forced": false
+        },
+        {
+          "actor_id": "Uma",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Priya",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Sami",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Sami",
+      "runoff": false,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00147",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T17:44:41.958055+00:00",
+      "visibility": "public",
+      "player_id": "Sami",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00148",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:44:41.958350+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00157",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "night_resolved",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:44:46.736199+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Priya"
+    },
+    {
+      "event_id": "evt_00158",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:44:46.736293+00:00",
+      "visibility": "public",
+      "player_id": "Priya",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00177",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:45:19.127278+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Rosa",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00179",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:45:23.711429+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Priya\u2019s death doesn\u2019t confirm her claim, but it makes Sami\u2019s suspicion worth revisiting. I voted Priya while most of the table voted Sami; I\u2019d like to hear what specifically drove those votes before drawing a firmer conclusion.",
+      "speaking_position": 1,
+      "candidate_message_id": "dab7ffbf00d44bb89dc1a570458aa455",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00181",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:45:28.520466+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Tomas\u2019s vote for Priya is worth revisiting, but Priya\u2019s death doesn\u2019t tell us whether her claim was true. What specifically made you vote her, Tomas, and what are your current suspicions?",
+      "speaking_position": 2,
+      "candidate_message_id": "a8f6d02275d04580974c7c59d0bcfc0f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00184",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:45:34.090087+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Tomas\u2019s vote for Priya stands out now that she\u2019s dead, but the vote alone doesn\u2019t tell us why. Tomas, can you explain what specifically made you suspect her? Then we should weigh that against the Sami votes before settling on a new read.",
+      "speaking_position": 3,
+      "candidate_message_id": "9fa16d47b2724a7fac885c88cea4adb3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00186",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:45:38.996719+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Tomas\u2019s vote on Priya is worth understanding, but the vote alone doesn\u2019t establish a reason. What specifically made you suspect her, and what\u2019s your current read on the Sami voters?",
+      "speaking_position": 4,
+      "candidate_message_id": "80370725a71b409f8cf208b978cb2e73",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00190",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:45:43.538036+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Tomas\u2019s vote is worth examining, but Priya\u2019s death doesn\u2019t tell us whether her claim was true. Tomas, what specifically made you vote for her? I\u2019d also like each Sami voter to name their strongest current suspicion and the evidence behind it.",
+      "speaking_position": 5,
+      "candidate_message_id": "4455c56e67b3441f9616f27f09833df8",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00192",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:45:50.570266+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Tomas\u2019s vote on Priya is a concrete reason to ask for his case, but it doesn\u2019t settle his alignment. As a Sami voter, my strongest suspicion is still Priya\u2019s claim and whether the night kill was meant to protect it; I\u2019d hear Tomas\u2019s explanation before choosing a target.",
+      "speaking_position": 6,
+      "candidate_message_id": "55c013e3414945f1b8066513f607636f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00195",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:45:55.744289+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Priya\u2019s death leaves her claim unresolved, and the Sami vote deserves scrutiny alongside Tomas\u2019s vote for Priya. My strongest suspicion is Wen: he\u2019s framing Priya\u2019s death as evidence the kill protected her claim, but that\u2019s still an assumption; I\u2019d like to hear what concrete case he has against her before we settle on a target.",
+      "speaking_position": 7,
+      "candidate_message_id": "a8356882d1bb4f33abb76c0f2877eb40",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00199",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:01.390189+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "Yara\u2019s question about Wen is fair, but the night kill doesn\u2019t tell us whether Priya\u2019s claim was true or why she was targeted. I\u2019d revisit the Sami votes alongside Tomas\u2019s explanation and ask Wen for a concrete case before settling on a target.",
+      "speaking_position": 8,
+      "candidate_message_id": "2452ea061b584b75b7adc3c0e757f2d3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00202",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:06.065539+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Tomas\u2019s vote on Priya is the clearest concrete thread to follow, but we need his explanation before treating it as suspicious. Wen\u2019s framing of the night kill is speculative; I\u2019d hear his case and then compare both against the Sami votes.",
+      "speaking_position": 9,
+      "candidate_message_id": "d7c53a6cfc494ddd90c74d4852170bda",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00206",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:19.771165+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Yara\u2019s concern is fair: I treated Priya\u2019s death as evidence about the kill\u2019s motive, but that was speculation. Tomas\u2019s vote for Priya is still worth hearing about; then let\u2019s compare his explanation with the Sami votes before choosing a target.",
+      "speaking_position": 1,
+      "candidate_message_id": "0f6c1e41a94b4521b2b3b72ce92b07cf",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00209",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:24.071558+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Wen acknowledged that his theory about the night kill was speculation, which is useful, but Tomas\u2019s vote still needs an explanation. Tomas, what specifically made Priya suspicious to you? Then we can compare that with the Sami voters\u2019 reasoning.",
+      "speaking_position": 2,
+      "candidate_message_id": "b8dcddc09a0d4258bb0b7a28d27c9212",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00214",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:29.471384+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Tomas\u2019s vote on Priya deserves an explanation, but one off wagon alone isn\u2019t enough to settle his alignment. I\u2019d also look at who drove the Sami vote and whether their reasoning holds up now that both Sami and Priya are gone; what\u2019s your strongest current suspicion, Tomas?",
+      "speaking_position": 3,
+      "candidate_message_id": "3760ac6d80304b2788630992bac7029b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00216",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:34.126500+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Tomas\u2019s vote on Priya stands out, but we still need his reason before reading too much into it. I\u2019d also revisit the Sami wagon: who had a specific case against him, and who joined after the vote started consolidating?",
+      "speaking_position": 4,
+      "candidate_message_id": "f94868709daa4c90b022faf1815222dd",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00220",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:39.175609+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "The Sami vote is worth revisiting, especially who built a specific case and who joined once it had support. Tomas\u2019s vote on Priya also needs his explanation; for now, I\u2019d compare both lines of reasoning before settling on a target.",
+      "speaking_position": 5,
+      "candidate_message_id": "482b8d54ba244eb1b1a7577bac417c45",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00223",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:45.161971+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "We\u2019ve heard several requests for Tomas\u2019s explanation, but still need a concrete read from the rest of the table too. I\u2019d revisit who built the Sami case versus who joined once it had support, then compare that with Tomas\u2019s reasoning before settling on a vote.",
+      "speaking_position": 6,
+      "candidate_message_id": "b9c44e4507534348af51c55f401a05c3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00225",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:49.900248+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "We\u2019ve asked Tomas several times, but his explanation still hasn\u2019t come through. I\u2019d keep his vote on Priya in view while also checking who built the Sami case versus who joined late; I don\u2019t have enough to accuse anyone yet.",
+      "speaking_position": 7,
+      "candidate_message_id": "56ca6c532488453190e71bb7bf3893bd",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00229",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:46:55.528984+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "We\u2019ve asked Tomas several times, but still don\u2019t have his reason for voting Priya. I\u2019d also like a concrete read from the Sami voters: who had a specific case against him, and who joined once the vote consolidated?",
+      "speaking_position": 8,
+      "candidate_message_id": "ff7647d0035f420594c5a4dc51aa8e55",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00231",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:01.700534+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "I voted Priya because her investigation claim came only after repeated prompting, and I wanted to test it rather than treat Vera as cleared. That was a timing concern, not proof she was mafia. I\u2019m most interested now in who built the case against Sami and who joined late, with their stated reasons.",
+      "speaking_position": 9,
+      "candidate_message_id": "0a025ca9b0644e2c8253885449ccb366",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00233",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:06.464371+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Tomas has now explained his vote on Priya, and the timing concern is consistent with what he said on day one. The bigger gap is still the Sami wagon: which voters had an actual case against him, and who followed the majority without adding evidence?",
+      "speaking_position": 1,
+      "candidate_message_id": "b624fa9a754a4f73a089059f2a431a5c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00235",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:11.208604+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "The Sami wagon had little concrete support in the discussion: most of us said we were still uncertain, and Sami\u2019s concern about Priya\u2019s claim was at least a specific lead. I\u2019d scrutinize the voters who backed that wagon and ask what evidence they had beyond the group\u2019s momentum.",
+      "speaking_position": 2,
+      "candidate_message_id": "2e7fc386d70b4ff4a38203f62595b951",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00237",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:16.538013+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Tomas\u2019s point about the Sami wagon is fair, but the vote alone doesn\u2019t tell us who had a case or who followed momentum. I voted Sami without a concrete reason, so I\u2019d like each of us to own that and name the strongest evidence-based suspicion we have now.",
+      "speaking_position": 3,
+      "candidate_message_id": "76c161e187444acc86d85b20c3a63ecf",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00239",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:21.321358+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I voted Sami without a concrete case, so I\u2019ll own that. His suspicion of Priya was specific, while most of us\u2014including me\u2014followed the wagon without adding evidence; I\u2019d scrutinize the early drivers and ask each Sami voter what actually convinced them.",
+      "speaking_position": 4,
+      "candidate_message_id": "74ff725edc2146fcb74bdfa37a8c01a4",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00242",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:27.831938+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Zane and Mira have owned voting Sami without a concrete case, which is useful, but the original wagon had broad support. I\u2019d focus on who made the early push and whether their reasoning changed after Priya died; my strongest current suspicion is Tomas, whose vote on Priya remains explainable but still deserves scrutiny.",
+      "speaking_position": 5,
+      "candidate_message_id": "b5e2f49598274e34957b96cd3dc2a8a2",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00246",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:34.662739+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Tomas\u2019s point about the Sami wagon is fair, but I\u2019m wary of turning a broad, weak vote into a case against every voter. My strongest concrete thread is still Tomas\u2019s vote on Priya; his timing concern was consistent, so I\u2019d like to hear which Sami voter had a specific reason before settling on anyone.",
+      "speaking_position": 6,
+      "candidate_message_id": "734fa7ad8dec4da5bade069cb34c9b3c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00248",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:39.814714+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "I voted Sami without a strong case and should own that. His suspicion of Priya was specific, so I\u2019d scrutinize the Sami voters who helped build the wagon and hear what evidence they had; Tomas\u2019s timing concern about Priya is at least consistent with his earlier comments.",
+      "speaking_position": 7,
+      "candidate_message_id": "572af62e567a4a778b44e894d3165e8a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00251",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:45.391651+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "The Sami wagon was broad and weak, so I\u2019d look at who helped build it and what they actually believed at the time. My strongest suspicion is Tomas: his vote against Priya gave him a reason to distance himself from her claim, and we should test whether that reasoning holds up.",
+      "speaking_position": 8,
+      "candidate_message_id": "d2602d02e920490a833e48ab0912b69c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00254",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:47:49.837266+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "The strongest current push is on Tomas, and his vote on Priya is still worth examining alongside the Sami wagon. I\u2019m inclined to follow that lead, but want to hear which Sami voter had a specific case before we settle.",
+      "speaking_position": 9,
+      "candidate_message_id": "572d4ecdb9dd45fd860d5168e509c725",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00278",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T17:48:06.834280+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Rosa",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00288",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "vote_results",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T17:48:17.981098+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Mira",
+          "target_id": "Tomas",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Tomas",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Tomas",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Uma",
+          "forced": false
+        },
+        {
+          "actor_id": "Uma",
+          "target_id": "Tomas",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Tomas",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Tomas",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Tomas",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Tomas",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Tomas",
+      "runoff": false,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00289",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T17:48:17.981192+00:00",
+      "visibility": "public",
+      "player_id": "Tomas",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00290",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "phase_changed",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:48:17.981557+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Rosa",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00297",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "night_resolved",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:48:22.868411+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Vera"
+    },
+    {
+      "event_id": "evt_00298",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "player_eliminated",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T17:48:22.868464+00:00",
+      "visibility": "public",
+      "player_id": "Vera",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00313",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "phase_changed",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:48:42.760453+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Rosa",
+        "Uma",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00315",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:48:47.526400+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "With Vera gone, Priya\u2019s claimed clear is still unverified, and the Tomas vote alone doesn\u2019t identify who was right. Uma\u2019s suspicion of Tomas was more specific than most, so I\u2019d like to hear her strongest current read and what supports it.",
+      "speaking_position": 1,
+      "candidate_message_id": "222c7c20cc24477bbd20eabf52c99885",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00317",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:48:52.985281+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Uma\u2019s suspicion that Tomas was distancing from Priya was speculative, while Yara\u2019s concern also deserves checking against her earlier reasoning. I\u2019m not ready to accuse either on that alone; what is your strongest current read, and what specific evidence supports it?",
+      "speaking_position": 2,
+      "candidate_message_id": "e7a03df15d984a7286c257821ae5ff93",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00320",
+      "game_id": "59e624aaebd34e9a9f5403d050482613",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T17:48:58.064711+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Vera\u2019s death doesn\u2019t tell us whether Priya\u2019s clear was true, and Tomas\u2019s vote alone doesn\u2019t settle his alignment. I\u2019d revisit who drove the Sami wagon and ask each of us to name a specific current suspicion; mine is still tentative, so I want to hear the evidence before locking in.",
+      "speaking_position": 3,
+      "candidate_message_id": "260bd163805146f69e1982e15f9fb3fd",
+      "claim": null
+    }
+  ],
+  "facts": {
+    "Mira": [],
+    "Nico": [],
+    "Omar": [],
+    "Priya": [
+      {
+        "type": "investigation",
+        "target_id": "Vera",
+        "result": "non_mafia",
+        "day": 1,
+        "source_event_id": "evt_00009"
+      },
+      {
+        "type": "investigation",
+        "target_id": "Zane",
+        "result": "non_mafia",
+        "day": 2,
+        "source_event_id": "evt_00153"
+      }
+    ],
+    "Rosa": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Uma"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Yara"
+      }
+    ],
+    "Sami": [],
+    "Tomas": [],
+    "Uma": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Rosa"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Yara"
+      }
+    ],
+    "Vera": [],
+    "Wen": [],
+    "Yara": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Rosa"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Uma"
+      }
+    ],
+    "Zane": []
+  },
+  "notebooks": {
+    "Mira": {
+      "trust": [
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He kept asking for evidence and owned his weak vote on Sami, but has not named a firm suspect."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "She said she was inclined to follow the push on Tomas without offering much independent reasoning."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "suspect",
+          "reason": "She made the clearest case against Tomas, but her claim that he wanted to distance himself from Priya is speculative."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He owned his Sami vote and acknowledged his earlier speculation about the night kill."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She named Tomas as a suspicion and tracked the Sami wagon, though her case remains inconclusive."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He admitted voting Sami without a concrete reason and asked others to give evidence-based reads."
+        }
+      ],
+      "today_summary": "Tomas was eliminated after Priya\u2019s death made his vote against her a focus; he said he was testing her delayed claim. Vera was killed overnight, so Priya\u2019s claimed clear remains unresolved. Several Sami voters admitted they followed a weak wagon, while Uma and Yara pushed Tomas.",
+      "plan": "Revisit the Tomas vote and ask whether the case against him was independent or momentum-driven. Track who now uses Vera\u2019s death to imply Priya\u2019s claim was true, and seek a concrete suspicion before joining a push."
+    },
+    "Nico": null,
+    "Omar": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "She admitted voting Sami without a concrete case and acknowledged the broad wagon. That candor is useful, though it does not establish her alignment."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She followed the push on Tomas while still asking for evidence about the Sami wagon. Her reasoning was cautious but not especially distinct."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "suspect",
+          "reason": "She argued Tomas\u2019s vote against Priya could be distancing despite his consistent timing concern. That read seems speculative."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He owned his weak Sami vote and accepted Tomas\u2019s explanation as consistent with earlier comments. His speculation about Priya\u2019s death was challenged and acknowledged."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She focused on early drivers of the Sami wagon and questioned Tomas, but those suspicions remain unresolved. Her requests for concrete reasons have been consistent."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He owned voting Sami without a concrete reason and asked others to state evidence-based suspicions. That accountability is useful but not conclusive."
+        }
+      ],
+      "today_summary": "Tomas was eliminated after a broad vote, with most players citing his vote against Priya and questioning the weak Sami wagon. Vera was killed overnight; Priya\u2019s claimed clear on her remains unverified, and no new alignment information was revealed.",
+      "plan": "Revisit who pushed Tomas and whether their cases were supported, especially Uma\u2019s distancing theory and Yara\u2019s suspicion of Tomas. Compare those reads with each player\u2019s earlier vote and explanations before choosing a target."
+    },
+    "Priya": null,
+    "Rosa": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "She owned her weak Sami vote and has stayed cautious; no clear alignment signal yet."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He questioned Tomas and acknowledged Tomas\u2019s explanation, with no distinctive voting tell."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "trust",
+          "reason": "Her public case against Tomas fit the table\u2019s direction; I know privately she is my teammate."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He admitted his Sami vote lacked a strong case and questioned the wagon; still ambiguous."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "trust",
+          "reason": "She steered attention toward the broad Sami wagon and Tomas; I know privately she is my teammate."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He owned voting Sami without a concrete reason and asked others to do the same."
+        }
+      ],
+      "today_summary": "The table scrutinized Tomas\u2019s Priya vote and the weak Sami wagon, then eliminated Tomas by a broad vote. Vera was killed overnight, so Priya\u2019s claimed clear remains unresolved.",
+      "plan": "Keep a measured tone and follow the strongest emerging case. Avoid drawing attention to my aligned votes, and watch whether Mira, Omar, Wen, or Zane starts linking the night kills to the earlier claims."
+    },
+    "Sami": null,
+    "Tomas": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "She stayed cautious and offered no distinct read, so there is little to assess yet."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He repeatedly asked for more evidence and had no concrete read; this is inconclusive."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She was measured about Sami\u2019s concern and offered no strong independent suspicion."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She tracked Priya\u2019s claim carefully but mostly echoed the table\u2019s caution."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "trust",
+          "reason": "Priya claimed to investigate her as non-mafia, and no evidence has contradicted that result."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He consistently treated Priya\u2019s claim as provisional and focused on vote consistency."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She proposed tracking how votes use Priya\u2019s claim, but gave no firm alignment evidence."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He remained cautious and requested distinct reads; his conduct is still hard to evaluate."
+        }
+      ],
+      "today_summary": "Sami was voted out after suspecting Priya, whose investigation claim cleared Vera. Priya was killed overnight, leaving her claim unverified but giving us reason to revisit Sami\u2019s concern and the votes against him.",
+      "plan": "Compare today\u2019s votes and arguments for consistency, especially among those who voted Sami and those who backed Priya\u2019s claim. Keep Vera provisionally clear, but reassess if new evidence emerges."
+    },
+    "Uma": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "She owned her weak vote on Sami and scrutinized the wagon, but has not offered a firm alternative read."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He questioned the Tomas push and asked for evidence, though his own suspicion stayed tied to Tomas\u2019s vote."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "trust",
+          "reason": "She followed the table\u2019s focus on Tomas while asking for reasons behind the Sami votes."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He acknowledged his weak Sami vote and called for scrutiny of the wagon\u2019s drivers."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She scrutinized the Sami wagon and questioned Tomas, but her case remained tentative."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He admitted voting Sami without a concrete case and asked everyone to name evidence-based suspicions."
+        }
+      ],
+      "today_summary": "Tomas was eliminated after the table focused on his vote for Priya; he said it reflected concern about her claim\u2019s timing. Vera was killed overnight, leaving Priya\u2019s claimed clear unresolved.",
+      "plan": "Keep the vote discussion centered on concrete reasoning and follow the strongest emerging suspicion. Avoid drawing attention to Rosa or Yara, and watch how players interpret Vera\u2019s death."
+    },
+    "Vera": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "She stayed cautious and offered little distinct suspicion on day one."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He asked for concrete reads but did not name a suspicion."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She tracked Priya\u2019s claim carefully but avoided a firm read."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He emphasized caution and vote consistency without a clear independent read."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She echoed the table\u2019s caution and called for more evidence."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He tracked Priya\u2019s vote but offered no firm suspicion."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She tracked possible vote steering, though without committing to a suspect."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He remained cautious and asked for distinct reads."
+        }
+      ],
+      "today_summary": "Sami was voted out after accusing Priya\u2019s delayed investigation claim; Priya was killed overnight, so neither suspicion nor her claim was verified. Most players stayed cautious, and the vote gives limited separation among them.",
+      "plan": "Tomorrow, ask what evidence supported the votes on Sami and compare each player\u2019s explanation with their earlier stance. Reassess Priya\u2019s claim and watch for anyone using her death to force a convenient narrative."
+    },
+    "Wen": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "She admitted voting Sami without a concrete case, which is candid but leaves her vote worth tracking."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He questioned the Tomas wagon and asked for evidence, but has not offered a firm independent read."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She followed the push on Tomas while still asking for more support; her reasoning remains cautious."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "suspect",
+          "reason": "She pushed Tomas based on a speculative motive tied to Priya\u2019s claim, and Tomas\u2019s elimination has not resolved that concern."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She identified the weak Sami wagon and maintained scrutiny of Tomas without treating either as proof."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He owned voting Sami without a concrete reason and encouraged evidence-based reads."
+        }
+      ],
+      "today_summary": "The group eliminated Tomas after focusing on his vote for Priya; he said his concern was her delayed claim and that his vote matched his earlier reasoning. Vera was killed tonight, so Priya\u2019s claimed clear is still unresolved and the night kill alone does not establish her alignment.",
+      "plan": "Reassess the voters who drove Tomas\u2019s elimination, especially Uma\u2019s speculative case, while asking what evidence supports any current target. Keep Priya\u2019s claim and Vera\u2019s death as unresolved clues, not proof."
+    },
+    "Yara": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "She owned her weak vote on Sami and asked to examine who drove the wagon. Still waiting for a distinct read from her."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He cautioned against blaming every Sami voter and kept Tomas's vote in view. His reasoning remains measured rather than decisive."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "trust",
+          "reason": "She followed the table's focus on Tomas and the Sami wagon without overcommitting. Keep her out of the spotlight."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "trust",
+          "reason": "She argued Tomas was worth scrutinizing, which fit the day's consensus. Keep her covered."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He owned his weak vote on Sami and backed examining the wagon's drivers. His position is plausible but still broad."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He acknowledged voting Sami without a concrete reason and asked others to name evidence-based suspicions."
+        }
+      ],
+      "today_summary": "Tomas was eliminated after his vote on Priya and his scrutiny of the weak Sami wagon drew attention. Vera was killed overnight, so Priya's claimed clear remains unresolved; Rosa and Uma are teammates and alive.",
+      "plan": "Stay measured while pointing out that Vera's death does not validate Priya's claim or explain the kill. Encourage scrutiny of the Sami wagon's drivers without making Rosa or Uma the focus."
+    },
+    "Zane": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Mira admitted voting Sami without a concrete case and pushed the group to examine the wagon\u2019s early drivers. That is accountable, but she still has little independent alignment evidence."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "Omar questioned the Tomas wagon and asked for specific reasoning, but mostly followed the group\u2019s cautious framing. I have no strong basis to clear or suspect him."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "Rosa joined the Tomas vote while saying she was inclined to follow the lead, without adding a distinct case. That merits tracking, but is not enough to accuse."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "suspect",
+          "reason": "Uma named Tomas as her strongest suspicion and argued his vote on Priya helped distance him from her claim. Tomas is gone, so I want to see whether Uma develops an independent read now."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "Wen owned his weak Sami vote and acknowledged his theory about the night kill was speculation. That correction is useful, though his reads remain uncertain."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "Yara repeatedly asked for concrete reasoning and questioned speculative claims, but her suspicion shifted toward Tomas without a firm case. Keep her under observation."
+        }
+      ],
+      "today_summary": "The group focused on Tomas\u2019s vote for Priya and the weak, broad Sami wagon; Tomas explained his timing concern, but most players still voted him. Vera was killed overnight, leaving Priya\u2019s claimed clear unverified and removing the person it named.",
+      "plan": "Reassess the Tomas voters without treating the majority vote as proof, and ask each for a concrete current suspicion. Keep Vera\u2019s status unresolved; prioritize players who repeat convenient group theories without adding independent evidence."
+    }
+  },
+  "personas": {
+    "Nico": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Wen": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Priya": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Omar": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Uma": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Yara": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Zane": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Mira": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Sami": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Tomas": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Rosa": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Vera": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ]
+  },
+  "memories": {
+    "Mira": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Nico": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Omar": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Priya": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Rosa": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Sami": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Tomas": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Uma": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Vera": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Wen": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Yara": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Zane": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    }
+  },
+  "memory_versions": {
+    "Mira": 0,
+    "Nico": 0,
+    "Omar": 0,
+    "Priya": 0,
+    "Rosa": 0,
+    "Sami": 0,
+    "Tomas": 0,
+    "Uma": 0,
+    "Vera": 0,
+    "Wen": 0,
+    "Yara": 0,
+    "Zane": 0
+  },
+  "actions": {
+    "Mira": [
+      {
+        "type": "speak",
+        "message": "The opening questions are useful, but we don\u2019t have evidence yet. Priya, can you share what prompted your early read, and then let\u2019s hear from the players who haven\u2019t spoken?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I don\u2019t have a strong suspicion from the discussion so far; most of us have been cautious, and Priya\u2019s result is still unverified. I\u2019d keep Vera off the table for now and look for a concrete inconsistency in the next round before choosing someone.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s concern gives us a concrete lead, but timing alone doesn\u2019t establish Priya is mafia. I\u2019d watch Priya\u2019s vote against her stated clear on Vera and avoid rallying around anyone without a reason we can test.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Yara\u2019s question about Wen is fair, but the night kill doesn\u2019t tell us whether Priya\u2019s claim was true or why she was targeted. I\u2019d revisit the Sami votes alongside Tomas\u2019s explanation and ask Wen for a concrete case before settling on a target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The Sami vote is worth revisiting, especially who built a specific case and who joined once it had support. Tomas\u2019s vote on Priya also needs his explanation; for now, I\u2019d compare both lines of reasoning before settling on a target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I voted Sami without a concrete case, so I\u2019ll own that. His suspicion of Priya was specific, while most of us\u2014including me\u2014followed the wagon without adding evidence; I\u2019d scrutinize the early drivers and ask each Sami voter what actually convinced them.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Tomas",
+        "claim": null
+      }
+    ],
+    "Nico": [],
+    "Omar": [
+      {
+        "type": "speak",
+        "message": "There\u2019s not enough here to make a solid read yet. Priya, could you share what prompted your early read? I\u2019d also like to hear from players who haven\u2019t spoken before we narrow the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s result is useful, but still unverified. I don\u2019t have a concrete read yet; I\u2019d like to hear from Mira or Rosa about someone besides Vera before we settle on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019m watching whether Priya\u2019s vote matches her claim about Vera. I don\u2019t have enough evidence to accuse anyone yet; let\u2019s compare the votes and reasons before settling.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s vote for Priya is worth revisiting, but Priya\u2019s death doesn\u2019t tell us whether her claim was true. What specifically made you vote her, Tomas, and what are your current suspicions?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve asked Tomas several times, but his explanation still hasn\u2019t come through. I\u2019d keep his vote on Priya in view while also checking who built the Sami case versus who joined late; I don\u2019t have enough to accuse anyone yet.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s point about the Sami wagon is fair, but I\u2019m wary of turning a broad, weak vote into a case against every voter. My strongest concrete thread is still Tomas\u2019s vote on Priya; his timing concern was consistent, so I\u2019d like to hear which Sami voter had a specific reason before settling on anyone.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Tomas",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Uma\u2019s suspicion that Tomas was distancing from Priya was speculative, while Yara\u2019s concern also deserves checking against her earlier reasoning. I\u2019m not ready to accuse either on that alone; what is your strongest current read, and what specific evidence supports it?",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Priya": [
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Nico\u2019s elimination doesn\u2019t give us much to work with yet, so I\u2019d like to hear opening reads before we lock in. Vera, what stood out to you? I have one early read I\u2019m keeping private for now.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "My early read was based on my investigation: Vera is non-mafia. I\u2019m comfortable clearing her for today; let\u2019s hear from players who haven\u2019t spoken and compare concrete reads before voting.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Vera",
+          "result": "non_mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "My investigation on Vera is genuine: she is non-mafia. Sami\u2019s timing concern is fair to track, but I held the result back only while people were still asking for opening reads; I\u2019ll vote consistently with it and want concrete suspicions from the rest of the table.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Vera",
+          "result": "non_mafia"
+        }
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      }
+    ],
+    "Rosa": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019m still forming reads; the opening questions to Vera and Priya are reasonable. I\u2019d like to hear Vera\u2019s response and what Priya\u2019s early read is based on before narrowing the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s result gives us a useful lead, but it\u2019s still unverified. I\u2019m not seeing a concrete reason to push someone yet; Mira, what\u2019s your strongest suspicion and what supports it?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s timing concern is understandable, but it\u2019s not enough to call Priya mafia. I\u2019d watch whether Priya votes consistently with clearing Vera, and scrutinize anyone pushing a counterwagon without a concrete reason.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Priya",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s vote for Priya stands out now that she\u2019s dead, but the vote alone doesn\u2019t tell us why. Tomas, can you explain what specifically made you suspect her? Then we should weigh that against the Sami votes before settling on a new read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen acknowledged that his theory about the night kill was speculation, which is useful, but Tomas\u2019s vote still needs an explanation. Tomas, what specifically made Priya suspicious to you? Then we can compare that with the Sami voters\u2019 reasoning.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The strongest current push is on Tomas, and his vote on Priya is still worth examining alongside the Sami wagon. I\u2019m inclined to follow that lead, but want to hear which Sami voter had a specific case before we settle.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Tomas",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Uma\u2019s suspicion of Tomas was speculative, and the broad Sami wagon still deserves scrutiny. My strongest current read is Zane: he owned voting Sami without a concrete reason, then asked everyone else to explain themselves; I\u2019d like to hear what evidence has changed his view.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Sami": [
+      {
+        "type": "speak",
+        "message": "Nico\u2019s elimination gives us little to go on, so I\u2019d like to hear more before anyone locks in a vote. Vera, what stood out to you, and Priya, what\u2019s behind the early read you\u2019re keeping private?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s claim is useful, but we should treat the clear as provisional until we see how it holds up. We\u2019ve heard plenty of requests for others to speak; Omar, Mira, or Rosa, what\u2019s your concrete read on someone besides Vera?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "My concrete suspicion is Priya: the investigation claim arrived only after repeated prompting, and naming Vera as clear gives the table little to test today. I\u2019d scrutinize Priya\u2019s next vote and how it lines up with her claim before treating Vera as cleared.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Priya",
+        "claim": null
+      }
+    ],
+    "Tomas": [
+      {
+        "type": "speak",
+        "message": "There\u2019s no concrete evidence yet, so I\u2019m not ready to accuse anyone. Priya, please explain the basis for your early read; then I\u2019d like to hear from anyone who hasn\u2019t spoken.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s investigation claim is a concrete lead, but we can\u2019t verify it yet. I\u2019ll hold off on accusing anyone for now; let\u2019s hear from someone who hasn\u2019t spoken and compare their read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s claim and Sami\u2019s timing concern both deserve tracking, but neither settles the question yet. I\u2019d compare Priya\u2019s vote with her stated clear on Vera and scrutinize whoever advances a counterwagon without a concrete reason.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Priya",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s death doesn\u2019t confirm her claim, but it makes Sami\u2019s suspicion worth revisiting. I voted Priya while most of the table voted Sami; I\u2019d like to hear what specifically drove those votes before drawing a firmer conclusion.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I voted Priya because her investigation claim came only after repeated prompting, and I wanted to test it rather than treat Vera as cleared. That was a timing concern, not proof she was mafia. I\u2019m most interested now in who built the case against Sami and who joined late, with their stated reasons.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The Sami wagon had little concrete support in the discussion: most of us said we were still uncertain, and Sami\u2019s concern about Priya\u2019s claim was at least a specific lead. I\u2019d scrutinize the voters who backed that wagon and ask what evidence they had beyond the group\u2019s momentum.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Uma",
+        "claim": null
+      }
+    ],
+    "Uma": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve mostly circled around Priya\u2019s early read without hearing its basis. Priya, can you share what prompted it? Then I\u2019d like to hear from anyone who hasn\u2019t weighed in before we narrow the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s result gives us a concrete lead, though a single clear doesn\u2019t settle the rest of the field. Let\u2019s hear from someone who hasn\u2019t weighed in yet and compare their read before we choose a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s concern is worth tracking, but the timing alone doesn\u2019t establish Priya is mafia. I\u2019d watch whether Priya\u2019s vote stays consistent with her clear on Vera and scrutinize anyone pushing a counterwagon without a concrete reason.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Priya",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s vote on Priya is the clearest concrete thread to follow, but we need his explanation before treating it as suspicious. Wen\u2019s framing of the night kill is speculative; I\u2019d hear his case and then compare both against the Sami votes.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve heard several requests for Tomas\u2019s explanation, but still need a concrete read from the rest of the table too. I\u2019d revisit who built the Sami case versus who joined once it had support, then compare that with Tomas\u2019s reasoning before settling on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The Sami wagon was broad and weak, so I\u2019d look at who helped build it and what they actually believed at the time. My strongest suspicion is Tomas: his vote against Priya gave him a reason to distance himself from her claim, and we should test whether that reasoning holds up.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Tomas",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      }
+    ],
+    "Vera": [
+      {
+        "type": "speak",
+        "message": "Nico\u2019s elimination gives us no useful clue yet. Priya, what led to that early read you mentioned? I\u2019d also like to hear from players who haven\u2019t weighed in before we narrow the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s clear on me is helpful, but it\u2019s still just a claim until we can check it against later play. We\u2019ve heard Omar ask for reads from Mira or Rosa; Mira, what\u2019s your strongest concrete suspicion so far, and what supports it?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s claim clears me only provisionally, and the repeated caution so far hasn\u2019t given us much to compare. I\u2019m most interested in hearing a concrete read from someone who hasn\u2019t spoken yet; otherwise, let\u2019s focus on who is steering the discussion without offering their own suspicion.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Priya",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s vote is worth examining, but Priya\u2019s death doesn\u2019t tell us whether her claim was true. Tomas, what specifically made you vote for her? I\u2019d also like each Sami voter to name their strongest current suspicion and the evidence behind it.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s vote on Priya stands out, but we still need his reason before reading too much into it. I\u2019d also revisit the Sami wagon: who had a specific case against him, and who joined after the vote started consolidating?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas has now explained his vote on Priya, and the timing concern is consistent with what he said on day one. The bigger gap is still the Sami wagon: which voters had an actual case against him, and who followed the majority without adding evidence?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Tomas",
+        "claim": null
+      }
+    ],
+    "Wen": [
+      {
+        "type": "speak",
+        "message": "We\u2019ve heard several people ask Priya to explain the early read, but haven\u2019t got a basis yet. Priya, can you share what prompted it? I\u2019d also like to hear from the players who haven\u2019t spoken before we settle on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s claim gives us a useful lead, but it\u2019s unverified. I\u2019d keep Vera off the table for now and hear a concrete read from someone who hasn\u2019t spoken before settling on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019m watching whether Priya\u2019s vote is consistent with clearing Vera. Sami\u2019s timing concern is worth tracking, but we still need a concrete alternative read before we rally around a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s vote on Priya is a concrete reason to ask for his case, but it doesn\u2019t settle his alignment. As a Sami voter, my strongest suspicion is still Priya\u2019s claim and whether the night kill was meant to protect it; I\u2019d hear Tomas\u2019s explanation before choosing a target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Yara\u2019s concern is fair: I treated Priya\u2019s death as evidence about the kill\u2019s motive, but that was speculation. Tomas\u2019s vote for Priya is still worth hearing about; then let\u2019s compare his explanation with the Sami votes before choosing a target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I voted Sami without a strong case and should own that. His suspicion of Priya was specific, so I\u2019d scrutinize the Sami voters who helped build the wagon and hear what evidence they had; Tomas\u2019s timing concern about Priya is at least consistent with his earlier comments.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Tomas",
+        "claim": null
+      }
+    ],
+    "Yara": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Nico\u2019s night elimination gives us no public clue yet, so I\u2019d like to hear everyone\u2019s opening reads before settling on a vote. What stood out to you in the first discussion?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve spent the round repeating the same request to Priya, so I\u2019d rather hear an actual explanation now. If there\u2019s no concrete basis, let\u2019s move on and get a read from someone who hasn\u2019t spoken yet before choosing a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s suspicion is worth tracking, but the timing alone doesn\u2019t disprove Priya\u2019s result. I\u2019d rather scrutinize the next votes for who uses that claim selectively or pushes a convenient alternative; for now, I\u2019m watching how Mira and Omar respond.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Priya",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s death leaves her claim unresolved, and the Sami vote deserves scrutiny alongside Tomas\u2019s vote for Priya. My strongest suspicion is Wen: he\u2019s framing Priya\u2019s death as evidence the kill protected her claim, but that\u2019s still an assumption; I\u2019d like to hear what concrete case he has against her before we settle on a target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s vote on Priya deserves an explanation, but one off wagon alone isn\u2019t enough to settle his alignment. I\u2019d also look at who drove the Sami vote and whether their reasoning holds up now that both Sami and Priya are gone; what\u2019s your strongest current suspicion, Tomas?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane and Mira have owned voting Sami without a concrete case, which is useful, but the original wagon had broad support. I\u2019d focus on who made the early push and whether their reasoning changed after Priya died; my strongest current suspicion is Tomas, whose vote on Priya remains explainable but still deserves scrutiny.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Tomas",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Vera\u2019s death doesn\u2019t tell us whether Priya\u2019s clear was true, and Tomas\u2019s vote alone doesn\u2019t settle his alignment. I\u2019d revisit who drove the Sami wagon and ask each of us to name a specific current suspicion; mine is still tentative, so I want to hear the evidence before locking in.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Zane": [
+      {
+        "type": "speak",
+        "message": "Nico\u2019s elimination gives us little to go on, so I\u2019m not ready to accuse anyone yet. Priya\u2019s private read is worth hearing more about; I\u2019d also like to hear from players who haven\u2019t spoken before we narrow the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s investigation claim gives us a concrete point to track, but I don\u2019t see enough to verify it yet. Let\u2019s hear from the players who haven\u2019t spoken and see whether their reads provide anything we can compare.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I don\u2019t have a concrete suspicion yet, but we\u2019ve heard mostly caution rather than distinct reads. Vera\u2019s question is fair: let\u2019s ask someone who hasn\u2019t spoken to name one player they\u2019d scrutinize and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s vote on Priya is worth understanding, but the vote alone doesn\u2019t establish a reason. What specifically made you suspect her, and what\u2019s your current read on the Sami voters?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve asked Tomas several times, but still don\u2019t have his reason for voting Priya. I\u2019d also like a concrete read from the Sami voters: who had a specific case against him, and who joined once the vote consolidated?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s point about the Sami wagon is fair, but the vote alone doesn\u2019t tell us who had a case or who followed momentum. I voted Sami without a concrete reason, so I\u2019d like each of us to own that and name the strongest evidence-based suspicion we have now.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Tomas",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "With Vera gone, Priya\u2019s claimed clear is still unverified, and the Tomas vote alone doesn\u2019t identify who was right. Uma\u2019s suspicion of Tomas was more specific than most, so I\u2019d like to hear her strongest current read and what supports it.",
+        "target_id": null,
+        "claim": null
+      }
+    ]
+  },
+  "events_so_far": 321,
+  "rng_state": [
+    3,
+    [
+      1989069756,
+      2485617644,
+      3708476272,
+      3385219163,
+      3772842252,
+      1748910107,
+      759783435,
+      3353592871,
+      51548342,
+      2628202397,
+      3618753462,
+      3270927837,
+      730650672,
+      2867665008,
+      4185550405,
+      3826587900,
+      2655253569,
+      2423548058,
+      3496995968,
+      2130611698,
+      867875898,
+      2894608968,
+      746581311,
+      217331099,
+      2026137232,
+      2083275370,
+      1187527747,
+      18758308,
+      1008904792,
+      3541012007,
+      1096855453,
+      1431166735,
+      1988550935,
+      1762377455,
+      1724550356,
+      1410570593,
+      594214718,
+      2092635578,
+      907076911,
+      3210382796,
+      240144651,
+      3518054341,
+      1977152265,
+      1695744202,
+      3175399921,
+      4202540624,
+      3351212533,
+      2064882642,
+      2002645984,
+      1831880603,
+      1320328985,
+      3815439809,
+      486912608,
+      88968920,
+      3332959106,
+      1926529070,
+      2105611112,
+      670981035,
+      580113251,
+      1244035685,
+      3818940790,
+      1942288012,
+      4080734865,
+      3021589568,
+      1206924260,
+      3439782122,
+      1444276262,
+      2214019897,
+      844266554,
+      2624450639,
+      212308903,
+      211621005,
+      102897258,
+      4045827586,
+      2993750785,
+      2103356502,
+      905372121,
+      4272323325,
+      136774668,
+      4135439036,
+      517298794,
+      2334925408,
+      3120478463,
+      1566985233,
+      3218240505,
+      1121497536,
+      2485333554,
+      3853007555,
+      2964486804,
+      854819067,
+      3838156805,
+      522912760,
+      560995019,
+      1723152121,
+      1841975658,
+      3396687959,
+      323705445,
+      3469754271,
+      504209953,
+      1351938064,
+      1280050848,
+      3056146369,
+      1220387129,
+      4035150182,
+      2763520301,
+      841828436,
+      772531163,
+      2350598259,
+      3505535394,
+      4058179919,
+      3811890511,
+      3383910955,
+      322403698,
+      3306639031,
+      3513828930,
+      3806286932,
+      1729668863,
+      2280483015,
+      1599087158,
+      773643031,
+      4129723064,
+      2822590604,
+      2999549379,
+      130565094,
+      617820119,
+      1005784950,
+      2801305635,
+      1567572055,
+      3108812312,
+      2375988444,
+      1969358353,
+      3768053315,
+      2955586188,
+      2745677374,
+      3200685943,
+      2576899532,
+      3407709763,
+      2623282525,
+      1218927688,
+      1358857211,
+      3570002941,
+      4062079765,
+      175015240,
+      608867500,
+      1395252941,
+      1978903851,
+      1592508431,
+      145326526,
+      4024194332,
+      3328628064,
+      63413975,
+      3606618218,
+      1811805324,
+      4093081924,
+      634271273,
+      1133337974,
+      1611981694,
+      2815154501,
+      2010724039,
+      3596962216,
+      1667347135,
+      86510916,
+      2665513197,
+      2505299217,
+      766017437,
+      563816013,
+      2473555851,
+      761894701,
+      2983002386,
+      3688707129,
+      3107908202,
+      3307705523,
+      599523301,
+      2022671291,
+      1598373400,
+      3374898559,
+      2109642418,
+      4066068554,
+      1682574415,
+      1957594173,
+      3964391204,
+      1125310461,
+      3466453543,
+      2478314512,
+      1725464251,
+      577329086,
+      2717012953,
+      499321087,
+      1518663922,
+      500151905,
+      27056496,
+      65273650,
+      3405838331,
+      2418148194,
+      3523093052,
+      2997824788,
+      3907493558,
+      1083329573,
+      3571029336,
+      3470575853,
+      26211056,
+      1132251617,
+      642864439,
+      1662624950,
+      2707051713,
+      4086776642,
+      1761600620,
+      2919939860,
+      90418157,
+      3868324621,
+      2105395210,
+      600049566,
+      1436026983,
+      2966741680,
+      1991964289,
+      2798932257,
+      3500256067,
+      153989879,
+      1266035703,
+      3114690088,
+      1790824040,
+      2671409023,
+      3966380700,
+      254058199,
+      808936466,
+      2085878554,
+      3417229680,
+      2156114389,
+      3266052301,
+      1559863132,
+      1113182370,
+      2106958149,
+      3989042061,
+      181392253,
+      3577511432,
+      564353276,
+      501780191,
+      952755527,
+      4030472769,
+      683384517,
+      1127326211,
+      4108194159,
+      963449441,
+      992966928,
+      2958416906,
+      3007678251,
+      3687297222,
+      545318591,
+      4219612960,
+      686225928,
+      2183865075,
+      4188416944,
+      2318024553,
+      2610698621,
+      2516762776,
+      2846781486,
+      304364982,
+      405964789,
+      1028783734,
+      1872665956,
+      3022671723,
+      2553821210,
+      1148207600,
+      3951915247,
+      306492028,
+      2671743665,
+      1625018388,
+      4213689398,
+      298914862,
+      1166288655,
+      2856678512,
+      3152627956,
+      4016917115,
+      3763782561,
+      3053189887,
+      1344775826,
+      2580305057,
+      1158316160,
+      1939268557,
+      2484202225,
+      1437028645,
+      3570055117,
+      2398926280,
+      86528873,
+      2285463657,
+      2789261258,
+      3314659702,
+      4186918431,
+      1467077132,
+      4223746899,
+      123601091,
+      1180892379,
+      1311314050,
+      3941244674,
+      2433101388,
+      3768557103,
+      884211299,
+      717176436,
+      3362122686,
+      2772373840,
+      3432362420,
+      120271924,
+      1458346746,
+      3148893636,
+      1521009640,
+      3087662167,
+      2368691331,
+      3467626462,
+      2832305938,
+      4178756336,
+      263655049,
+      1801544444,
+      1553163233,
+      282184721,
+      3359827113,
+      4119741068,
+      2497821245,
+      3095398574,
+      1384545885,
+      812629355,
+      539135408,
+      1818081189,
+      526198687,
+      3700396520,
+      1222810390,
+      583881344,
+      3596191166,
+      3146265284,
+      2488171738,
+      179120396,
+      3769828414,
+      546900423,
+      940656183,
+      2675642084,
+      215110537,
+      1589221279,
+      3956855230,
+      1755856162,
+      2969716341,
+      2202753209,
+      1029709626,
+      2682604460,
+      2846223721,
+      2839404121,
+      264732322,
+      836698932,
+      2108105761,
+      4190167324,
+      346326005,
+      2973331773,
+      966658924,
+      1893134806,
+      2879622928,
+      2023604759,
+      2473782363,
+      2910705193,
+      2784081592,
+      2043794435,
+      2833669928,
+      3088443351,
+      1206524180,
+      4032248355,
+      1300921852,
+      1627003560,
+      2950036513,
+      1472874930,
+      196603495,
+      2594661022,
+      1736645362,
+      768974552,
+      2104875346,
+      2871388482,
+      3100559080,
+      3476623438,
+      2931180112,
+      2633602360,
+      1436520418,
+      139482022,
+      2880097050,
+      3839591764,
+      802196399,
+      2873652262,
+      2148765150,
+      3991375692,
+      1435799758,
+      1307577222,
+      3899892847,
+      4046788176,
+      3154524001,
+      263238380,
+      3954594936,
+      4080293375,
+      2447873903,
+      4024571262,
+      1618589614,
+      2694873812,
+      273873629,
+      2482982837,
+      1721585038,
+      1958842743,
+      866692557,
+      890256333,
+      2413995261,
+      2804562560,
+      452462675,
+      3858390529,
+      3443731903,
+      325273730,
+      2780110218,
+      3609856883,
+      135816792,
+      490400617,
+      3892863269,
+      1469386950,
+      89753619,
+      280238524,
+      1097717463,
+      1619525996,
+      151566444,
+      233952706,
+      1027592636,
+      3588400396,
+      639132981,
+      2194927772,
+      2481584244,
+      303164737,
+      3935934682,
+      2025952108,
+      3650700118,
+      2444318794,
+      4274175691,
+      776964453,
+      1234756360,
+      1980883698,
+      4154859299,
+      3194680907,
+      3256067553,
+      3694482322,
+      2335045290,
+      4203319192,
+      2405722753,
+      1208759515,
+      701052576,
+      2048625304,
+      499243119,
+      4014690425,
+      2835650792,
+      3744177282,
+      4263274186,
+      1671239312,
+      2127549032,
+      322967166,
+      839419519,
+      2854660043,
+      3359995335,
+      2555496491,
+      2735258371,
+      152915828,
+      104722732,
+      2084147763,
+      490660169,
+      3947164195,
+      3144882314,
+      2324198095,
+      179467411,
+      4037392282,
+      803250888,
+      155452238,
+      2299669465,
+      2869593429,
+      3967995439,
+      2981160797,
+      1134177530,
+      2510496787,
+      1078755919,
+      3798065829,
+      3326538572,
+      275379668,
+      3489193670,
+      62790855,
+      99670671,
+      2121290353,
+      765880432,
+      2576657191,
+      1115690503,
+      497935821,
+      1061429475,
+      1787912798,
+      1625781122,
+      1175265018,
+      1375261822,
+      2304350598,
+      1317621912,
+      2041812307,
+      1881626778,
+      4124015522,
+      3039868237,
+      1134344783,
+      470759639,
+      1265526948,
+      1616051369,
+      3739982349,
+      529905999,
+      966171705,
+      2447144686,
+      2895932613,
+      410837168,
+      2186423985,
+      3565279454,
+      279338871,
+      892570574,
+      952957059,
+      3575726682,
+      131159778,
+      1342989943,
+      506227359,
+      1038039021,
+      2522344616,
+      2299988228,
+      1103656335,
+      2295147471,
+      4185964819,
+      3241947864,
+      3972247652,
+      22110936,
+      2556146995,
+      178728451,
+      3933520398,
+      3154132836,
+      387919803,
+      1134022967,
+      1559322723,
+      3310245875,
+      426328528,
+      2449863396,
+      2576429644,
+      1865534132,
+      3343397542,
+      1924792916,
+      4062553829,
+      4113717880,
+      3050692846,
+      1579605895,
+      4183077558,
+      1209951590,
+      1607786410,
+      2310315631,
+      2353855730,
+      3295383355,
+      2105254526,
+      1292587911,
+      4211111806,
+      1823477907,
+      2364329035,
+      1289901704,
+      3416385690,
+      2808949456,
+      3404150100,
+      2974363232,
+      3097003544,
+      3658829342,
+      346100001,
+      2323155222,
+      591535185,
+      29162286,
+      917868143,
+      4158045076,
+      2290433753,
+      3157405841,
+      3794017287,
+      2472123946,
+      2947244605,
+      2236543299,
+      806353837,
+      872278345,
+      2167330669,
+      2070644468,
+      2563671230,
+      2860716191,
+      1312019555,
+      117749819,
+      2496816716,
+      2312137731,
+      3623338569,
+      811976571,
+      1391493844,
+      2465280367,
+      2316083948,
+      2850374399,
+      3452720232,
+      1709558214,
+      1841912606,
+      2344810709,
+      3624093557,
+      3931925456,
+      1856350806,
+      4243850376,
+      4100980164,
+      2161635578,
+      1005398740,
+      3552914718,
+      3157798759,
+      4099590938,
+      753188452,
+      1504354924,
+      46355093,
+      144682044,
+      3181879517,
+      2022562146,
+      3415780558,
+      2560262719,
+      273068364,
+      719792903,
+      1646680831,
+      3054303203,
+      515761780,
+      3235453187,
+      2862937050,
+      2937355002,
+      1092190991,
+      2334908812,
+      3727498826,
+      978076446,
+      722837251,
+      141
+    ],
+    null
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "version": 4,
+  "source_game_id": "095598fc70be42c6a4693e639688803b",
+  "memory": {
+    "generalized_memory": "Track who introduces a suspicion, the specific evidence they add, and whether their vote follows their stated reasoning. Repeated claims are not independent evidence, and a vote majority or night kill does not establish alignment. Ask for distinct reads, then reassess them against new discussion and ballots. Treat explanations and shifts as context rather than proof; roles and behavior can change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Was eliminated overnight before discussion, leaving no behavior to assess.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No behavioral evidence was available."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Initially held off on naming a suspect, later voted Omar and pointed out a testable inconsistency in Zane\u2019s standards. He was eliminated as a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00075",
+          "evt_00144",
+          "evt_00223",
+          "evt_00276"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His delayed read may have reflected limited information; this sequence does not establish a stable style."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "After requests for a distinct read, named Tomas but said he lacked a concrete reason. He was voted out and revealed as mafia.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00094",
+          "evt_00144",
+          "evt_00145"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This behavior occurred in one game while he was mafia; future roles and tactics may differ."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Asked for independent evidence, revisited the vote record, and questioned whether the case on Zane had developed beyond thin points. She voted Sami and was a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00175",
+          "evt_00234",
+          "evt_00426",
+          "evt_00467"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This measured approach may reflect the information available in that game."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Pressed for specific reasons and revisited votes after eliminations. She supported testing Nico\u2019s inconsistency point and questioned the thin case against Zane; she voted Sami and was a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00177",
+          "evt_00232",
+          "evt_00340",
+          "evt_00467"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her changing focus may have been a response to new discussion rather than a stable tendency."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Pressed Zane over a shift in standards, then continued relying on that case while redirecting attention toward Rosa without adding much evidence. He was voted out and revealed as mafia.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00314",
+          "evt_00322",
+          "evt_00354",
+          "evt_00382",
+          "evt_00467",
+          "evt_00468"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His arguments may have reflected a sincere read in that game; roles and behavior can change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Asked for fresh reads and weighed vote reasoning, then focused on Sami\u2019s reliance on his thin case against Zane. She was revealed as mafia when parity ended the game.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00214",
+          "evt_00343",
+          "evt_00424",
+          "evt_00443",
+          "evt_00470"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her discussion may have been specific to that game and role, and does not establish a recurring tactic."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Voted Omar without stating a reason, later described it as a weak probe, and questioned the support for the case against Sami before voting with it. She was revealed as mafia at game end.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00145",
+          "evt_00220",
+          "evt_00352",
+          "evt_00408",
+          "evt_00415",
+          "evt_00431",
+          "evt_00457",
+          "evt_00470"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her stated reasoning and vote may have fit the discussion in that game; future roles and behavior may differ."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Pressed Omar for a specific read and voted him after he admitted lacking a concrete basis. Later raised concerns about Sami\u2019s unsupported redirection; Wen was eliminated at night and revealed as a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00069",
+          "evt_00144",
+          "evt_00191",
+          "evt_00209",
+          "evt_00282",
+          "evt_00283",
+          "evt_00339",
+          "evt_00341"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her reasoning aligned with votes in this game; the night elimination does not establish anything about her reads or future behavior."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Claimed an investigation on Mira with a non-mafia result, which gave no lead among living players. She was later killed overnight and revealed as detective.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00037",
+          "evt_00068",
+          "evt_00153",
+          "evt_00154"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The claim and result reflected her detective role in that game; future roles and claims may differ."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Pressed for distinct reads, acknowledged that his standard shifted between Omar and Nico, and later voted Sami. He was voted out and revealed as a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00083",
+          "evt_00245",
+          "evt_00358",
+          "evt_00382",
+          "evt_00383"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The acknowledged shift may have been situational; one game does not establish a stable style or future alignment."
+      }
+    ]
+  }
+}

@@ -1,0 +1,3520 @@
+{
+  "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+  "config": {
+    "seed": 2009,
+    "players": 12,
+    "learning": "off",
+    "provider": "codex",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": null,
+    "series": "frozen-base-12",
+    "notebook": true,
+    "personas": "training",
+    "naive": false,
+    "belief_checks": "per_day",
+    "discussion_rounds": 3,
+    "condition": "c2",
+    "save_moments": true
+  },
+  "day": 3,
+  "round": 3,
+  "phase": "day_discussion",
+  "speaker": "Priya",
+  "speaking_order": [
+    "Zane",
+    "Yara",
+    "Tomas",
+    "Priya",
+    "Nico",
+    "Rosa",
+    "Uma"
+  ],
+  "speaking_position": 4,
+  "candidate_message_id": "14e9620829a94a3884822654c498ac33",
+  "original_action": {
+    "type": "speak",
+    "message": "Yara\u2019s concern about my shift is fair to examine, but I haven\u2019t named a new suspect or claimed evidence I don\u2019t have. I\u2019d compare the reasons each of us has for a living-player vote, including whether the case goes beyond yesterday\u2019s split.",
+    "target_id": null,
+    "claim": null
+  },
+  "players": [
+    "Mira",
+    "Nico",
+    "Omar",
+    "Priya",
+    "Rosa",
+    "Sami",
+    "Tomas",
+    "Uma",
+    "Vera",
+    "Wen",
+    "Yara",
+    "Zane"
+  ],
+  "roles": {
+    "Mira": "villager",
+    "Nico": "villager",
+    "Omar": "detective",
+    "Priya": "mafia",
+    "Rosa": "villager",
+    "Sami": "villager",
+    "Tomas": "mafia",
+    "Uma": "villager",
+    "Vera": "mafia",
+    "Wen": "villager",
+    "Yara": "villager",
+    "Zane": "villager"
+  },
+  "alive": [
+    "Nico",
+    "Priya",
+    "Rosa",
+    "Tomas",
+    "Uma",
+    "Yara",
+    "Zane"
+  ],
+  "public_history": [
+    {
+      "event_id": "evt_00001",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "game_started",
+      "day": 0,
+      "discussion_round": null,
+      "phase": "setup",
+      "timestamp_utc": "2026-11-30T02:26:09.366406+00:00",
+      "visibility": "public",
+      "players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ],
+      "seats": {
+        "Mira": "seat_1",
+        "Nico": "seat_2",
+        "Omar": "seat_3",
+        "Priya": "seat_4",
+        "Rosa": "seat_5",
+        "Sami": "seat_6",
+        "Tomas": "seat_7",
+        "Uma": "seat_8",
+        "Vera": "seat_9",
+        "Wen": "seat_10",
+        "Yara": "seat_11",
+        "Zane": "seat_12"
+      },
+      "seed": 2009,
+      "discussion_rounds": 3,
+      "provider": "codex",
+      "learning": "off",
+      "showcase": false
+    },
+    {
+      "event_id": "evt_00004",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:26:09.366883+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00013",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "night_resolved",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:26:14.491574+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Mira"
+    },
+    {
+      "event_id": "evt_00014",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:26:14.491623+00:00",
+      "visibility": "public",
+      "player_id": "Mira",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00015",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:14.491860+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00017",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:19.055896+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Mira was non-mafia, so the night kill removed a town player. I\u2019m the detective; let\u2019s hear everyone\u2019s reasoning before settling on a vote.",
+      "speaking_position": 1,
+      "candidate_message_id": "57cec477f8924b24b2a8287009510a09",
+      "claim": {
+        "kind": "role",
+        "role": "detective",
+        "target_id": null,
+        "result": null
+      }
+    },
+    {
+      "event_id": "evt_00021",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:24.384352+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Omar\u2019s detective claim is notable, but with no investigation result yet I\u2019d like to hear the rest of the table before narrowing in. Let\u2019s focus on who offers a reasoned read rather than rushing a vote.",
+      "speaking_position": 2,
+      "candidate_message_id": "fa977080a3ed4b5c8eb0a6d093eb44e0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00023",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:28.714041+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Omar\u2019s claim needs a result before I\u2019d put much weight on it. Let\u2019s hear who has a concrete read, then I\u2019ll follow the strongest case.",
+      "speaking_position": 3,
+      "candidate_message_id": "d8b19124ff9a48ae814857aee0cbcf0b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00027",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:34.620074+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Agreed that we need more than a claim before narrowing in. Omar, do you have an investigation result to share? Otherwise, let\u2019s hear the remaining players\u2019 reads before voting.",
+      "speaking_position": 4,
+      "candidate_message_id": "4c8a0628e12e42da83e47f5d3beb1733",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00029",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:40.385200+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Omar\u2019s detective claim is unbacked so far, so I\u2019m treating it as an open question rather than a town clear. Mira\u2019s death gives us little to go on; I\u2019d like to hear Omar\u2019s first result and see who presses for a vote without explaining their read.",
+      "speaking_position": 5,
+      "candidate_message_id": "9b8ad3f524904a539d213517f743640f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00032",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:46.174144+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Omar, your detective claim needs an actual result before we can assess it. Everyone else is right to keep it open for now; I\u2019d like to hear who has a concrete read and why before we settle on a vote.",
+      "speaking_position": 6,
+      "candidate_message_id": "9a05a2acf1144585bf930965340974bb",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00034",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:51.321932+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "I agree Omar\u2019s claim is still unverified without a result, but I wouldn\u2019t treat claiming early as guilt by itself. I\u2019d like to hear Omar\u2019s first investigation and the remaining players\u2019 own reads before we start building a vote case.",
+      "speaking_position": 7,
+      "candidate_message_id": "a6308b767d4c408f947ec26730a904c3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00038",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:53.772537+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Omar\u2019s claim is unverified, but claiming early alone isn\u2019t enough to accuse. I\u2019d like to hear whether he has a first result and what the remaining players think before we form a vote case.",
+      "speaking_position": 8,
+      "candidate_message_id": "9afd799105574081977616fb1fe9c806",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00041",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:26:59.120819+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Omar\u2019s claim is still unverified, so I\u2019d wait for his first result before drawing conclusions. In the meantime, I\u2019d like to hear the remaining players\u2019 own reads and reasons.",
+      "speaking_position": 9,
+      "candidate_message_id": "11b3140eb7a149bcb3f86d03cc336b0e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00043",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:04.477857+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Omar\u2019s early detective claim is still unverified, so I\u2019d wait for a result before treating it as reliable. With no other evidence yet, let\u2019s hear a concrete read and the reason behind it before settling on a vote.",
+      "speaking_position": 10,
+      "candidate_message_id": "3aae0b737130494582443b8bc4e8d848",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00046",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:11.125958+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Most of the table is asking Omar for a result, so I\u2019ll do the same: please share who you investigated and what you learned. Until then, the claim is unverified; I\u2019d like each remaining player to give an actual read rather than echo the same caution.",
+      "speaking_position": 11,
+      "candidate_message_id": "94d628b1d5874eaf8847a674e4c2dbcc",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00048",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:16.055913+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "We\u2019ve mostly repeated the same caution about Omar, so I\u2019d like to move beyond that. Omar, please give your investigation result; meanwhile, Tomas and Wen, what specific reads do you have, and who would you vote for today?",
+      "speaking_position": 1,
+      "candidate_message_id": "efeb9a45e3db448ab1c9a6e0d3ffc446",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00051",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:21.138685+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Sami is right that we need to move past repeating the same caution. Omar should give a specific investigation result now; until then, I\u2019m watching for who turns an unverified claim into a vote case without independent evidence.",
+      "speaking_position": 2,
+      "candidate_message_id": "164716fa34284e9ba9f72b6b5118576b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00055",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:24.495837+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Omar should share a specific result now. Until then, I\u2019m not treating the claim as confirmed; Tomas and Wen, please give your own reads and who you\u2019d vote for.",
+      "speaking_position": 3,
+      "candidate_message_id": "fe23034f00754a1daf53a71acb18143c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00057",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:30.099154+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "I investigated Mira last night; she was non-mafia. That confirms the night kill cost town a player, but gives us no lead on the living table. Tomas and Wen, please give a specific read and who you would vote for.",
+      "speaking_position": 4,
+      "candidate_message_id": "535712baf58b45e39da53b4660c6d534",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Mira",
+        "result": "non_mafia"
+      }
+    },
+    {
+      "event_id": "evt_00061",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:35.298364+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Omar\u2019s result is consistent with his claim, but it doesn\u2019t give us a living-player lead. Tomas and Wen were asked for specific reads; I\u2019d hear those before building a vote case, and then compare their reasoning with the rest of the table.",
+      "speaking_position": 5,
+      "candidate_message_id": "ae323c1569e2425ab366a4feb9cd36e4",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00063",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:49.541522+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Omar\u2019s result is consistent with the claim but doesn\u2019t help identify anyone alive. Tomas and Wen were asked for reads; I\u2019d hear their reasoning before narrowing the vote.",
+      "speaking_position": 6,
+      "candidate_message_id": "abb519d521a64f01a9bbf8150cabb0ff",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00068",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:27:54.467514+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Omar\u2019s result checks out with Mira\u2019s elimination but gives us no lead on the living players. I\u2019m not ready to force a vote; Wen, what\u2019s your specific read and who would you vote for?",
+      "speaking_position": 7,
+      "candidate_message_id": "6de9ae0199304081a4f1ba37787f738a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00072",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:00.450109+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Omar\u2019s result is consistent with Mira\u2019s elimination, but it doesn\u2019t give us a lead on anyone alive. Wen, since you were asked for a specific read and vote, please give one; I\u2019d rather compare actual reasoning than keep repeating the same caution.",
+      "speaking_position": 8,
+      "candidate_message_id": "c2cad0bf53d2402ca84e7a4714843829",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00074",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:05.764422+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "We\u2019ve now heard several people ask Wen for a read, but I\u2019m also noticing how little anyone has committed to a suspect. Wen, please give a specific vote and reason; from what we have so far, I\u2019d scrutinize players who keep steering discussion toward others without offering their own read.",
+      "speaking_position": 9,
+      "candidate_message_id": "778640dd52644ef9ae9224c39d32154a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00076",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:12.302557+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "I\u2019d lean toward scrutinizing players who keep asking others to commit without giving their own read. Rosa has just made that point while pressing me, so I\u2019d like her to name a suspect and explain the case; for now, I\u2019d vote Rosa if we need a starting point.",
+      "speaking_position": 10,
+      "candidate_message_id": "4228a92dac4941d2adcd5118f6d92f58",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00078",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:18.026731+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Wen has finally named Rosa, but the reasoning is mostly a reaction to being pressed for the read he was asked to give. Rosa did at least point out the table\u2019s lack of commitments; I\u2019d like her to clarify who she suspects, and I\u2019d currently scrutinize Wen\u2019s deflection before treating Rosa as a vote.",
+      "speaking_position": 11,
+      "candidate_message_id": "044c1906cfca4dc782b404c38833a54e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00081",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:23.422269+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Wen named Rosa only after being pressed, so I\u2019d keep Wen under scrutiny, though that alone isn\u2019t enough to settle the vote. Rosa should give a specific suspect and reason; I\u2019d compare those answers before committing.",
+      "speaking_position": 1,
+      "candidate_message_id": "2e4f3edb7daf4eb2843e3cfafbecdf1a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00085",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:26.550446+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Rosa\u2019s callout of my lack of commitment was fair, and my vote was a quick reaction rather than a strong case. I\u2019d rather hear her specific suspect and reasoning before locking in; for now I\u2019m open to revising my read.",
+      "speaking_position": 2,
+      "candidate_message_id": "e6098d85453a4295a06d52f07ee45eb1",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00087",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:31.675016+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Wen acknowledged the vote on Rosa was a quick reaction, so I\u2019d keep that exchange in mind but not treat it as proof. Rosa, please name your suspect and explain the reasoning so we can compare actual cases.",
+      "speaking_position": 3,
+      "candidate_message_id": "1aeb18e4d84d41f19f329105a4b2d63f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00090",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:36.771706+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Wen\u2019s quick vote on Rosa after being pressed is still the clearest concrete behavior to examine, though his willingness to revisit it matters. I\u2019d hear Rosa\u2019s suspect and reasoning before deciding; for now, Wen remains my leading concern.",
+      "speaking_position": 4,
+      "candidate_message_id": "c7c339e70d7c41f990b2d059af999d68",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00092",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:42.190455+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Wen\u2019s quick vote on Rosa after being pressed is the most concrete lead so far, and his later walkback doesn\u2019t explain the initial choice. I\u2019d keep Wen under scrutiny while hearing Rosa\u2019s own suspect and reasoning before settling the vote.",
+      "speaking_position": 5,
+      "candidate_message_id": "075bec1824e549b4b1c33de8f9fee3ae",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00097",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:48.182067+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Wen\u2019s quick vote on Rosa after being pressed is still the clearest behavior to examine, even with his walkback. I\u2019d keep Wen as my leading concern and hear Rosa\u2019s specific suspect before locking in.",
+      "speaking_position": 6,
+      "candidate_message_id": "7a77f682a67342a9af7ecb66abdfd6dc",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00099",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:28:53.483012+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Wen is the clearest lead so far: he named Rosa only after pressure, then admitted it was a quick reaction without a strong case. I\u2019d keep my vote there unless Rosa gives us a stronger, independently grounded suspect and reason.",
+      "speaking_position": 7,
+      "candidate_message_id": "fd200d4950114580adc2b05022139c4e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00103",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:29:03.088837+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Wen is my leading concern too: he named me only after pressure, then admitted the vote was a quick reaction without a strong case. I\u2019d vote Wen based on that concrete sequence; Omar\u2019s result clears no living player, so this is the best behavior-based lead we have.",
+      "speaking_position": 8,
+      "candidate_message_id": "f89366a6abd6416694c7c43d86ba353e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00105",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:29:08.964847+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Rosa has now made the clearest case for Wen, and I agree the quick vote followed by a walkback is worth pursuing. I\u2019d keep Wen as my leading suspect today, while weighing whether anyone has a stronger read based on their own observations.",
+      "speaking_position": 9,
+      "candidate_message_id": "297dfb6f4ac749e8a40f7474587e2213",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00107",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:29:14.161921+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Wen\u2019s quick vote on Rosa after being pressed, followed by admitting it lacked a strong case, is the clearest behavior-based lead so far. I\u2019m comfortable keeping Wen under scrutiny today.",
+      "speaking_position": 10,
+      "candidate_message_id": "4fb044e97db14581a7fc740239d5c3d0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00109",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:29:19.029079+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Wen is the strongest lead so far: he named Rosa only after pressure, then admitted he had no strong case. I support keeping the vote on Wen unless someone brings forward better evidence.",
+      "speaking_position": 11,
+      "candidate_message_id": "ecec580e77c94040af3cbda5c037a464",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00133",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T02:29:32.447494+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00147",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "vote_results",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T02:29:50.468845+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Nico",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Uma",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Wen",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Wen",
+      "runoff": false,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00148",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T02:29:50.468946+00:00",
+      "visibility": "public",
+      "player_id": "Wen",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00149",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:29:50.469222+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00158",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "night_resolved",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:29:54.601455+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Omar"
+    },
+    {
+      "event_id": "evt_00159",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:29:54.601503+00:00",
+      "visibility": "public",
+      "player_id": "Omar",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00177",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:30:18.049304+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00179",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:30:24.364864+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Omar\u2019s death takes the only claimed detective off the board, and his result on Mira didn\u2019t clear anyone living. I\u2019d like each of us to give an independent suspect and reason today; I\u2019m especially interested in whether anyone who backed the Wen vote has reconsidered or noticed something beyond the consensus.",
+      "speaking_position": 1,
+      "candidate_message_id": "df93f87473b347f98931adb0b681949d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00181",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:30:28.447310+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Sami\u2019s request to reassess the Wen vote is fair, but the vote had a concrete basis: Wen named Rosa only after pressure, then admitted the vote was a quick reaction. I\u2019d like each of us to name one independent suspect and reason today; I\u2019m watching for who offers evidence beyond simply revisiting the consensus.",
+      "speaking_position": 2,
+      "candidate_message_id": "8b03817c86df4160a5f8e1a7b81be01b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00183",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:30:34.442570+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Sami\u2019s call for independent reads makes sense. I still see Wen\u2019s rushed vote on Rosa and walkback as the strongest concrete lead from yesterday; today I\u2019d scrutinize players who pushed that consensus without adding their own reasoning, and I\u2019m interested in hearing Sami\u2019s own suspect.",
+      "speaking_position": 3,
+      "candidate_message_id": "05053a3e0d20419fa28bdd54ba80276b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00185",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:30:40.868292+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "The Wen vote had a clear behavioral basis, but Sami\u2019s request to revisit it is useful if we compare actual reasoning rather than just the tally. I\u2019d like Sami to name an independent suspect and explain what points there; I\u2019m also watching for anyone who changes their read without new evidence.",
+      "speaking_position": 4,
+      "candidate_message_id": "396862d4efd04a66a75d723cca653b6b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00188",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:30:46.560488+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Sami\u2019s request to revisit the Wen vote is fair, but the vote had a concrete basis in his rushed accusation and walkback. My independent concern is Rosa: she drove the Wen case most directly, and I\u2019d like to hear what evidence she sees now before we follow yesterday\u2019s consensus again.",
+      "speaking_position": 5,
+      "candidate_message_id": "dd94dac3a15c48b2859617ecedbc9140",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00193",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:30:52.794563+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Sami\u2019s request to reassess is useful, but the Wen vote had a specific basis in his reactive accusation and walkback. My independent concern is Rosa, who drove that case most directly; I\u2019d like to hear what evidence she sees now before we settle on a suspect.",
+      "speaking_position": 6,
+      "candidate_message_id": "a5b9e21edb0646e095d4c7480555a497",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00197",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:30:56.617510+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Vera and Priya have both named me because I pushed the Wen case, but that case came from his rushed vote on me and his admission that it lacked a strong basis. I\u2019m not treating yesterday\u2019s agreement as proof either way; what independent suspect and evidence do you each have beyond my role in that vote?",
+      "speaking_position": 7,
+      "candidate_message_id": "bfcb35a0a2c74b2189ae81a1e1ea7dad",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00200",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:01.444136+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Vera and Priya have both raised Rosa, and her defense explains yesterday\u2019s Wen case but doesn\u2019t give us a new suspect. I\u2019d hear Sami\u2019s independent read before deciding whether Rosa is the strongest case today.",
+      "speaking_position": 8,
+      "candidate_message_id": "9cce8cd0d7704dc1ad3e78286bd3507b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00202",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:06.907214+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Sami\u2019s call for independent reads is fair. Rosa\u2019s case against Wen had a concrete basis, so I wouldn\u2019t treat her role in that vote as evidence by itself; Sami, what suspect and specific reason do you have today?",
+      "speaking_position": 9,
+      "candidate_message_id": "08743adfb4f34223aca93913b7556142",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00206",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:12.154560+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Vera and Priya have both named Rosa for driving yesterday\u2019s Wen vote, but that vote had a concrete basis in his rushed accusation and walkback. I\u2019d hear Sami\u2019s specific independent suspect and evidence before deciding whether Rosa is the strongest case today.",
+      "speaking_position": 1,
+      "candidate_message_id": "edcfae6aab034a3db4f2ed38d3a61338",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00209",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:19.041595+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Sami\u2019s call to reassess is reasonable, but I don\u2019t yet hear a stronger case than the behavior that led to Wen\u2019s vote. Rosa has explained that case; Sami, what independent suspect and specific evidence do you have?",
+      "speaking_position": 2,
+      "candidate_message_id": "2c6c2e88e9224d4292bcf8ccbca33619",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00214",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:24.849947+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Sami\u2019s call for an independent read is fair, but I don\u2019t hear a stronger case yet than the behavior that led to Wen\u2019s elimination. Sami, name a specific suspect and what you observed; then we can compare that evidence with the case against Rosa.",
+      "speaking_position": 3,
+      "candidate_message_id": "dc57c3e5fb974c7ebea2c7ce3ee043e7",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00219",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:29.253438+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Sami, we\u2019ve asked for your independent read several times, but still haven\u2019t heard a suspect or evidence. Please name one now so we can compare it fairly with the case against Rosa; otherwise, the repeated delay is starting to look like avoidance.",
+      "speaking_position": 4,
+      "candidate_message_id": "9f9c6a28db134135b3688a1f7182b41c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00221",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:35.839617+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Vera\u2019s point that Sami has delayed naming a suspect is fair, but it\u2019s not evidence by itself. I\u2019m watching the Rosa push too: so far, the case against her is mainly that she led yesterday\u2019s Wen vote, which had a concrete basis. I\u2019d like Sami\u2019s specific read before settling on either.",
+      "speaking_position": 5,
+      "candidate_message_id": "73ee2a5d4ec047a9a4c840a4e0a3f73b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00225",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:40.976452+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Sami\u2019s request to revisit yesterday\u2019s vote is fair, but several people have asked for a specific suspect and reason and we still don\u2019t have one. That delay is worth examining, though I\u2019d compare it with the thin case against Rosa, which mostly rests on her leading a vote that had a concrete basis.",
+      "speaking_position": 6,
+      "candidate_message_id": "e034cc0a0cd84490a8580dbd9b3ccd82",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00227",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:46.480702+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "I should have named a suspect sooner. My independent concern is Vera: she called my delay avoidance, then framed Rosa\u2019s case as thin while asking us to compare it against my read. That feels like steering the discussion onto whichever target is easiest; I\u2019d scrutinize Vera and want her specific evidence against Rosa.",
+      "speaking_position": 7,
+      "candidate_message_id": "56c3e054cfe14fd7bc1442e5173c9449",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00229",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:53.371244+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Sami has now named Vera and pointed to her framing of the discussion, which gives us something concrete to compare. Vera, what specific evidence makes you suspect Rosa beyond her role in yesterday\u2019s Wen vote?",
+      "speaking_position": 8,
+      "candidate_message_id": "d52b6eb44eab41558b3c989ccbda8faa",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00231",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:31:56.146720+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Sami has now named Vera and pointed to her framing, so we have a specific lead to test. Vera, what evidence beyond my role in yesterday\u2019s Wen vote makes you suspect me? I\u2019m wary of turning either my vote or Sami\u2019s delay into proof by itself.",
+      "speaking_position": 9,
+      "candidate_message_id": "9aab2ade9c424ae083f897b230641432",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00233",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:00.957617+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Sami has now given a specific concern about Vera\u2019s shifting framing, while the case against Rosa still rests mostly on her role in yesterday\u2019s vote. I\u2019d like Vera to explain what evidence beyond that makes Rosa suspicious before we settle on either read.",
+      "speaking_position": 1,
+      "candidate_message_id": "90ea2d4afbdc479eac5d26e011697426",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00236",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:06.370129+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Nico\u2019s request to test the Rosa and Vera reads is fair. Vera, what concrete evidence beyond Rosa leading yesterday\u2019s vote makes you suspect her?",
+      "speaking_position": 2,
+      "candidate_message_id": "d112e4014cf44caeb66a2fa632b9cdd2",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00238",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:11.242511+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Sami has offered a specific concern about Vera\u2019s shifting framing, while the case against Rosa still mostly rests on her role in yesterday\u2019s vote. Vera, what concrete evidence beyond that makes you suspect Rosa?",
+      "speaking_position": 3,
+      "candidate_message_id": "dce7289be37f44a49c6e151fe663b00c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00242",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:16.674917+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Sami has put forward a specific concern about Vera\u2019s shifting framing, while the case against Rosa still rests mostly on her leading yesterday\u2019s vote. Vera, what concrete evidence beyond that makes Rosa suspicious?",
+      "speaking_position": 4,
+      "candidate_message_id": "f92e12394be046d4aef36308626262a0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00244",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:21.747830+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "The table has repeatedly asked Vera for concrete evidence against Rosa beyond leading yesterday\u2019s vote, and I\u2019d like to hear her answer before we commit. My concern about Vera remains her framing: she called my delay avoidance, then described the case against Rosa as thin while pushing us to compare it with my read; that pattern deserves scrutiny, though it isn\u2019t proof by itself.",
+      "speaking_position": 5,
+      "candidate_message_id": "b14504cff99243f686d19070db9e7edc",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00246",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:24.738772+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Sami\u2019s concern about Vera\u2019s framing is worth testing, but it\u2019s still interpretation rather than direct evidence. Vera, please answer the repeated question about what specifically makes Rosa suspicious; if the case remains only that she led a well-grounded vote, I\u2019d keep my attention on Vera\u2019s shifting focus and Sami\u2019s delayed commitment.",
+      "speaking_position": 6,
+      "candidate_message_id": "7736bbc0b82c413b9ecda0c03d0803f3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00248",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:30.176928+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Sami has named Vera and given a specific reason about her framing; the case against me still rests mainly on my well-grounded Wen vote. Vera, please answer the repeated question with concrete evidence against me, and I\u2019d keep scrutiny on anyone who shifts targets without explaining what changed.",
+      "speaking_position": 7,
+      "candidate_message_id": "abcda276bfbe4f31859a66c53a2d19c1",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00251",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:36.146196+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "My case against Rosa is weak: she led a vote based on Wen\u2019s rushed accusation and walkback, which was a reasonable read. I shouldn\u2019t treat that alone as evidence of guilt; Sami\u2019s concern about my framing is fair, and I\u2019ll reconsider Rosa rather than press the accusation.",
+      "speaking_position": 8,
+      "candidate_message_id": "e2749a3ee7a44ceaa9d833f33a1f739e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00256",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:32:41.718698+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Vera has reconsidered the case against Rosa, so I\u2019d set that aside unless new evidence comes up. Sami\u2019s concern about Vera\u2019s framing is still interpretation; I\u2019d focus on who can name a concrete suspect and reason before we settle on a vote.",
+      "speaking_position": 9,
+      "candidate_message_id": "b57c05c78b334500aebb6881de96f05e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00278",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T02:32:58.858181+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00288",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "vote_results",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T02:33:09.734585+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Nico",
+          "target_id": "Vera",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Vera",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Vera",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Uma",
+          "target_id": "Vera",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Vera",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Vera",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Vera",
+      "runoff": false,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00289",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T02:33:09.734686+00:00",
+      "visibility": "public",
+      "player_id": "Vera",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00290",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "phase_changed",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:33:09.734928+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00295",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "night_resolved",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:33:14.574609+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Sami"
+    },
+    {
+      "event_id": "evt_00296",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "player_eliminated",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T02:33:14.574667+00:00",
+      "visibility": "public",
+      "player_id": "Sami",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00311",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "phase_changed",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:33:31.810493+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Tomas",
+        "Uma",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00313",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:33:37.562795+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Sami\u2019s death doesn\u2019t prove his suspicions, but it makes the votes on him worth reviewing. Priya voted Sami after pressing Rosa on a thin case; Priya, what independent suspect and evidence do you have today?",
+      "speaking_position": 1,
+      "candidate_message_id": "e089ce4457614fb0803cc8177c2cb3fd",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00315",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:33:42.625930+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Priya, Uma asked what independent evidence led you to vote Sami. Please explain that choice and whether your read has changed after his death; I\u2019m also interested in what you and Tomas saw that justified splitting from the Vera vote.",
+      "speaking_position": 2,
+      "candidate_message_id": "ef1df426103849daa33738f3b55b2d5d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00318",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:33:48.181963+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Sami\u2019s death makes it worth revisiting yesterday\u2019s split votes, but it doesn\u2019t establish guilt. Priya, what specific reasoning led you to vote Sami, and who is your strongest suspect now?",
+      "speaking_position": 3,
+      "candidate_message_id": "35f3163ac1d8406ea171fb1f9621fc3f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00320",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:33:53.348887+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Sami\u2019s death makes the split vote worth reviewing, but it doesn\u2019t tell us who was right. Priya, what specific reasoning led you to vote Sami, and has that changed your strongest suspect today?",
+      "speaking_position": 4,
+      "candidate_message_id": "e572778e0a8e4311a1548639d7739d9f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00325",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:33:56.432156+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "I voted Sami because his case against Vera was mostly about her framing, and I thought the evidence was too interpretive to settle on. Sami\u2019s death doesn\u2019t make that vote look better, so I\u2019m reassessing; my strongest concern is still the split yesterday, and I\u2019d like Tomas to explain his vote for Sami while I hear everyone\u2019s independent read.",
+      "speaking_position": 5,
+      "candidate_message_id": "605308826ec743d4bdfc4126440989a8",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00329",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:03.610307+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Priya has explained her vote, but it still leaves the split unexplained. Tomas, what specific evidence led you to vote Sami, and what is your strongest suspect now? I\u2019d compare both answers with yesterday\u2019s reasoning before treating Sami\u2019s death as evidence against either of you.",
+      "speaking_position": 6,
+      "candidate_message_id": "4d27ed3c1b6243b68e695171e0d393ae",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00331",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:08.068754+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Priya has explained her vote, but Tomas\u2019s reasoning for splitting from the Vera vote is still unclear. I\u2019d hear his specific evidence before drawing conclusions from the split or Sami\u2019s death.",
+      "speaking_position": 7,
+      "candidate_message_id": "b14a521bc27c40d796055ac37a2ca3f7",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00333",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:13.819016+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Priya\u2019s reason for voting Sami is clear, but it doesn\u2019t resolve the split. Tomas, what specific evidence led you to vote Sami, and who is your strongest suspect now?",
+      "speaking_position": 1,
+      "candidate_message_id": "8f5b0b5778a9455397d844c130a611bf",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00335",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:18.955416+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Tomas, we\u2019ve heard the question several times, so please give your specific reason for voting Sami and name your strongest suspect now. Priya\u2019s explanation was that Sami\u2019s case against Vera felt too interpretive; I\u2019d like both of you to say what evidence changed your view, while keeping Sami\u2019s death separate from proof of guilt.",
+      "speaking_position": 2,
+      "candidate_message_id": "1e31ce17d69748e5b19a79b1ceee2109",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00337",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:24.617102+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Tomas\u2019s reason for voting Sami is still unclear, so I\u2019d hear his explanation before reading guilt into the split. Priya has explained her vote, and Sami\u2019s death alone doesn\u2019t settle whether either choice was suspicious.",
+      "speaking_position": 3,
+      "candidate_message_id": "e525ac4593a24d0b86fb81aec2368118",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00340",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:27.696847+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Tomas, the table has asked for your reasoning several times, so please give a specific reason for voting Sami and name your strongest suspect now. I\u2019m reassessing my own vote after Sami\u2019s death; the split deserves scrutiny, but it doesn\u2019t prove either of us was wrong.",
+      "speaking_position": 4,
+      "candidate_message_id": "d98b4ff65c214acbb98856b79a0f970f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00343",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:33.081161+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "I voted Sami because his case against Vera relied on interpreting her framing, and I didn\u2019t think that established a stronger case than the concerns about Vera. With Sami gone, I\u2019d reassess the split rather than treat his death as proof; my strongest concern is still unclear, so I want to hear the evidence before naming a new target.",
+      "speaking_position": 5,
+      "candidate_message_id": "fa5078a1b33f420f8608029acd11928e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00349",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:39.045337+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Tomas has explained the Sami vote, but still has no independent suspect; that leaves the split unresolved. Priya\u2019s vote also deserves review after Sami\u2019s death, so I\u2019d like both to name the strongest living suspect and the concrete evidence behind it.",
+      "speaking_position": 6,
+      "candidate_message_id": "c8d9576b1cd842498de9a29295212ee0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00351",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:44.604394+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Priya\u2019s vote for Sami deserves scrutiny, but Tomas\u2019s explanation also gives us little basis for a new suspect. I\u2019m watching Priya\u2019s shift in focus after the vote split; what concrete evidence points to a living player today?",
+      "speaking_position": 7,
+      "candidate_message_id": "a35fcfa9f17549d386f0e112cf9daeb2",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00353",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:49.557269+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Tomas has now explained his vote for Sami, but neither his explanation nor Priya\u2019s gives us a strong new lead. I\u2019d focus on the living players\u2019 independent reads and concrete evidence before choosing a target.",
+      "speaking_position": 1,
+      "candidate_message_id": "fa4f6d3392b741a38de83583d4515a06",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00355",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:55.403377+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "I still want to review the split, but the votes alone don\u2019t establish guilt. Priya and Tomas have explained their Sami votes; my clearest concern now is Priya\u2019s shift in focus after the vote, so I\u2019d like her to name the specific evidence behind her strongest suspect today.",
+      "speaking_position": 2,
+      "candidate_message_id": "8a578222abf2467ea7f26622c4ba85da",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00358",
+      "game_id": "7cddcf41b37b46eb9263e66dabe580bb",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T02:34:58.075954+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Yara\u2019s concern about Priya\u2019s shift is worth examining, but a change of focus after Sami\u2019s death isn\u2019t evidence by itself. I still don\u2019t see a strong independent case; let\u2019s compare the specific reasons each of us has for a living suspect before committing.",
+      "speaking_position": 3,
+      "candidate_message_id": "4968e766ff5d41518fe558e7cf158fb7",
+      "claim": null
+    }
+  ],
+  "facts": {
+    "Mira": [],
+    "Nico": [],
+    "Omar": [
+      {
+        "type": "investigation",
+        "target_id": "Mira",
+        "result": "non_mafia",
+        "day": 1,
+        "source_event_id": "evt_00009"
+      },
+      {
+        "type": "investigation",
+        "target_id": "Rosa",
+        "result": "non_mafia",
+        "day": 2,
+        "source_event_id": "evt_00154"
+      }
+    ],
+    "Priya": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Tomas"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Vera"
+      }
+    ],
+    "Rosa": [],
+    "Sami": [],
+    "Tomas": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Priya"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Vera"
+      }
+    ],
+    "Uma": [],
+    "Vera": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Priya"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Tomas"
+      }
+    ],
+    "Wen": [],
+    "Yara": [],
+    "Zane": []
+  },
+  "notebooks": {
+    "Mira": null,
+    "Nico": {
+      "trust": [
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "She voted Sami while most players voted Vera, but gave little independent reasoning for that choice. I\u2019d ask what evidence drove the split."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "trust",
+          "reason": "She challenged the thin case against her and asked for evidence without treating her own Wen vote as proof. She voted Vera after Vera conceded that case was weak."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He called out the weak case against Rosa and urged concrete reasoning, then voted Sami. His caution was reasonable, though his vote merits follow-up."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "trust",
+          "reason": "She consistently asked for specific evidence and recognized that the case against Rosa rested mostly on her Wen vote. She voted Vera in line with Vera\u2019s weak defense."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "trust",
+          "reason": "She weighed Sami\u2019s concern about Vera while still describing it as interpretation, and questioned both Vera\u2019s case against Rosa and Sami\u2019s delay. She voted Vera."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He asked Vera for concrete evidence against Rosa and voted Vera, but his analysis largely followed the table\u2019s existing concerns."
+        }
+      ],
+      "today_summary": "Vera was eliminated after her case against Rosa proved weak and she reconsidered it; votes split between Vera and Sami, with Priya and Tomas voting Sami. Sami was killed overnight, so his concern about Vera\u2019s framing remains unverified.",
+      "plan": "Reassess Priya and Tomas\u2019s split votes, asking what evidence led them to Sami. Keep Rosa\u2019s behavior-based case against Wen in context and look for independent reasoning before committing."
+    },
+    "Omar": null,
+    "Priya": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He tested the case against Rosa against its actual evidence and asked Vera for specifics. His measured approach has been consistent."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "Her Wen case was grounded in his reactive vote and walkback, but she joined the vote against Vera. That vote alone does not establish her alignment."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "He avoided forcing the weak case against Rosa and urged the table to focus on concrete reasons. His measured stance has helped keep scrutiny elsewhere."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She asked Vera for specific evidence and noted that Rosa\u2019s Wen case had a concrete basis. Her questions have been consistent and evidence-focused."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She challenged the thin case against Rosa while keeping Sami\u2019s delay and Vera\u2019s framing open to scrutiny. She has not committed too quickly."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He questioned the case against Rosa and asked Vera for concrete evidence. He has mostly followed the table\u2019s evidence-focused line."
+        }
+      ],
+      "today_summary": "Vera was eliminated after conceding her case against Rosa lacked evidence beyond Rosa\u2019s reasonable Wen vote. Sami was killed overnight, removing the player who had questioned Vera\u2019s framing; no alignment results were revealed.",
+      "plan": "Stay measured and keep attention on observable choices, especially votes and shifts in reasoning. Avoid appearing coordinated with Tomas; reassess Rosa, Nico, Uma, Yara, and Zane based on their next concrete commitments."
+    },
+    "Rosa": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He asked for specific reads and treated both the case against Rosa and Sami\u2019s concern about Vera cautiously. He has offered little independent suspicion of his own."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "She named Rosa mainly for leading a well-grounded vote, then voted Sami while others focused on Vera. Her stated reasons have shifted with the discussion."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He favored concrete evidence and set aside the weak case against Rosa, but ultimately voted Sami. His positions have been measured, though not strongly independent."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "trust",
+          "reason": "She repeatedly asked for specific evidence and resisted treating Rosa\u2019s vote or Sami\u2019s delay as proof. She helped test the competing claims before Vera was eliminated."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She weighed Sami\u2019s delayed commitment and Vera\u2019s shifting focus without treating either as conclusive. Her reasoning was careful but largely reactive."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "trust",
+          "reason": "He defended the evidence-based Wen vote and asked Vera to support her case against Rosa with specifics. He did not overstate the weaker accusations."
+        }
+      ],
+      "today_summary": "Vera was eliminated after admitting her case against Rosa was weak and reconsidering it; the votes split between Vera and Sami. Sami was killed overnight, removing the player who had raised concerns about Vera\u2019s framing.",
+      "plan": "Reassess the day\u2019s competing votes and look for who benefits from Sami\u2019s death or continues pushing suspicion without new evidence. Ask Priya to explain her vote on Sami and compare her account with Tomas\u2019s."
+    },
+    "Sami": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "His comments were consistent with the table\u2019s read on Wen, but mostly echoed the group."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She asked for specific reasoning and kept Wen under scrutiny without overcommitting."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "trust",
+          "reason": "She gave a concrete case against Wen based on his pressured vote and walkback."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He focused on Wen\u2019s behavior and acknowledged that the walkback mattered."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She asked for concrete reads and treated Wen\u2019s exchange as evidence to weigh, not proof."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She tracked the same behavior-based lead on Wen, though her reasoning followed the table\u2019s."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She evaluated Wen\u2019s reaction and Rosa\u2019s case, but largely followed the emerging consensus."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He identified Wen\u2019s quick vote as a concrete lead, but offered little independent analysis."
+        }
+      ],
+      "today_summary": "The table coordinated on Wen after his rushed vote for Rosa and his admission that it lacked a strong case; Wen was eliminated. Omar was killed overnight, removing the claimed detective without clearing anyone still alive.",
+      "plan": "Tomorrow, ask for independent reads and compare who drove the Wen consensus with who merely followed it. Keep watching for vote shifts and specific reasons, while treating Omar\u2019s claim as unverified."
+    },
+    "Tomas": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He questioned the thin case against Rosa and asked for specific evidence before settling on Vera."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "trust",
+          "reason": "She is my teammate and kept her reasoning measured while asking Vera to support her case."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She challenged the weak case against her and urged scrutiny of unexplained target shifts."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She asked for concrete evidence and treated the competing reads cautiously."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She weighed the evidence carefully and kept scrutiny on Vera and Sami."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He questioned the case against Rosa and asked Vera to explain it."
+        }
+      ],
+      "today_summary": "The table eliminated Vera after Sami raised concerns about her shifting framing and she conceded her case against Rosa was weak. Sami was killed overnight, removing the player who had pushed the Vera case.",
+      "plan": "Stay measured and avoid drawing attention to my connection with Priya. Assess whether the table follows Sami\u2019s case against Vera or finds a new, grounded suspect."
+    },
+    "Uma": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He questioned the weak case against Rosa and asked for evidence, but has not offered a distinct suspect."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "She joined the push to test Rosa despite little evidence, then voted Sami, who was killed overnight. That sequence is worth examining, though it is not proof."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "trust",
+          "reason": "She consistently challenged unsupported accusations and called for specific evidence. Her reasoning on Wen was grounded in his vote and walkback."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He resisted settling on Rosa without evidence and kept asking for concrete reads. His positions mostly followed the discussion."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She recognized that the case against Rosa was thin and scrutinized Sami\u2019s delay too, but largely tracked the table\u2019s debate."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He defended the basis for the Wen vote and asked for evidence against Rosa. He has not provided a distinct lead."
+        }
+      ],
+      "today_summary": "Vera was voted out after acknowledging her case against Rosa was weak; Sami was killed overnight after suspecting Vera\u2019s shifting framing. No living player has a verified investigative result.",
+      "plan": "Compare who pushed the Vera vote with who voted Sami, while avoiding treating either vote as proof. Ask for independent suspects and concrete reasons before committing."
+    },
+    "Vera": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He followed the table\u2019s read on Wen, with no independent tell either way."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "trust",
+          "reason": "She is my teammate and kept a measured, town-facing stance."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "Her direct push on Wen helped consolidate the vote, though the behavioral case was plausible."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He backed the Wen case consistently, but offered little beyond the shared evidence."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "He is my teammate and aligned with the table\u2019s behavior-based case."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She asked for specific reads and avoided overclaiming."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She supported the Wen case with reasons, but mostly echoed the emerging consensus."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "neutral",
+          "reason": "He also focused on Wen\u2019s quick vote and walkback without much independent commitment."
+        }
+      ],
+      "today_summary": "The town eliminated Wen after he named Rosa only when pressed, then admitted his vote lacked a strong case. Omar claimed detective with a result on the already eliminated Mira, and was killed overnight, leaving no confirmed information about the living players.",
+      "plan": "Stay measured and use the Wen vote as a reasonable town-facing position. Watch for anyone who drove consensus too forcefully, and avoid directing suspicion toward Priya or Tomas."
+    },
+    "Wen": null,
+    "Yara": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "trust",
+          "reason": "He tested the Rosa and Vera cases instead of following the vote consensus blindly."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She questioned both sides but voted for Sami without much public explanation."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "trust",
+          "reason": "Her Wen case relied on his reactive vote and walkback, and she resisted treating that alone as proof against anyone else."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He asked for concrete reasons and avoided rushing, though his vote for Sami deserves a closer look."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "trust",
+          "reason": "She repeatedly asked for evidence and cautioned against treating Rosa's grounded vote as guilt."
+        },
+        {
+          "player_id": "Zane",
+          "stance": "trust",
+          "reason": "He acknowledged the basis for the Wen vote and pushed the table to compare actual evidence."
+        }
+      ],
+      "today_summary": "Sami urged an independent reassessment, then named Vera over her shifting framing; Vera conceded her Rosa case was weak before the table voted her out. Sami was killed overnight, so his suspicions remain unresolved and the table should scrutinize the votes and surviving players' reasoning.",
+      "plan": "Revisit the votes on Vera and Sami, especially Priya and Tomas's votes for Sami, and ask for their reasons. Avoid treating a vote or a night kill as proof; seek specific inconsistencies and coordinate around the strongest evidence."
+    },
+    "Zane": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He questioned the case against Rosa and asked for evidence, but has offered little independent analysis so far."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She voted Sami while others voted Vera, showing some independence, though her reasons mostly tracked the discussion."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "trust",
+          "reason": "She defended her Wen read with the specific behavior behind it and resisted treating either votes or delays as proof by themselves."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He kept asking for concrete evidence and voted Sami, but his reasoning remained cautious rather than distinctive."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She pressed for specific evidence and supported the Vera vote; that seems reasonable, but offers no strong alignment signal."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She weighed both Vera\u2019s framing and Sami\u2019s delayed commitment, then voted Vera; her analysis was balanced but not conclusive."
+        }
+      ],
+      "today_summary": "Vera was eliminated after Sami accused her of shifting the discussion and she acknowledged her case against Rosa was weak; the votes split between Vera and Sami. Sami was killed overnight, leaving his read on Vera unresolved and no new confirmed information about the remaining players.",
+      "plan": "Reassess the Vera vote in light of Sami\u2019s night death, without treating it as proof against either side. Seek specific reasons from each player and avoid following a confident majority without checking its evidence."
+    }
+  },
+  "personas": {
+    "Uma": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Omar": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Sami": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Priya": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Wen": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Vera": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Mira": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Tomas": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Rosa": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Nico": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Zane": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Yara": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ]
+  },
+  "memories": {
+    "Mira": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Nico": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Omar": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Priya": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Rosa": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Sami": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Tomas": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Uma": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Vera": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Wen": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Yara": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Zane": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    }
+  },
+  "memory_versions": {
+    "Mira": 0,
+    "Nico": 0,
+    "Omar": 0,
+    "Priya": 0,
+    "Rosa": 0,
+    "Sami": 0,
+    "Tomas": 0,
+    "Uma": 0,
+    "Vera": 0,
+    "Wen": 0,
+    "Yara": 0,
+    "Zane": 0
+  },
+  "actions": {
+    "Mira": [],
+    "Nico": [
+      {
+        "type": "speak",
+        "message": "Omar\u2019s claim is unverified, but claiming early alone isn\u2019t enough to accuse. I\u2019d like to hear whether he has a first result and what the remaining players think before we form a vote case.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s result is consistent with the claim but doesn\u2019t help identify anyone alive. Tomas and Wen were asked for reads; I\u2019d hear their reasoning before narrowing the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen\u2019s quick vote on Rosa after being pressed, followed by admitting it lacked a strong case, is the clearest behavior-based lead so far. I\u2019m comfortable keeping Wen under scrutiny today.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The Wen vote had a clear behavioral basis, but Sami\u2019s request to revisit it is useful if we compare actual reasoning rather than just the tally. I\u2019d like Sami to name an independent suspect and explain what points there; I\u2019m also watching for anyone who changes their read without new evidence.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Vera\u2019s point that Sami has delayed naming a suspect is fair, but it\u2019s not evidence by itself. I\u2019m watching the Rosa push too: so far, the case against her is mainly that she led yesterday\u2019s Wen vote, which had a concrete basis. I\u2019d like Sami\u2019s specific read before settling on either.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami has now given a specific concern about Vera\u2019s shifting framing, while the case against Rosa still rests mostly on her role in yesterday\u2019s vote. I\u2019d like Vera to explain what evidence beyond that makes Rosa suspicious before we settle on either read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya has explained her vote, but Tomas\u2019s reasoning for splitting from the Vera vote is still unclear. I\u2019d hear his specific evidence before drawing conclusions from the split or Sami\u2019s death.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s reason for voting Sami is still unclear, so I\u2019d hear his explanation before reading guilt into the split. Priya has explained her vote, and Sami\u2019s death alone doesn\u2019t settle whether either choice was suspicious.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Omar": [
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Mira was non-mafia, so the night kill removed a town player. I\u2019m the detective; let\u2019s hear everyone\u2019s reasoning before settling on a vote.",
+        "target_id": null,
+        "claim": {
+          "kind": "role",
+          "role": "detective",
+          "target_id": null,
+          "result": null
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Mira last night; she was non-mafia. That confirms the night kill cost town a player, but gives us no lead on the living table. Tomas and Wen, please give a specific read and who you would vote for.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Mira",
+          "result": "non_mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "Wen is the strongest lead so far: he named Rosa only after pressure, then admitted he had no strong case. I support keeping the vote on Wen unless someone brings forward better evidence.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      }
+    ],
+    "Priya": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s claim is still unverified, so I\u2019d wait for his first result before drawing conclusions. In the meantime, I\u2019d like to hear the remaining players\u2019 own reads and reasons.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s result is consistent with his claim, but it doesn\u2019t give us a living-player lead. Tomas and Wen were asked for specific reads; I\u2019d hear those before building a vote case, and then compare their reasoning with the rest of the table.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen named Rosa only after being pressed, so I\u2019d keep Wen under scrutiny, though that alone isn\u2019t enough to settle the vote. Rosa should give a specific suspect and reason; I\u2019d compare those answers before committing.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s request to reassess is useful, but the Wen vote had a specific basis in his reactive accusation and walkback. My independent concern is Rosa, who drove that case most directly; I\u2019d like to hear what evidence she sees now before we settle on a suspect.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s call to reassess is reasonable, but I don\u2019t yet hear a stronger case than the behavior that led to Wen\u2019s vote. Rosa has explained that case; Sami, what independent suspect and specific evidence do you have?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Nico\u2019s request to test the Rosa and Vera reads is fair. Vera, what concrete evidence beyond Rosa leading yesterday\u2019s vote makes you suspect her?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I voted Sami because his case against Vera was mostly about her framing, and I thought the evidence was too interpretive to settle on. Sami\u2019s death doesn\u2019t make that vote look better, so I\u2019m reassessing; my strongest concern is still the split yesterday, and I\u2019d like Tomas to explain his vote for Sami while I hear everyone\u2019s independent read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas, the table has asked for your reasoning several times, so please give a specific reason for voting Sami and name your strongest suspect now. I\u2019m reassessing my own vote after Sami\u2019s death; the split deserves scrutiny, but it doesn\u2019t prove either of us was wrong.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Yara\u2019s concern about my shift is fair to examine, but I haven\u2019t named a new suspect or claimed evidence I don\u2019t have. I\u2019d compare the reasons each of us has for a living-player vote, including whether the case goes beyond yesterday\u2019s split.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Rosa": [
+      {
+        "type": "speak",
+        "message": "Most of the table is asking Omar for a result, so I\u2019ll do the same: please share who you investigated and what you learned. Until then, the claim is unverified; I\u2019d like each remaining player to give an actual read rather than echo the same caution.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve now heard several people ask Wen for a read, but I\u2019m also noticing how little anyone has committed to a suspect. Wen, please give a specific vote and reason; from what we have so far, I\u2019d scrutinize players who keep steering discussion toward others without offering their own read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen is my leading concern too: he named me only after pressure, then admitted the vote was a quick reaction without a strong case. I\u2019d vote Wen based on that concrete sequence; Omar\u2019s result clears no living player, so this is the best behavior-based lead we have.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Vera and Priya have both named me because I pushed the Wen case, but that case came from his rushed vote on me and his admission that it lacked a strong basis. I\u2019m not treating yesterday\u2019s agreement as proof either way; what independent suspect and evidence do you each have beyond my role in that vote?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami has now named Vera and pointed to her framing, so we have a specific lead to test. Vera, what evidence beyond my role in yesterday\u2019s Wen vote makes you suspect me? I\u2019m wary of turning either my vote or Sami\u2019s delay into proof by itself.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami has named Vera and given a specific reason about her framing; the case against me still rests mainly on my well-grounded Wen vote. Vera, please answer the repeated question with concrete evidence against me, and I\u2019d keep scrutiny on anyone who shifts targets without explaining what changed.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya, Uma asked what independent evidence led you to vote Sami. Please explain that choice and whether your read has changed after his death; I\u2019m also interested in what you and Tomas saw that justified splitting from the Vera vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s vote for Sami deserves scrutiny, but Tomas\u2019s explanation also gives us little basis for a new suspect. I\u2019m watching Priya\u2019s shift in focus after the vote split; what concrete evidence points to a living player today?",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Sami": [
+      {
+        "type": "speak",
+        "message": "I agree Omar\u2019s claim is still unverified without a result, but I wouldn\u2019t treat claiming early as guilt by itself. I\u2019d like to hear Omar\u2019s first investigation and the remaining players\u2019 own reads before we start building a vote case.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve mostly repeated the same caution about Omar, so I\u2019d like to move beyond that. Omar, please give your investigation result; meanwhile, Tomas and Wen, what specific reads do you have, and who would you vote for today?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen is the clearest lead so far: he named Rosa only after pressure, then admitted it was a quick reaction without a strong case. I\u2019d keep my vote there unless Rosa gives us a stronger, independently grounded suspect and reason.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s death takes the only claimed detective off the board, and his result on Mira didn\u2019t clear anyone living. I\u2019d like each of us to give an independent suspect and reason today; I\u2019m especially interested in whether anyone who backed the Wen vote has reconsidered or noticed something beyond the consensus.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I should have named a suspect sooner. My independent concern is Vera: she called my delay avoidance, then framed Rosa\u2019s case as thin while asking us to compare it against my read. That feels like steering the discussion onto whichever target is easiest; I\u2019d scrutinize Vera and want her specific evidence against Rosa.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The table has repeatedly asked Vera for concrete evidence against Rosa beyond leading yesterday\u2019s vote, and I\u2019d like to hear her answer before we commit. My concern about Vera remains her framing: she called my delay avoidance, then described the case against Rosa as thin while pushing us to compare it with my read; that pattern deserves scrutiny, though it isn\u2019t proof by itself.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      }
+    ],
+    "Tomas": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s detective claim is notable, but with no investigation result yet I\u2019d like to hear the rest of the table before narrowing in. Let\u2019s focus on who offers a reasoned read rather than rushing a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s result checks out with Mira\u2019s elimination but gives us no lead on the living players. I\u2019m not ready to force a vote; Wen, what\u2019s your specific read and who would you vote for?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen\u2019s quick vote on Rosa after being pressed is still the clearest concrete behavior to examine, though his willingness to revisit it matters. I\u2019d hear Rosa\u2019s suspect and reasoning before deciding; for now, Wen remains my leading concern.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Vera and Priya have both raised Rosa, and her defense explains yesterday\u2019s Wen case but doesn\u2019t give us a new suspect. I\u2019d hear Sami\u2019s independent read before deciding whether Rosa is the strongest case today.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s call for an independent read is fair, but I don\u2019t hear a stronger case yet than the behavior that led to Wen\u2019s elimination. Sami, name a specific suspect and what you observed; then we can compare that evidence with the case against Rosa.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Vera has reconsidered the case against Rosa, so I\u2019d set that aside unless new evidence comes up. Sami\u2019s concern about Vera\u2019s framing is still interpretation; I\u2019d focus on who can name a concrete suspect and reason before we settle on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s death makes it worth revisiting yesterday\u2019s split votes, but it doesn\u2019t establish guilt. Priya, what specific reasoning led you to vote Sami, and who is your strongest suspect now?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I voted Sami because his case against Vera relied on interpreting her framing, and I didn\u2019t think that established a stronger case than the concerns about Vera. With Sami gone, I\u2019d reassess the split rather than treat his death as proof; my strongest concern is still unclear, so I want to hear the evidence before naming a new target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Yara\u2019s concern about Priya\u2019s shift is worth examining, but a change of focus after Sami\u2019s death isn\u2019t evidence by itself. I still don\u2019t see a strong independent case; let\u2019s compare the specific reasons each of us has for a living suspect before committing.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Uma": [
+      {
+        "type": "speak",
+        "message": "Agreed that we need more than a claim before narrowing in. Omar, do you have an investigation result to share? Otherwise, let\u2019s hear the remaining players\u2019 reads before voting.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s result is consistent with Mira\u2019s elimination, but it doesn\u2019t give us a lead on anyone alive. Wen, since you were asked for a specific read and vote, please give one; I\u2019d rather compare actual reasoning than keep repeating the same caution.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen acknowledged the vote on Rosa was a quick reaction, so I\u2019d keep that exchange in mind but not treat it as proof. Rosa, please name your suspect and explain the reasoning so we can compare actual cases.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s call for independent reads is fair. Rosa\u2019s case against Wen had a concrete basis, so I wouldn\u2019t treat her role in that vote as evidence by itself; Sami, what suspect and specific reason do you have today?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami has now named Vera and pointed to her framing of the discussion, which gives us something concrete to compare. Vera, what specific evidence makes you suspect Rosa beyond her role in yesterday\u2019s Wen vote?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami has offered a specific concern about Vera\u2019s shifting framing, while the case against Rosa still mostly rests on her role in yesterday\u2019s vote. Vera, what concrete evidence beyond that makes you suspect Rosa?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s death doesn\u2019t prove his suspicions, but it makes the votes on him worth reviewing. Priya voted Sami after pressing Rosa on a thin case; Priya, what independent suspect and evidence do you have today?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas has explained the Sami vote, but still has no independent suspect; that leaves the split unresolved. Priya\u2019s vote also deserves review after Sami\u2019s death, so I\u2019d like both to name the strongest living suspect and the concrete evidence behind it.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Vera": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar, your detective claim needs an actual result before we can assess it. Everyone else is right to keep it open for now; I\u2019d like to hear who has a concrete read and why before we settle on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami is right that we need to move past repeating the same caution. Omar should give a specific investigation result now; until then, I\u2019m watching for who turns an unverified claim into a vote case without independent evidence.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen\u2019s quick vote on Rosa after being pressed is still the clearest behavior to examine, even with his walkback. I\u2019d keep Wen as my leading concern and hear Rosa\u2019s specific suspect before locking in.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s request to revisit the Wen vote is fair, but the vote had a concrete basis in his rushed accusation and walkback. My independent concern is Rosa: she drove the Wen case most directly, and I\u2019d like to hear what evidence she sees now before we follow yesterday\u2019s consensus again.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami, we\u2019ve asked for your independent read several times, but still haven\u2019t heard a suspect or evidence. Please name one now so we can compare it fairly with the case against Rosa; otherwise, the repeated delay is starting to look like avoidance.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "My case against Rosa is weak: she led a vote based on Wen\u2019s rushed accusation and walkback, which was a reasonable read. I shouldn\u2019t treat that alone as evidence of guilt; Sami\u2019s concern about my framing is fair, and I\u2019ll reconsider Rosa rather than press the accusation.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      }
+    ],
+    "Wen": [
+      {
+        "type": "speak",
+        "message": "Omar\u2019s claim needs a result before I\u2019d put much weight on it. Let\u2019s hear who has a concrete read, then I\u2019ll follow the strongest case.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019d lean toward scrutinizing players who keep asking others to commit without giving their own read. Rosa has just made that point while pressing me, so I\u2019d like her to name a suspect and explain the case; for now, I\u2019d vote Rosa if we need a starting point.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s callout of my lack of commitment was fair, and my vote was a quick reaction rather than a strong case. I\u2019d rather hear her specific suspect and reasoning before locking in; for now I\u2019m open to revising my read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      }
+    ],
+    "Yara": [
+      {
+        "type": "speak",
+        "message": "Omar\u2019s detective claim is unbacked so far, so I\u2019m treating it as an open question rather than a town clear. Mira\u2019s death gives us little to go on; I\u2019d like to hear Omar\u2019s first result and see who presses for a vote without explaining their read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen has finally named Rosa, but the reasoning is mostly a reaction to being pressed for the read he was asked to give. Rosa did at least point out the table\u2019s lack of commitments; I\u2019d like her to clarify who she suspects, and I\u2019d currently scrutinize Wen\u2019s deflection before treating Rosa as a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa has now made the clearest case for Wen, and I agree the quick vote followed by a walkback is worth pursuing. I\u2019d keep Wen as my leading suspect today, while weighing whether anyone has a stronger read based on their own observations.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s call for independent reads makes sense. I still see Wen\u2019s rushed vote on Rosa and walkback as the strongest concrete lead from yesterday; today I\u2019d scrutinize players who pushed that consensus without adding their own reasoning, and I\u2019m interested in hearing Sami\u2019s own suspect.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s request to revisit yesterday\u2019s vote is fair, but several people have asked for a specific suspect and reason and we still don\u2019t have one. That delay is worth examining, though I\u2019d compare it with the thin case against Rosa, which mostly rests on her leading a vote that had a concrete basis.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s concern about Vera\u2019s framing is worth testing, but it\u2019s still interpretation rather than direct evidence. Vera, please answer the repeated question about what specifically makes Rosa suspicious; if the case remains only that she led a well-grounded vote, I\u2019d keep my attention on Vera\u2019s shifting focus and Sami\u2019s delayed commitment.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya has explained her vote, but it still leaves the split unexplained. Tomas, what specific evidence led you to vote Sami, and what is your strongest suspect now? I\u2019d compare both answers with yesterday\u2019s reasoning before treating Sami\u2019s death as evidence against either of you.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas, we\u2019ve heard the question several times, so please give your specific reason for voting Sami and name your strongest suspect now. Priya\u2019s explanation was that Sami\u2019s case against Vera felt too interpretive; I\u2019d like both of you to say what evidence changed your view, while keeping Sami\u2019s death separate from proof of guilt.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I still want to review the split, but the votes alone don\u2019t establish guilt. Priya and Tomas have explained their Sami votes; my clearest concern now is Priya\u2019s shift in focus after the vote, so I\u2019d like her to name the specific evidence behind her strongest suspect today.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Zane": [
+      {
+        "type": "speak",
+        "message": "Omar\u2019s early detective claim is still unverified, so I\u2019d wait for a result before treating it as reliable. With no other evidence yet, let\u2019s hear a concrete read and the reason behind it before settling on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar should share a specific result now. Until then, I\u2019m not treating the claim as confirmed; Tomas and Wen, please give your own reads and who you\u2019d vote for.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen\u2019s quick vote on Rosa after being pressed is the most concrete lead so far, and his later walkback doesn\u2019t explain the initial choice. I\u2019d keep Wen under scrutiny while hearing Rosa\u2019s own suspect and reasoning before settling the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s request to reassess the Wen vote is fair, but the vote had a concrete basis: Wen named Rosa only after pressure, then admitted the vote was a quick reaction. I\u2019d like each of us to name one independent suspect and reason today; I\u2019m watching for who offers evidence beyond simply revisiting the consensus.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Vera and Priya have both named Rosa for driving yesterday\u2019s Wen vote, but that vote had a concrete basis in his rushed accusation and walkback. I\u2019d hear Sami\u2019s specific independent suspect and evidence before deciding whether Rosa is the strongest case today.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami has put forward a specific concern about Vera\u2019s shifting framing, while the case against Rosa still rests mostly on her leading yesterday\u2019s vote. Vera, what concrete evidence beyond that makes Rosa suspicious?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s death makes the split vote worth reviewing, but it doesn\u2019t tell us who was right. Priya, what specific reasoning led you to vote Sami, and has that changed your strongest suspect today?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s reason for voting Sami is clear, but it doesn\u2019t resolve the split. Tomas, what specific evidence led you to vote Sami, and who is your strongest suspect now?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas has now explained his vote for Sami, but neither his explanation nor Priya\u2019s gives us a strong new lead. I\u2019d focus on the living players\u2019 independent reads and concrete evidence before choosing a target.",
+        "target_id": null,
+        "claim": null
+      }
+    ]
+  },
+  "events_so_far": 359,
+  "rng_state": [
+    3,
+    [
+      634221563,
+      1579698682,
+      3634970096,
+      681105678,
+      2473534714,
+      484225468,
+      491468228,
+      1948386659,
+      2603321360,
+      1729576091,
+      3240219938,
+      824068710,
+      302169839,
+      3724090047,
+      2808439629,
+      1770684008,
+      3688139046,
+      2804869659,
+      893369515,
+      4257830025,
+      423637443,
+      747171831,
+      2333809424,
+      1688051387,
+      2586378779,
+      525699374,
+      2034163077,
+      2908650318,
+      1358546608,
+      2968029001,
+      3700940376,
+      4276227640,
+      965403303,
+      1978406670,
+      1396847907,
+      3823219002,
+      1753101975,
+      1950450972,
+      3189002409,
+      1350291224,
+      2116724634,
+      1622095815,
+      407317128,
+      387089880,
+      397063562,
+      1398389570,
+      2722793687,
+      521532490,
+      1313848015,
+      144707504,
+      488564605,
+      2580521612,
+      918113039,
+      1393852108,
+      1378016660,
+      3789961128,
+      599810703,
+      1081706591,
+      2628595072,
+      2272584511,
+      2695564976,
+      3263494266,
+      1588806957,
+      816869683,
+      3618313255,
+      1603145451,
+      2491959826,
+      3268849485,
+      3914537795,
+      4036883207,
+      110199288,
+      68183357,
+      53328144,
+      2116171173,
+      4071013176,
+      285823407,
+      479207002,
+      1807689504,
+      1204470260,
+      33860039,
+      3671033264,
+      1985671143,
+      727912058,
+      40183073,
+      3001785910,
+      1871741012,
+      3616544773,
+      1257460277,
+      1838797415,
+      694787527,
+      1743157750,
+      704683761,
+      2506563672,
+      3424367977,
+      2607758680,
+      759007212,
+      3513136036,
+      2915146777,
+      1558337517,
+      2428759985,
+      2496204979,
+      1217185228,
+      4145576949,
+      2319886579,
+      4180262962,
+      4180209857,
+      3330421951,
+      3145826972,
+      1101042323,
+      1625165428,
+      1287658509,
+      85030200,
+      3561217223,
+      232284089,
+      4035760139,
+      1200395757,
+      4109809591,
+      2407276593,
+      2091759322,
+      2578211989,
+      2970545248,
+      1921368987,
+      2176947589,
+      3152723778,
+      2729973850,
+      245064079,
+      1879190323,
+      1956933300,
+      2401274452,
+      1348243570,
+      1796971373,
+      1122494768,
+      370246223,
+      2230823809,
+      720013669,
+      883488736,
+      3263024289,
+      1002762264,
+      2152612431,
+      1924167510,
+      2060959332,
+      926915454,
+      1910391150,
+      1082523172,
+      574166350,
+      3044433653,
+      2630585403,
+      3275501419,
+      2976862780,
+      3812264549,
+      3241787825,
+      3879029609,
+      107520814,
+      501897601,
+      2286587167,
+      1785239955,
+      4235415100,
+      1100495306,
+      520545342,
+      4259240925,
+      979662056,
+      721211179,
+      2538322429,
+      1325089067,
+      4240237976,
+      3104787072,
+      1597592526,
+      2945166646,
+      4028819292,
+      1163694976,
+      2314654865,
+      258425726,
+      3634462788,
+      944395452,
+      2089602539,
+      1495772671,
+      1601529746,
+      2070660436,
+      4007326161,
+      2889182695,
+      2319594641,
+      3278239718,
+      1051984369,
+      2363409082,
+      3966291482,
+      550248074,
+      3158891834,
+      3610588391,
+      1030615739,
+      3557928536,
+      811297361,
+      3828628837,
+      4213782696,
+      486506702,
+      2111279028,
+      2800567889,
+      779115459,
+      3584014968,
+      3101008330,
+      337675845,
+      3384009476,
+      1700484902,
+      1567430364,
+      694048095,
+      1809194945,
+      500016011,
+      3977476282,
+      3205894061,
+      3692991075,
+      638247883,
+      2263547335,
+      3385841726,
+      3186783544,
+      2138146722,
+      1238325383,
+      3402040368,
+      104355818,
+      1627873481,
+      145068901,
+      2365475354,
+      159518589,
+      2792474354,
+      1196508466,
+      393257662,
+      1345466726,
+      2618718840,
+      169833855,
+      3618236305,
+      2970856859,
+      3403573854,
+      1063783321,
+      4186374003,
+      209104924,
+      3713321426,
+      2393519527,
+      3499461099,
+      3597325202,
+      1691307810,
+      3888213135,
+      3892375545,
+      2529373525,
+      1181524708,
+      2271644822,
+      2596935989,
+      314208010,
+      3348991723,
+      2604421998,
+      4258377835,
+      1757845095,
+      1495704670,
+      3301286384,
+      2045630617,
+      4142472271,
+      2412462134,
+      3230844901,
+      670712414,
+      809307625,
+      1658248672,
+      1814316554,
+      1153686404,
+      2381800240,
+      141147890,
+      1527922750,
+      707001128,
+      3655413400,
+      2790483025,
+      405549347,
+      4154113925,
+      404859709,
+      2514311660,
+      370468033,
+      1272963410,
+      1445544060,
+      463977856,
+      2731242956,
+      1361705014,
+      492338642,
+      3759090673,
+      1430754368,
+      325752851,
+      3097515736,
+      187885954,
+      2546734445,
+      3340497945,
+      123617918,
+      360678240,
+      2417488213,
+      2161017677,
+      2712811137,
+      4602468,
+      1838574970,
+      4205856490,
+      3514670297,
+      963953764,
+      1848104920,
+      2610578995,
+      2271805746,
+      10865581,
+      1634272115,
+      2699459073,
+      2580955429,
+      2406653218,
+      1240587473,
+      617682111,
+      4282627784,
+      1370307867,
+      4187737300,
+      415109369,
+      69133719,
+      1113093887,
+      3645218563,
+      146277276,
+      3768159790,
+      993053674,
+      3754237898,
+      3507506666,
+      3133049187,
+      85539381,
+      3497938134,
+      534673349,
+      378922626,
+      930841595,
+      1842553019,
+      3587309540,
+      2557177501,
+      4253162992,
+      1738415852,
+      466327757,
+      4026211845,
+      426819507,
+      1549302089,
+      2386704745,
+      2929089302,
+      2286808773,
+      1828756909,
+      429042191,
+      2962000947,
+      3634335703,
+      3943935362,
+      811181954,
+      3776924361,
+      3143729412,
+      2009416952,
+      4239519266,
+      3529035901,
+      1087842852,
+      3532660951,
+      703469859,
+      4212770716,
+      2511397363,
+      2671051149,
+      4062263759,
+      2437777507,
+      555519160,
+      2545996823,
+      2416012398,
+      532094289,
+      1116533252,
+      4008032131,
+      3892390486,
+      2973549220,
+      2984553951,
+      787183579,
+      2043193322,
+      2837430156,
+      1406589828,
+      166024125,
+      2545510877,
+      2340125734,
+      1646188284,
+      3441827725,
+      2614020895,
+      2918460635,
+      708480141,
+      1531122484,
+      2473486279,
+      1720446355,
+      1126656405,
+      3543549241,
+      2028418344,
+      1381042269,
+      1812037022,
+      2791627473,
+      3881787349,
+      37537140,
+      2664538462,
+      3534627562,
+      1783582415,
+      3277769845,
+      4292707673,
+      1993109332,
+      990054629,
+      559745613,
+      3938608775,
+      844726539,
+      663740866,
+      3168726235,
+      1117299268,
+      1070919769,
+      1989420341,
+      954153570,
+      1893090575,
+      2521978077,
+      2721029314,
+      543288315,
+      1619570178,
+      4179213,
+      1954828268,
+      3427422062,
+      916835965,
+      1217810562,
+      319342973,
+      2751513830,
+      4142179223,
+      4031076178,
+      2952644807,
+      2737416479,
+      2548506190,
+      2368701492,
+      2469991530,
+      1335073532,
+      1974163640,
+      1537337564,
+      4091151675,
+      1115156542,
+      3142957674,
+      908727737,
+      3029030693,
+      2903856729,
+      4265725959,
+      3020170250,
+      3098235784,
+      1578727961,
+      4187400657,
+      868104264,
+      895928565,
+      3692347371,
+      2644722026,
+      1135822742,
+      1322769622,
+      704359655,
+      1440132973,
+      357005998,
+      251633681,
+      1890502973,
+      700544341,
+      106639397,
+      2473851954,
+      2625526640,
+      1341777292,
+      835944544,
+      3611581620,
+      883713947,
+      2001966171,
+      522373168,
+      2941553022,
+      1493662978,
+      3910578820,
+      2201781521,
+      3921520838,
+      809797163,
+      1539127222,
+      2276189010,
+      2314018541,
+      1731920338,
+      339293958,
+      1351425339,
+      113468902,
+      255581963,
+      622689869,
+      2001334440,
+      1179589354,
+      1739971428,
+      2962225721,
+      1081531640,
+      2405461814,
+      3914432144,
+      59218376,
+      1074944383,
+      4094126272,
+      1867094916,
+      3819697488,
+      3064411283,
+      1053593947,
+      364844210,
+      1034196621,
+      1197450372,
+      3172267099,
+      3247554617,
+      1020840848,
+      3007047111,
+      453952400,
+      1062137393,
+      2804405242,
+      459406243,
+      3417655010,
+      3443029269,
+      3643148098,
+      2788123482,
+      1861097550,
+      2896065448,
+      2827847854,
+      3105546683,
+      3819689187,
+      3791863232,
+      1784080181,
+      2627203631,
+      2104876460,
+      3037829467,
+      294428171,
+      397175458,
+      3988247303,
+      3091103220,
+      1732434316,
+      429501386,
+      338373996,
+      3391158692,
+      1624644865,
+      1101328460,
+      850115774,
+      3421771047,
+      921202528,
+      749646464,
+      1684114886,
+      3982973311,
+      3117359628,
+      1158450121,
+      2323990104,
+      1152387532,
+      300981509,
+      3158449702,
+      4142662405,
+      779048317,
+      4166849161,
+      4230234604,
+      2111930844,
+      3102255414,
+      3266794969,
+      3760571800,
+      3264598598,
+      4102720960,
+      1977149572,
+      3737645716,
+      3625635545,
+      1359979763,
+      3629299402,
+      1452158344,
+      3648626472,
+      2041745949,
+      3296174146,
+      2428708053,
+      2590287859,
+      2935693099,
+      2789337286,
+      3710211454,
+      483385412,
+      1724708146,
+      2813236661,
+      1459695440,
+      4015154584,
+      1774175561,
+      2115349242,
+      3371921492,
+      2932068401,
+      851626253,
+      4278776505,
+      1580513975,
+      2192116040,
+      3668890152,
+      1885911941,
+      1596986374,
+      359387070,
+      670759742,
+      210298813,
+      1741150297,
+      46659743,
+      907847243,
+      529770771,
+      3483012323,
+      3421924319,
+      2758599849,
+      2260042838,
+      4081623127,
+      718065019,
+      2430920049,
+      1492313869,
+      3162145067,
+      2398942626,
+      2135033421,
+      3575180781,
+      1591174163,
+      1503945401,
+      2362821063,
+      1539461428,
+      3444137881,
+      3431730261,
+      3659251647,
+      966540578,
+      1286566263,
+      3111617181,
+      1727875256,
+      3251177053,
+      3579588035,
+      2401915933,
+      2745306565,
+      2567258859,
+      1907414919,
+      1483910595,
+      1043519938,
+      3617049078,
+      1682959106,
+      2988808672,
+      4196586823,
+      2953369518,
+      234921001,
+      2910526391,
+      2157310084,
+      3569948065,
+      1882654337,
+      1848119537,
+      3138397723,
+      815768518,
+      568396911,
+      925951481,
+      155
+    ],
+    null
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "version": 12,
+  "source_game_id": "db2df62c56794860a8e29f3cd9f6463f",
+  "memory": {
+    "generalized_memory": "Track who originates a suspicion, what evidence they add, and whether their vote matches their stated reason. Repeated claims and consensus are not independent evidence; votes and night kills alone do not establish alignment. Verify claims against the record, and revisit votes after role flips without treating past behavior as proof across roles. Ask what new evidence supports a read, especially when suspicion persists after its basis is acknowledged as weak. A correct accusation can still be made by mafia; assess its reasoning and timing separately from whether the target was mafia.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "No new behavior observed; prior notes remain unchanged.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00206",
+          "evt_00419",
+          "evt_00425",
+          "evt_00442",
+          "evt_00464"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Prior observations came from specific games and roles; behavior can change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "As mafia, opened with a weak suspicion based on Zane\u2019s silence, then named Sami after repeated prompts and criticized Sami for staying general. Later, his case against Wen focused on shifts in scrutiny; the group eliminated Wen, also mafia.",
+        "evidence_game_ids": [
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00076",
+          "evt_00348",
+          "evt_00403",
+          "evt_00404"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These choices may have been shaped by his role and the specific discussion; future roles and behavior can differ."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "After voting Sami, explained his vote with the concern about Sami\u2019s reluctance to name a suspect. On the next day he delayed naming a current suspect, then named Wen and criticized Wen\u2019s hedge; the group eliminated him.",
+        "evidence_game_ids": [
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00145",
+          "evt_00196",
+          "evt_00220",
+          "evt_00251",
+          "evt_00286",
+          "evt_00287"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His delay and vote may reflect the discussion and his villager role in this game."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Pressed for evidence independent of repeated claims and ballots. She gave a concrete reason for voting Omar based on his repeated failure to name a current suspect, then identified Wen\u2019s weak accusation and pivot as concerning.",
+        "evidence_game_ids": [
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00053",
+          "evt_00243",
+          "evt_00326",
+          "evt_00356",
+          "evt_00370"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her reasoning reflects this game\u2019s discussion and does not establish a stable approach or accuracy."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "As mafia, identified Nico\u2019s delayed response as a concern, then later questioned Priya\u2019s role in the case against Wen and voted for Priya. Her points included concrete discussion behavior, though the final suspicion focused on Priya\u2019s participation in a successful vote against mafia.",
+        "evidence_game_ids": [
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00062",
+          "evt_00331",
+          "evt_00445",
+          "evt_00488",
+          "evt_00491"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her claims and votes may reflect her mafia role and the specific circumstances; roles and behavior can change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "No new behavior observed; prior notes remain unchanged.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00218",
+          "evt_00232",
+          "evt_00274",
+          "evt_00185",
+          "evt_00255"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Prior observations were limited and tied to specific discussions and roles."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "As a villager, repeatedly scrutinized delayed or vague reads, then voted Omar after he continued not naming a suspect. Later she defended her vote for Wen with the stated case against his weak accusation and pivot, and was eliminated after a split among the final voters.",
+        "evidence_game_ids": [
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00229",
+          "evt_00245",
+          "evt_00328",
+          "evt_00374",
+          "evt_00470",
+          "evt_00488",
+          "evt_00489"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her votes and explanations may reflect the available discussion in this game; roles and behavior can change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "No new behavior observed; prior notes remain unchanged.",
+        "evidence_game_ids": [
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00050",
+          "evt_00086",
+          "evt_00088",
+          "evt_00144"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The prior observation was limited to one game and role."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "As mafia, admitted his vote for Nico was a hedge, later gave a weak case against Priya based on her vote, and shifted scrutiny to Nico\u2019s delayed answer. He was eliminated after several players cited the shift in focus.",
+        "evidence_game_ids": [
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00188",
+          "evt_00216",
+          "evt_00322",
+          "evt_00359",
+          "evt_00403",
+          "evt_00404"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "These behaviors occurred while he was mafia and under sustained scrutiny; they do not predict his behavior in another role."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Kept Wen as her main concern, citing his weak accusation against Priya followed by a pivot to Nico. Later questioned Uma\u2019s repeated consensus votes and broad accusation of Rosa; she voted Uma.",
+        "evidence_game_ids": [
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00317",
+          "evt_00372",
+          "evt_00440",
+          "evt_00456",
+          "evt_00488"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her reads and vote were based on this game\u2019s discussion and do not establish a general pattern."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "No new behavior observed; prior notes remain unchanged.",
+        "evidence_game_ids": [
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38"
+        ],
+        "evidence_event_ids": [
+          "evt_00500",
+          "evt_00504",
+          "evt_00192",
+          "evt_00334",
+          "evt_00355",
+          "evt_00391"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Prior vote observations came from different games and roles; behavior can change."
+      }
+    ]
+  }
+}

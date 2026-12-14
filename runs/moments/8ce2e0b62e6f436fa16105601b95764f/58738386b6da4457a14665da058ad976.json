@@ -1,0 +1,4534 @@
+{
+  "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+  "config": {
+    "seed": 4008,
+    "players": 12,
+    "learning": "all",
+    "provider": "codex",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": null,
+    "series": "frozen-train-12",
+    "notebook": true,
+    "personas": "training",
+    "naive": false,
+    "belief_checks": "per_day",
+    "discussion_rounds": 3,
+    "condition": "c2",
+    "save_moments": true
+  },
+  "day": 2,
+  "round": 2,
+  "phase": "day_discussion",
+  "speaker": "Yara",
+  "speaking_order": [
+    "Uma",
+    "Priya",
+    "Wen",
+    "Tomas",
+    "Omar",
+    "Yara",
+    "Sami",
+    "Vera",
+    "Mira"
+  ],
+  "speaking_position": 6,
+  "candidate_message_id": "58738386b6da4457a14665da058ad976",
+  "original_action": {
+    "type": "speak",
+    "message": "Omar has now named Vera, but his reason is still that she asked him for a fresh case; that doesn\u2019t give us much to evaluate. I\u2019d like to hear Vera\u2019s independent suspicion and weigh it alongside the vote history before settling on a target.",
+    "target_id": null,
+    "claim": null
+  },
+  "players": [
+    "Mira",
+    "Nico",
+    "Omar",
+    "Priya",
+    "Rosa",
+    "Sami",
+    "Tomas",
+    "Uma",
+    "Vera",
+    "Wen",
+    "Yara",
+    "Zane"
+  ],
+  "roles": {
+    "Mira": "villager",
+    "Nico": "villager",
+    "Omar": "mafia",
+    "Priya": "villager",
+    "Rosa": "detective",
+    "Sami": "villager",
+    "Tomas": "mafia",
+    "Uma": "villager",
+    "Vera": "villager",
+    "Wen": "villager",
+    "Yara": "mafia",
+    "Zane": "villager"
+  },
+  "alive": [
+    "Mira",
+    "Omar",
+    "Priya",
+    "Sami",
+    "Tomas",
+    "Uma",
+    "Vera",
+    "Wen",
+    "Yara"
+  ],
+  "public_history": [
+    {
+      "event_id": "evt_00001",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "game_started",
+      "day": 0,
+      "discussion_round": null,
+      "phase": "setup",
+      "timestamp_utc": "2026-11-30T07:02:48.548450+00:00",
+      "visibility": "public",
+      "players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ],
+      "seats": {
+        "Mira": "seat_1",
+        "Nico": "seat_2",
+        "Omar": "seat_3",
+        "Priya": "seat_4",
+        "Rosa": "seat_5",
+        "Sami": "seat_6",
+        "Tomas": "seat_7",
+        "Uma": "seat_8",
+        "Vera": "seat_9",
+        "Wen": "seat_10",
+        "Yara": "seat_11",
+        "Zane": "seat_12"
+      },
+      "seed": 4008,
+      "discussion_rounds": 3,
+      "provider": "codex",
+      "learning": "all",
+      "showcase": false
+    },
+    {
+      "event_id": "evt_00004",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T07:02:48.549324+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00013",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "night_resolved",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T07:02:53.333081+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Nico"
+    },
+    {
+      "event_id": "evt_00014",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T07:02:53.333129+00:00",
+      "visibility": "public",
+      "player_id": "Nico",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00015",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:02:53.333416+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00017",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:02:57.878635+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Nico\u2019s night elimination gives us no alignment read by itself. Let\u2019s hear everyone\u2019s independent suspicions and reasons before settling on a case; then we can compare those claims with the votes.",
+      "speaking_position": 1,
+      "candidate_message_id": "d1e22a2104c643918efd3534728f3bb4",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00020",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:02.682267+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Sami\u2019s suggestion to gather independent reads makes sense. With no useful clue from Nico\u2019s elimination, I\u2019ll be watching for who offers specific suspicions and whether their reasoning holds up as others weigh in.",
+      "speaking_position": 2,
+      "candidate_message_id": "5989311590fd4bc7b3a2897765a44bb0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00022",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:07.375208+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I agree that we should start with independent reads. My early focus is on who gives a concrete suspicion with a reason, then whether they stick to that reasoning when the discussion shifts.",
+      "speaking_position": 3,
+      "candidate_message_id": "5f1b0fe464e34ebe8f31d52588b2c115",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00026",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:12.063021+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "So far, Sami, Yara, and Mira have all asked for independent reads and specific reasoning, but no one has offered a concrete suspicion yet. I\u2019ll hold off on naming a target until we hear more; I\u2019m interested in who forms a distinct read and what behavior supports it.",
+      "speaking_position": 4,
+      "candidate_message_id": "946bfb357ad341a396d56b9cfd29e484",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00028",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:17.980087+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "We have no alignment clue from Nico\u2019s elimination, and the opening comments are mostly process rather than reads. I\u2019ll give everyone a chance to name a suspect with a reason, then watch whether their votes match what they say.",
+      "speaking_position": 5,
+      "candidate_message_id": "b83a7bd4fb394c1f91391ed3192fede5",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00031",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:23.057677+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "The opening comments are all asking for independent reads, so I\u2019ll add one: who gets specific first and whether they stick to that case seems more useful than another round of agreeing on process. I\u2019m not ready to name a suspect yet; let\u2019s hear the actual reasons and compare them with the votes.",
+      "speaking_position": 6,
+      "candidate_message_id": "83d8aa7e6f644c3eaa1749d7d4ea6554",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00033",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:27.954305+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "The opening comments are still mostly about process, so I\u2019d like each of us to name one player we\u2019re leaning toward and why. For now, I\u2019m watching for who turns that into a concrete case and whether their vote follows it.",
+      "speaking_position": 7,
+      "candidate_message_id": "21248f13e79648b7a260526156671525",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00037",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:32.717848+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "So far, most of us have asked for concrete reads without offering one. I\u2019m leaning toward Zane as a mild question mark: asking everyone else to name a suspect while holding his own read back doesn\u2019t add much yet. I\u2019d like to hear a specific case from him and see whether it holds up.",
+      "speaking_position": 8,
+      "candidate_message_id": "669429d282444cbc903fbb20f1179cf0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00039",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:37.280555+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Uma has named a specific concern about Zane: he asked others to offer suspects while holding back his own. That\u2019s a fair early question, though it\u2019s thin evidence; I\u2019d like Zane to answer before we turn it into a case.",
+      "speaking_position": 9,
+      "candidate_message_id": "555517d276c94155b9183198e7923415",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00042",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:41.791350+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Uma has at least put a specific concern on the table, and Zane can answer it. I\u2019m mildly more wary of the repeated calls for concrete reads that still avoid naming a suspect; I\u2019d like everyone to give an independent read before we lock onto a thin case.",
+      "speaking_position": 10,
+      "candidate_message_id": "f94847f8cd5c429f8b07f6d96b610e47",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00046",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:48.024648+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "I investigated Mira and she came back non-mafia. My vote is not on her; for now, Zane\u2019s request for everyone else to name a suspect while holding back his own read is a fair question, but still thin evidence. I\u2019d like to hear his response and see who turns that into a specific, consistent case.",
+      "speaking_position": 11,
+      "candidate_message_id": "15cb193f4ab4401885b199ee8bcf7486",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Mira",
+        "result": "non_mafia"
+      }
+    },
+    {
+      "event_id": "evt_00049",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:53.077250+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Rosa\u2019s investigation claim is useful, but we can\u2019t verify it yet; treat Mira as a tentative clear rather than confirmed. Uma\u2019s concern about Zane was thin, and Zane still hasn\u2019t answered with his own read\u2014what player does he suspect, and why?",
+      "speaking_position": 1,
+      "candidate_message_id": "0fc7de06c6e84c4d80222d9b3597195c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00052",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:03:58.576824+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Rosa\u2019s claim gives us a tentative clear on Mira, but it\u2019s unverified. Zane should answer Uma\u2019s concern with his own read; I\u2019d also like each of us to name a suspect and reason so we can compare actual cases instead of repeating the process point.",
+      "speaking_position": 2,
+      "candidate_message_id": "58448e6f12d5421ab714f97d44d40a4c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00056",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:05.068809+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "My read is Rosa. She\u2019s claiming an investigation on Mira, but gave no clear explanation for revealing it this early; I\u2019d treat Mira as tentative and ask Rosa to explain the timing before we rely on the result.",
+      "speaking_position": 3,
+      "candidate_message_id": "f6f7ddeab20944d383bdab4df6819423",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00058",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:09.453905+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Rosa\u2019s claim is unverified, but revealing an investigation this early is a reasonable question. Zane has now named a specific concern and asked her to explain; let\u2019s hear her response before deciding whether either point supports a vote.",
+      "speaking_position": 4,
+      "candidate_message_id": "9d957920e20c46bb905ac6d1e8111f52",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00061",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:14.987417+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Rosa\u2019s early investigation claim is unverified, and Zane has raised a fair question about its timing. I\u2019d hear Rosa\u2019s explanation before treating Mira as cleared or turning this into a firm case; meanwhile, let\u2019s see whether people\u2019s votes match their stated reads.",
+      "speaking_position": 5,
+      "candidate_message_id": "7724257bd94e451487f20b506fe2554a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00063",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:19.495716+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Zane has now named Rosa and given a reason: the early investigation claim is unverified and its timing deserves an explanation. That is a fair question, but it does not make Rosa suspicious by itself; I\u2019d hear her response and keep Mira only tentatively cleared.",
+      "speaking_position": 6,
+      "candidate_message_id": "ed00bd2157794652b83e0e7ddb23e9d6",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00067",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:24.706759+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "Zane has at least named a specific concern, but the timing question alone is thin evidence. Rosa\u2019s claim is unverified; I\u2019d hear her explanation and track whether Zane\u2019s vote matches this stated read before drawing a stronger conclusion.",
+      "speaking_position": 7,
+      "candidate_message_id": "20d7dc81d0ae4362acc82bd983a51194",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00069",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:30.582048+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Zane has named Rosa and raised a fair timing question, but the early claim alone is weak evidence. I\u2019d hear Rosa\u2019s explanation, then track whether Zane\u2019s vote matches his stated suspicion; I don\u2019t have a stronger independent read yet.",
+      "speaking_position": 8,
+      "candidate_message_id": "a213752d62264d90a17b3f51538c18ad",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00071",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:35.933100+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Zane\u2019s timing question about Rosa is fair, but it\u2019s still thin evidence; Rosa\u2019s answer and what Zane does with it matter more than the claim alone. I\u2019m keeping Zane as a mild question mark from his earlier call for others to name suspects before offering his own, and want to hear a distinct read from the rest of us before settling on a vote.",
+      "speaking_position": 9,
+      "candidate_message_id": "b4ec64354c9543069078b1d4709f52e4",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00074",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:40.747949+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Zane has at least named Rosa and given a reason, while the rest of us are mostly waiting for her explanation. I\u2019d keep Mira tentative and avoid turning the timing question alone into a vote; let\u2019s hear Rosa\u2019s response and watch whether Zane follows through on his stated read.",
+      "speaking_position": 10,
+      "candidate_message_id": "5ad7fdd1e8c14c7483e86948afe37c18",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00078",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:47.286046+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "I revealed because the group was about to discuss its first vote, and Mira is the only result I can offer so far. I\u2019m a detective, and the investigation found Mira non-mafia; treat that as tentative until verified. Zane\u2019s timing concern is fair, but it doesn\u2019t make me a stronger vote than the thin case against him for holding his read back until prompted.",
+      "speaking_position": 11,
+      "candidate_message_id": "789e8c31675a4d3f9c69e2cb5eef6b16",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Mira",
+        "result": "non_mafia"
+      }
+    },
+    {
+      "event_id": "evt_00082",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:51.557495+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Rosa\u2019s explanation makes the timing understandable, but the result is still unverified. I\u2019m mildly more concerned by Zane turning that uncertainty into a case against her; let\u2019s compare his vote with his stated read before treating either claim as decisive.",
+      "speaking_position": 1,
+      "candidate_message_id": "8d969a59ea97418fb5405a478b3ada0b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00087",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:04:56.755876+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Rosa\u2019s explanation makes the timing more understandable, but we still can\u2019t verify the result. Zane\u2019s focus on the timing seems less compelling now; I\u2019d watch whether his vote follows his stated suspicion before treating either player as a firm case.",
+      "speaking_position": 2,
+      "candidate_message_id": "d5000ac7c891453ea4d3b29dc95f02e7",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00091",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:01.629538+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "I\u2019m the detective; my investigation found Mira non-mafia, so keep her as a tentative clear. Zane\u2019s timing concern is weaker after my explanation, but it\u2019s still worth checking whether his vote matches his stated suspicion of me.",
+      "speaking_position": 3,
+      "candidate_message_id": "9ed7cc318c184c81abfdea966e23e86a",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Mira",
+        "result": "non_mafia"
+      }
+    },
+    {
+      "event_id": "evt_00094",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:07.142847+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Rosa\u2019s explanation makes her early claim plausible, but it remains unverified, so I\u2019d treat Mira as tentative rather than confirmed. Zane\u2019s timing concern has weakened; I\u2019d compare his eventual vote with his stated suspicion before drawing a stronger read.",
+      "speaking_position": 4,
+      "candidate_message_id": "0f7f0cbbb8af4d1cbfd0cc92a470ef29",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00096",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:11.970747+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Rosa\u2019s explanation makes the timing of her claim plausible, while Mira remains only tentatively cleared. Zane\u2019s suspicion of Rosa has weakened, so I\u2019d watch whether his vote still follows that read before drawing a stronger conclusion.",
+      "speaking_position": 5,
+      "candidate_message_id": "1ae7460ee5974378b1bab114d9c3995b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00098",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:16.684690+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "Rosa\u2019s explanation makes her timing plausible, and I\u2019m tentatively treating Mira as clear while we verify the claim. Zane\u2019s concern has weakened; I\u2019d watch whether his vote still follows his stated suspicion of Rosa before drawing a stronger read.",
+      "speaking_position": 6,
+      "candidate_message_id": "5fde933046fb41dcab3be15994966ce3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00100",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:21.008179+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Rosa\u2019s explanation makes the timing of her claim plausible, and Mira is still only a tentative clear. Zane\u2019s suspicion has weakened; I\u2019d watch whether his vote follows his stated read before drawing a stronger conclusion.",
+      "speaking_position": 7,
+      "candidate_message_id": "8ecb2eaafbad4c478669a02eaf5ac363",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00102",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:25.703730+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Rosa\u2019s result is still unverified, but her explanation makes the timing reasonable; keep Mira tentative, not confirmed. Zane\u2019s stated suspicion has weakened, so I\u2019d watch whether his vote still matches it before drawing a stronger read.",
+      "speaking_position": 8,
+      "candidate_message_id": "49875d12d02b4a1d8e0ee1e53b54a69d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00104",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:30.474854+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "The timing explanation makes Rosa\u2019s claim plausible, and Mira should stay a tentative clear until verified. I\u2019m more interested in whether Zane\u2019s vote follows his stated suspicion of Rosa; that consistency is something we can check.",
+      "speaking_position": 9,
+      "candidate_message_id": "a8c7c210e14b4aef99c2e2b8ce2a7d5b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00106",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:34.698970+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Rosa\u2019s explanation makes the timing reasonable, and I\u2019ll keep Mira tentative rather than confirmed. My suspicion of Rosa has weakened; I don\u2019t have enough to press it further, so I\u2019ll judge the case by how everyone votes.",
+      "speaking_position": 10,
+      "candidate_message_id": "eb64ae78167340a2918467824d24557f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00109",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:05:39.122247+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Rosa\u2019s claim and explanation are consistent so far, so I\u2019d keep Mira tentative and avoid voting Rosa on timing alone. Zane has withdrawn his suspicion; I\u2019d focus on whether the eventual votes match everyone\u2019s stated reads.",
+      "speaking_position": 11,
+      "candidate_message_id": "77851e02f1d2497cb00fb76e6e4b1a1d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00135",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T07:06:00.149247+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00147",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "vote_results",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T07:06:12.706591+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Mira",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Uma",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Rosa",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Zane",
+      "runoff": false,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00148",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T07:06:12.706706+00:00",
+      "visibility": "public",
+      "player_id": "Zane",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00149",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T07:06:12.706980+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00158",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "night_resolved",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T07:06:17.237483+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Rosa"
+    },
+    {
+      "event_id": "evt_00159",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T07:06:17.237524+00:00",
+      "visibility": "public",
+      "player_id": "Rosa",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00178",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:06:37.136143+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Omar",
+        "Priya",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00181",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:06:42.241167+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Rosa\u2019s night elimination leaves her detective claim unverified, so Mira\u2019s result should stay tentative. I\u2019d like to hear independent suspicions with reasons today, then compare how those reads hold up and whether the votes match.",
+      "speaking_position": 1,
+      "candidate_message_id": "e78114ddb0d6440da79c3d0c9b301763",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00185",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:06:46.571323+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Rosa\u2019s death makes her detective claim more credible, but Mira\u2019s result is still unverified. I\u2019m watching for anyone who treats it as confirmed or uses it to redirect without fresh evidence; let\u2019s hear independent reads and compare them with the votes.",
+      "speaking_position": 2,
+      "candidate_message_id": "e0f5e1b5a74f49cb866dbfa58d49eee0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00187",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:06:50.998713+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "Rosa\u2019s night elimination makes her detective claim more credible, but her result on me remains unverified. I\u2019m mildly wary of anyone who treats that tentative clear as certain; let\u2019s hear independent suspicions with specific reasons and compare them with yesterday\u2019s votes.",
+      "speaking_position": 3,
+      "candidate_message_id": "26e62fa583234081849960b4705559ca",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00190",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:06:56.025381+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Rosa\u2019s night kill makes her detective claim more credible, so I\u2019d keep Mira as a tentative clear while we wait for corroboration. My independent suspicion is Uma: she first pressed Zane to provide a read, then kept him as a question mark for that same delay; I\u2019d like to hear what fresh evidence points to someone today.",
+      "speaking_position": 4,
+      "candidate_message_id": "17384cc916b1481c842e0a3ebecaf491",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00194",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:01.115164+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Omar\u2019s suspicion of me is based on yesterday\u2019s questioning, but the vote record shows I joined the unanimous vote on Zane while he alone voted Rosa. That doesn\u2019t clear me or prove Omar\u2019s alignment; I\u2019d like to hear his fresh read and what evidence supports it today.",
+      "speaking_position": 5,
+      "candidate_message_id": "6c2ac48c606b4e62a00cd2e0ebbece24",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00197",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:06.581411+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Omar\u2019s suspicion of Uma points to yesterday\u2019s exchange, while Uma\u2019s reply adds the useful context that she voted with the group and Omar alone voted Rosa. I\u2019d hear a fresh read from Omar and see whether anyone has a stronger case based on today\u2019s behavior.",
+      "speaking_position": 6,
+      "candidate_message_id": "1b107b2725134b849af958501cb4d22c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00199",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:11.825759+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Omar\u2019s suspicion of Uma leans on yesterday\u2019s exchange, while Uma\u2019s reply adds the relevant vote context: she voted Zane and Omar alone voted Rosa. I\u2019d like Omar to name a fresh suspicion and explain what today\u2019s behavior supports it; we should weigh that alongside other independent reads.",
+      "speaking_position": 7,
+      "candidate_message_id": "5876f422a25247aeb9e04468ab3dbbc6",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00203",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:16.351961+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Omar\u2019s suspicion of Uma rests on yesterday\u2019s questioning, while the ballot shows Uma voted Zane and Omar alone voted Rosa. I\u2019d like Omar to give a fresh suspicion with specific evidence from today; until then, I don\u2019t see a stronger case to push.",
+      "speaking_position": 8,
+      "candidate_message_id": "0b67552dc2c742d299dda1ddb0beac90",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00205",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:21.357005+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Omar is still leaning on yesterday\u2019s exchange with Uma, while several people have asked for a fresh case. I\u2019d like each of us to name an independent suspicion and reason; repeated calls for process are useful only if they lead to a concrete read we can compare with the vote.",
+      "speaking_position": 9,
+      "candidate_message_id": "07b41653959e4971bbf42a26654fabe7",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00207",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:25.831187+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Omar\u2019s suspicion of me still rests on yesterday\u2019s exchange, and today several people have asked him for a fresh case without getting one. I\u2019m more wary of that repeated focus on process without an independent read; I\u2019d like Omar to name someone and explain what specifically changed his view.",
+      "speaking_position": 1,
+      "candidate_message_id": "4635a3a8a15e44859eb11425dcf0da8f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00209",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:31.159603+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Uma has now shifted from her earlier concern about Omar to criticizing his lack of a fresh read, but that criticism is fair given several people asked him for one. I\u2019m more interested in whether Omar can name a concrete suspicion and evidence; let\u2019s avoid turning either side of this exchange into a vote without a stronger case.",
+      "speaking_position": 2,
+      "candidate_message_id": "cf207dc866f4486cb750e85bd2c49bfd",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00211",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:35.593085+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Omar\u2019s early suspicion of Uma leaned on yesterday\u2019s exchange, and he still hasn\u2019t offered a fresh case after several requests. That leaves him as my main question mark; I\u2019d like him to name a player and give a specific reason we can weigh.",
+      "speaking_position": 3,
+      "candidate_message_id": "5671d74bf4bf48f6b3f878d912f632fa",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00214",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:40.223104+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Omar has been asked several times for a fresh read and still hasn\u2019t given one, so that\u2019s the clearest current concern. I\u2019d hear his specific case before voting, while keeping in mind that repeated pressure alone doesn\u2019t establish alignment.",
+      "speaking_position": 4,
+      "candidate_message_id": "10a44b8b56364087b71fb337a5c7f24a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00219",
+      "game_id": "8ce2e0b62e6f436fa16105601b95764f",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T07:07:46.774509+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "The clearest concern is still my lack of a fresh read, so I\u2019ll be specific: Vera\u2019s repeated focus on my case and vote history hasn\u2019t added an independent suspicion of her own. I\u2019m not calling that proof, but I\u2019d like to hear whom she suspects and what evidence supports it before we settle on a vote.",
+      "speaking_position": 5,
+      "candidate_message_id": "d5f4af35e0374dc28aa48e857a5c664e",
+      "claim": null
+    }
+  ],
+  "facts": {
+    "Mira": [],
+    "Nico": [],
+    "Omar": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Tomas"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Yara"
+      }
+    ],
+    "Priya": [],
+    "Rosa": [
+      {
+        "type": "investigation",
+        "target_id": "Mira",
+        "result": "non_mafia",
+        "day": 1,
+        "source_event_id": "evt_00010"
+      },
+      {
+        "type": "investigation",
+        "target_id": "Omar",
+        "result": "mafia",
+        "day": 2,
+        "source_event_id": "evt_00155"
+      }
+    ],
+    "Sami": [],
+    "Tomas": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Omar"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Yara"
+      }
+    ],
+    "Uma": [],
+    "Vera": [],
+    "Wen": [],
+    "Yara": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Omar"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Tomas"
+      }
+    ],
+    "Zane": []
+  },
+  "notebooks": {
+    "Mira": {
+      "trust": [
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He consistently urged independent reads and cautioned against voting on thin evidence."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "Her comments tracked the discussion carefully, though they mostly echoed the group\u2019s cautious approach."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He called for independent reads and treated Rosa\u2019s claim cautiously without overcommitting."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He focused on matching stated reads to votes and treated Rosa\u2019s claim as unverified."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She raised the initial concern about Zane and kept it appropriately tentative."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She urged checking consistency between claims and votes, with little distinct alignment evidence."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He emphasized comparing stated suspicions with votes and treated the detective claim cautiously."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She advocated waiting for explanations and checking vote consistency; no strong alignment clue emerged."
+        }
+      ],
+      "today_summary": "The group unanimously voted out Zane after he questioned Rosa\u2019s early detective claim, then Rosa was eliminated by a night action. Her claim that I was non-mafia remains unverified, so I should not treat it as proof.",
+      "plan": "Tomorrow, compare how each player discusses Zane\u2019s vote and Rosa\u2019s night elimination, and press for concrete independent reads. Keep my own read open until there is stronger evidence."
+    },
+    "Nico": null,
+    "Omar": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "trust",
+          "reason": "Rosa claimed Mira was non-mafia, and the night kill on Rosa is consistent with the claim being dangerous to the mafia."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She treated Rosa\u2019s result cautiously and followed the group\u2019s vote on Zane."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He encouraged independent reads and appropriately kept Rosa\u2019s claim tentative."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "He questioned the case against Rosa and voted with the group on Zane."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "Her initial concern about Zane was thin, but she tracked how the discussion developed."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She focused on comparing stated reads with votes, without a strong independent case."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He emphasized consistency between claims and votes, but offered little distinct suspicion."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "trust",
+          "reason": "She questioned the case against Rosa and followed the group vote on Zane."
+        }
+      ],
+      "today_summary": "Zane was eliminated after nearly everyone voted for him, while he alone voted Rosa. Rosa was killed overnight after claiming Mira was non-mafia, making that result more credible.",
+      "plan": "Treat Mira as a likely town read and avoid pushing her. Build a plausible case elsewhere while keeping my alignment hidden and coordinating with Tomas and Yara."
+    },
+    "Priya": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "trust",
+          "reason": "Rosa named Mira as non-mafia, though the claim was unverified; nothing today contradicted it."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He favored cautious reads and checking votes against stated suspicions; little else distinguishes him."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "trust",
+          "reason": "He encouraged independent reads and treated Rosa\u2019s result cautiously."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "He asked for concrete cases and noted when Rosa\u2019s explanation weakened the suspicion of her."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She raised an early question about Zane, then treated it as thin evidence."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "trust",
+          "reason": "She consistently urged checking claims and votes before drawing firm conclusions."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "trust",
+          "reason": "He emphasized comparing stated reads with votes and kept Rosa\u2019s claim tentative."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "trust",
+          "reason": "She supported hearing explanations and tracking whether votes matched stated suspicions."
+        }
+      ],
+      "today_summary": "The group voted out Zane after his suspicion of Rosa weakened; he had voted for Rosa while the others voted for him. Rosa was killed overnight, leaving her claimed investigation of Mira unverified.",
+      "plan": "Keep Mira as a tentative clear, and reassess the remaining players through their cases and votes today. Watch for anyone who uses Rosa\u2019s death to treat her claim as confirmed or to redirect suspicion without evidence."
+    },
+    "Rosa": null,
+    "Sami": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "trust",
+          "reason": "Rosa\u2019s investigation claim tentatively cleared her, and nothing today contradicted it."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He consistently urged caution about thin cases and checking votes against stated reads."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She treated Rosa\u2019s claim as unverified and kept her conclusions measured."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He focused on consistency between Zane\u2019s stated suspicion and vote."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "Her early Zane concern was thin but she kept it tentative and tracked later evidence."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She urged caution and checking votes against stated reads."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He emphasized comparing stated cases with votes, without a strong independent read."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She made measured comments and wanted votes checked against stated reads."
+        }
+      ],
+      "today_summary": "Zane was voted out unanimously after his suspicion of Rosa weakened; Rosa was killed overnight. Her claim that Mira was non-mafia remains unverified, though the night kill is consistent with it being true.",
+      "plan": "Keep Mira as a tentative clear and look for concrete, independent suspicions today. Compare each player\u2019s vote with their stated reasoning, while reconsidering who benefited from Rosa\u2019s death."
+    },
+    "Tomas": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Rosa\u2019s result tentatively cleared Mira, but Rosa\u2019s claim was never verified."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "trust",
+          "reason": "His measured comments kept discussion focused on evidence and vote consistency."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She treated Rosa\u2019s claim cautiously and did not overstate the thin case against Zane."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He encouraged independent reads and treated the investigation result as tentative."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "Her early concern about Zane was thin, though she framed it cautiously."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She mostly tracked whether stated suspicions matched votes, without offering a distinct read."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He emphasized vote consistency and treated the claim as unverified."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "trust",
+          "reason": "Her comments were measured, and she noted that Rosa\u2019s result remained unverified."
+        }
+      ],
+      "today_summary": "The group focused on Rosa\u2019s early investigation claim and Zane\u2019s shifting suspicion; all living players except Zane voted to eliminate him. Rosa was killed overnight, leaving her claim and Mira\u2019s tentative clear unverified.",
+      "plan": "Keep a measured, evidence-focused public posture and avoid drawing attention to the coordinated vote. Track whether suspicion shifts toward Omar or Yara, and support plausible town-led cases without exposing the team."
+    },
+    "Uma": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Rosa\u2019s investigation claim gave Mira a tentative clear, but Rosa was killed before it could be verified."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He consistently urged caution around the unverified claim and thin evidence against Zane."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She weighed the claims cautiously and did not push an unsupported case."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He called for independent reads and treated Rosa\u2019s claim as tentative."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He focused on whether stated reads matched votes, a useful consistency check."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She stayed measured about the unverified investigation and Zane\u2019s shifting suspicion."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He emphasized comparing stated reads with votes without making an unsupported accusation."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She tracked the claim and vote consistency carefully, though there is little alignment evidence yet."
+        }
+      ],
+      "today_summary": "The group unanimously voted out Zane after his suspicion of Rosa weakened; Zane voted for Rosa. Rosa was killed overnight, so her claimed investigation of Mira remains unverified and may have made her a target.",
+      "plan": "Keep Mira only tentatively clear and look for new evidence before settling on a suspect. Compare tomorrow\u2019s claims and votes for consistency, while watching for pressure on Rosa\u2019s claim or sudden shifts in reads."
+    },
+    "Vera": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Rosa\u2019s unverified investigation tentatively cleared Mira, but we have no independent confirmation."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He consistently urged comparing stated reads with votes, though he has offered little independent suspicion."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She weighed the claims cautiously and voted with the group against Zane."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He pushed for independent reads and treated Rosa\u2019s claim as tentative; little separates him yet."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He focused on checking vote consistency and joined the vote against Zane."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She first questioned Zane\u2019s withholding a read, then kept that concern mild and voted with the group."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He emphasized matching votes to stated reads and voted against Zane."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She assessed the claims cautiously and voted with the group against Zane."
+        }
+      ],
+      "today_summary": "Zane was eliminated by a unanimous vote after his case against Rosa weakened; Rosa was killed overnight. Her claim that Mira was non-mafia remains unverified, and neither elimination revealed alignment.",
+      "plan": "Seek concrete, independent reads today and compare them with votes. Keep Mira only tentatively cleared, and reassess anyone whose stated suspicion and vote diverge."
+    },
+    "Wen": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Rosa\u2019s claim tentatively cleared her, but Rosa was eliminated before it could be verified."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "trust",
+          "reason": "He consistently urged caution about thin cases and tracking whether votes matched stated reads."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "trust",
+          "reason": "She treated the investigation claim and concerns about Zane with measured caution."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "trust",
+          "reason": "He pushed for independent reads and treated Rosa\u2019s result as tentative."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "He focused on comparing stated suspicions with votes and did not overstate the evidence."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "Her early concern about Zane was thin, though she acknowledged that and sought more evidence."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "trust",
+          "reason": "She consistently treated the investigation as unverified and favored checking vote consistency."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "trust",
+          "reason": "She called for independent reasoning and tracking whether votes matched stated reads."
+        }
+      ],
+      "today_summary": "Zane was voted out after nearly everyone voted for him; his sole vote was for Rosa. Rosa was killed overnight, leaving her investigation claim about Mira unverified and the group without her potential results.",
+      "plan": "Reassess Mira\u2019s tentative clear now that Rosa cannot confirm it. Look for concrete, independent reads today and compare them with votes before choosing a target."
+    },
+    "Yara": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Rosa claimed Mira was non-mafia, but that result was unverified and Rosa is now gone."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "trust",
+          "reason": "He kept his comments measured and avoided turning the thin timing dispute into a firm case."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She consistently treated Rosa\u2019s claim and Zane\u2019s case with appropriate caution."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He asked for independent reads and tracked whether votes matched stated suspicions."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "He questioned Zane\u2019s case without overcommitting and emphasized checking vote consistency."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She raised the initial concern about Zane but continued to call the evidence thin."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She stayed measured and focused on consistency between claims and votes."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "They emphasized independent reads and vote alignment without pushing a strong accusation."
+        }
+      ],
+      "today_summary": "Zane was eliminated by a unanimous vote after his suspicion of Rosa weakened; he voted for Rosa. Rosa was killed overnight, leaving her investigation claim on Mira unverified.",
+      "plan": "Keep a low profile and encourage scrutiny of vote patterns while avoiding strong claims. Track who treats Mira as cleared and whether the group investigates alternatives."
+    },
+    "Zane": null
+  },
+  "personas": {},
+  "memories": {
+    "Mira": {
+      "generalized_memory": "When suspicion spreads, separate repeated claims from genuinely new evidence and compare each player\u2019s stated reasons with their votes. A late shift that joins an established case without an independent reason can merit scrutiny, but agreement, dissent, and process questions alone do not establish alignment. Reassess after each elimination; night kills and broad votes are not proof of who was right. Roles change between games.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Nico",
+          "impression": "Flagged Omar\u2019s repeated focus on Rosa without an independent read, then explained his Omar vote with behavior he had cited at the time. Later joined the Wen vote after noting Wen repeatedly returned to Vera\u2019s tentative read.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00080",
+            "evt_00230",
+            "evt_00256",
+            "evt_00286"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His reasoning was consistent with his earlier comments and he acknowledged the limits of vote evidence; his role can change."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "Kept the discussion focused on Rosa\u2019s delayed answer before offering an independent read of Sami; he acknowledged his earlier focus was weak. He was eliminated by a unanimous vote.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00033",
+            "evt_00062",
+            "evt_00109",
+            "evt_00145"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "He admitted the weakness and may simply have been uncertain; his role can change."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "Raised a specific concern about Omar\u2019s repeated focus on Rosa, then later questioned weak or repeated cases and gave a consistent reason for voting Rosa. Role disclosure identified her as mafia.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00072",
+            "evt_00346",
+            "evt_00431",
+            "evt_00445",
+            "evt_00491"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her public reasoning often addressed observable behavior and may reflect ordinary tactical play; roles change between games."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "Asked for specific reasoning and cautioned that vote splits and night kills did not prove alignment. She repeatedly tied Zane to Nico\u2019s death and vote history, then was night-eliminated.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00322",
+            "evt_00338",
+            "evt_00368",
+            "evt_00410"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "Her caution and suspicion could reflect good-faith uncertainty; her role can change."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "Claimed an investigation on Mira, whose non-mafia status was already public, and urged the group to assess Rosa\u2019s response rather than treat delay as decisive. He was night-eliminated.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00064",
+            "evt_00067",
+            "evt_00156"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The claim concerned a dead player and does not independently establish alignment; his role can change."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "Repeatedly asked for independent reasons and cautioned against treating consensus or ballots as proof. He joined the Wen vote, then gave a reason for voting Rosa that matched his earlier comments. Role disclosure identified him as mafia.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00018",
+            "evt_00239",
+            "evt_00286",
+            "evt_00436",
+            "evt_00491"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His process-focused remarks and consistent vote explanation may be good-faith play; roles change between games."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "Challenged weak consensus cases and asked for specific reasons, but joined the Wen vote and later voted Zane based on his redirect toward her. Her stated concern remained Rosa when questioned.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00236",
+            "evt_00286",
+            "evt_00373",
+            "evt_00447"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "Her explanations were consistent with her stated concerns and may reflect ordinary reassessment; her role can change."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "Acknowledged when her reads were tentative, then suspected Wen over his repeated focus on that weak read. Later voted against Uma after criticizing her circumstantial case. She was eliminated by vote.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00221",
+            "evt_00247",
+            "evt_00470",
+            "evt_00488"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "She openly qualified her reasoning and may have been reassessing in good faith; her role can change."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "Raised concerns about Rosa\u2019s delayed answer and later questioned Vera\u2019s shift, but continued revisiting that point after she explained it was tentative. He was voted out in a broad vote.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00048",
+            "evt_00199",
+            "evt_00219",
+            "evt_00286"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The repeated focus may have been an attempt to test a relevant sequence; broad agreement does not establish alignment, and his role can change."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "Claimed Sami was non-mafia and was later night-eliminated; the investigation claim was not independently confirmed in the observed events. She also questioned thin consensus cases and pressed for independent reasons.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00046",
+            "evt_00156",
+            "evt_00313",
+            "evt_00336"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The claim could have been truthful or deceptive, and her questions may reflect ordinary caution; her role can change."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "Raised concerns about Omar\u2019s lack of an independent read, then focused on Nico and later Wen. On day three he redirected suspicion toward Uma after pressure on his case against Rosa; role disclosure identified him as mafia.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00094",
+            "evt_00184",
+            "evt_00252",
+            "evt_00343",
+            "evt_00491"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His stated concerns referred to observable discussion patterns and he often qualified their strength; roles change between games."
+        }
+      ]
+    },
+    "Nico": {
+      "generalized_memory": "Treat claims, vote momentum, and night kills as evidence to test, not proof. Compare stated reads with ballots and track whether support adds independent reasoning. Reassess after eliminations; delayed reads and shifting suspicions are leads, not alignment proof. Repeated weak cases can gather consensus without gaining evidence, so track who introduced a claim and who adds support. Roles change between games.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "No reliable new behavior observed; prior note retained.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00104",
+            "evt_00146",
+            "evt_00197",
+            "evt_00205",
+            "evt_00426",
+            "evt_00459"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "Prior behavior came from one game; roles and play style can change."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "As a villager, acknowledged following the table\u2019s case against Vera without an independent reason, then could not name a stronger alternative before being voted out.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00082",
+            "evt_00145",
+            "evt_00146"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "He admitted the weakness in his reasoning, which can reflect honest self-correction; roles change."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "No reliable new behavior observed; prior note retained.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00065",
+            "evt_00227",
+            "evt_00341",
+            "evt_00441",
+            "evt_00459"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Prior behavior came from one game; roles and play style can change."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "As mafia, repeatedly urged comparing explanations and ballots without making a firm public accusation, then voted Zane in the first runoff and Wen in the deciding runoff that gave mafia parity.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00094",
+            "evt_00249",
+            "evt_00367",
+            "evt_00421",
+            "evt_00477",
+            "evt_00484",
+            "evt_00487"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Cautious comparison of competing cases can be sincere town play; roles change."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "As a villager, challenged the consensus case on Vera and raised a separate concern about Omar following it without an independent read; later voted Uma, then died overnight.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00074",
+            "evt_00102",
+            "evt_00347",
+            "evt_00393",
+            "evt_00400",
+            "evt_00401"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His skepticism and vote may reflect ordinary process-focused play; roles change."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "No reliable new behavior observed; prior note retained.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00039",
+            "evt_00052",
+            "evt_00097",
+            "evt_00146",
+            "evt_00155"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "Prior behavior came from one game; roles and play style can change."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "As mafia, questioned the repeated Vera case and voted Zane, explaining that she was wary of his pressure for reads without a distinct suspicion. She was not eliminated before the mafia win.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00200",
+            "evt_00232",
+            "evt_00286",
+            "evt_00317",
+            "evt_00393",
+            "evt_00487"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her critique of the repeated case and stated reason for voting Zane could be sincere town play; roles change."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "As mafia, conceded her opening read was broad, redirected suspicion toward Zane, and repeatedly questioned others for independent reads. She was voted out.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00041",
+            "evt_00059",
+            "evt_00087",
+            "evt_00188",
+            "evt_00227",
+            "evt_00286",
+            "evt_00287"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "Her challenges to a consensus and requests for distinct reasoning could be sincere attempts to test the case; roles change."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "No reliable new behavior observed; prior note retained.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00183",
+            "evt_00211",
+            "evt_00240",
+            "evt_00285"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Prior behavior came from one game; roles and play style can change."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "As detective, publicly claimed a non-mafia result on Sami; she was killed overnight. The result was consistent with the disclosed roles.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00032",
+            "evt_00156",
+            "evt_00157"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "This claim and result were specific to this game; role and claim behavior may differ in future games."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "No reliable new behavior observed; prior note retained.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00030",
+            "evt_00309",
+            "evt_00337",
+            "evt_00354",
+            "evt_00385"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Prior behavior came from one game; roles and play style can change."
+        }
+      ]
+    },
+    "Omar": {
+      "generalized_memory": "Track the origin of each suspicion and compare stated reads with votes, especially after a compelling claim or a near-unanimous elimination. A specific detective claim can be persuasive even when challenged; without a credible countercase, repeated requests for justification may not prevent a vote. When voting against a strong lead, explain the choice with evidence available at the time. Repeated pressure or agreement alone does not establish alignment, and roles change between games.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "Publicly supported Tomas\u2019s result on Omar, then voted against Tomas and later explained it as overreacting to the claim\u2019s timing. Her later reads focused on vote mismatches and repeated cases.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00104",
+            "evt_00146",
+            "evt_00197",
+            "evt_00426"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her vote and changing reads may have reflected uncertainty about an unverified claim and evolving discussion; roles change."
+        },
+        {
+          "agent_id": "Nico",
+          "impression": "No reliable behavioral impression; was eliminated at night before speaking.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00013",
+            "evt_00014"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "There is too little observed behavior to infer a tendency; roles change."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "Asked for distinct, evidence-based reads, cautioned against treating repetition or thin consensus as proof, and revisited vote reasoning after eliminations.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00017",
+            "evt_00175",
+            "evt_00207",
+            "evt_00307",
+            "evt_00419",
+            "evt_00441"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "This approach may reflect the repeated pile-ons and close vote reasoning in these games; roles change."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "Pressed players for concrete reasons and compared their stated cases with ballots, including scrutinizing shifts in focus and repeated arguments.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00029",
+            "evt_00177",
+            "evt_00406",
+            "evt_00423",
+            "evt_00435"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "Her scrutiny may have been shaped by the specific vote record and endgame pressure; roles change."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "Asked for specific reads and compared reasoning with ballots; later acknowledged that his case on Zane mostly repeated Priya\u2019s earlier read without new evidence.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00039",
+            "evt_00314",
+            "evt_00415",
+            "evt_00437"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "His focus may have followed a case he considered worth testing, despite lacking fresh support; roles change."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "Claimed detective and gave a specific result on Omar, explaining that he investigated the only player who had named a suspect and made a thin case. The vote strongly followed the claim; Tomas was later killed at night.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00052",
+            "evt_00097",
+            "evt_00146",
+            "evt_00155"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "His claim and result were consistent with the revealed detective role in this game; roles change."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "Called for concrete independent reads and cautioned against treating repeated pressure as proof; also sustained pressure on Priya for a read before stating Priya was her concern.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00020",
+            "evt_00106",
+            "evt_00312",
+            "evt_00326",
+            "evt_00357"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "Her focus may have been a response to Priya\u2019s delayed read and the day\u2019s shifting scrutiny; roles change."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "Asked for specific reasons and initially treated Tomas\u2019s result as the strongest lead after hearing his explanation; later named Mira over a vote mismatch, then shifted to Wen and Uma when pressed for further reads.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00027",
+            "evt_00097",
+            "evt_00099",
+            "evt_00194",
+            "evt_00223",
+            "evt_00236"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "Her shifts may reflect attempts to develop fresh reads under pressure; roles change."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "Warned against thin consensus and tied his vote to Omar\u2019s admitted lack of a concrete basis for suspicion; later asked players to explain mismatches between public support and ballots.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00033",
+            "evt_00069",
+            "evt_00097",
+            "evt_00183",
+            "evt_00211"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "His reads may have been specific to the claims and vote record in these games; roles change."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "Asked players to justify claims and provide independent reads; later scrutinized vote mismatches and shifting suspicions. Was eliminated at night before further discussion in the earlier game.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00037",
+            "evt_00071",
+            "evt_00177",
+            "evt_00225",
+            "evt_00305"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her positions may reflect the specific claims and vote patterns available; roles change."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "Pressed players to provide specific reads and tested claims against timing and ballots; later raised concerns about repeated pressure and scrutinized Mira\u2019s vote shift.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24"
+          ],
+          "evidence_event_ids": [
+            "evt_00053",
+            "evt_00075",
+            "evt_00181",
+            "evt_00309",
+            "evt_00408",
+            "evt_00421"
+          ],
+          "confidence": "high",
+          "alternative_explanation": "His scrutiny may have been shaped by the unfolding claims and vote mismatches; roles change."
+        }
+      ]
+    },
+    "Priya": {
+      "generalized_memory": "Watch for a suspicion being repeated until it becomes consensus without fresh evidence; compare each player\u2019s stated reasoning with their ballot, shifts, and response to questions. A disclosed investigation can guide scrutiny, but assess the claim and its target in context. A single vote, role, result, or elimination does not establish a recurring alignment or behavior; keep roles game-specific.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "In this game, she grounded her concern about Omar in his admission that he joined the Vera case without an independent reason, and kept Vera under scrutiny; no reliable change to prior notes.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00104",
+            "evt_00145",
+            "evt_00146"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her read followed a concrete admission and a broad table consensus; that does not determine alignment."
+        },
+        {
+          "agent_id": "Nico",
+          "impression": "In this game, he acknowledged his Uma read relied on her unexplained ballot, then shifted to Zane; he was voted out. Retain the prior note that evidence remains limited.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00246",
+            "evt_00362",
+            "evt_00393",
+            "evt_00394"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "He admitted the basis for his initial read and revised it as discussion continued; the vote outcome does not establish alignment."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "He acknowledged following the table\u2019s case against Vera without an independent reason, then could not name a stronger alternative; the vote eliminated him. No reliable discussion behavior in this game changes prior notes.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00082",
+            "evt_00145",
+            "evt_00146"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "He openly recognized the weakness in his reasoning; a weak vote rationale and elimination do not establish alignment."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "In this game, she identified Omar\u2019s admission as a concrete concern, later questioned whether ballot-based suspicions had enough support, and voted Wen in the runoff. She was revealed as mafia after the loss.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00094",
+            "evt_00314",
+            "evt_00421",
+            "evt_00437",
+            "evt_00484",
+            "evt_00485",
+            "evt_00487"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her evidence-focused comments and votes may reflect a deliberate strategy; her role in this game does not predict a future role."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "In this game, he treated Yara\u2019s result as useful but unconfirmed, questioned repeated consensus, and voted Uma before being killed at night; no reliable new pattern established.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00035",
+            "evt_00213",
+            "evt_00393",
+            "evt_00400",
+            "evt_00401"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His caution about claims and consensus is compatible with several strategies; his ballot and night elimination do not establish alignment."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "In this game, he repeatedly returned to his speculative Uma theory and asked for fresh reasons from others; he was a villager. This is a specific game\u2019s behavior, not a role-independent pattern.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00329",
+            "evt_00360",
+            "evt_00416",
+            "evt_00441",
+            "evt_00450",
+            "evt_00487"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "He acknowledged his case was speculative and sought supporting evidence; role and voting behavior can vary by game."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "In this game, she repeatedly questioned the Vera consensus, explained her Zane vote as a response to his pressure for reads, and voted Wen in the runoff. She was revealed as mafia after the loss.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00200",
+            "evt_00317",
+            "evt_00345",
+            "evt_00426",
+            "evt_00446",
+            "evt_00484",
+            "evt_00485",
+            "evt_00487"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her process critiques may have been strategic or sincere; this game\u2019s revealed role does not carry over."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "No discussion behavior observed in this game. Retain prior notes about her earlier evidence requests, target shifts, and mafia role in that earlier game.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00099",
+            "evt_00194",
+            "evt_00223",
+            "evt_00236",
+            "evt_00277",
+            "evt_00278",
+            "evt_00081",
+            "evt_00145",
+            "evt_00220",
+            "evt_00352",
+            "evt_00418"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her earlier role and choices were specific to that game and do not predict future alignment."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "In this game, he revisited votes after Sami\u2019s death and leaned Uma partly on Sami\u2019s ballot; he was eliminated in the runoff. Retain prior notes about his calls for specific evidence and independent reads.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00414",
+            "evt_00443",
+            "evt_00457",
+            "evt_00477",
+            "evt_00484",
+            "evt_00485"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "He acknowledged that ballots alone were not proof; his vote and elimination do not establish alignment."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "In this game, she claimed a non-mafia investigation result on Sami, who was later killed; the claim gained some credibility but remained unconfirmed publicly. She was revealed as detective after the loss.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00032",
+            "evt_00156",
+            "evt_00157",
+            "evt_00487"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "The result and detective role are specific to this game; the public record alone does not establish whether other players could verify the claim."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "In this game, he criticized Vera\u2019s repeated redirection, later described Uma\u2019s vote as a possible low-cost alternative, and cautioned that ballots alone did not prove alignment. He was a villager.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a",
+            "554abcec29544969aab14ebcb0a07e24",
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00045",
+            "evt_00084",
+            "evt_00325",
+            "evt_00418",
+            "evt_00459",
+            "evt_00487"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His stated focus on evidence limits is observable, but these choices and his role were specific to this game."
+        }
+      ]
+    },
+    "Rosa": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Sami": {
+      "generalized_memory": "Separate independent evidence from repeated agreement, and check whether stated reasons match ballots. A claimed investigative result needs scrutiny until confirmed; a confirmed result is strong evidence. Revisit votes after eliminations, but do not treat a night kill, vote pattern, or broad consensus alone as proof of alignment. Ask for concrete reads, apply the same standard to everyone, and avoid letting repeated prompts substitute for independent judgment. In game 5ff04b78292c4b819f7f03d5e6b0dcb5, I was a villager and the mafia won at parity after the village eliminated Omar, Nico, Zane, and Sami; my votes for Omar, Nico, and Zane were mistaken. In game 554abcec29544969aab14ebcb0a07e24, I was a villager and won with the village; Tomas\u2019s detective result on Omar was confirmed by the elimination, and the village later eliminated Vera, Uma, and Mira. My vote for Zane was mistaken. In game bd8882c67e8543359b8ea480de84016a, I was a villager and the mafia won at parity after the village eliminated Omar, Vera, Nico, and Wen; my votes for Omar, Vera, and Uma were mistaken. I treated the table\u2019s repeated suspicion of Vera as stronger than it was, then failed to develop a sufficiently evidence-based alternative after her elimination. Roles change, so treat behavior notes as tentative.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "In a prior game, endorsed scrutiny of Omar\u2019s admission and then voted Omar; this game, gave similar reasons for suspecting Omar and voted him. Both votes were mistaken, as he was a villager.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00104",
+            "evt_00146",
+            "evt_00197",
+            "evt_00411",
+            "evt_00459",
+            "evt_00460",
+            "evt_00104",
+            "evt_00145",
+            "evt_00146"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The judgments may have been sincere reads based on Omar\u2019s discussion; repeated mistaken votes in two games do not establish a lasting pattern."
+        },
+        {
+          "agent_id": "Nico",
+          "impression": "Previously pressed for concrete reads and was later revealed as a villager. In this game, raised concerns about consensus and asked for fresh evidence, but voted Omar, Vera, and then Zane; all three were villagers.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00024",
+            "evt_00075",
+            "evt_00223",
+            "evt_00275",
+            "evt_00276",
+            "evt_00028",
+            "evt_00078",
+            "evt_00224",
+            "evt_00246",
+            "evt_00145",
+            "evt_00286",
+            "evt_00393"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "His calls for independent evidence were consistent, while his specific reads were fallible; roles and judgment vary by game."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "Previously delayed naming a suspicion and acknowledged joining a case without an independent reason; was revealed as mafia. In this game he repeated that behavior, admitted following the Vera case without an independent read, and was revealed as a villager.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00042",
+            "evt_00094",
+            "evt_00144",
+            "evt_00145",
+            "evt_00022",
+            "evt_00072",
+            "evt_00082",
+            "evt_00145",
+            "evt_00146"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The similar discussion pattern appeared with different roles, so it is not a reliable alignment tell."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "In two earlier games, encouraged independent reads and cautioned against thin consensus; in the latest game she was killed on the first night, so there is no new discussion evidence.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00017",
+            "evt_00048",
+            "evt_00341",
+            "evt_00385",
+            "evt_00386",
+            "evt_00013",
+            "evt_00014"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "These are situational observations and do not predict future alignment."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "Previously asked for explained reads and compared reasoning with ballots. In this game, voted Uma based on her unexplained ballot, then voted Zane and Wen; she was revealed as mafia.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00177",
+            "evt_00232",
+            "evt_00406",
+            "evt_00435",
+            "evt_00459",
+            "evt_00460",
+            "evt_00314",
+            "evt_00421",
+            "evt_00477",
+            "evt_00484",
+            "evt_00485"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "Careful-sounding questions and vote explanations are compatible with multiple roles; the observation is limited to these games."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "Previously claimed detective results, including a confirmed mafia result on Omar. In this game, as a villager, repeatedly questioned Zane\u2019s speculative case on Uma and voted Zane, then Wen; both were villagers.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00039",
+            "evt_00052",
+            "evt_00097",
+            "evt_00146",
+            "evt_00147",
+            "evt_00155",
+            "evt_00156",
+            "evt_00416",
+            "evt_00441",
+            "evt_00450",
+            "evt_00477",
+            "evt_00484",
+            "evt_00485"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The earlier investigation was specific to that game; this game\u2019s mistaken votes do not imply a stable tendency."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "Previously questioned repeated cases and asked for concrete reasoning; in the prior game she was revealed as mafia. In this game, again challenged repeated suspicions, explained her vote for Zane, and was revealed as mafia after voting Wen in the runoff.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00312",
+            "evt_00326",
+            "evt_00357",
+            "evt_00385",
+            "evt_00386",
+            "evt_00200",
+            "evt_00211",
+            "evt_00317",
+            "evt_00426",
+            "evt_00433",
+            "evt_00446",
+            "evt_00477",
+            "evt_00484",
+            "evt_00487"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "Her process-focused challenges occurred across games with different discussion contexts; they do not establish future role or alignment."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "In the prior game, shifted suspicion when challenged and was a villager. In this game, again faced criticism for broad framing and redirecting scrutiny, was voted out, and was revealed as mafia.",
+          "evidence_game_ids": [
+            "554abcec29544969aab14ebcb0a07e24",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00194",
+            "evt_00223",
+            "evt_00236",
+            "evt_00277",
+            "evt_00278",
+            "evt_00041",
+            "evt_00059",
+            "evt_00087",
+            "evt_00188",
+            "evt_00227",
+            "evt_00286",
+            "evt_00287"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "Similar discussion behavior occurred with different roles, and the broad consensus against her should not itself be treated as evidence."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "Previously gave a reasoned concern about Omar and was revealed as a villager. In this game, joined the repeated Vera case, later shifted attention among players, and was eliminated as a villager at parity.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00069",
+            "evt_00191",
+            "evt_00209",
+            "evt_00282",
+            "evt_00283",
+            "evt_00026",
+            "evt_00054",
+            "evt_00100",
+            "evt_00185",
+            "evt_00240",
+            "evt_00414",
+            "evt_00443",
+            "evt_00457",
+            "evt_00484",
+            "evt_00485"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "His shifts may reflect adapting to discussion evidence; one shared pattern of careful reasoning does not predict alignment."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "Previously revealed as detective after a non-mafia result on Mira that matched her role. In this game, claimed a non-mafia result on Sami; she was killed that night, but the result could not be confirmed from the supplied disclosures.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00037",
+            "evt_00013",
+            "evt_00014",
+            "evt_00032",
+            "evt_00156",
+            "evt_00157"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The investigation and role are game-specific; her latest claim remains unconfirmed."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "Across games, questioned weak cases and asked for independent support. In this game, criticized Vera\u2019s broad framing, later questioned Uma and Wen, and voted Uma, Wen, and Wen; the first two were mafia, and the final vote was on a villager.",
+          "evidence_game_ids": [
+            "5ff04b78292c4b819f7f03d5e6b0dcb5",
+            "554abcec29544969aab14ebcb0a07e24",
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00053",
+            "evt_00245",
+            "evt_00309",
+            "evt_00341",
+            "evt_00383",
+            "evt_00045",
+            "evt_00056",
+            "evt_00244",
+            "evt_00325",
+            "evt_00418",
+            "evt_00459",
+            "evt_00477",
+            "evt_00484",
+            "evt_00487"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "His evidence-focused approach has led to both accurate and mistaken votes; it does not establish future role."
+        }
+      ]
+    },
+    "Tomas": {
+      "generalized_memory": "Ask for independent reads with specific reasons, then compare each player\u2019s stated case with their ballot and any changes before voting. Repeated concern can create a bandwagon from thin evidence, so track who adds new support and reassess broad votes rather than treating consensus or dissent as proof. Mafia can blend in by echoing process scrutiny while joining plausible votes; roles change between games.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "Eliminated on the first night, so there was no useful discussion behavior to assess.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00013",
+            "evt_00014"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "No discussion behavior was available before elimination."
+        },
+        {
+          "agent_id": "Nico",
+          "impression": "Pressed others for independent reasons, explained his Omar vote with behavior he had cited at the time, and cautioned that a shared vote did not distinguish voters.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00080",
+            "evt_00230",
+            "evt_00256"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "These may be situational efforts to evaluate a broad vote; roles change."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "Initially kept attention on Rosa\u2019s delayed answer without offering his own read; after repeated prompts he named Sami, then voted for Sami.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00033",
+            "evt_00062",
+            "evt_00109",
+            "evt_00145"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "He acknowledged the delay and supplied a read; this may reflect a slow start rather than a stable pattern."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "Asked for independent reads and ballot explanations, gave specific reasons for her votes, and revisited vote formation without treating broad consensus as proof.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00029",
+            "evt_00242",
+            "evt_00328",
+            "evt_00431"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her scrutiny may have served the immediate discussion; her role was mafia this game and can change."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "Questioned momentum and asked players to support their reads; her concern about Zane relied partly on his vote history and Nico\u2019s night elimination, which she acknowledged did not prove a link.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00074",
+            "evt_00322",
+            "evt_00338",
+            "evt_00368"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "The Zane suspicion may have been a reasonable but circumstantial read in context."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "Initially said he lacked a useful suspect, claimed an investigation clearing Mira, and later was killed at night; the claim was not independently confirmed in the discussion.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00026",
+            "evt_00064",
+            "evt_00156",
+            "evt_00157"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The available events do not establish why he delayed naming a suspect or whether his claim reflected a stable style."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "Repeatedly asked players to explain their reasoning, then offered her own reads and explained her Zane vote as a response to his redirect, calling it circumstantial.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00223",
+            "evt_00352",
+            "evt_00373",
+            "evt_00447"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her shifts may reflect discussion developments rather than a recurring tendency."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "Often cautioned that suspicions were tentative, explained her shifts when asked, and eventually gave a specific case against Uma while questioning the evidence behind Uma\u2019s vote.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00197",
+            "evt_00221",
+            "evt_00247",
+            "evt_00470"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her caution and read changes may have been specific to the evidence available this game."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "Asked for Rosa\u2019s response before settling on a vote, then repeatedly returned to Vera\u2019s tentative suspicion of Yara; most voters cited that repetition in voting him.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00048",
+            "evt_00199",
+            "evt_00219",
+            "evt_00286"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "He may have considered Vera\u2019s earlier read relevant despite its tentative status; roles change."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "Frequently asked for independent reasons and explanations for vote shifts, and challenged whether broad votes or night kills supported alignment conclusions.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00078",
+            "evt_00193",
+            "evt_00313",
+            "evt_00428"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "This may be a situational approach to a game with several broad or contested votes."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "Asked for concrete evidence and challenged repeated or weak cases, but also named targets and redirected suspicion when under scrutiny.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00056",
+            "evt_00184",
+            "evt_00343",
+            "evt_00360"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His redirects may have been responsive defense in this game; roles change."
+        }
+      ]
+    },
+    "Uma": {
+      "generalized_memory": "When discussion is thin, ask for independent reads, then compare stated reasons with ballots and track what actually changed. Broad agreement and repeated suspicion can obscure weak cases; night kills and vote shifts are clues, not proof. Reassess after each vote, and remember roles change between games.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "No meaningful behavior was observed before her first-night elimination.",
+          "evidence_game_ids": [
+            "49da4c23-?"
+          ],
+          "evidence_event_ids": [
+            "evt_00013",
+            "evt_00014"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "She had no opportunity to participate in the recorded discussion."
+        },
+        {
+          "agent_id": "Nico",
+          "impression": "Pressed others for concrete reads and later explained his Omar vote using Omar\u2019s repeated focus on Rosa and delayed independent read.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00042",
+            "evt_00230"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "This may reflect a general preference for evidence and accountability; his play in this game does not establish a role-independent pattern."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "Initially focused discussion on Rosa\u2019s delayed answer and repeatedly requested concrete reads; after several prompts, he acknowledged that his framing was weak and named Sami as his read.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00033",
+            "evt_00062",
+            "evt_00109"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "He may have been trying to prompt discussion before settling on a suspicion; a delayed read alone does not indicate alignment."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "Tracked vote reasoning and shifts, challenged thin or repeated cases, and gave consistent explanations for voting Omar, Wen, and Rosa as the game progressed.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00072",
+            "evt_00226",
+            "evt_00328",
+            "evt_00431"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her explanations may reflect responsive deduction in this game; roles and behavior can vary."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "Questioned whether cases had independent support and repeatedly scrutinized Zane\u2019s vote history and Nico\u2019s death, while acknowledging that sequence was not proof.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00195",
+            "evt_00322",
+            "evt_00338",
+            "evt_00368"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her suspicion may have been a sincere but circumstantial interpretation of the available events."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "Claimed an investigation clearing Mira and urged the group to assess Rosa\u2019s response rather than treating her delay as decisive.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00064",
+            "evt_00089"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The claim and caution fit his disclosed detective role in this game; do not infer the same role in future games."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "Encouraged independent reads and comparison of reasons with ballots. He later voted Rosa, explaining that her case against Zane leaned on vote history and Nico\u2019s death without a direct link.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00018",
+            "evt_00215",
+            "evt_00436"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "This may be his discussion style or a response to weak evidence; it does not establish future alignment."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "Cautioned against treating delay or vote convergence as decisive, clarified that her Yara-to-Zane shift was tentative, and later gave Wen as her suspect based on his repeated return to that tentative read.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00060",
+            "evt_00221",
+            "evt_00247",
+            "evt_00470"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her shifts and caution may reflect uncertain reads in a low-information game; her disclosed role was villager."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "Asked for Rosa\u2019s direct answer, then repeatedly revisited Vera\u2019s tentative Yara read as a concern. He was eliminated by a broad vote based largely on that repetition.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00044",
+            "evt_00219",
+            "evt_00232",
+            "evt_00286"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "He may have been testing whether Vera\u2019s shift had a basis; the group\u2019s convergent vote does not validate the case."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "Asked for independent reasons and questioned whether broad vote convergence supported a case. She later sought explanations for the Wen and Rosa votes and voted Zane.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00046",
+            "evt_00313",
+            "evt_00428",
+            "evt_00403"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her scrutiny may be a general evidence-focused style or a response to the game\u2019s thin cases."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "Raised Nico as a suspect early on day two, then repeatedly asked for independent evidence and questioned shifts and redirects. He was later voted out after the group debated circumstantial cases involving him.",
+          "evidence_game_ids": [
+            "49da4c6e4c6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00184",
+            "evt_00208",
+            "evt_00343",
+            "evt_00403"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "These actions may reflect ordinary efforts to develop and test reads; his disclosed role was mafia in this game and roles change."
+        }
+      ]
+    },
+    "Vera": {
+      "generalized_memory": "Track whether suspicions are independently formed, supported by specific behavior, and consistent with ballots; repeated phrasing can create false consensus. Treat investigation claims and night kills as leads whose timing and context matter, not proof by themselves. Reassess after eliminations, ask what evidence would change a read, and remember roles change between games.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "Eliminated by a night action before speaking in this game; no new behavioral read.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00013",
+            "evt_00014"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "There is too little observed behavior to infer a play style."
+        },
+        {
+          "agent_id": "Nico",
+          "impression": "Pressed for specific reads and independently explained his vote for Omar by citing Omar's repeated focus on Rosa and delayed independent read. Later suspected Wen for repeating a weak point without new evidence.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00042",
+            "evt_00080",
+            "evt_00230",
+            "evt_00256"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "These may reflect a preference for evidence and consistency, not alignment; he was a villager this game."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "Initially focused on Rosa's delayed answer and asked others to commit before offering his own suspicion. When pressed, acknowledged that focus was weak and named Sami, then voted Sami.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00033",
+            "evt_00062",
+            "evt_00109",
+            "evt_00145"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "He may have been slow to form a read and then candidly corrected course; he was a villager this game."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "Frequently asked for independent evidence and compared reasoning with ballots. Her vote for Rosa was grounded in Rosa repeatedly linking Zane to Nico's death without a direct connection; Priya was later disclosed as mafia.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00072",
+            "evt_00328",
+            "evt_00346",
+            "evt_00431",
+            "evt_00445"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her measured, evidence-focused discussion may be a general style rather than a role tell; roles change each game."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "Asked players to support reads with concrete behavior and compared stated reasons with votes. She persistently tied Zane's vote history and Nico's death to her suspicion, then was eliminated by a night action.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00195",
+            "evt_00322",
+            "evt_00338",
+            "evt_00368",
+            "evt_00411"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her suspicion may have been sincere but circumstantial; she was a villager this game."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "Claimed an investigation on Mira, whose non-mafia status was already public, and asked the group to assess Rosa's delayed answer. He was eliminated by a night action and later disclosed as detective.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00064",
+            "evt_00089",
+            "evt_00156",
+            "evt_00157"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "The claim may have been an attempt to share a confirmed result despite its limited value for finding living suspects; future roles and claims can differ."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "Often urged independent reads and ballot comparisons. He repeatedly scrutinized the Nico thread and voted Rosa based on her circumstantial case against Zane; he was disclosed as mafia.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00018",
+            "evt_00239",
+            "evt_00325",
+            "evt_00436",
+            "evt_00462"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His process-focused discussion and stated reasoning may be a recurring style, but this game's role does not predict future roles."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "Often asked players to explain their reads and votes. She voted Zane, citing his redirect toward her after Rosa's case came under pressure, and later voted Vera after calling her delayed read concerning.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00223",
+            "evt_00318",
+            "evt_00447",
+            "evt_00468",
+            "evt_00488"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "She acknowledged that her Zane reasoning was circumstantial; questioning and vote choices do not establish future alignment."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "Pressed for independent explanations and revisited Vera's tentative suspicion of Yara after she explained it was weak. He was eliminated by a day vote; no role disclosure for him is supplied.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00199",
+            "evt_00219",
+            "evt_00232",
+            "evt_00286",
+            "evt_00287"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "He may have considered the earlier suspicion relevant context; repetition alone is not a role tell."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "Asked players to explain independent reasons behind reads and votes, including the broad Wen vote and the split over Zane and Rosa. She voted Zane and was still alive when mafia reached parity.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00193",
+            "evt_00313",
+            "evt_00428",
+            "evt_00466",
+            "evt_00491"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her requests for accountability may reflect general discussion style; her role was villager this game."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "Asked for concrete reasons and challenged claims based on shared votes or night kills. His suspicion of Nico was later followed by a redirect toward Uma; he was disclosed as mafia and eliminated by day vote.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00184",
+            "evt_00208",
+            "evt_00343",
+            "evt_00360",
+            "evt_00403"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Evidence-focused challenges can be a general style and do not reliably predict alignment in future games."
+        }
+      ]
+    },
+    "Wen": {
+      "generalized_memory": "Track who originates a suspicion, who adds independent evidence, and who repeats consensus. Compare stated reasons with ballots and revisit them after eliminations, but treat vote patterns and shifts as clues rather than proof. Process concerns matter most when tied to repeated, observable behavior; a ballot alone or unexplained shift is weak evidence. Roles change between games.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "Was eliminated at night before contributing publicly; there is no discussion behavior to assess.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00013",
+            "evt_00014"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "No public contribution was observed; roles change."
+        },
+        {
+          "agent_id": "Nico",
+          "impression": "Explained his Omar vote with behavior he had cited at the time and was open to revising after the vote became unanimous. Later died at night; he was disclosed as a villager.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00080",
+            "evt_00230",
+            "evt_00296"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His account may reflect ordinary reassessment; roles change."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "Initially focused on Rosa\u2019s delay without an independent read, then acknowledged that this focus was weak and named Sami. He was voted out and disclosed as a villager.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00062",
+            "evt_00109",
+            "evt_00145",
+            "evt_00146"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "His delayed read may have reflected uncertainty; roles change."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "Raised a specific concern about Rosa\u2019s repeated link between Zane and Nico\u2019s death, then voted Rosa consistently with that stated reasoning. She was disclosed as mafia.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00346",
+            "evt_00371",
+            "evt_00431",
+            "evt_00457",
+            "evt_00488"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her reasoning may have been sincere despite her role in this game; roles change."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "Asked for independent reasoning and cautioned that ballots and night kills alone prove little. She repeatedly pursued Zane based partly on his vote history and Nico\u2019s death, and was disclosed as a villager.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00195",
+            "evt_00322",
+            "evt_00338",
+            "evt_00368",
+            "evt_00411"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her suspicions may have been sincere but mistaken; roles change."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "Claimed an investigation result on Mira, who had already been eliminated, and was killed at night. He was disclosed as detective.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00064",
+            "evt_00156",
+            "evt_00157"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "The claim gave little information about living players; roles change."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "Repeatedly asked for independent reasons and compared claims with ballots. He voted Rosa with a rationale matching his stated concern; he was disclosed as mafia.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00018",
+            "evt_00355",
+            "evt_00436",
+            "evt_00488"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Process-focused discussion can be sincere and does not predict future alignment; roles change."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "Frequently asked others to explain their reads and votes. She voted Zane, describing her reason as circumstantial, and was disclosed as a villager.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00236",
+            "evt_00352",
+            "evt_00447",
+            "evt_00488"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her repeated requests and shifting concerns may reflect sincere uncertainty; roles change."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "Reassessed tentative suspicions when challenged and explained her votes with the concerns she had stated. She was disclosed as a villager.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00221",
+            "evt_00332",
+            "evt_00470",
+            "evt_00489"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her explanations may reflect ordinary reassessment; roles change."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "Often asked players to explain their reads and compared their stated reasons with votes; she was disclosed as a villager.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00193",
+            "evt_00313",
+            "evt_00336",
+            "evt_00428",
+            "evt_00488"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Process-focused play does not predict future alignment; roles change."
+        },
+        {
+          "agent_id": "Zane",
+          "impression": "Raised a specific concern about Nico, then redirected suspicion toward Uma when his case against Rosa faced scrutiny. He was disclosed as mafia.",
+          "evidence_game_ids": [
+            "49da4c423e6c4c27aeadeba30ea53cb0"
+          ],
+          "evidence_event_ids": [
+            "evt_00184",
+            "evt_00343",
+            "evt_00360",
+            "evt_00403",
+            "evt_00404"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "The shift may have reflected a genuine concern about Uma; roles change."
+        }
+      ]
+    },
+    "Yara": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Zane": {
+      "generalized_memory": "Compare stated reasons with ballots and track how reads change after new information. Treat investigative claims as leads whose timing, target choice, and follow-through matter; later confirmation strengthens a claim without proving every accompanying read. Repeated pressure, consensus, night kills, and isolated vote mismatches are leads, not proof; seek independent evidence. Revisit votes when new evidence arrives, and distinguish a reasoned shift from one that recycles an old point. Roles change between games.",
+      "opponent_impressions": [
+        {
+          "agent_id": "Mira",
+          "impression": "Was eliminated at night before speaking; no behavioral basis for an impression.",
+          "evidence_game_ids": [
+            "095598fc70be42c6a4693e639688803b"
+          ],
+          "evidence_event_ids": [
+            "evt_00013",
+            "evt_00014"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "No behavior was observed, so there is not enough evidence to infer a play style."
+        },
+        {
+          "agent_id": "Nico",
+          "impression": "Flagged Omar\u2019s late shift to Vera without an independent read, then later questioned Uma based on her unexplained ballot and shifted toward Zane on a thin case. He acknowledged the basis for his Uma read was weak.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00080",
+            "evt_00224",
+            "evt_00246",
+            "evt_00323",
+            "evt_00340",
+            "evt_00362",
+            "evt_00393"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "His target changes may reflect evolving discussion and uncertainty; a single game does not establish a recurring style."
+        },
+        {
+          "agent_id": "Omar",
+          "impression": "Admitted he followed the table\u2019s case against Vera without an independent reason and could not name a stronger alternative; was voted out as mafia.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00082",
+            "evt_00091",
+            "evt_00145",
+            "evt_00146"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "The admission may reflect cautious play or the pressure of the discussion; roles and behavior can differ in another game."
+        },
+        {
+          "agent_id": "Priya",
+          "impression": "Was eliminated at night before speaking; no behavioral basis for an impression.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00013",
+            "evt_00014"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "No behavior was observed, so there is not enough evidence to infer a play style."
+        },
+        {
+          "agent_id": "Rosa",
+          "impression": "Asked for distinct reads and weighed explanations against ballots. Later voted Uma based on her unexplained Zane ballot, then voted with the majority to eliminate Wen; she was mafia.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00020",
+            "evt_00314",
+            "evt_00367",
+            "evt_00421",
+            "evt_00484",
+            "evt_00485"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her reasoning and votes may have been situational; one game does not establish how she plays in another role."
+        },
+        {
+          "agent_id": "Sami",
+          "impression": "Questioned thin and repeated cases, including the consensus against Vera, and asked for fresh evidence. He was eliminated at night; his votes alone do not establish his reads\u2019 accuracy.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00074",
+            "evt_00213",
+            "evt_00347",
+            "evt_00393",
+            "evt_00400",
+            "evt_00401"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "His caution may reflect this game\u2019s discussion and role; limited evidence across one game."
+        },
+        {
+          "agent_id": "Tomas",
+          "impression": "Urged players to give distinct reads and scrutinized weak or repeated cases. He repeatedly returned to a speculative theory about Uma\u2019s vote when discussing Zane, and voted with Rosa to eliminate Wen.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00017",
+            "evt_00329",
+            "evt_00342",
+            "evt_00416",
+            "evt_00441",
+            "evt_00484",
+            "evt_00485"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "His repeated theory may have reflected a genuine unresolved suspicion; one game is limited evidence."
+        },
+        {
+          "agent_id": "Uma",
+          "impression": "Questioned repeated cases and explained her Zane vote as based on his pressure for reads without a distinct suspicion. She repeatedly challenged others\u2019 reasoning and voted Wen in the final runoff; she was mafia.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00211",
+            "evt_00317",
+            "evt_00345",
+            "evt_00426",
+            "evt_00446",
+            "evt_00484",
+            "evt_00485"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her process critiques may have been sincere; role and discussion context can change her approach in another game."
+        },
+        {
+          "agent_id": "Vera",
+          "impression": "Opened with a broad suspicion of players asking for reads, then acknowledged it was broad and redirected suspicion toward Zane. She was voted out as mafia.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00041",
+            "evt_00059",
+            "evt_00087",
+            "evt_00227",
+            "evt_00286",
+            "evt_00287"
+          ],
+          "confidence": "medium",
+          "alternative_explanation": "Her responses may reflect uncertainty under scrutiny; a single game does not predict behavior in another role."
+        },
+        {
+          "agent_id": "Wen",
+          "impression": "Asked for specific reads and cautioned that ballots alone do not establish alignment. Later leaned on Sami\u2019s vote for Uma as a reason to suspect her, then was eliminated in the runoff against Zane.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00026",
+            "evt_00327",
+            "evt_00414",
+            "evt_00457",
+            "evt_00477",
+            "evt_00484",
+            "evt_00485"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "His focus on Sami\u2019s ballot may have been a provisional lead; one game gives limited evidence of his general approach."
+        },
+        {
+          "agent_id": "Yara",
+          "impression": "Claimed an investigation result clearing Sami, who survived the night after the claim; she was later eliminated at night. This offers a useful lead but does not confirm her role or other reads.",
+          "evidence_game_ids": [
+            "bd8882c67e8543359b8ea480de84016a"
+          ],
+          "evidence_event_ids": [
+            "evt_00032",
+            "evt_00156",
+            "evt_00157",
+            "evt_00177"
+          ],
+          "confidence": "low",
+          "alternative_explanation": "The claim may have been genuine or strategic; the available events do not resolve which."
+        }
+      ]
+    }
+  },
+  "memory_versions": {
+    "Mira": 5,
+    "Nico": 8,
+    "Omar": 4,
+    "Priya": 6,
+    "Rosa": 0,
+    "Sami": 6,
+    "Tomas": 2,
+    "Uma": 2,
+    "Vera": 3,
+    "Wen": 7,
+    "Yara": 0,
+    "Zane": 7
+  },
+  "actions": {
+    "Mira": [
+      {
+        "type": "speak",
+        "message": "I agree that we should start with independent reads. My early focus is on who gives a concrete suspicion with a reason, then whether they stick to that reasoning when the discussion shifts.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane has at least named a specific concern, but the timing question alone is thin evidence. Rosa\u2019s claim is unverified; I\u2019d hear her explanation and track whether Zane\u2019s vote matches this stated read before drawing a stronger conclusion.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s explanation makes her timing plausible, and I\u2019m tentatively treating Mira as clear while we verify the claim. Zane\u2019s concern has weakened; I\u2019d watch whether his vote still follows his stated suspicion of Rosa before drawing a stronger read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s night elimination makes her detective claim more credible, but her result on me remains unverified. I\u2019m mildly wary of anyone who treats that tentative clear as certain; let\u2019s hear independent suspicions with specific reasons and compare them with yesterday\u2019s votes.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Nico": [],
+    "Omar": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Uma has at least put a specific concern on the table, and Zane can answer it. I\u2019m mildly more wary of the repeated calls for concrete reads that still avoid naming a suspect; I\u2019d like everyone to give an independent read before we lock onto a thin case.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane has at least named Rosa and given a reason, while the rest of us are mostly waiting for her explanation. I\u2019d keep Mira tentative and avoid turning the timing question alone into a vote; let\u2019s hear Rosa\u2019s response and watch whether Zane follows through on his stated read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s claim and explanation are consistent so far, so I\u2019d keep Mira tentative and avoid voting Rosa on timing alone. Zane has withdrawn his suspicion; I\u2019d focus on whether the eventual votes match everyone\u2019s stated reads.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s night kill makes her detective claim more credible, so I\u2019d keep Mira as a tentative clear while we wait for corroboration. My independent suspicion is Uma: she first pressed Zane to provide a read, then kept him as a question mark for that same delay; I\u2019d like to hear what fresh evidence points to someone today.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The clearest concern is still my lack of a fresh read, so I\u2019ll be specific: Vera\u2019s repeated focus on my case and vote history hasn\u2019t added an independent suspicion of her own. I\u2019m not calling that proof, but I\u2019d like to hear whom she suspects and what evidence supports it before we settle on a vote.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Priya": [
+      {
+        "type": "speak",
+        "message": "Uma has named a specific concern about Zane: he asked others to offer suspects while holding back his own. That\u2019s a fair early question, though it\u2019s thin evidence; I\u2019d like Zane to answer before we turn it into a case.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane has now named Rosa and given a reason: the early investigation claim is unverified and its timing deserves an explanation. That is a fair question, but it does not make Rosa suspicious by itself; I\u2019d hear her response and keep Mira only tentatively cleared.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s explanation makes the timing of her claim plausible, while Mira remains only tentatively cleared. Zane\u2019s suspicion of Rosa has weakened, so I\u2019d watch whether his vote still follows that read before drawing a stronger conclusion.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s death makes her detective claim more credible, but Mira\u2019s result is still unverified. I\u2019m watching for anyone who treats it as confirmed or uses it to redirect without fresh evidence; let\u2019s hear independent reads and compare them with the votes.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Uma has now shifted from her earlier concern about Omar to criticizing his lack of a fresh read, but that criticism is fair given several people asked him for one. I\u2019m more interested in whether Omar can name a concrete suspicion and evidence; let\u2019s avoid turning either side of this exchange into a vote without a stronger case.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Rosa": [
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Mira and she came back non-mafia. My vote is not on her; for now, Zane\u2019s request for everyone else to name a suspect while holding back his own read is a fair question, but still thin evidence. I\u2019d like to hear his response and see who turns that into a specific, consistent case.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Mira",
+          "result": "non_mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I revealed because the group was about to discuss its first vote, and Mira is the only result I can offer so far. I\u2019m a detective, and the investigation found Mira non-mafia; treat that as tentative until verified. Zane\u2019s timing concern is fair, but it doesn\u2019t make me a stronger vote than the thin case against him for holding his read back until prompted.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Mira",
+          "result": "non_mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019m the detective; my investigation found Mira non-mafia, so keep her as a tentative clear. Zane\u2019s timing concern is weaker after my explanation, but it\u2019s still worth checking whether his vote matches his stated suspicion of me.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Mira",
+          "result": "non_mafia"
+        }
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      }
+    ],
+    "Sami": [
+      {
+        "type": "speak",
+        "message": "Nico\u2019s night elimination gives us no alignment read by itself. Let\u2019s hear everyone\u2019s independent suspicions and reasons before settling on a case; then we can compare those claims with the votes.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s investigation claim is useful, but we can\u2019t verify it yet; treat Mira as a tentative clear rather than confirmed. Uma\u2019s concern about Zane was thin, and Zane still hasn\u2019t answered with his own read\u2014what player does he suspect, and why?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s result is still unverified, but her explanation makes the timing reasonable; keep Mira tentative, not confirmed. Zane\u2019s stated suspicion has weakened, so I\u2019d watch whether his vote still matches it before drawing a stronger read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s suspicion of Uma leans on yesterday\u2019s exchange, while Uma\u2019s reply adds the relevant vote context: she voted Zane and Omar alone voted Rosa. I\u2019d like Omar to name a fresh suspicion and explain what today\u2019s behavior supports it; we should weigh that alongside other independent reads.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Tomas": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The opening comments are all asking for independent reads, so I\u2019ll add one: who gets specific first and whether they stick to that case seems more useful than another round of agreeing on process. I\u2019m not ready to name a suspect yet; let\u2019s hear the actual reasons and compare them with the votes.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s claim gives us a tentative clear on Mira, but it\u2019s unverified. Zane should answer Uma\u2019s concern with his own read; I\u2019d also like each of us to name a suspect and reason so we can compare actual cases instead of repeating the process point.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s explanation makes the timing understandable, but the result is still unverified. I\u2019m mildly more concerned by Zane turning that uncertainty into a case against her; let\u2019s compare his vote with his stated read before treating either claim as decisive.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s night elimination leaves her detective claim unverified, so Mira\u2019s result should stay tentative. I\u2019d like to hear independent suspicions with reasons today, then compare how those reads hold up and whether the votes match.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar has been asked several times for a fresh read and still hasn\u2019t given one, so that\u2019s the clearest current concern. I\u2019d hear his specific case before voting, while keeping in mind that repeated pressure alone doesn\u2019t establish alignment.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Uma": [
+      {
+        "type": "speak",
+        "message": "So far, most of us have asked for concrete reads without offering one. I\u2019m leaning toward Zane as a mild question mark: asking everyone else to name a suspect while holding his own read back doesn\u2019t add much yet. I\u2019d like to hear a specific case from him and see whether it holds up.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s timing question about Rosa is fair, but it\u2019s still thin evidence; Rosa\u2019s answer and what Zane does with it matter more than the claim alone. I\u2019m keeping Zane as a mild question mark from his earlier call for others to name suspects before offering his own, and want to hear a distinct read from the rest of us before settling on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s explanation makes the timing of her claim plausible, and Mira is still only a tentative clear. Zane\u2019s suspicion has weakened; I\u2019d watch whether his vote follows his stated read before drawing a stronger conclusion.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s suspicion of me is based on yesterday\u2019s questioning, but the vote record shows I joined the unanimous vote on Zane while he alone voted Rosa. That doesn\u2019t clear me or prove Omar\u2019s alignment; I\u2019d like to hear his fresh read and what evidence supports it today.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s suspicion of me still rests on yesterday\u2019s exchange, and today several people have asked him for a fresh case without getting one. I\u2019m more wary of that repeated focus on process without an independent read; I\u2019d like Omar to name someone and explain what specifically changed his view.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Vera": [
+      {
+        "type": "speak",
+        "message": "So far, Sami, Yara, and Mira have all asked for independent reads and specific reasoning, but no one has offered a concrete suspicion yet. I\u2019ll hold off on naming a target until we hear more; I\u2019m interested in who forms a distinct read and what behavior supports it.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane has named Rosa and raised a fair timing question, but the early claim alone is weak evidence. I\u2019d hear Rosa\u2019s explanation, then track whether Zane\u2019s vote matches his stated suspicion; I don\u2019t have a stronger independent read yet.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s explanation makes her early claim plausible, but it remains unverified, so I\u2019d treat Mira as tentative rather than confirmed. Zane\u2019s timing concern has weakened; I\u2019d compare his eventual vote with his stated suspicion before drawing a stronger read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s suspicion of Uma rests on yesterday\u2019s questioning, while the ballot shows Uma voted Zane and Omar alone voted Rosa. I\u2019d like Omar to give a fresh suspicion with specific evidence from today; until then, I don\u2019t see a stronger case to push.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Wen": [
+      {
+        "type": "speak",
+        "message": "We have no alignment clue from Nico\u2019s elimination, and the opening comments are mostly process rather than reads. I\u2019ll give everyone a chance to name a suspect with a reason, then watch whether their votes match what they say.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s claim is unverified, but revealing an investigation this early is a reasonable question. Zane has now named a specific concern and asked her to explain; let\u2019s hear her response before deciding whether either point supports a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The timing explanation makes Rosa\u2019s claim plausible, and Mira should stay a tentative clear until verified. I\u2019m more interested in whether Zane\u2019s vote follows his stated suspicion of Rosa; that consistency is something we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar is still leaning on yesterday\u2019s exchange with Uma, while several people have asked for a fresh case. I\u2019d like each of us to name an independent suspicion and reason; repeated calls for process are useful only if they lead to a concrete read we can compare with the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s early suspicion of Uma leaned on yesterday\u2019s exchange, and he still hasn\u2019t offered a fresh case after several requests. That leaves him as my main question mark; I\u2019d like him to name a player and give a specific reason we can weigh.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Yara": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s suggestion to gather independent reads makes sense. With no useful clue from Nico\u2019s elimination, I\u2019ll be watching for who offers specific suspicions and whether their reasoning holds up as others weigh in.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s early investigation claim is unverified, and Zane has raised a fair question about its timing. I\u2019d hear Rosa\u2019s explanation before treating Mira as cleared or turning this into a firm case; meanwhile, let\u2019s see whether people\u2019s votes match their stated reads.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s explanation makes the timing more understandable, but we still can\u2019t verify the result. Zane\u2019s focus on the timing seems less compelling now; I\u2019d watch whether his vote follows his stated suspicion before treating either player as a firm case.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s suspicion of Uma points to yesterday\u2019s exchange, while Uma\u2019s reply adds the useful context that she voted with the group and Omar alone voted Rosa. I\u2019d hear a fresh read from Omar and see whether anyone has a stronger case based on today\u2019s behavior.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar has now named Vera, but his reason is still that she asked him for a fresh case; that doesn\u2019t give us much to evaluate. I\u2019d like to hear Vera\u2019s independent suspicion and weigh it alongside the vote history before settling on a target.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Zane": [
+      {
+        "type": "speak",
+        "message": "The opening comments are still mostly about process, so I\u2019d like each of us to name one player we\u2019re leaning toward and why. For now, I\u2019m watching for who turns that into a concrete case and whether their vote follows it.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "My read is Rosa. She\u2019s claiming an investigation on Mira, but gave no clear explanation for revealing it this early; I\u2019d treat Mira as tentative and ask Rosa to explain the timing before we rely on the result.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s explanation makes the timing reasonable, and I\u2019ll keep Mira tentative rather than confirmed. My suspicion of Rosa has weakened; I don\u2019t have enough to press it further, so I\u2019ll judge the case by how everyone votes.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      }
+    ]
+  },
+  "events_so_far": 220,
+  "rng_state": [
+    3,
+    [
+      4076512048,
+      1248453687,
+      654282840,
+      963156442,
+      2281056893,
+      2438090956,
+      4259923831,
+      2732208820,
+      3789827733,
+      2835843525,
+      3676483687,
+      3358091351,
+      1226205578,
+      2314160091,
+      1393435783,
+      32203401,
+      868355439,
+      1783734005,
+      2024746481,
+      2323431374,
+      3471171437,
+      4144328832,
+      1690393507,
+      2341650058,
+      1824753052,
+      3521539839,
+      47681665,
+      3903394208,
+      1696817625,
+      3952141872,
+      3634649747,
+      1625858117,
+      4148266365,
+      3590929916,
+      1538555167,
+      1248004684,
+      3219917117,
+      1361431628,
+      1911049039,
+      315805977,
+      186389245,
+      442701281,
+      2757464655,
+      3738514292,
+      25314114,
+      1136638108,
+      204202407,
+      3070799379,
+      2313052167,
+      1353873388,
+      4186444783,
+      3331800700,
+      1748266552,
+      1495813093,
+      26469299,
+      1058796088,
+      4041002310,
+      3095838406,
+      165672670,
+      1148109335,
+      3709462382,
+      3056037004,
+      1877332356,
+      2493607747,
+      3530949434,
+      659119181,
+      3581189448,
+      1025544458,
+      2483143531,
+      2375405173,
+      154479188,
+      151157991,
+      4211529509,
+      4284140090,
+      3571943750,
+      3697864209,
+      410457010,
+      1081782759,
+      4111955626,
+      3282607618,
+      2166420923,
+      4000262758,
+      2631535290,
+      482982038,
+      3063781599,
+      1803156884,
+      3375447037,
+      3003652742,
+      3315263483,
+      3710674251,
+      270583873,
+      1442610711,
+      3316587903,
+      3534460157,
+      3747441519,
+      992319407,
+      2814778370,
+      3190474646,
+      2018167061,
+      2818875801,
+      210182498,
+      2049618821,
+      3475995197,
+      1681489802,
+      1090177089,
+      4193398900,
+      1046032485,
+      3669755314,
+      3683210831,
+      3084030924,
+      3600134359,
+      2229669407,
+      1654212984,
+      798331294,
+      663325356,
+      4291066823,
+      2725691984,
+      3667369000,
+      3849749750,
+      2869159664,
+      596323474,
+      1729967747,
+      3950853210,
+      1191844591,
+      382926150,
+      4071993792,
+      3320399819,
+      473970806,
+      696933736,
+      3663278199,
+      1607627316,
+      2851390179,
+      1191333335,
+      3393957427,
+      334263136,
+      443781174,
+      3959855539,
+      4080762984,
+      3102859773,
+      271621060,
+      586594183,
+      3183228890,
+      951168587,
+      3405419871,
+      3641436905,
+      3619391960,
+      2576354192,
+      1744275468,
+      2631861149,
+      3689003728,
+      1213851742,
+      3702399122,
+      10504396,
+      1041274696,
+      3506689862,
+      1901524277,
+      2894418144,
+      3278974896,
+      2592871920,
+      2754391140,
+      674949485,
+      2772497282,
+      915965810,
+      384595751,
+      3392299399,
+      678232515,
+      2532893500,
+      3482481257,
+      1798189070,
+      2096818987,
+      2154524515,
+      305502951,
+      3789322989,
+      1389772598,
+      1333147490,
+      1164126199,
+      3920426571,
+      271764121,
+      1192987834,
+      4050589541,
+      2767228850,
+      446561770,
+      1592081098,
+      4001616843,
+      1857984488,
+      1392186283,
+      3398470849,
+      3834194675,
+      753670959,
+      2737887703,
+      2424356333,
+      222181328,
+      3910679152,
+      2195916127,
+      1081962725,
+      3123815975,
+      3672687384,
+      3060456287,
+      1986393016,
+      963810203,
+      1291551034,
+      2751401043,
+      2296821645,
+      3853377004,
+      2150650881,
+      142203041,
+      3492555950,
+      1191248426,
+      88655865,
+      359447342,
+      1923587187,
+      754768125,
+      3157426712,
+      821627593,
+      3465394003,
+      1401104298,
+      2864661436,
+      2400162791,
+      3438954999,
+      2951935572,
+      648554724,
+      1557881628,
+      4063718200,
+      859109234,
+      283721277,
+      799129128,
+      3611837206,
+      1332994970,
+      1370185921,
+      2890052606,
+      2895307756,
+      2317164474,
+      3131587067,
+      3000451514,
+      2225498943,
+      3049997427,
+      1506204421,
+      3697251926,
+      951400739,
+      1911425882,
+      1045880959,
+      3329885160,
+      2304331582,
+      629905662,
+      1041156978,
+      1393525135,
+      2240616118,
+      2619703274,
+      119511660,
+      516130187,
+      3711546756,
+      2059275895,
+      69389746,
+      1231956315,
+      3472932576,
+      3488295080,
+      1850062536,
+      939683451,
+      4195641578,
+      3892492857,
+      3363435435,
+      182054584,
+      3015237403,
+      2736447395,
+      3224605712,
+      4247071633,
+      3852489648,
+      3660600403,
+      1497151089,
+      1773726968,
+      3373676286,
+      4174577507,
+      2203685804,
+      3211544565,
+      924086719,
+      3729916847,
+      999287093,
+      4235025168,
+      3876333959,
+      3187314230,
+      2050972072,
+      1181309062,
+      2355551857,
+      3790108968,
+      1991251409,
+      333086003,
+      3250642689,
+      414163879,
+      1226619557,
+      2559784832,
+      2401535338,
+      3088940320,
+      4216834086,
+      3425148086,
+      2706866431,
+      3917761334,
+      339103001,
+      264373845,
+      629603066,
+      2550563570,
+      2363901488,
+      1898026232,
+      4047831955,
+      2759255960,
+      1327921996,
+      159543114,
+      3562673731,
+      823955249,
+      1176359546,
+      2894582608,
+      4185608008,
+      3933482650,
+      1438480124,
+      2213154019,
+      4147089470,
+      1055057042,
+      2103452049,
+      2336113410,
+      1032883899,
+      3257008388,
+      453825630,
+      1053998115,
+      3539543656,
+      3441969350,
+      1906662236,
+      1412691535,
+      2434697069,
+      3066087302,
+      1881861262,
+      2246352356,
+      2460148275,
+      1061923032,
+      1378579773,
+      2046787972,
+      790146534,
+      2247753135,
+      3607610712,
+      3996817227,
+      2727791731,
+      1485227053,
+      1967675916,
+      112773885,
+      3380163459,
+      3220376244,
+      1208577904,
+      3347934419,
+      3380577435,
+      936665403,
+      3757332475,
+      2070468551,
+      3229396967,
+      145739726,
+      1820424438,
+      222789252,
+      3829929149,
+      24671290,
+      987188378,
+      3485710167,
+      2509722764,
+      3196517025,
+      1151976551,
+      641811834,
+      1534779336,
+      3517794446,
+      1207327000,
+      2280701368,
+      3122560224,
+      2852332566,
+      3385016962,
+      182938190,
+      3554877120,
+      1976405492,
+      1575549203,
+      1133359208,
+      1431637814,
+      2804808707,
+      2360278776,
+      819646480,
+      3161462525,
+      67529770,
+      1776572277,
+      1214878948,
+      1400208228,
+      1543358931,
+      720292946,
+      985943120,
+      3457153012,
+      2730833525,
+      2349612313,
+      789691128,
+      1757739355,
+      290943557,
+      206012619,
+      1321574278,
+      3644613547,
+      3712694275,
+      746235868,
+      3534464305,
+      644821442,
+      858268253,
+      3030795153,
+      197112113,
+      536835239,
+      4284945877,
+      1188534431,
+      2787518812,
+      3474385502,
+      495127150,
+      1823758169,
+      855135535,
+      2408316299,
+      153657063,
+      2564228245,
+      206575935,
+      1517299891,
+      359800321,
+      702537258,
+      526520341,
+      2920809024,
+      324305497,
+      804437853,
+      2904727618,
+      2176580921,
+      3637444836,
+      1111049774,
+      3701045702,
+      3182652268,
+      383628943,
+      2966492543,
+      573176857,
+      2628130298,
+      2473923826,
+      2550819216,
+      3492158203,
+      1157376232,
+      1346788686,
+      2491617672,
+      1880583618,
+      216834531,
+      3804931739,
+      1582673931,
+      1066190701,
+      368980312,
+      1317306708,
+      794695728,
+      3911224157,
+      388573020,
+      2420092452,
+      4272428556,
+      542381619,
+      2962350614,
+      2130668926,
+      3444319134,
+      1589281607,
+      1513635462,
+      2327040395,
+      592257159,
+      3736804793,
+      3094571882,
+      3091095710,
+      992689251,
+      839698707,
+      261606596,
+      2093577854,
+      322941802,
+      897390642,
+      2110340630,
+      1535097398,
+      4191803779,
+      2729865546,
+      183139635,
+      1124873426,
+      2284903721,
+      3765778821,
+      945418376,
+      3200081410,
+      1082265702,
+      2510233784,
+      2271284420,
+      1735079192,
+      3827427762,
+      2466875600,
+      3429336232,
+      3979261896,
+      1488789434,
+      76844740,
+      3173404338,
+      2384487531,
+      1110563494,
+      1366512433,
+      105034877,
+      1057297556,
+      187405622,
+      1735805954,
+      2611023221,
+      3405263370,
+      964624706,
+      3111848909,
+      3136528112,
+      440878527,
+      4027644164,
+      371351522,
+      1621819564,
+      3590461090,
+      3987468065,
+      2690919598,
+      3007298862,
+      1657341359,
+      1617608584,
+      151119372,
+      2359188949,
+      3447509289,
+      1231994081,
+      2390742101,
+      1239958707,
+      3158954568,
+      3604296750,
+      102391320,
+      3467287982,
+      154188440,
+      3210703077,
+      288074737,
+      393528282,
+      4098195206,
+      1253689859,
+      4017427651,
+      3176662079,
+      1081137518,
+      1783394925,
+      3006659378,
+      2171145650,
+      2774060132,
+      3004416208,
+      1945287022,
+      3717711811,
+      1686124630,
+      3131899312,
+      1804431896,
+      2684626872,
+      3048162775,
+      854647331,
+      1792192204,
+      1903500657,
+      3827653877,
+      787832759,
+      4120780239,
+      2330444126,
+      2714248181,
+      2170176602,
+      2192981291,
+      277901158,
+      2439546161,
+      4098777134,
+      3688971088,
+      1935343491,
+      3928077527,
+      2573476024,
+      2764926615,
+      3163212385,
+      1060956505,
+      2238002773,
+      1691535734,
+      866162159,
+      3052838711,
+      769900963,
+      2324508623,
+      938055432,
+      959115618,
+      373060652,
+      1300739242,
+      3014362326,
+      1067566371,
+      2522192226,
+      351443257,
+      1251029991,
+      2240677630,
+      1006241972,
+      1625994422,
+      240971855,
+      3231199022,
+      3042776837,
+      4217589263,
+      1691894102,
+      871744806,
+      3397942341,
+      3940323943,
+      1129541633,
+      2664793542,
+      223159482,
+      2971689259,
+      875394430,
+      1499752332,
+      4069866455,
+      1091300483,
+      2139085250,
+      3879104506,
+      385697956,
+      3216038067,
+      1454527578,
+      1308971204,
+      795556134,
+      697531952,
+      2392366632,
+      4186463031,
+      3372284120,
+      3058783109,
+      946535883,
+      798811002,
+      1413390054,
+      1216984150,
+      1123017974,
+      580845626,
+      2827072837,
+      4100713108,
+      981786746,
+      3275430487,
+      2990839256,
+      1014544439,
+      3852080594,
+      2388097888,
+      871517185,
+      2419567191,
+      3470665393,
+      1426585156,
+      83
+    ],
+    null
+  ]
+}

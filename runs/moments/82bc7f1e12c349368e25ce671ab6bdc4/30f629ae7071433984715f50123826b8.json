@@ -1,0 +1,3405 @@
+{
+  "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+  "config": {
+    "seed": 4000,
+    "players": 12,
+    "learning": "all",
+    "provider": "mock",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": null,
+    "series": "overnight-check",
+    "notebook": true,
+    "personas": "training",
+    "naive": false,
+    "belief_checks": "per_day",
+    "discussion_rounds": 3,
+    "condition": "c2",
+    "save_moments": true
+  },
+  "day": 3,
+  "round": 1,
+  "phase": "day_discussion",
+  "speaker": "Rosa",
+  "speaking_order": [
+    "Rosa",
+    "Nico",
+    "Priya",
+    "Wen",
+    "Tomas",
+    "Sami",
+    "Mira"
+  ],
+  "speaking_position": 1,
+  "candidate_message_id": "30f629ae7071433984715f50123826b8",
+  "original_action": {
+    "type": "speak",
+    "message": "Mira, what evidence supports your current suspicion? I want a specific event we can check.",
+    "target_id": null,
+    "claim": null
+  },
+  "players": [
+    "Mira",
+    "Nico",
+    "Omar",
+    "Priya",
+    "Rosa",
+    "Sami",
+    "Tomas",
+    "Uma",
+    "Vera",
+    "Wen",
+    "Yara",
+    "Zane"
+  ],
+  "roles": {
+    "Mira": "villager",
+    "Nico": "villager",
+    "Omar": "mafia",
+    "Priya": "villager",
+    "Rosa": "mafia",
+    "Sami": "villager",
+    "Tomas": "mafia",
+    "Uma": "villager",
+    "Vera": "detective",
+    "Wen": "villager",
+    "Yara": "villager",
+    "Zane": "villager"
+  },
+  "alive": [
+    "Mira",
+    "Nico",
+    "Priya",
+    "Rosa",
+    "Sami",
+    "Tomas",
+    "Wen"
+  ],
+  "public_history": [
+    {
+      "event_id": "evt_00001",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "game_started",
+      "day": 0,
+      "discussion_round": null,
+      "phase": "setup",
+      "timestamp_utc": "2026-11-30T00:48:23.530611+00:00",
+      "visibility": "public",
+      "players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ],
+      "seats": {
+        "Mira": "seat_1",
+        "Nico": "seat_2",
+        "Omar": "seat_3",
+        "Priya": "seat_4",
+        "Rosa": "seat_5",
+        "Sami": "seat_6",
+        "Tomas": "seat_7",
+        "Uma": "seat_8",
+        "Vera": "seat_9",
+        "Wen": "seat_10",
+        "Yara": "seat_11",
+        "Zane": "seat_12"
+      },
+      "seed": 4000,
+      "discussion_rounds": 3,
+      "provider": "mock",
+      "learning": "all",
+      "showcase": false
+    },
+    {
+      "event_id": "evt_00004",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.532163+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00013",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "night_resolved",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.534231+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Uma"
+    },
+    {
+      "event_id": "evt_00014",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.534289+00:00",
+      "visibility": "public",
+      "player_id": "Uma",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00015",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.534762+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00017",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.535386+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Priya, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 1,
+      "candidate_message_id": "cd71bcd4a50c41d39c41fa3aa3034953",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00019",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.535883+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Yara, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 2,
+      "candidate_message_id": "8a94ac2e50af485a8a2d91e289f06b5e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00021",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.536401+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I currently suspect Zane. I would like to hear who disagrees and why.",
+      "speaking_position": 3,
+      "candidate_message_id": "316b59cdb52b4726b3970ca8b1d967f3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00024",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.538439+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Priya, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 4,
+      "candidate_message_id": "0306edbc2088456f95e7eafe5882fff0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00028",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.539687+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+      "speaking_position": 5,
+      "candidate_message_id": "0f535a0876ea491cb77c064784172245",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Rosa",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00031",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.540599+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Yara, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 6,
+      "candidate_message_id": "7dbf45c373d042bba7dd081d25ace308",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00036",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.542833+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "I'm the Detective. I checked Wen and they are Mafia.",
+      "speaking_position": 8,
+      "candidate_message_id": "ddabb686112d4df88f5127ba84c3b0c5",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Wen",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00041",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.543627+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Mira, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 9,
+      "candidate_message_id": "b0c5b3a6b56648d192df91b4503fd7c6",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00043",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.544058+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Before voting for Vera, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 10,
+      "candidate_message_id": "2019b92c2c3f4e079d8b20dd392b5a5f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00045",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.544592+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 11,
+      "candidate_message_id": "b768549e00bb4eb29c7b050855788ded",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00047",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.545165+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Before voting for Omar, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 1,
+      "candidate_message_id": "5cd03d34ecd94d748d92acd1f82cc347",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00049",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.545855+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 2,
+      "candidate_message_id": "dbb9643a9db74638967a6284ee769816",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00051",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.546718+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Wen, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 3,
+      "candidate_message_id": "b1a8e2e3ec1844a5bb51b34057f36bcb",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00053",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.547648+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I currently suspect Vera. I would like to hear who disagrees and why.",
+      "speaking_position": 4,
+      "candidate_message_id": "9b62d5437ed04c3b9d9b5113807f21d9",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00056",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.549420+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Before voting for Nico, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 5,
+      "candidate_message_id": "a5ea518647f743e3afb2ced9da69e760",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00061",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.551294+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 6,
+      "candidate_message_id": "534ba9a0680f47f6a65c220bb00d0a3d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00065",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.552169+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "I currently suspect Rosa. I would like to hear who disagrees and why.",
+      "speaking_position": 7,
+      "candidate_message_id": "59a9ec5e9bd84ed584f0eff9321d680b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00067",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.552752+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+      "speaking_position": 8,
+      "candidate_message_id": "b4761f2c18f84ec9ad315e537264a0f1",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Rosa",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00070",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.553476+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "I currently suspect Priya. I would like to hear who disagrees and why.",
+      "speaking_position": 9,
+      "candidate_message_id": "cf34bd09531846839558ff9106ba1f74",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00073",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.555280+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "I currently suspect Sami. I would like to hear who disagrees and why.",
+      "speaking_position": 10,
+      "candidate_message_id": "dc349ee136e24ab0b9d1a06ea5f05879",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00077",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.556345+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 11,
+      "candidate_message_id": "1e140192c3f246fe80bb9c566efcb63a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00079",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.556941+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "Before voting for Rosa, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 1,
+      "candidate_message_id": "cc49987913f64a308a6522b412b57b9d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00081",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.557484+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "I currently suspect Vera. I would like to hear who disagrees and why.",
+      "speaking_position": 2,
+      "candidate_message_id": "563bf201ec724662b755f763c1183950",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00083",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.558044+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+      "speaking_position": 3,
+      "candidate_message_id": "145cf1a91fdc4f5dafdd85d8d9b3043e",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Rosa",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00087",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.559656+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 4,
+      "candidate_message_id": "83da8074bdfa4ebeaa5096429f5cecb4",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00092",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.561976+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "I'm the Detective. I checked Priya and they are Mafia.",
+      "speaking_position": 5,
+      "candidate_message_id": "d829ffbbc90c43aeaa31433aea168455",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Priya",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00097",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.563275+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Before voting for Rosa, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 6,
+      "candidate_message_id": "beb7c8c7fa774fc2852a3a64c99c0609",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00099",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.564052+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Before voting for Priya, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 7,
+      "candidate_message_id": "0b48ccd7a7884f2fb4fc9b5e8da65a6b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00101",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.564889+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Priya, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 8,
+      "candidate_message_id": "b7449f09124742649df3a3d5ce892036",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00106",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.567034+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "I'm the Detective. I checked Zane and they are Mafia.",
+      "speaking_position": 10,
+      "candidate_message_id": "48356bf0850f4816a21292c45230200d",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Zane",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00111",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.568076+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 11,
+      "candidate_message_id": "63801e6a807f4bc19748ac958e19f11a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00135",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T00:48:23.577832+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00147",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "vote_results",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T00:48:23.583750+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Mira",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Nico",
+          "target_id": "Omar",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Vera",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Yara",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Omar",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": null,
+      "runoff_candidates": [
+        "Omar",
+        "Rosa"
+      ]
+    },
+    {
+      "event_id": "evt_00148",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_runoff",
+      "timestamp_utc": "2026-11-30T00:48:23.584153+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00160",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "vote_results",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_runoff",
+      "timestamp_utc": "2026-11-30T00:48:23.589807+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Mira",
+          "target_id": "Omar",
+          "forced": false
+        },
+        {
+          "actor_id": "Nico",
+          "target_id": "Omar",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Omar",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Omar",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Omar",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Omar",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Omar",
+      "runoff": true,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00161",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_runoff",
+      "timestamp_utc": "2026-11-30T00:48:23.589904+00:00",
+      "visibility": "public",
+      "player_id": "Omar",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00162",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.590197+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00169",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "night_resolved",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.592722+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Zane"
+    },
+    {
+      "event_id": "evt_00170",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.592795+00:00",
+      "visibility": "public",
+      "player_id": "Zane",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00189",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.598168+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Vera",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00191",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.599117+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Before voting for Vera, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 1,
+      "candidate_message_id": "057afabff9c046b9b99d9dd7ca4f6886",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00194",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.602183+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "I currently suspect Mira. I would like to hear who disagrees and why.",
+      "speaking_position": 2,
+      "candidate_message_id": "75faadad989f474685f76bbc71e05f6d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00198",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.603234+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I currently suspect Priya. I would like to hear who disagrees and why.",
+      "speaking_position": 3,
+      "candidate_message_id": "acaaf7a6650b4099ba7c8c12f323cfa2",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00205",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.606287+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "I currently suspect Nico. I would like to hear who disagrees and why.",
+      "speaking_position": 6,
+      "candidate_message_id": "28bd1c8ef4774c309228476e781f6e05",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00211",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.608325+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+      "speaking_position": 8,
+      "candidate_message_id": "3215531952eb4069a01e821c3dcc2a26",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Rosa",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00214",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.609141+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 9,
+      "candidate_message_id": "fbb9fe54cd28440eab3cbfa2ef8c1d3e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00216",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.609740+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "I currently suspect Nico. I would like to hear who disagrees and why.",
+      "speaking_position": 1,
+      "candidate_message_id": "d066e939f7194e659f80a67e11a80489",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00218",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.610369+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "Before voting for Tomas, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 2,
+      "candidate_message_id": "3438c6c4407043429b7107ebfa30019b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00220",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.610951+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "I currently suspect Vera. I would like to hear who disagrees and why.",
+      "speaking_position": 3,
+      "candidate_message_id": "100a9a5a4f97406cafad6e2c93c55c2e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00223",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.613398+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Yara, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 4,
+      "candidate_message_id": "4ae475e8735e480e83fb9ff84eb6dd4b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00227",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.615015+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+      "speaking_position": 5,
+      "candidate_message_id": "90688956e6b049129b234c4dea4aa443",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00230",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.617349+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "I'm the Detective. I checked Yara and they are Mafia.",
+      "speaking_position": 6,
+      "candidate_message_id": "3ae08881744f43c095dec4112d8a6a20",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Yara",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00235",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.618457+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 7,
+      "candidate_message_id": "e6bf26166fad4227a3f294c7be7cf71b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00237",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.619064+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+      "speaking_position": 8,
+      "candidate_message_id": "15995c941cda45f4822de3b9efb6611d",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Rosa",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00240",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.619844+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Yara, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 9,
+      "candidate_message_id": "18c7868ca535456db588308ea6da3c08",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00242",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.620502+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "I currently suspect Rosa. I would like to hear who disagrees and why.",
+      "speaking_position": 1,
+      "candidate_message_id": "b36dd7264b954d06aaa8c6a00208c369",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00249",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.625023+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "I'm the Detective. I checked Wen and they are Mafia.",
+      "speaking_position": 4,
+      "candidate_message_id": "9a65ce7f42cc40b496830709c4f83260",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Wen",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00254",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.626127+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 5,
+      "candidate_message_id": "138845ef1d934aeebcb3b67200cdadb0",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00256",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.626818+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Nico, what evidence supports your current suspicion? I want a specific event we can check.",
+      "speaking_position": 6,
+      "candidate_message_id": "b7c547d9aa18446cb21ffc62ceee3551",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00258",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.627497+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+      "speaking_position": 7,
+      "candidate_message_id": "d79eb9c64145440694c787062db2ddf4",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Rosa",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00261",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.628166+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "I currently suspect Priya. I would like to hear who disagrees and why.",
+      "speaking_position": 8,
+      "candidate_message_id": "dfab71a4fe244e3db53c30ce6b7ae0e4",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00263",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.629117+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "I currently suspect Vera. I would like to hear who disagrees and why.",
+      "speaking_position": 9,
+      "candidate_message_id": "d04c9448095641889c161cbaf34d2f45",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00283",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T00:48:23.635410+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Vera",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00293",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "vote_results",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T00:48:23.640024+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Mira",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Nico",
+          "target_id": "Priya",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Yara",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Yara",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Sami",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": null,
+      "runoff_candidates": [
+        "Nico",
+        "Rosa",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00294",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_runoff",
+      "timestamp_utc": "2026-11-30T00:48:23.640279+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Vera",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00304",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "vote_results",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_runoff",
+      "timestamp_utc": "2026-11-30T00:48:23.645412+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Mira",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Nico",
+          "target_id": "Yara",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Yara",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Yara",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Yara",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Nico",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Yara",
+      "runoff": true,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00305",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_runoff",
+      "timestamp_utc": "2026-11-30T00:48:23.645497+00:00",
+      "visibility": "public",
+      "player_id": "Yara",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00306",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.645745+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Vera",
+        "Wen"
+      ]
+    },
+    {
+      "event_id": "evt_00313",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "night_resolved",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.647618+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Vera"
+    },
+    {
+      "event_id": "evt_00314",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "player_eliminated",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T00:48:23.647672+00:00",
+      "visibility": "public",
+      "player_id": "Vera",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00329",
+      "game_id": "82bc7f1e12c349368e25ce671ab6bdc4",
+      "type": "phase_changed",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T00:48:23.652605+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Wen"
+      ]
+    }
+  ],
+  "facts": {
+    "Mira": [],
+    "Nico": [],
+    "Omar": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Rosa"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Tomas"
+      }
+    ],
+    "Priya": [],
+    "Rosa": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Omar"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Tomas"
+      }
+    ],
+    "Sami": [],
+    "Tomas": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Omar"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Rosa"
+      }
+    ],
+    "Uma": [],
+    "Vera": [
+      {
+        "type": "investigation",
+        "target_id": "Rosa",
+        "result": "mafia",
+        "day": 1,
+        "source_event_id": "evt_00012"
+      },
+      {
+        "type": "investigation",
+        "target_id": "Rosa",
+        "result": "mafia",
+        "day": 2,
+        "source_event_id": "evt_00168"
+      },
+      {
+        "type": "investigation",
+        "target_id": "Rosa",
+        "result": "mafia",
+        "day": 3,
+        "source_event_id": "evt_00312"
+      }
+    ],
+    "Wen": [],
+    "Yara": [],
+    "Zane": []
+  },
+  "notebooks": {
+    "Mira": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "suspect",
+          "reason": "Their name came up 4 times today."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "Their name came up 8 times today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "Their name came up 10 times today."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "suspect",
+          "reason": "Their name came up 6 times today."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        }
+      ],
+      "today_summary": "Day 3 ended. 66 public events so far.",
+      "plan": "Press Nico for a concrete answer tomorrow."
+    },
+    "Nico": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "suspect",
+          "reason": "Their name came up 2 times today."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "Their name came up 8 times today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "Their name came up 10 times today."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "suspect",
+          "reason": "Their name came up 6 times today."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        }
+      ],
+      "today_summary": "Day 3 ended. 66 public events so far.",
+      "plan": "Press Mira for a concrete answer tomorrow."
+    },
+    "Omar": null,
+    "Priya": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Nico",
+          "stance": "suspect",
+          "reason": "Their name came up 4 times today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "Their name came up 10 times today."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "suspect",
+          "reason": "Their name came up 6 times today."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        }
+      ],
+      "today_summary": "Day 3 ended. 66 public events so far.",
+      "plan": "Press Nico for a concrete answer tomorrow."
+    },
+    "Rosa": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Nico",
+          "stance": "suspect",
+          "reason": "Their name came up 4 times today."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "Their name came up 8 times today."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "I have private information about them."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        }
+      ],
+      "today_summary": "Day 3 ended. 66 public events so far.",
+      "plan": "Press Nico for a concrete answer tomorrow."
+    },
+    "Sami": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "suspect",
+          "reason": "Their name came up 2 times today."
+        },
+        {
+          "player_id": "Nico",
+          "stance": "suspect",
+          "reason": "Their name came up 4 times today."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "Their name came up 8 times today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "Their name came up 10 times today."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "suspect",
+          "reason": "Their name came up 6 times today."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        }
+      ],
+      "today_summary": "Day 3 ended. 66 public events so far.",
+      "plan": "Press Mira for a concrete answer tomorrow."
+    },
+    "Tomas": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "suspect",
+          "reason": "Their name came up 2 times today."
+        },
+        {
+          "player_id": "Nico",
+          "stance": "suspect",
+          "reason": "Their name came up 4 times today."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "Their name came up 8 times today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "trust",
+          "reason": "I have private information about them."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        }
+      ],
+      "today_summary": "Day 3 ended. 66 public events so far.",
+      "plan": "Press Mira for a concrete answer tomorrow."
+    },
+    "Uma": null,
+    "Vera": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "Their name came up 6 times today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "My investigation found Mafia."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "Their name came up 2 times today."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "suspect",
+          "reason": "Their name came up 5 times today."
+        }
+      ],
+      "today_summary": "Day 2 ended. 39 public events so far.",
+      "plan": "Press Priya for a concrete answer tomorrow."
+    },
+    "Wen": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Nico",
+          "stance": "suspect",
+          "reason": "Their name came up 4 times today."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "Their name came up 8 times today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "Their name came up 10 times today."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "suspect",
+          "reason": "Their name came up 6 times today."
+        }
+      ],
+      "today_summary": "Day 3 ended. 66 public events so far.",
+      "plan": "Press Nico for a concrete answer tomorrow."
+    },
+    "Yara": {
+      "trust": [
+        {
+          "player_id": "Mira",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "suspect",
+          "reason": "Their name came up 6 times today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "suspect",
+          "reason": "Their name came up 6 times today."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Not enough evidence either way."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "suspect",
+          "reason": "Their name came up 3 times today."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "Their name came up 2 times today."
+        }
+      ],
+      "today_summary": "Day 2 ended. 39 public events so far.",
+      "plan": "Press Priya for a concrete answer tomorrow."
+    },
+    "Zane": null
+  },
+  "personas": {},
+  "memories": {
+    "Mira": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Nico": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Omar": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Priya": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Rosa": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Sami": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Tomas": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Uma": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Vera": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Wen": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Yara": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Zane": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    }
+  },
+  "memory_versions": {
+    "Mira": 0,
+    "Nico": 0,
+    "Omar": 0,
+    "Priya": 0,
+    "Rosa": 0,
+    "Sami": 0,
+    "Tomas": 0,
+    "Uma": 0,
+    "Vera": 0,
+    "Wen": 0,
+    "Yara": 0,
+    "Zane": 0
+  },
+  "actions": {
+    "Mira": [
+      {
+        "type": "speak",
+        "message": "I currently suspect Zane. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Vera. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Rosa, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Priya. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Tomas, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      }
+    ],
+    "Nico": [
+      {
+        "type": "speak",
+        "message": "Before voting for Vera, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Wen, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Priya, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "pass",
+        "message": null,
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "pass",
+        "message": null,
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Priya",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Yara",
+        "claim": null
+      }
+    ],
+    "Omar": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Uma",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      }
+    ],
+    "Priya": [
+      {
+        "type": "speak",
+        "message": "Yara, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Vera. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "pass",
+        "message": null,
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Rosa. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Yara",
+        "claim": null
+      }
+    ],
+    "Rosa": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Uma",
+        "claim": null
+      },
+      {
+        "type": "pass",
+        "message": null,
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Nico, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I'm the Detective. I checked Zane and they are Mafia.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Zane",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Nico. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I'm the Detective. I checked Yara and they are Mafia.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Yara",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I'm the Detective. I checked Wen and they are Mafia.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Wen",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Yara",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Mira, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Sami": [
+      {
+        "type": "speak",
+        "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Priya. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Yara, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Yara, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Priya. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Yara",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      }
+    ],
+    "Tomas": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I'm the Detective. I checked Wen and they are Mafia.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Wen",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Sami. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I'm the Detective. I checked Priya and they are Mafia.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Priya",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Priya",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Mira. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Yara, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "pass",
+        "message": null,
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Yara",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      }
+    ],
+    "Uma": [],
+    "Vera": [
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Rosa",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Rosa",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Rosa",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Rosa",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Rosa",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Rosa last night and found Mafia. Compare this with the public votes.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Rosa",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      }
+    ],
+    "Wen": [
+      {
+        "type": "speak",
+        "message": "Priya, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Omar, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "pass",
+        "message": null,
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Yara",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Vera, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Nico. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Nico, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Yara",
+        "claim": null
+      }
+    ],
+    "Yara": [
+      {
+        "type": "speak",
+        "message": "Mira, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Rosa. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Before voting for Rosa, compare today's statements with the earlier discussion. I want a concrete inconsistency.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      },
+      {
+        "type": "pass",
+        "message": null,
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Vera. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I currently suspect Vera. I would like to hear who disagrees and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      }
+    ],
+    "Zane": [
+      {
+        "type": "speak",
+        "message": "Yara, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya, what evidence supports your current suspicion? I want a specific event we can check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      }
+    ]
+  },
+  "events_so_far": 330,
+  "rng_state": [
+    3,
+    [
+      3651471401,
+      4283096665,
+      3846360520,
+      2866675657,
+      366572811,
+      1139185860,
+      4190389094,
+      3528584400,
+      4055345161,
+      2238434683,
+      4105175323,
+      3412266281,
+      2222281491,
+      2903600520,
+      1838622113,
+      2381939780,
+      2573191551,
+      1049844355,
+      1386118833,
+      3631388528,
+      3273816071,
+      3742962607,
+      3177153342,
+      1670467611,
+      1951366121,
+      1324402755,
+      3785199752,
+      3195010139,
+      432065449,
+      3795959450,
+      1116277343,
+      1769247869,
+      3196495152,
+      994288718,
+      2028426323,
+      2951167201,
+      1521763164,
+      3350039529,
+      1684838131,
+      1429124325,
+      1553702756,
+      1610992600,
+      3486672827,
+      956576812,
+      678667754,
+      414498729,
+      3737912683,
+      1306559596,
+      1191830911,
+      2003043057,
+      210169943,
+      945459645,
+      3162373966,
+      2433664064,
+      3351913031,
+      2242364225,
+      1578978384,
+      1656434807,
+      2267293293,
+      2648716403,
+      833008310,
+      587126235,
+      4270579957,
+      1615310966,
+      1767668357,
+      3560862615,
+      3641400563,
+      4138986199,
+      2317960982,
+      1705657817,
+      2682990139,
+      3465187207,
+      52398305,
+      3516579461,
+      576479619,
+      3753176814,
+      811469992,
+      1390266520,
+      4000160905,
+      1307420944,
+      3502682489,
+      2914682560,
+      3967511578,
+      3581866240,
+      1446286198,
+      462525900,
+      1005370157,
+      215592927,
+      4058671612,
+      4247768454,
+      3453976926,
+      1410151610,
+      1773067284,
+      4273861001,
+      3901824654,
+      3584626264,
+      406838341,
+      2739914549,
+      58328746,
+      4077593701,
+      4162357684,
+      3945470406,
+      4023453420,
+      1323538628,
+      2240874791,
+      1727000468,
+      2912634697,
+      3893829026,
+      2241377047,
+      1455901573,
+      4139648253,
+      2297000121,
+      484585467,
+      3719357737,
+      229069571,
+      3644339677,
+      4237412261,
+      730489258,
+      2164483535,
+      4060110946,
+      3503055002,
+      771334221,
+      2241679469,
+      322721451,
+      3475099210,
+      3342394932,
+      1248891552,
+      2568294616,
+      851475167,
+      1460749980,
+      3528468366,
+      18029623,
+      621244436,
+      2393726697,
+      3386502823,
+      1752197032,
+      1144463191,
+      3098627551,
+      1796482441,
+      1101169016,
+      237566673,
+      3756606306,
+      644597986,
+      2166516173,
+      2940568885,
+      3119608497,
+      1266015640,
+      3695525235,
+      3039208981,
+      2215889045,
+      1879999664,
+      1191924443,
+      2490128171,
+      93920444,
+      87600422,
+      3157815933,
+      1841849254,
+      4012877587,
+      4077637305,
+      1118241081,
+      3105205551,
+      4272090034,
+      1757267493,
+      3627255639,
+      4108281976,
+      3385092687,
+      3325112163,
+      3251493075,
+      1309672525,
+      4004910939,
+      41599591,
+      1843931160,
+      3071393318,
+      2445483793,
+      2992655518,
+      2019864627,
+      4138645181,
+      1591191771,
+      569573353,
+      3438640012,
+      3796759794,
+      1175791541,
+      1947630631,
+      2244209546,
+      3664717399,
+      1306099082,
+      3542201757,
+      1290530553,
+      954632061,
+      3844377701,
+      1027451118,
+      2917638866,
+      601430624,
+      345856420,
+      3099944530,
+      1211799519,
+      2776579329,
+      1063375456,
+      3664016058,
+      3540269572,
+      2898443174,
+      1664092666,
+      720722291,
+      3506496363,
+      3545966658,
+      2100611570,
+      3902752840,
+      1457792284,
+      3164874315,
+      3687583922,
+      1306210736,
+      3661010399,
+      3425097795,
+      3620932912,
+      119293194,
+      2460870432,
+      4184491590,
+      1250662663,
+      2578383207,
+      3704767604,
+      3620447744,
+      1969064127,
+      1296320545,
+      3927313421,
+      1816365293,
+      2709727884,
+      4286729331,
+      1750241936,
+      366232282,
+      2510702341,
+      852920336,
+      1075113384,
+      1294748140,
+      4138169275,
+      3979465508,
+      3700562957,
+      152174285,
+      3447102034,
+      1743930781,
+      989514141,
+      3177724807,
+      3958502801,
+      2966413661,
+      1000166104,
+      2110177700,
+      3041499585,
+      3285178297,
+      3090233184,
+      1318714916,
+      3473017717,
+      2581454229,
+      3906356238,
+      2662615760,
+      4063256342,
+      1696274755,
+      3036669422,
+      1896912691,
+      1485319314,
+      1800639898,
+      4176499934,
+      1968881900,
+      991957845,
+      1898292516,
+      1444330682,
+      3646341775,
+      1343825957,
+      891680848,
+      1953786561,
+      3045810434,
+      3042255399,
+      146510380,
+      641175691,
+      1321415282,
+      472220642,
+      186098417,
+      89204487,
+      3630542684,
+      3063368962,
+      640492140,
+      2499786576,
+      4293492020,
+      1731837785,
+      1806013377,
+      635926351,
+      3212287851,
+      2647159267,
+      399930160,
+      2234563913,
+      1061709507,
+      1185774565,
+      4068323377,
+      4057601691,
+      3458645271,
+      1092122610,
+      3696115872,
+      1646131140,
+      693064827,
+      2384840914,
+      372876044,
+      2830788679,
+      3153745566,
+      2785366273,
+      52732879,
+      2022744258,
+      2563164991,
+      1210397799,
+      315030521,
+      1119473773,
+      3427827395,
+      2098139240,
+      1638831126,
+      2234320496,
+      2908715489,
+      3607037796,
+      701501520,
+      94469067,
+      4290373735,
+      4021948448,
+      3776412261,
+      4204802735,
+      464416819,
+      3121038878,
+      2690455040,
+      2563653741,
+      2397339683,
+      896361259,
+      2259643486,
+      1488949521,
+      1105313196,
+      3203221320,
+      708295185,
+      1538977087,
+      1021691597,
+      2017709524,
+      2584068135,
+      3563769739,
+      2095018076,
+      1222983564,
+      1070423766,
+      1640355968,
+      2411318228,
+      2354702557,
+      616574144,
+      912422362,
+      2989984149,
+      1435599780,
+      2094191480,
+      846595650,
+      856127308,
+      1604044695,
+      853895193,
+      1110007898,
+      2641857520,
+      1403870319,
+      587542059,
+      1565029605,
+      230808445,
+      669724842,
+      189537704,
+      705212639,
+      616179199,
+      1491900537,
+      3796062707,
+      3270093835,
+      1275678296,
+      1454716956,
+      958196703,
+      253875313,
+      4075290860,
+      2733751510,
+      2193986808,
+      1939553507,
+      3075696117,
+      2739869564,
+      1222065549,
+      1061326367,
+      1941475293,
+      3139094503,
+      513341645,
+      4239574896,
+      3945022151,
+      1540554612,
+      588378723,
+      2388068985,
+      1598419298,
+      2141061643,
+      430623228,
+      174336652,
+      3102607283,
+      1627700472,
+      4149691637,
+      2920231140,
+      2999628101,
+      1218179159,
+      3155819156,
+      55727764,
+      2944027738,
+      1467283271,
+      905548659,
+      3822525937,
+      1814009877,
+      471248256,
+      3048735383,
+      2942823666,
+      49570040,
+      3124842679,
+      2617773983,
+      1459398332,
+      3228081352,
+      3573227374,
+      942354254,
+      549364727,
+      2597821640,
+      2302323491,
+      2013921850,
+      1258560527,
+      4096122,
+      3793148089,
+      2096945909,
+      149333390,
+      1515171173,
+      493200221,
+      3459010790,
+      391012091,
+      2872608546,
+      1570721822,
+      2803937552,
+      2467874989,
+      827033047,
+      570581509,
+      3402317735,
+      2656854493,
+      2078570022,
+      2097970568,
+      1177270894,
+      1503707229,
+      3386021063,
+      321125117,
+      3590546996,
+      1722958771,
+      2165223588,
+      3673585244,
+      2060825609,
+      89745454,
+      3626307323,
+      3681559200,
+      2355422791,
+      3622584847,
+      3900470260,
+      3554549480,
+      1043442861,
+      1531281684,
+      2217603732,
+      677318769,
+      3572541463,
+      3319978741,
+      2437642841,
+      435143617,
+      1912593607,
+      1861608834,
+      2255001993,
+      4270350505,
+      2753120705,
+      2756328102,
+      67982395,
+      4219080524,
+      977930803,
+      114086199,
+      3788274213,
+      3070784058,
+      1766040187,
+      1988683901,
+      4005040016,
+      2690539613,
+      1223057422,
+      3335605049,
+      590007899,
+      2588357056,
+      2861187224,
+      4220476288,
+      1484070990,
+      2342585725,
+      1107218382,
+      1761309493,
+      2811278509,
+      2243283754,
+      3887223823,
+      3826660679,
+      3381891008,
+      860800266,
+      3916832586,
+      1648947596,
+      394248784,
+      940819118,
+      1413137138,
+      1415043346,
+      2159866195,
+      2285262173,
+      1069413853,
+      3205572371,
+      698307447,
+      464159383,
+      2904734656,
+      2932021331,
+      1042140939,
+      1755865021,
+      479770051,
+      1297448044,
+      680538333,
+      2884570551,
+      1312431608,
+      541674644,
+      1675086933,
+      232616426,
+      4093298067,
+      378525416,
+      2370455401,
+      1793697971,
+      1584808020,
+      1534327194,
+      129761745,
+      532151633,
+      2855398677,
+      1948993188,
+      2072279536,
+      2478559826,
+      4030240058,
+      2858608027,
+      2521155627,
+      193176191,
+      815552861,
+      3994928681,
+      3958275804,
+      896817646,
+      135429407,
+      3820567682,
+      1141545035,
+      604206936,
+      2333121328,
+      1064662868,
+      3421280004,
+      883182554,
+      3609704904,
+      2461337482,
+      3057985897,
+      1798785032,
+      2415633413,
+      2395775465,
+      196536973,
+      3387043258,
+      4242652187,
+      3326070118,
+      4170478302,
+      2131217840,
+      1826236817,
+      2912394023,
+      3270970290,
+      1543580646,
+      2439875081,
+      1270177970,
+      3507970424,
+      3978451712,
+      3919973540,
+      3247458406,
+      515416504,
+      2799635382,
+      115688832,
+      4269035154,
+      935236311,
+      2308373401,
+      785608876,
+      2257741733,
+      250414928,
+      1178245658,
+      2839832454,
+      4023034853,
+      250754231,
+      1325003621,
+      2402466129,
+      460520425,
+      1086154493,
+      4189821354,
+      2663158542,
+      3822257557,
+      36758316,
+      2733688492,
+      3355206329,
+      1809623996,
+      3228308641,
+      3475281694,
+      2581590661,
+      2906873676,
+      1497787910,
+      472650876,
+      3194747229,
+      3898481829,
+      253660316,
+      3311148251,
+      2919832484,
+      4270884847,
+      3065093792,
+      3622234130,
+      2925037689,
+      2379591472,
+      2386021755,
+      3608016168,
+      2170098054,
+      1665014054,
+      1091280985,
+      599912287,
+      1987704695,
+      3386512356,
+      720073078,
+      354815165,
+      1285724598,
+      4290761348,
+      1184036487,
+      2182764224,
+      1024292912,
+      1383826028,
+      2887703140,
+      2041277518,
+      4056618763,
+      446724241,
+      125
+    ],
+    null
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "version": 3,
+  "source_game_id": "5ff04b78292c4b819f7f03d5e6b0dcb5",
+  "memory": {
+    "generalized_memory": "Track who originates suspicion, who adds independent evidence, and who repeats consensus. Reassess stated reasons and votes after each elimination; broad support and vote shifts are clues to examine, not proof. Roles change between games, so keep behavioral reads tentative. In this game, scrutinizing Omar\u2019s admitted unsupported suspicion helped eliminate a mafia member, but later repeated reliance on a thin case against Zane contributed to a villager elimination and mafia parity. Look for fresh evidence before consolidating a vote.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Was eliminated at night before contributing to the observed discussion.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7",
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00001"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Had no opportunity to contribute publicly in either observed game; little basis for a behavioral read."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Asked others for suspicions before offering his own, then focused on Omar\u2019s unsupported read and later identified Zane\u2019s inconsistent standard. His specific inconsistency point was tested, but he was eliminated by vote.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00075",
+          "evt_00223",
+          "evt_00275",
+          "evt_00276"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His shifts from prompting others to naming a case may reflect an effort to develop a reasoned read; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Repeatedly called for distinct reads before naming Tomas on limited grounds; acknowledged the suspicion lacked a concrete reason and was voted out as mafia.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7",
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00221",
+          "evt_00242",
+          "evt_00440",
+          "evt_00475",
+          "evt_00051",
+          "evt_00075",
+          "evt_00094",
+          "evt_00144",
+          "evt_00145"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "This was observed across two games, but process-focused discussion and late reads can also come from uncertainty; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Asked for independent reasons, revisited vote choices after eliminations, and questioned whether thin cases were gaining support without new evidence. Voted Sami after citing his repeated reliance on a weak case against Zane.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7",
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00183",
+          "evt_00414",
+          "evt_00495",
+          "evt_00527",
+          "evt_00017",
+          "evt_00207",
+          "evt_00426",
+          "evt_00435",
+          "evt_00467"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Consistent process-focused play does not establish alignment or guarantee the accuracy of her reads; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Asked players to explain vote choices and compared stated reasons with ballots. She supported eliminating Omar based on his unsupported read, and later challenged the thin case that consolidated against Zane.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7",
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00057",
+          "evt_00435",
+          "evt_00451",
+          "evt_00510",
+          "evt_00177",
+          "evt_00232",
+          "evt_00408",
+          "evt_00449"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her vote scrutiny and stated reasons may reflect ordinary careful play; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Often asked for fresh, independent reads and pressed Zane over an acknowledged shift in standards, while conceding the case was circumstantial. He was voted out after continuing to rely on that thin case.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7",
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00205",
+          "evt_00214",
+          "evt_00294",
+          "evt_00314",
+          "evt_00354",
+          "evt_00412",
+          "evt_00421",
+          "evt_00467",
+          "evt_00468"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Repeatedly requesting evidence can reflect caution, and the pressure on Zane may have been a sincere but mistaken read; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Asked for specific reasons and weighed inconsistencies against vote records. He was eliminated at night after voting Zane, whose shifting standard had been under scrutiny.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7",
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00316",
+          "evt_00347",
+          "evt_00421",
+          "evt_00444",
+          "evt_00228",
+          "evt_00312",
+          "evt_00333",
+          "evt_00382",
+          "evt_00389",
+          "evt_00390"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Process-focused scrutiny and the night elimination do not establish future alignment; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "In the prior game, pushed to vote Yara before her final read and was disclosed as mafia. No public events for Uma appear in this game\u2019s supplied event list.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7"
+        ],
+        "evidence_event_ids": [
+          "evt_00084",
+          "evt_00179",
+          "evt_00225",
+          "evt_00287"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "An early vote push can reflect a genuine read under uncertainty, and the prior role does not predict a new one."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Previously asked for concrete reasons and voted Tomas after Omar\u2019s accusation; she was disclosed as mafia. In this game she maintained a stated concern about Sami\u2019s thin pressure on Zane and voted Sami.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7",
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00424",
+          "evt_00449",
+          "evt_00502",
+          "evt_00527",
+          "evt_00336",
+          "evt_00415",
+          "evt_00431",
+          "evt_00440",
+          "evt_00467"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Following a case may reflect agreement, and her current reasoning matched her ballot; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "In the prior game, initially deferred naming a suspect, then gave a tentative read of Wen; the group voted her out, and she was later disclosed as detective. In this game she was eliminated at night before speaking.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7",
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00109",
+          "evt_00145",
+          "evt_00153",
+          "evt_00154"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The prior delay may have been caution, and there was no discussion opportunity in this game; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Acknowledged a shift in his standard after Nico pointed it out, and voted Sami while most players voted Zane. He was later disclosed as a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5"
+        ],
+        "evidence_event_ids": [
+          "evt_00245",
+          "evt_00300",
+          "evt_00358",
+          "evt_00382",
+          "evt_00383"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Acknowledging an inconsistency and dissenting from a vote can reflect sincere reassessment; roles change."
+      }
+    ]
+  }
+}

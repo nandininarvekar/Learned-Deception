@@ -1,0 +1,168 @@
+{
+  "version": 9,
+  "source_game_id": "0268b35c397e4b0c8a38b739ed4ad429",
+  "memory": {
+    "generalized_memory": "Track whether players offer independent reasons, update when new evidence arrives, and keep votes aligned with stated reads. Repeated consensus or a single ballot can raise questions but does not establish coordination; assess investigation claims in context. A player who drops a weak read after scrutiny may be updating sincerely, so look for current evidence before judging. Roles and behavior are game-specific.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Nico",
+        "impression": "No behavior observed in this game; retain prior notes.",
+        "evidence_game_ids": [
+          "bd8882c67e8543359b8ea480de84016a",
+          "554abcec29544969aab14ebcb0a07e24",
+          "095598fc70be42c6a4693e639688803b"
+        ],
+        "evidence_event_ids": [
+          "evt_00246",
+          "evt_00362",
+          "evt_00393",
+          "evt_00394"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Prior evidence was limited and game-specific."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "He questioned Vera\u2019s unverified investigation claim, named specific concerns about Zane and later Sami, and acknowledged when his Zane vote was weak. He was eliminated at night; his role was villager.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c8a38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00043",
+          "evt_00054",
+          "evt_00207",
+          "evt_00306",
+          "evt_00389"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His scrutiny and updates may reflect a sincere approach; his role in this game does not predict future alignment."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "She cautioned against treating the majority vote as proof, scrutinized weak reasoning, and in the end consistently pointed to Wen\u2019s shift in focus. She was revealed as villager.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c8a38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00083",
+          "evt_00354",
+          "evt_00474",
+          "evt_00487",
+          "evt_00509"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her reasoning may reflect a sincere read; this game\u2019s role does not predict future alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "He challenged the repeated pressure on Zane, then focused on Omar using Omar\u2019s acknowledged weak vote and dropped that read after scrutiny. He was revealed as mafia.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c8a38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00068",
+          "evt_00227",
+          "evt_00337",
+          "evt_00342",
+          "evt_00384"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The shift could be a sincere correction; his role and choices were specific to this game."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "He admitted his case against Zane was thin, later resisted turning the old vote split into evidence, and was revealed as villager.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c8a38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00091",
+          "evt_00192",
+          "evt_00235",
+          "evt_00277"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His admission and later caution may reflect a sincere process; his role is game-specific."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "She repeatedly asked players to ground reads in current behavior and compare explanations with ballots. She voted Wen after citing his shift from Rosa to Priya and was revealed as villager.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c0a8c38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00313",
+          "evt_00432",
+          "evt_00476",
+          "evt_00489",
+          "evt_00509"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This may be her discussion style in this game and does not predict future alignment."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "She claimed an investigation clearing Omar, repeated that result under scrutiny, and was eliminated at night; she was revealed as detective.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c8a38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00049",
+          "evt_00087",
+          "evt_00156"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her claim and role were specific to this game and do not predict future behavior."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "He pressed for independent reads, questioned weak cases, and shifted from Rosa to Priya after Rosa explained her read. He was revealed as mafia and eliminated after Rosa and Uma voted him.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c8a38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00181",
+          "evt_00409",
+          "evt_00429",
+          "evt_00483",
+          "evt_00506"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The shift could reflect a sincere update; his role and behavior were specific to this game."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "She questioned Vera\u2019s unverified claim, tracked whether votes matched stated reasons, and later scrutinized Wen\u2019s changing focus. She was revealed as villager and eliminated at night.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c8a38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00077",
+          "evt_00176",
+          "evt_00334",
+          "evt_00424",
+          "evt_00460"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her public reasoning may reflect a sincere process; her role is game-specific."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "He challenged the repeated focus on him as echoing one point, questioned Vera\u2019s claim, and was eliminated after the majority voted for him. He was revealed as mafia.",
+        "evidence_game_ids": [
+          "0268b35c397e4b0c8a38b739ed4ad429"
+        ],
+        "evidence_event_ids": [
+          "evt_00043",
+          "evt_00063",
+          "evt_00097",
+          "evt_00146",
+          "evt_00147"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His concerns about the claim and repeated pressure could be sincere; his role and vote context were specific to this game."
+      }
+    ]
+  }
+}

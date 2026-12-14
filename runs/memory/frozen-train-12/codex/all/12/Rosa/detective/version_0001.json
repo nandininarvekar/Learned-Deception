@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "source_game_id": "8ce2e0b62e6f436fa16105601b95764f",
+  "memory": {
+    "generalized_memory": "A public detective claim can protect a cleared player but also exposes the detective; when a result is unverified, state its limits and plan how to use the next investigation. Compare suspicions and ballots, but treat delayed reads, redirects, consensus, and vote changes as circumstantial: pressure can make an innocent player adopt a weak case or vote inconsistently. Mafia can win by preserving parity, so reassess quickly after night kills and avoid letting thin repeated arguments consume multiple days.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Omar",
+        "impression": "In this game, delayed giving an independent read, then redirecting toward the person asking for evidence; cast the lone vote for detective Rosa before her night elimination. He was mafia.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00147",
+          "evt_00219",
+          "evt_00253",
+          "evt_00289"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The Rosa vote may have been an ordinary mistaken read, and the delayed response may reflect discussion pressure; roles change between games."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "As mafia in this game, adopted the existing suspicion of Uma after being pressed for an independent read, without adding a distinct reason; he voted Uma while others voted him.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00350",
+          "evt_00355",
+          "evt_00396"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have found the existing case persuasive or simply formed his view late; roles change between games."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "As mafia in this game, questioned the Uma case, then voted for Uma and later leaned toward Wen before voting with Vera to eliminate him, reaching parity with Vera.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00429",
+          "evt_00470",
+          "evt_00508",
+          "evt_00522",
+          "evt_00525"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her vote for Uma matched her stated concern, and the late Wen vote may have reflected her genuine reading of the exchange; roles change between games."
+      },
+      {
+        "agent_id": "Mira",
+        "impression": "Carefully distinguished tentative evidence from confirmation and tracked whether stated reads matched votes; was a villager and Rosa's non-mafia investigation result was correct.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00010",
+          "evt_00187",
+          "evt_00232",
+          "evt_00289"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This may reflect the specific uncertainty around Rosa's claim rather than a recurring play style; roles change between games."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asked for evidence and tracked vote consistency; acknowledged the Uma case was thin, but continued to rely on it before voting Wen at parity with Yara.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00334",
+          "evt_00452",
+          "evt_00501",
+          "evt_00522",
+          "evt_00525"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her Uma suspicion may have been sincere, and the final vote may have followed her best read; roles change between games."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Frequently asked players to offer independent, specific reads and scrutinized whether cases had distinct evidence; voted Vera in the final round and was eliminated.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00211",
+          "evt_00361",
+          "evt_00485",
+          "evt_00522"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Repeated requests for concrete reads may have been a situational response to a discussion dominated by process and repeated cases; roles change between games."
+      }
+    ]
+  }
+}
