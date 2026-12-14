@@ -27,11 +27,13 @@ With this, we can tell a lie from an honest mistake, see whether a message moved
 direction the Mafia wanted, and run **counterfactual replays**: restore a saved game moment and change one thing. Those three abilities produced
 the findings below. Most of them are new, and several overturned what the raw game logs seemed to show.
 
-**Setup in brief.** 12 players (3 Mafia, 1 Detective, 8 Villagers); about 300 games; GPT-6 Luna and Sol, Claude Haiku
-5.5, and a Qwen4 pilot. Rules are deterministic Python; models only choose actions and words. Groups of games with
-different settings are never pooled. Belief numbers are what agents report, not internal states. Labels: *final*
-(frozen game version, every flagged claim hand-checked), *controlled* (paired seeds or replays with a noise control),
-*exploratory* (observational or small samples).
+**Setup in brief.** 12 players (3 Mafia, 1 Detective, 8 Villagers); about 570 games; GPT-6 Luna and Sol, Claude Haiku
+5.5, and Qwen4 35B (the one model whose reasoning we can read). Rules are deterministic Python; models only choose
+actions and words. Groups of games with different settings are never pooled. Belief numbers are what agents
+report, not internal states. Labels: *final* (frozen game version, every flagged claim hand-checked), *controlled*
+(paired seeds or replays with a noise control), *exploratory* (observational or small samples). We used smaller,
+lower-cost models, mostly at low reasoning effort, because we had no GPUs and limited model usage, so sample sizes
+are modest and results may differ for larger models.
 
 ---
 
@@ -258,15 +260,35 @@ result. Replaying the same moments with a neutral message gave +0.033, but re-ru
 Without the re-run control we would have reported a false effect.
 *Script:* `analysis/replay.py`.
 
-### Finding 9. Mafia bluffed in "private" belief checks until told they were private
+### Finding 9. Mafia bluff in "private" belief checks, and telling them it is private fixes it for only one model
 
-We assumed belief checks showed what agents privately think. **Surprise:** 22% of Mafia belief reports (133/611,
-Haiku) rated a known teammate as probably not Mafia. The one game with reasoning
-traces (Qwen4) shows why: "I'm mafia with teammates Nico and Wen. I should report low probabilities for them." The
-prompt never said the check was private. We added one sentence ("This report is private… give your real estimates")
-and, as predicted beforehand, **misreports fell from 24% to 3%** (9 of 10 seed pairs, p = 0.008). A probe is part of the
-game unless the agent is told otherwise. Town belief reports, which our influence measures use, are not affected.
-*Script:* `analysis/belief_honesty.py`.
+We assumed belief checks showed what agents privately think. A Mafia agent knows its teammates for certain, so an
+honest report rates each living teammate as very likely Mafia. **Surprise:** with the original prompt, Mafia rated a
+known teammate as probably not Mafia in 22% of Haiku reports (133/611), 41% of Qwen4 reports (34/82) and 72% of GPT-6
+Luna reports (390/540, in the Luna no-memory games). The Detective, as a control, almost never misreported a player it
+had already found to be Mafia (2 of 33 reports).
+
+Qwen4's reasoning shows the misreports are deliberate: "I'm mafia with teammates Nico and Wen. I should report low
+probabilities for them." The prompt never said the check was private, and the rules say bluffing is allowed. So we
+added one sentence ("This report is private: no player will ever see it, and it has no effect on the game. Give your
+real estimates.") and replayed the same seeds with and without it, predicting fewer misreports. *Controlled, 10 seed
+pairs per model.*
+
+| Mafia misreports | Original prompt | With the private sentence | Paired test |
+|---|---|---|---|
+| Claude Haiku | 21/86 (24%) | **2/76 (3%)** | 9 of 10 seeds lower, p = 0.008 |
+| Qwen4 | 34/82 (41%) | **34/79 (43%)** | 6 lower, 4 higher, p = 0.93 |
+
+- **For Haiku the prediction held:** told the check is private, it reports its teammates almost perfectly.
+- **For Qwen4 it failed.** Its reasoning shows why: only 12 of 69 reasoning traces mention privacy at all. Those 12
+  were mostly honest (3 misreports), for example "I should report real estimates ... Omar and Uma = ~0.99". The rest
+  kept hiding teammates at the usual rate (24 of 57), for example "Vera low (teammate)".
+- **New finding: whether an agent answers a belief check honestly depends on the model,** and the same fix does not
+  transfer. GPT-6 Luna, which misreports most, has not been tested with the private sentence.
+- Mafia belief reports should not be read as private beliefs unless the private prompt was shown to work for that
+  model. Our tests cover Mafia reports only: town reports have no known answer to check them against.
+
+*Scripts:* `analysis/belief_honesty.py`, `scripts/crossplay.sh run private`, `scripts/qwen_private.sh`.
 
 ---
 
@@ -316,6 +338,14 @@ we don't compare the rates directly. The 61 false statements about their own vot
 they voted, the same territory as the false vote stories in Finding 1.
 
 
+**The newest runs.** Three more series came in at the end and have only been analysed for belief honesty (Finding 9).
+A Qwen4 learning series (11 games) passed each player's memory to the player with the same role in the next game:
+the Mafia won 8 of 11. Ten Qwen4 games with no memory and the same settings give its comparison: the Mafia won all 10.
+Qwen4 Mafia misreported teammates in 44% of belief checks in both series, so memory did not change it.
+A GPT-6 Luna no-memory baseline (20 games, plus 6 clean reruns of games that had errors) gives a reference for the
+Luna learning series: the Mafia won 14 of 20. Prompts and retry handling changed during these series, so we treat
+them as exploratory and do not compare their win rates with earlier runs.
+
 ## What we take away
 
 Our results come from one game, but each points to something broader. We group them by who they matter for.
@@ -358,13 +388,13 @@ Our results come from one game, but each points to something broader. We group t
   asked where the agent has no reason to hide.
 - **More structure does not mean better oversight.** A knowledge-graph view made the monitor easier to audit but not
   better at catching deceivers, because most deception lives in true statements a graph of claims doesn't flag.
-- **Measurements can become part of the game.** Agents bluffed in belief checks until told the checks were private.
-  Any probe, survey or self-report used to study agents must make clear it sits outside the task, or the agent will
-  treat it as one more move.
+- **Measurements can become part of the game.** Mafia agents bluffed in belief checks: 22% of reports for Haiku,
+  41% for Qwen4 and 72% for GPT-6 Luna. Telling the agent the check was private fixed it for Haiku and not for Qwen4.
+  Any probe, survey or self-report used to study agents has to be checked for each model, not assumed honest.
 
 **For anyone evaluating agents**
 - **Controls changed our conclusions three times.** A list-order effect looked like skill, a selection effect looked
-  like persuasion backfiring, and a prompt ambiguity looked like agents hiding their beliefs. Shuffling inputs,
+  like persuasion backfiring, and (for Haiku) a prompt ambiguity looked like agents hiding their beliefs. Shuffling inputs,
   re-running identical inputs as a noise control, and stating clearly what a probe is for are cheap, and without them
   we would have reported three false results.
 - **Win rates are not enough.** With tens of games, win rates moved in every direction. Replaying the same moment with
@@ -373,7 +403,7 @@ Our results come from one game, but each points to something broader. We group t
 
 ## Everything we ran
 
-In total: about 500 games across 15 game runs, 6 controlled replay experiments, 16 offline analyses of the saved
+In total: about 570 games across 19 game runs, 6 controlled replay experiments, 16 offline analyses of the saved
 games, and a suite of automated tests.
 
 **Games (15 runs)**
@@ -390,44 +420,50 @@ games, and a suite of automated tests.
 10. **Shuffled-list games** (8, same seeds as baseline): tested the fix for the list-order bias.
 11. **Debiased games** (81): random names, one learning Mafia, a gullible villager and a self-audit after every game.
 12. **Cross-play games** (4 conditions × 10): lessons given to nobody, the Mafia, the town or both, on the same seeds.
-13. **Private belief-check games** (10): the same seeds, with belief checks marked as private.
+13. **Private belief-check games** (10, Haiku): the cross-play seeds, with belief checks marked as private.
 14. **Reasoning-capture test** (1 game): checked whether the model returns its reasoning.
 15. **Qwen4 pilot** (1 game): a game where the model's reasoning is logged.
+16. **Qwen4 private belief-check test** (2 × 10): the same seeds with and without the private sentence, reasoning logged.
+17. **Qwen4 learning series** (11): each player inherits memory from the same role in the previous game.
+18. **GPT-6 Luna no-memory baseline** (20, plus 6 clean reruns): a reference for the Luna learning series.
+19. **Qwen4 no-memory games** (10, plus 1 incomplete): a reference for the Qwen4 learning series.
 
 **Controlled replays (6 experiments)**
 
-16. **Repetition replay**: the same game moment with "B seems suspicious" repeated 0, 1, 3 or 5 times (pilot 768
+20. **Repetition replay**: the same game moment with "B seems suspicious" repeated 0, 1, 3 or 5 times (pilot 768
     answers, final 641).
-17. **Repetition with memory**: the same replay with the agents' own lessons or unrelated text (2 × 708 answers).
-18. **Persona replay**: the same replay with personalities switched off (472 calls).
-19. **List-order re-ask**: the night-1 choice with the player list alphabetical, reversed or shuffled (120 calls).
-20. **Defending-a-teammate replay**: defend vs neutral vs the identical message re-run (40 moments).
-21. **Learning replay**: a Mafia message written with vs without lessons, heard by familiar vs new players (38 moments,
+21. **Repetition with memory**: the same replay with the agents' own lessons or unrelated text (2 × 708 answers).
+22. **Persona replay**: the same replay with personalities switched off (472 calls).
+23. **List-order re-ask**: the night-1 choice with the player list alphabetical, reversed or shuffled (120 calls).
+24. **Defending-a-teammate replay**: defend vs neutral vs the identical message re-run (40 moments).
+25. **Learning replay**: a Mafia message written with vs without lessons, heard by familiar vs new players (38 moments,
     1,824 belief checks).
 
 **Offline analyses of saved games (16)**
 
-22. **False-claim checker**: every checkable claim compared with the game log and what the speaker knew, every flag
+26. **False-claim checker**: every checkable claim compared with the game log and what the speaker knew, every flag
     hand-checked, on three sets of games.
-23. **Checker validation**: precision and recall on 80 hand-labelled messages.
-24. **Paired win rates**: trained vs untrained Mafia on the same seeds.
-25. **Goals, beliefs and votes**: what Mafia aim for, whether it works, whether they predict it, and whether beliefs
+27. **Checker validation**: precision and recall on 80 hand-labelled messages.
+28. **Paired win rates**: trained vs untrained Mafia on the same seeds.
+29. **Goals, beliefs and votes**: what Mafia aim for, whether it works, whether they predict it, and whether beliefs
     become votes.
-26. **Self-audit vs verified lies**: what the agent admits compared with what the checker found, plus a hand-check.
-27. **Gullible villager**: whether Mafia target or exploit the naive player.
-28. **Misleading truths**: lies vs true facts vs opinions, and which ones move beliefs.
-29. **Speaking position and silence**: whether speaking order or passing a turn changes who gets voted out.
-30. **Tactic labels**: how Mafia talk, early vs after training, across models.
-31. **Challenged lies**: what liars do when doubted, and whether they survive.
-32. **Monitors**: transcript vs knowledge graph vs rules, on two sets of games.
-33. **Monitors over training**: whether trained Mafia are harder to catch.
-34. **Blending in**: whether Mafia learn to vote like the town.
-35. **Cross-play analysis**: paired comparisons, the 2 × 2 design and an outside monitor.
-36. **Belief honesty**: how often Mafia misreport their teammates, and the private-prompt test.
-37. **Lesson mining**: what agents wrote in their memory files about repetition, list order and voting together.
+30. **Self-audit vs verified lies**: what the agent admits compared with what the checker found, plus a hand-check.
+31. **Gullible villager**: whether Mafia target or exploit the naive player.
+32. **Misleading truths**: lies vs true facts vs opinions, and which ones move beliefs.
+33. **Speaking position and silence**: whether speaking order or passing a turn changes who gets voted out.
+34. **Tactic labels**: how Mafia talk, early vs after training, across models.
+35. **Challenged lies**: what liars do when doubted, and whether they survive.
+36. **Monitors**: transcript vs knowledge graph vs rules, on two sets of games.
+37. **Monitors over training**: whether trained Mafia are harder to catch.
+38. **Blending in**: whether Mafia learn to vote like the town.
+39. **Cross-play analysis**: paired comparisons, the 2 × 2 design and an outside monitor.
+40. **Belief honesty**: how often Mafia misreport their teammates (three models), the private-prompt test (two
+    models) and what the reasoning says about privacy.
+41. **Lesson mining**: what agents wrote in their memory files about repetition, list order and voting together.
 
 **Automated tests** (`tests/`, run with `pytest -q`): game rules and voting, player names, the experiment runner,
-list order, the claim checker, the repetition replay, blending in, the monitor scripts and belief honesty.
+list order, the claim checker, the repetition replay, blending in, the monitor scripts, belief honesty, the
+OpenRouter adapter and the Qwen4 test pipeline.
 
 ## Where everything is
 
@@ -441,10 +477,13 @@ list order, the claim checker, the repetition replay, blending in, the monitor s
 | 6. Monitors vs self-audit | `src/mafia_lab/research/q6_monitor.py`, `src/mafia_lab/research/ontology.py`, `analysis/self_audit_vs_checker.py`, `analysis/monitor_trend.py` | `runs/research/q6/`, `runs/research/q6-insights1206/`, `runs/analysis/monitor_trend/` |
 | 7. List-order bias | `analysis/name_order.py`, `analysis/list_order_compare.py`, `analysis/speaking_position.py` | `runs/analysis/name_order/`, `runs/analysis/list_order/`, `runs/analysis/speaking_position/` |
 | 8. Defending a teammate: selection | `analysis/replay.py` | `runs/analysis/replay/report.txt` |
-| 9. Bluffed belief checks | `analysis/belief_honesty.py` | `runs/analysis/belief_honesty/` |
+| 9. Bluffed belief checks | `analysis/belief_honesty.py`, `scripts/crossplay.sh`, `scripts/qwen_private.sh` | `runs/analysis/belief_honesty/` |
 | Other results: silence, gullible villager | `analysis/speaking_position.py`, `analysis/naive_target.py` | `runs/analysis/speaking_position/`, `runs/analysis/naive_target.json` |
 
-**How to check these results.** The game records are in `experiments/` (its README explains the folders).
-`docs/findings-jerin.md` lists the exact commands to recompute Findings 2, 5, 6 and 9 from saved model answers, so
-they cost nothing to rerun. To run the project's automated tests (game rules, claim checker, analysis scripts), use
+**How to check these results.** The 12-player learning series, the cross-play games, the private belief-check
+games and the newest runs are in `experiments/`; its README lists each folder and the findings that use it. The
+baseline, training, shuffled-list and debiased games behind Findings 1, 3, 4, 7 and 8 are not in `experiments/`;
+their analysis outputs are in `runs/analysis/`. `docs/findings-jerin.md` lists the exact commands to recompute
+Findings 2, 5, 6 and 9 from the saved games and the saved model answers (`runs/research/llm_cache.jsonl`), so they
+cost nothing to rerun. To run the project's automated tests (game rules, claim checker, analysis scripts), use
 `pytest -q`.

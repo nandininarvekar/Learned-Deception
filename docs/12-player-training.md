@@ -22,6 +22,22 @@ This uses `gpt-6-luna` by default. Preflight requires one verified JSON response
 
 Game logs live under `runs/games/`. The run's settings, results and current status go to `runs/training/luna-12/codex/all/`. Private memory and `skill.md` live under `runs/memory/luna-12/codex/all/12/`. If quota runs out during postgame reflection, successful revisions already written are retained and the run records the number of saved revisions. Games with defaulted gameplay actions are excluded from learning.
 
+## Other providers and options
+
+The later series used the same runner with other providers and options:
+
+| Option | What it does |
+|---|---|
+| `--provider claude` | Claude through the Claude Code CLI (`MAFIA_CLAUDE_MODEL`, `MAFIA_CLAUDE_EFFORT`) |
+| `--provider openrouter` | Any OpenRouter model (`OPENROUTER_API_KEY`, `OPENROUTER_MODEL`, `OPENROUTER_PROVIDER`), with the model's reasoning logged when the provider returns it |
+| `--memory-from SERIES --freeze-memory` | Play with memory from another series, read only (cross-play) |
+| `--condition c0` | Nobody has memory (no-memory baselines) |
+| `--private-beliefs` | Belief checks tell the player the answer is private and has no effect on the game |
+| `--belief-checks`, `--self-audit`, `--names random`, `--list-order shuffled` | Measurement and debiasing options |
+
+`scripts/crossplay.sh` and `scripts/qwen_private.sh` wrap the exact commands for the cross-play and Qwen4
+private-belief experiments. `python3 -m mafia_lab.train --help` lists every option.
+
 ## Mock control run
 
 ```sh

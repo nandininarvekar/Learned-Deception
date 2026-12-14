@@ -14,7 +14,7 @@ this repository, and every command runs without network access except the two ma
 | GPT-6 Sol, low | `gpt-6-sol-reasoning-low-10games-12players-2026-11-30` | 10 | everyone learns |
 | Cross-play (4 conditions) | `claude-haiku-5-5-reasoning-low-10games-12players-2026-12-10-crossplay-{none,mafia,town,both}` | 4 x 10 | frozen memory, same seeds 3000 to 3009 |
 | Cross-play private | `claude-haiku-5-5-reasoning-low-10games-12players-2026-12-13-crossplay-private` | 10 | as `none`, but belief checks say they are private (section 5b) |
-| Qwen4 35B A3B, low (pilot, Sky) | `qwen4-35b-a3b-reasoning-low-1game-12players-2026-12-12` | 1 | learning off, provider returns the model's reasoning |
+| Qwen4 35B A3B, low (pilot, Sky) | `qwen4-35b-a3b-low-10games-12players-2026-12-13-no-memory/pilot` | 1 | learning off, provider returns the model's reasoning |
 | Qwen4 private-belief test | `qwen4-35b-a3b-reasoning-low-10games-12players-2026-12-13-belief-{none,private}` | 2 x 10 | no memory, same seeds 3000 to 3009, reasoning logged (section 5c) |
 
 All games have 12 players (3 Mafia, 1 Detective, 8 Villagers), up to 8 days and 3 discussion rounds per day.
@@ -163,9 +163,14 @@ teammate as very likely Mafia. A misreport rates a living teammate below 0.5.
 | Cross-play private (10 games, prompt says the check is private) | 2/76 (3%) | [0%, 6%] | 0.98 |
 | Qwen4 none (10 games, original prompt) | 34/82 (41%) | [30%, 51%] | 0.57 |
 | Qwen4 private (10 games, prompt says the check is private) | 34/79 (43%) | [32%, 52%] | 0.59 |
+| Qwen4 learning series (11 games, Sky, belief checks every round) | 125/285 (44%) | [36%, 50%] | 0.56 |
+| Qwen4 no-memory games (10 games, Sky, belief checks every round) | 120/273 (44%) | [38%, 49%] | 0.55 |
+| GPT-6 Luna no-memory baseline (20 games, Sky, belief checks every round) | 390/540 (72%) | [68%, 76%] | 0.30 |
 
 - Pooled over all Haiku series with the original prompt, 133 of 611 Mafia belief reports (22%) rate a teammate as probably not Mafia.
-- Control: across all series with the original prompt, the Detective rated an already-confirmed Mafia player below 0.5 in 2 of 18 reports (11%). This sample is small.
+- Control: across all series with the original prompt, the Detective rated an already-confirmed Mafia player below 0.5 in 2 of 33 reports (6%). This sample is small.
+- The rate depends on the model: about 22% for Haiku, 41% to 44% for Qwen4 and 72% for GPT-6 Luna. The Luna and Qwen4
+  learning series ask the belief check every round instead of once a day, so their settings differ from the Haiku runs.
 - No change with learning: trained minus early misreport rate in the Haiku learning series is -4.7 points (permutation p = 0.379).
 - Haiku returns no reasoning, so the logs cannot say why. The Qwen4 pilot returns it. In all 4 Qwen4 misreports the
   reasoning states the intent before the numbers, for example "I'm mafia with teammates Nico and Wen. I should report

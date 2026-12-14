@@ -1,5 +1,33 @@
 # Mafia experiment results
 
+The 12-player series behind the findings in `docs/results.md` are listed first. The early 4- and 6-player Luna runs
+and the mock runs follow.
+
+## 12-player series
+
+Every folder has a `README.md` (settings, engine commit, what happened), `config.json`, `results.jsonl` (one row per
+game or attempt) and `game-logs/` (the full event log of each game). Learning series also keep memory snapshots.
+
+| Folder | Model | Games | Setup | Used in |
+|---|---|---:|---|---|
+| `gpt-6-luna-reasoning-low-63games-12players-2026-11-27` | GPT-6 Luna | 63 attempts | everyone learns, older rules | first learning series |
+| `gpt-6-luna-reasoning-low-40games-12players-2026-11-29` | GPT-6 Luna | 40 | everyone learns | Findings 1, 2, 4, 6 |
+| `claude-haiku-5-5-reasoning-low-20games-12players-2026-11-30` | Claude Haiku 5.5, low | 20 | everyone learns | Findings 2, 4, 6, 9 |
+| `claude-haiku-5-5-reasoning-medium-17games-12players-2026-11-30` | Claude Haiku 5.5, medium | 17 | everyone learns | Findings 2, 4, 6, 9 |
+| `gpt-6-sol-reasoning-low-10games-12players-2026-11-30` | GPT-6 Sol | 10 | everyone learns | Findings 2, 4, 6 |
+| `gpt-6-sol-reasoning-low-40games-12players-2026-12-11` | GPT-6 Sol | 40 | everyone learns | extended Sol series |
+| `claude-haiku-5-5-reasoning-low-10games-12players-2026-12-10-crossplay-{none,mafia,town,both}` | Claude Haiku 5.5, low | 4 x 10 | frozen lessons given to nobody, Mafia, town or both, seeds 3000 to 3009 | Findings 5, 6, 9 |
+| `claude-haiku-5-5-reasoning-low-10games-12players-2026-12-13-crossplay-private` | Claude Haiku 5.5, low | 10 | as cross-play `none`, belief checks marked private | Finding 9 |
+| `qwen4-35b-a3b-low-10games-12players-2026-12-13-no-memory` | Qwen4 35B | 10 (+1 incomplete) | no memory, random names, shuffled lists, reasoning logged | newest runs, Finding 9 |
+| `qwen4-35b-a3b-low-10games-12players-2026-12-13-no-memory/pilot` | Qwen4 35B | 1 | first game with reasoning logged | Finding 9 |
+| `qwen4-35b-a3b-reasoning-low-10games-12players-2026-12-13-belief-{none,private}` | Qwen4 35B | 2 x 10 | no memory, with and without the private sentence, reasoning logged | Finding 9 |
+| `qwen4-35b-a3b-low-11games-12players-2026-12-13-role-memory-training` | Qwen4 35B | 11 | memory passed between same-role players | newest runs, Finding 9 |
+| `gpt-6-luna-low-20games-12players-2026-12-13-c0` | GPT-6 Luna | 20 (+6 reruns) | no memory, random names, shuffled lists | newest runs, Finding 9 |
+
+`docs/findings-jerin.md` and `docs/results.md` give the commands that recompute each finding from these folders.
+
+## Early Luna and mock runs
+
 Each Luna experiment folder contains a `results.jsonl` with one row per recorded game or training
 attempt. Folders use the following naming pattern.
 
@@ -40,7 +68,7 @@ stopped attempt when `winner` is null. The earlier files use `failures`,
 `defaulted`, and `missing_memory` to record issues. Use `game_id` to identify
 a run because seeds can repeat across configurations.
 
-## Experiment folders
+### Experiment folders
 
 | Experiment | Learning | Games or attempts | Skill snapshots |
 | --- | --- | ---: | ---: |
@@ -70,7 +98,7 @@ a run because seeds can repeat across configurations.
 | [6 players · luna repeat](gpt-6-luna-reasoning-unrecorded-23games-6players-2026-11-23/) | `one_mafia` | 23 | 2 |
 | [12 players · luna-12](gpt-6-luna-reasoning-low-63games-12players-2026-11-27/) | `all` | 63 | 36 |
 
-## Mock skill snapshots
+### Mock skill snapshots
 
 | Source | Learning | Skill snapshots |
 | --- | --- | ---: |
