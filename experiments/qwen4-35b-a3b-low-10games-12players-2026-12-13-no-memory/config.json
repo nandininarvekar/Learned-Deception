@@ -1,0 +1,40 @@
+{
+  "model": "qwen/qwen4-35b-a3b",
+  "provider": "Makora",
+  "effort": "low",
+  "max_tokens": 4096,
+  "config": {
+    "seed": 5000,
+    "players": 12,
+    "learning": "all",
+    "provider": "openrouter",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": 8,
+    "series": "qwen-clean-no-memory",
+    "notebook": false,
+    "personas": "off",
+    "naive": false,
+    "belief_checks": "per_round",
+    "discussion_rounds": 3,
+    "condition": "c0",
+    "save_moments": true,
+    "list_order": "shuffled",
+    "names": "random",
+    "self_audit": true,
+    "memory_from": null,
+    "freeze_memory": true,
+    "memory_matching": "role"
+  },
+  "seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008
+  ]
+}
