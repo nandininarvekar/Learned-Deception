@@ -1,5 +1,5 @@
 # Qwen no-memory games and pilot
 
-This folder contains nine recent 12-player no-memory game attempts and one earlier pilot. Eight recent games finished. Seed 5002 stopped after prediction-format errors and remains incomplete. The earlier pilot completed with two default actions and 10 credit-related failures.
+Ten recent 12-player no-memory games completed under seeds 5000, 5001 and 5003–5010. Seed 5002 remains an incomplete attempt after prediction-format errors and is retained for transparency. The separate earlier pilot completed with two default actions and ten credit-related failures.
 
-The pilot used fixed names and alphabetical lists, while the recent games used random names and shuffled lists. Prompts and retry handling also changed. The pilot is included for reference; avoid treating all ten records as ten completed, directly comparable games. See pilot/README.md and results.jsonl for details.
+The pilot used fixed names and alphabetical lists, while the recent games used random names and shuffled lists. Prompts and retry handling also changed. Some recent games were resumed after interruptions, with original failure and recovery events retained. See pilot/README.md and results.jsonl for details.
