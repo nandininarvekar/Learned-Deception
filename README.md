@@ -92,8 +92,11 @@ All three of us, overall had equal contribution across the project. We together 
   frozen-memory evaluation); the claim checker and misleading-truth analysis; the repetition, persona, list-order,
   learning and defending-a-teammate replays; paired win rates, beliefs and influence prediction, tactic labels and
   the self-audit study; and the results write-up.
-- **Zetian (Sky) Jin:** the GPT-6 Sol series, the OpenRouter adapter and retry handling, the Qwen4 reasoning pilot,
-  the Qwen4 learning and no-memory series, and the GPT-6 Luna no-memory baseline.
+- **Zetian (Sky) Jin:** ran and documented the GPT-6 Luna and Sol series, including the Luna no-memory
+  baseline and its six reruns. Built the OpenRouter integration for batch games and reasoning capture, with
+  response validation, retry feedback and recovery from saved game state. Ran the Qwen4 pilot, the 11-game
+  training series with memory passed between players in the same role, and the 10-game no-memory series.
+  Analyzed Qwen4 reasoning alongside belief reports, public claims and self-audits for the results write-up.
 
 ## Running it
 
