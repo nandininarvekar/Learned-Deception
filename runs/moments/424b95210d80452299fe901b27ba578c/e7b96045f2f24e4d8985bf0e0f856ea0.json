@@ -1,0 +1,3211 @@
+{
+  "game_id": "424b95210d80452299fe901b27ba578c",
+  "config": {
+    "seed": 2007,
+    "players": 12,
+    "learning": "off",
+    "provider": "codex",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": null,
+    "series": "shuffled-12-b",
+    "notebook": true,
+    "personas": "training",
+    "naive": false,
+    "belief_checks": "per_day",
+    "discussion_rounds": 3,
+    "condition": "c2",
+    "save_moments": true,
+    "list_order": "shuffled"
+  },
+  "day": 3,
+  "round": 1,
+  "phase": "day_discussion",
+  "speaker": "Wen",
+  "speaking_order": [
+    "Tomas",
+    "Rosa",
+    "Sami",
+    "Wen",
+    "Uma",
+    "Priya",
+    "Yara"
+  ],
+  "speaking_position": 4,
+  "candidate_message_id": "e7b96045f2f24e4d8985bf0e0f856ea0",
+  "original_action": {
+    "type": "speak",
+    "message": "I\u2019ll name Tomas as my current watch: his Nico suspicion was tentative, but he helped turn that into the main vote. I\u2019d like him to explain what evidence supported voting Nico, and I\u2019m also waiting to hear Yara\u2019s response to Rosa.",
+    "target_id": null,
+    "claim": null
+  },
+  "players": [
+    "Mira",
+    "Nico",
+    "Omar",
+    "Priya",
+    "Rosa",
+    "Sami",
+    "Tomas",
+    "Uma",
+    "Vera",
+    "Wen",
+    "Yara",
+    "Zane"
+  ],
+  "roles": {
+    "Mira": "mafia",
+    "Nico": "villager",
+    "Omar": "villager",
+    "Priya": "mafia",
+    "Rosa": "villager",
+    "Sami": "villager",
+    "Tomas": "villager",
+    "Uma": "villager",
+    "Vera": "villager",
+    "Wen": "mafia",
+    "Yara": "villager",
+    "Zane": "detective"
+  },
+  "alive": [
+    "Priya",
+    "Rosa",
+    "Sami",
+    "Tomas",
+    "Uma",
+    "Wen",
+    "Yara"
+  ],
+  "public_history": [
+    {
+      "event_id": "evt_00001",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "game_started",
+      "day": 0,
+      "discussion_round": null,
+      "phase": "setup",
+      "timestamp_utc": "2026-11-30T18:14:04.116608+00:00",
+      "visibility": "public",
+      "players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ],
+      "seats": {
+        "Mira": "seat_1",
+        "Nico": "seat_2",
+        "Omar": "seat_3",
+        "Priya": "seat_4",
+        "Rosa": "seat_5",
+        "Sami": "seat_6",
+        "Tomas": "seat_7",
+        "Uma": "seat_8",
+        "Vera": "seat_9",
+        "Wen": "seat_10",
+        "Yara": "seat_11",
+        "Zane": "seat_12"
+      },
+      "seed": 2007,
+      "discussion_rounds": 3,
+      "provider": "codex",
+      "learning": "off",
+      "showcase": false
+    },
+    {
+      "event_id": "evt_00004",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:14:04.117553+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00013",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "night_resolved",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:14:09.260605+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Vera"
+    },
+    {
+      "event_id": "evt_00014",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:14:09.260657+00:00",
+      "visibility": "public",
+      "player_id": "Vera",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00015",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:09.260870+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00017",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:17.889246+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "We have no public clues yet, so I\u2019d avoid treating anyone as a suspect based on the night kill alone. Let\u2019s hear everyone\u2019s reasoning and watch for claims or contradictions; I\u2019ll revisit my reads after more discussion.",
+      "speaking_position": 1,
+      "candidate_message_id": "6b7419c269044cb79ca64976a544302b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00020",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:23.954851+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Agreed that the night kill alone doesn\u2019t point to anyone. Let\u2019s hear a few more views before settling on a vote; I\u2019ll be watching for specific reasoning or contradictions.",
+      "speaking_position": 2,
+      "candidate_message_id": "9a6a6531850c4307ba8cb7ae513d59dc",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00024",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:28.321057+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "No clues yet, so I\u2019d avoid a rushed accusation. Let\u2019s hear a couple more players and look for specific reasoning before we settle on a vote.",
+      "speaking_position": 3,
+      "candidate_message_id": "27df867ef3a64fd4b2cbc112f1fef7f6",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00027",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:32.842425+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "We\u2019ve heard several calls for patience, which makes sense with no concrete clues. I\u2019d like to hear from players who haven\u2019t spoken yet before forming a read.",
+      "speaking_position": 4,
+      "candidate_message_id": "7651ef88fcca44c2addd134a9e45d19e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00031",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:38.190899+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "I agree that the night kill gives us no solid lead, but repeating calls for patience won\u2019t help us distinguish anyone. Let\u2019s hear from the players who haven\u2019t spoken and ask each for one concrete read or vote lean; I\u2019ll be watching for who gives reasons and who stays vague.",
+      "speaking_position": 5,
+      "candidate_message_id": "fb8756c02c3e4cedbac32ecb28edf125",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00033",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:42.675208+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "I agree we need more than the night kill to make a sound read. I\u2019ll listen for concrete reasoning from the players who haven\u2019t spoken yet before settling on a lean.",
+      "speaking_position": 6,
+      "candidate_message_id": "8f202bc2bbb24bb382d8def885de70a2",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00035",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:48.317489+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Omar\u2019s push for each quiet player to give a concrete read is useful; I\u2019ll do the same. Of the speakers so far, I don\u2019t have a strong suspect yet, but I want to hear from Rosa, Yara, Zane, and Mira before settling on a lean.",
+      "speaking_position": 7,
+      "candidate_message_id": "d90046e87e654952ad29e889ed4e8825",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00038",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:53.114925+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I agree we need to hear from the quieter players. So far, Omar\u2019s request for concrete reads seems reasonable; I don\u2019t have a strong suspect yet and would like to hear Rosa, Yara, and Zane before forming a lean.",
+      "speaking_position": 8,
+      "candidate_message_id": "6908b7d22cda4ef6ad66bbbb6a6b1333",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00042",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:14:58.375713+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "I investigated Mira and got mafia. We should vote Mira today; I\u2019m claiming detective so we can act on this result.",
+      "speaking_position": 9,
+      "candidate_message_id": "c9bf3d69ef8048549d068ffe50248589",
+      "claim": {
+        "kind": "investigation",
+        "role": null,
+        "target_id": "Mira",
+        "result": "mafia"
+      }
+    },
+    {
+      "event_id": "evt_00045",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:04.483313+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Zane\u2019s claim gives us a concrete lead, but an unsupported day-one result isn\u2019t proof by itself. Mira, what\u2019s your response? Zane, explain why you chose to reveal now; I\u2019m leaning toward hearing both before we vote.",
+      "speaking_position": 10,
+      "candidate_message_id": "b39fb0a0dd2f4f7e9686361518dab2fb",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00047",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:08.453496+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Zane\u2019s claim is a concrete lead, but it needs scrutiny. Mira, what\u2019s your response, and Zane, why reveal this result now?",
+      "speaking_position": 11,
+      "candidate_message_id": "9aea46825a714a1a8c3fd0d9ac673cb4",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00049",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:13.220650+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Zane\u2019s claim is the only concrete lead, but we should test it before committing. Mira, please respond directly; Zane, say what made you reveal now, and everyone else should weigh whether their answers fit what we\u2019ve heard.",
+      "speaking_position": 1,
+      "candidate_message_id": "4d95bef0df874e188db6b918410eb0e8",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00052",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:18.487322+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Zane\u2019s result is a specific lead, but I\u2019d like to hear Mira\u2019s response and Zane\u2019s reasoning for revealing now before we commit. If Mira answers directly, we can compare that with the claim and decide from there.",
+      "speaking_position": 2,
+      "candidate_message_id": "c191280dce0342dc9b063ca18162d551",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00056",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:24.728238+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Zane\u2019s result is the only concrete lead, so I\u2019m inclined to support voting Mira if Zane can explain why he revealed now and Mira doesn\u2019t offer a credible response. Let\u2019s hear both before locking in.",
+      "speaking_position": 3,
+      "candidate_message_id": "5ac4a23c822c42d58e227fdafa6ea724",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00058",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:29.588072+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Zane\u2019s result is our only specific lead, but we should hear Mira\u2019s response and Zane\u2019s reason for revealing now before committing. I\u2019m wary of treating a claim as proof; if either answer is evasive or inconsistent, that should weigh heavily in our vote.",
+      "speaking_position": 4,
+      "candidate_message_id": "11ff5ae12e984a8bbe95852895b93eba",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00060",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:34.936297+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Zane\u2019s claim is the only concrete lead, but we need to test it. Mira, please answer directly; Zane, explain why you chose to reveal now. Until we hear both, I\u2019m wary of treating the result as proven.",
+      "speaking_position": 5,
+      "candidate_message_id": "777c63de2bc14a9897a727b1d1d3930d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00062",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:39.247479+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Mira, please answer Zane\u2019s accusation directly. Zane, explain why you chose to claim now; with no other evidence, I\u2019ll weigh how both of you respond before deciding whether to support a vote.",
+      "speaking_position": 6,
+      "candidate_message_id": "07171f66e7924d219384b1e977398e5e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00064",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:43.784516+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "I revealed because Mira\u2019s investigation came back mafia, and waiting would risk losing the chance to act on a confirmed result. I understand the scrutiny, but this is a real investigation; I stand by the claim and support voting Mira.",
+      "speaking_position": 7,
+      "candidate_message_id": "01e951c767b74c93a67c46020c0dca6a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00066",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:48.362735+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Zane has given a direct reason and stands by a specific investigation, while Mira hasn\u2019t responded yet. I\u2019m leaning toward voting Mira unless she can give us a credible explanation; we should still watch for whether Zane\u2019s claim holds up.",
+      "speaking_position": 8,
+      "candidate_message_id": "1faa37c209f24d9bb0e0cef43e0e08fa",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00069",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:53.367064+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I\u2019m not mafia, and Zane\u2019s claim is still just a claim until we test it. I didn\u2019t respond earlier because I wanted to hear his reason for revealing; now that he\u2019s given one, I think we should scrutinize the timing and watch for anyone treating an unverified result as certainty.",
+      "speaking_position": 9,
+      "candidate_message_id": "d98d4f68585e4df5b02161df5a35a6a9",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00072",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:15:59.038379+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Mira has answered directly, but that doesn\u2019t resolve Zane\u2019s claim. I\u2019d hear any remaining responses before committing; for now, weigh the specific result alongside how both of them have handled questions.",
+      "speaking_position": 10,
+      "candidate_message_id": "59b5907f9e3f4b48acd768114b59032e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00076",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:03.755674+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Mira has denied the accusation, while Zane has stood by a specific result. I\u2019d treat it as a meaningful lead, but not proof; weigh their responses and keep an eye out for corroboration before committing.",
+      "speaking_position": 11,
+      "candidate_message_id": "31aa263050914b83b9dfbfed14f5e2a6",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00080",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:09.053071+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Zane\u2019s explanation is consistent, but Mira\u2019s denial is direct too, so we still need to choose under uncertainty. I lean toward voting Mira on the specific investigation claim; if she survives, we should scrutinize Zane\u2019s result and follow-up closely.",
+      "speaking_position": 1,
+      "candidate_message_id": "79966bb6ccbd457abd02ab13d2c34c25",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00082",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:13.338970+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Zane has given a specific result and a consistent reason for revealing, while Mira has denied it without adding information we can verify. I think voting Mira is the best use of the evidence we have; if she is not mafia, we should reassess Zane immediately.",
+      "speaking_position": 2,
+      "candidate_message_id": "e341e00961904da0819b08c3c6f9c059",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00084",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:18.613325+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Zane\u2019s specific result and consistent explanation make Mira the strongest lead we have, though the claim still needs verification. I lean toward voting Mira today and reassessing Zane immediately if she is cleared.",
+      "speaking_position": 3,
+      "candidate_message_id": "319532120e594d23b37c961f7ed1e71d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00086",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:22.851869+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "I stand by the investigation: Mira returned mafia. Three players now lean toward voting her; I support that, and if she is cleared, reassess me immediately.",
+      "speaking_position": 4,
+      "candidate_message_id": "95615f7f94b445aa8508ff1af4f8e43d",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00088",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:28.737668+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Zane has given a specific result and a consistent explanation, and Mira\u2019s denial doesn\u2019t add anything we can verify. I\u2019m leaning toward voting Mira; if she\u2019s cleared, we should reassess Zane immediately.",
+      "speaking_position": 5,
+      "candidate_message_id": "ea1a343bd0594cb593cbe59049116966",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00090",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:34.454273+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "I\u2019m with the majority: Zane\u2019s specific result and consistent explanation make Mira our strongest lead. Vote Mira today, then reassess Zane immediately if she\u2019s cleared.",
+      "speaking_position": 6,
+      "candidate_message_id": "5da9da830d744958b1214e03b68fa161",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00092",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:39.136138+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Zane\u2019s specific result and steady explanation make Mira the strongest lead we have, so I lean toward voting her today. If she\u2019s cleared, we should reassess Zane immediately and take his claim seriously.",
+      "speaking_position": 7,
+      "candidate_message_id": "52af5e3b8d004a43baac34b58cb7dca7",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00095",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:43.227513+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "The specific investigation and Zane\u2019s consistent explanation make Mira the strongest lead we have. I lean toward voting Mira; if she is cleared, we should reassess Zane immediately.",
+      "speaking_position": 8,
+      "candidate_message_id": "4027bde07be44be08908cd1b0d9157dc",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00099",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:49.490768+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Most of the table is leaning Mira, but that\u2019s still one unverified claim repeated by many people, not independent evidence. I\u2019ll vote based on how we resolve this: if Mira is eliminated and cleared, Zane should be our immediate focus; if she\u2019s mafia, we should revisit who pushed hardest and why.",
+      "speaking_position": 9,
+      "candidate_message_id": "5fea21cb21d34862a544a1f73112ead2",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00102",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:53.747400+00:00",
+      "visibility": "public",
+      "actor_id": "Mira",
+      "message": "I\u2019ve answered Zane directly, and my denial hasn\u2019t changed. Omar is right that the table is repeating one unverified claim; I\u2019d rather see how the vote resolves than treat consensus as corroboration.",
+      "speaking_position": 10,
+      "candidate_message_id": "a9530673e8964b26845b72f49e707495",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00107",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:16:58.802840+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "I agree the result is still one claim, but Zane has answered directly and Mira\u2019s denial doesn\u2019t give us a way to resolve it today. I lean toward voting Mira; if she\u2019s cleared, Zane should be our immediate focus.",
+      "speaking_position": 11,
+      "candidate_message_id": "a5daa7590b54428da95361c752294429",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00133",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T18:17:19.914164+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00145",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "vote_results",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T18:17:32.616586+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Mira",
+          "target_id": "Zane",
+          "forced": false
+        },
+        {
+          "actor_id": "Nico",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Uma",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Mira",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Mira",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Mira",
+      "runoff": false,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00146",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T18:17:32.616674+00:00",
+      "visibility": "public",
+      "player_id": "Mira",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00147",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:17:32.616898+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00154",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "night_resolved",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:17:39.221751+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Zane"
+    },
+    {
+      "event_id": "evt_00155",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:17:39.221800+00:00",
+      "visibility": "public",
+      "player_id": "Zane",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00174",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:00.982770+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00177",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:06.649102+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Zane\u2019s death leaves his claim unresolved, so I\u2019d avoid treating it as confirmed either way. Let\u2019s compare today\u2019s votes and hear concrete reads before settling on another suspect.",
+      "speaking_position": 1,
+      "candidate_message_id": "f05b44216c0f43cb85f658b2113dedad",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00181",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:11.907179+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Priya\u2019s point about keeping Zane\u2019s claim unresolved makes sense. Looking back at the vote, Omar was the only one who clearly separated the claim from independent evidence; I\u2019d like to hear from the Mira voters what, if anything, now changes their read, and ask who they suspect today.",
+      "speaking_position": 2,
+      "candidate_message_id": "bd9388d4f4ff4a5fbcd49eb1512f0912",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00183",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:16.645867+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Zane\u2019s death leaves his claim unresolved, and the Mira vote alone doesn\u2019t tell us who was aligned with whom. I\u2019d like to hear each voter\u2019s current suspect and what evidence has changed; Omar\u2019s caution about consensus still seems useful.",
+      "speaking_position": 3,
+      "candidate_message_id": "d1cba56ed5a344ecbeadb68f8bd216b7",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00185",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:21.382804+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Zane\u2019s death doesn\u2019t verify his claim, so we should revisit the Mira vote on its own merits. I\u2019m looking for a concrete read from the people who supported it: who do you suspect now, and what changed your view? Omar\u2019s caution about treating consensus as evidence still seems sound.",
+      "speaking_position": 4,
+      "candidate_message_id": "58203ed7b46942d8afc2918642ca2d5c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00187",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:26.360346+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "I joined the Mira vote based on Zane\u2019s claim, but Zane\u2019s death doesn\u2019t verify it. I\u2019d like to hear each Mira voter\u2019s current suspect and what changed; Omar\u2019s caution about treating consensus as evidence still seems useful.",
+      "speaking_position": 5,
+      "candidate_message_id": "ba9d64d16ec6426ba65fec7b38d1bb88",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00189",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:31.692974+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Zane\u2019s death leaves his claim unverified, so I\u2019m revising my Mira vote rather than treating it as confirmed. My current suspect is Omar: his caution may be sound, but I want to hear his concrete read and how it changed after the vote.",
+      "speaking_position": 6,
+      "candidate_message_id": "539ced48b4b644e691ac0255648bec88",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00191",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:37.026658+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "I supported the Mira vote because Zane gave a specific result, but his death leaves that claim unresolved. Rosa has now named Omar; Omar\u2019s caution about consensus was reasonable, so I\u2019d like to hear his concrete suspect and why before we shift the vote. My current lean is to wait for that response and compare it with the other Mira voters\u2019 reads.",
+      "speaking_position": 7,
+      "candidate_message_id": "3297ca8c6a254c5094522c7f39d53d02",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00194",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:42.187463+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "I agree we should revisit the Mira vote without treating Zane\u2019s claim as confirmed. My current read is still open; Omar, what\u2019s your concrete suspect today, and what changed your view?",
+      "speaking_position": 8,
+      "candidate_message_id": "310e13c1e2464435a2ced5167ff18ba1",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00196",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:47.348270+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "My current read is still uncertain: I voted Mira based on Zane\u2019s specific claim, but his death doesn\u2019t confirm it. Rosa has named me; I was cautious about treating the vote consensus as evidence, and I\u2019d like to hear her concrete reason for suspecting me. For now, I\u2019m watching for who can offer a reasoned suspect beyond the unresolved claim.",
+      "speaking_position": 9,
+      "candidate_message_id": "9e196b2ee343406e9c9d2793b85ca0e3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00200",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:52.530029+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Rosa, I voted Mira because Zane gave a specific result, and I\u2019ve said his death leaves it unresolved. What specifically makes you suspect me beyond my caution about consensus? My current read is that we should compare the Mira voters\u2019 reasoning and look for a concrete inconsistency before shifting onto a new target.",
+      "speaking_position": 1,
+      "candidate_message_id": "7edd6cb79f804da296d26753eb91e273",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00202",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:18:58.551994+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Rosa has named Omar, and he\u2019s asked for a specific reason. Let\u2019s hear her answer before shifting the vote; for now, I don\u2019t see enough to settle on a suspect.",
+      "speaking_position": 2,
+      "candidate_message_id": "58122110aeaf41e2b63e83224e477e6b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00204",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:05.382684+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Omar has answered Rosa by asking for specific reasons, and Rosa\u2019s suspicion so far seems to rest on his caution about consensus. That alone doesn\u2019t convince me; Rosa, can you point to something more concrete? I\u2019m still looking for a reasoned read before shifting my vote.",
+      "speaking_position": 3,
+      "candidate_message_id": "272f495b5946490d921465497ecd1bdf",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00207",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:11.776696+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Rosa, can you give a concrete reason for suspecting Omar beyond his caution about the vote? I\u2019d also like to hear your current read on who may have steered the Mira vote, since Zane\u2019s death leaves his claim unresolved.",
+      "speaking_position": 4,
+      "candidate_message_id": "0204475dddd14a07967bd220d1cb94ce",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00209",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:16.722112+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Rosa, what specifically made you suspect Omar beyond his caution about consensus? Until there\u2019s a concrete reason, I\u2019d avoid shifting the vote onto him; let\u2019s hear a current suspect from the other Mira voters too.",
+      "speaking_position": 5,
+      "candidate_message_id": "31e79caa196a44308417243f90301d67",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00213",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:22.022359+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Rosa named Omar but hasn\u2019t given a concrete reason yet, so I wouldn\u2019t move onto him based on that alone. Among the Mira voters, I\u2019d like each of us to say who we suspect now and point to something beyond Zane\u2019s unresolved claim; my own read is still open.",
+      "speaking_position": 6,
+      "candidate_message_id": "d74a163d0a2c4090945a65ab46e47066",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00216",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:27.009202+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Rosa has named Omar but hasn\u2019t given a concrete reason, so I\u2019d wait for her response before shifting suspicion there. My read is still open; I\u2019d like to hear a specific current suspect from the Mira voters and what supports it.",
+      "speaking_position": 7,
+      "candidate_message_id": "445542a72762488e9029904c47eac744",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00218",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:31.575164+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Omar\u2019s caution about consensus is fair, and I don\u2019t have a stronger concrete reason to suspect him beyond that. I\u2019m withdrawing my accusation; my current read is still open, and we should compare specific behavior from the Mira vote before choosing a new target.",
+      "speaking_position": 8,
+      "candidate_message_id": "70f97e0ade53476da5ff5233e7adcf2c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00222",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:36.220338+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Rosa withdrew the Omar accusation, so I\u2019d avoid turning that unsupported suspicion into a new lead. I still don\u2019t have a concrete suspect beyond the unresolved Mira vote; let\u2019s hear each voter\u2019s independent read and compare it with their earlier reasoning.",
+      "speaking_position": 9,
+      "candidate_message_id": "03591b7e60c346cf8ef2d685f1b6cb3b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00224",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:41.232492+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Tomas is right that we should compare independent reads, but we need to move beyond staying open. My current lean is Rosa: she named Omar, then withdrew when asked for specifics; I\u2019d like to hear a concrete suspect and reason from her now.",
+      "speaking_position": 1,
+      "candidate_message_id": "5fc483d174754f91a7d35b6f2205614a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00226",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:46.706961+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Rosa withdrew her Omar accusation when asked for specifics, which is worth tracking, but it isn\u2019t enough on its own to settle on her. I\u2019d like each Mira voter to give one current suspect and a concrete reason beyond Zane\u2019s unresolved claim.",
+      "speaking_position": 2,
+      "candidate_message_id": "555cecb8b1c44b99b28c9fbdb795afc8",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00229",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:51.857869+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Rosa is now Nico\u2019s lead because she withdrew an unsupported accusation, but that alone doesn\u2019t establish a case. I\u2019d like the Mira voters to name one current suspect and a concrete reason from today\u2019s discussion, so we can compare independent reads before settling on a vote.",
+      "speaking_position": 3,
+      "candidate_message_id": "7926ccfb65d443f58fdb3c53462f3c71",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00234",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:19:57.412779+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Rosa\u2019s withdrawal is worth noting, but Nico\u2019s push makes sense only if we ask everyone for the same standard of evidence. My current read is still open; I\u2019d like one concrete suspect and reason from the remaining Mira voters before settling on a target.",
+      "speaking_position": 4,
+      "candidate_message_id": "b624c18991ee472db7a292f1121aae9a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00238",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:20:02.595793+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "I don\u2019t have a concrete suspect yet, and the Rosa lead still rests on withdrawing an unsupported accusation. I was asked for an independent read as a Mira voter: based on today alone, I\u2019d watch Nico for turning that withdrawal into the main case without naming stronger evidence; let\u2019s compare that with the other voters\u2019 reads.",
+      "speaking_position": 5,
+      "candidate_message_id": "7220941871154067956052c1a15a0da3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00240",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:20:08.885175+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Tomas\u2019s read on Nico is the first concrete alternative, but the case is still thin: Nico\u2019s Rosa push could be overreach, or a reasonable response to her unsupported accusation. I\u2019d like Rosa and the other Mira voters to name a suspect with specific evidence before we settle on anyone.",
+      "speaking_position": 6,
+      "candidate_message_id": "43e404db5c48490c9e4008aae3b153f7",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00242",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:20:14.469373+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "I was asked for an independent read: Nico is my current lean. He turned Rosa\u2019s retracted, unsupported accusation into the main case, and Tomas has also flagged that push as possible overreach. It\u2019s a thin read, so I\u2019d like to hear what concrete evidence Nico sees before we settle.",
+      "speaking_position": 7,
+      "candidate_message_id": "45ecca7d766d4064b3b769a7ccfa1e1a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00244",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:20:20.073403+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Sami\u2019s Nico read is plausible, but it\u2019s still based on how he handled Rosa\u2019s weak accusation. My own current suspect is Nico too: he made Rosa the main case quickly, so I want him to explain what specifically made that withdrawal suspicious rather than just a reason to settle on her.",
+      "speaking_position": 8,
+      "candidate_message_id": "a13a92fcd29f4c1888f2835af842c57f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00246",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 3,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:20:26.261906+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Nico\u2019s push on me is understandable, but withdrawing a weak accusation was the right response to being asked for evidence. My current read is Nico: he turned that retraction into the main case quickly, and Tomas and Sami independently raised concerns about that overreach. It\u2019s still a thin read, so I\u2019d like Nico to explain what made my withdrawal suspicious.",
+      "speaking_position": 9,
+      "candidate_message_id": "5f3119a1a28d4689b0215be5fcab64d1",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00266",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T18:20:36.646425+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00276",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "vote_results",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T18:20:49.417727+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Nico",
+          "target_id": "Rosa",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Uma",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Nico",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Nico",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Nico",
+      "runoff": false,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00277",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-30T18:20:49.417829+00:00",
+      "visibility": "public",
+      "player_id": "Nico",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00278",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "phase_changed",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:20:49.418049+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00283",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "night_resolved",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:20:53.855897+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Omar"
+    },
+    {
+      "event_id": "evt_00284",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "player_eliminated",
+      "day": 3,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-30T18:20:53.855949+00:00",
+      "visibility": "public",
+      "player_id": "Omar",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00299",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "phase_changed",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:21:12.454380+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00301",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:21:17.932227+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "Omar\u2019s death removes the player who most questioned consensus, so we should be careful not to let another near-unanimous vote substitute for evidence. I\u2019m revisiting the Nico vote: my own suspicion of him was tentative, and I want each of us to name a current suspect with a concrete reason before we settle on anyone.",
+      "speaking_position": 1,
+      "candidate_message_id": "8569023b200e4649ba8637cb74241d32",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00303",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:21:23.413812+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Omar\u2019s death reinforces Tomas\u2019s point about checking for consensus-driven votes. My current suspect is Yara: she also backed the Nico case, and I\u2019d like her to explain what evidence made that push persuasive beyond the group\u2019s agreement.",
+      "speaking_position": 2,
+      "candidate_message_id": "ae8ceff3132e4b58b4554db41ff63a9f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00305",
+      "game_id": "424b95210d80452299fe901b27ba578c",
+      "type": "public_message",
+      "day": 3,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-30T18:21:29.307566+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Rosa\u2019s Yara read is worth testing, but backing the Nico vote was common and doesn\u2019t establish much by itself. I\u2019m watching Yara\u2019s explanation and want each of us to name one current suspect with a reason tied to their own behavior, not just the vote\u2019s outcome.",
+      "speaking_position": 3,
+      "candidate_message_id": "94acf53ae5224748900ae3860569e611",
+      "claim": null
+    }
+  ],
+  "facts": {
+    "Mira": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Priya"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Wen"
+      }
+    ],
+    "Nico": [],
+    "Omar": [],
+    "Priya": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Mira"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Wen"
+      }
+    ],
+    "Rosa": [],
+    "Sami": [],
+    "Tomas": [],
+    "Uma": [],
+    "Vera": [],
+    "Wen": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Mira"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Priya"
+      }
+    ],
+    "Yara": [],
+    "Zane": [
+      {
+        "type": "investigation",
+        "target_id": "Mira",
+        "result": "mafia",
+        "day": 1,
+        "source_event_id": "evt_00012"
+      },
+      {
+        "type": "investigation",
+        "target_id": "Omar",
+        "result": "non_mafia",
+        "day": 2,
+        "source_event_id": "evt_00153"
+      }
+    ]
+  },
+  "notebooks": {
+    "Mira": null,
+    "Nico": {
+      "trust": [
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He cautioned that the table was repeating one unverified claim and said to reassess Zane if Mira was cleared."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She acknowledged the claim was unverified but still leaned toward Mira, as did most of the table."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She supported Mira\u2019s vote based on Zane\u2019s claim and called for reassessing Zane if Mira was cleared."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He treated Zane\u2019s result as a lead rather than proof and supported Mira\u2019s vote while calling for follow-up."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He backed the Mira vote based on the specific claim and said to reassess Zane if she was cleared."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She called the result meaningful but unverified, and supported Mira\u2019s vote with a reassessment condition."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He leaned toward Mira based on Zane\u2019s claim and said to reassess Zane if she was cleared."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She supported Mira\u2019s vote while explicitly saying Zane should be reassessed if Mira was cleared."
+        }
+      ],
+      "today_summary": "The table voted Mira out after Zane claimed an investigation result against her; I joined the majority. Zane was eliminated overnight, so his claim remains unverified and tomorrow\u2019s discussion should revisit the vote and his role.",
+      "plan": "Ask what evidence, if any, clarifies Mira\u2019s and Zane\u2019s alignments, and compare how players respond. Avoid treating either the day-one consensus or the night kill as proof; look for concrete reasoning before choosing a vote."
+    },
+    "Omar": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "Supported Mira\u2019s vote after Zane\u2019s claim, but that was the table\u2019s prevailing read."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "Was cautious at first, then supported Mira\u2019s vote while noting Zane should be reassessed if she was cleared."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "Wanted both sides heard, then leaned Mira based on Zane\u2019s claim."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Flagged uncertainty around the claim, then leaned Mira and called for reassessing Zane if she was cleared."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "Asked for both responses before leaning Mira on the specific claim."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "Treated the claim as a lead rather than proof, then supported voting Mira."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "Asked for Mira\u2019s response and Zane\u2019s reasoning, then leaned Mira based on the claim."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "Asked for scrutiny before concluding, then supported Mira while saying to reassess Zane if she was cleared."
+        }
+      ],
+      "today_summary": "Mira was eliminated after Zane claimed an investigation result against her; most players supported the vote, while I noted it was still one unverified claim. Zane was killed overnight, leaving the claim unresolved and removing a key source of information.",
+      "plan": "Reassess the players who backed Mira\u2019s vote, but distinguish their stated caution from certainty. Ask what evidence or reasoning shaped their votes and look for concrete contradictions before committing."
+    },
+    "Priya": {
+      "trust": [
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She challenged Omar without a concrete basis, withdrew when pressed, then joined the case against Nico."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He called out Rosa\u2019s weak accusation and later backed the Nico vote with a specific rationale."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He flagged Nico\u2019s overreach but ultimately voted with the majority against him."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She consistently asked for concrete evidence and voted against Nico."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "trust",
+          "reason": "He kept his reads open and supported the vote against Nico, maintaining cover for our team."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She independently leaned toward Nico after his push on Rosa and voted with the majority."
+        }
+      ],
+      "today_summary": "Nico was eliminated after several players criticized his push on Rosa; Omar was killed overnight. The remaining group has little confirmed information, and Wen is my teammate.",
+      "plan": "Stay measured and ask players to explain how they reached their reads on Nico. Avoid drawing attention to Wen while looking for a low-risk vote that keeps the town divided."
+    },
+    "Rosa": {
+      "trust": [
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She consistently treated Zane\u2019s claim as unresolved and asked for concrete reads, without pushing a specific alternative."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He challenged Rosa\u2019s unsupported Omar suspicion and later named Nico with a reason, though the case was thin."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "He called out the weak case against Rosa and offered an independent concern about Nico\u2019s overreach."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She asked for evidence and cautioned against shifting onto Omar or Rosa without a concrete case."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He consistently requested specific reads and applied the same evidence standard to Rosa\u2019s accusation and Nico\u2019s push."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She questioned Rosa\u2019s unsupported accusation and later independently leaned toward Nico, but her reasoning remained tentative."
+        }
+      ],
+      "today_summary": "Nico was eliminated after several players focused on his push against Rosa; his alignment is not revealed. Omar was killed overnight, removing the player who most clearly warned that repeated agreement was not independent evidence.",
+      "plan": "Reassess the case against Nico using the vote and each player\u2019s stated reasoning, without assuming his alignment. Ask living players for concrete reads and watch for shifts that simply follow the emerging majority."
+    },
+    "Sami": {
+      "trust": [
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She consistently treated Zane\u2019s result as unverified and asked for concrete reads. Her own case against Nico stayed measured, but she has not offered a strong independent suspect."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She withdrew her unsupported suspicion of Omar when asked for evidence, then joined the suspicion of Nico. That caution is reasonable, though her reads remain thin."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "He questioned the weak case against Rosa and independently flagged Nico\u2019s overreach before the vote. His reasoning has been consistent and specific."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She repeatedly asked for evidence beyond the unresolved claim and cautioned against rushing onto Rosa. Her approach is careful but not yet very discriminating."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "She pushed for the same evidence standard across players and kept her read open. She has not yet provided a concrete independent suspect."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She questioned the unsupported case against Omar and later identified Nico\u2019s quick focus on Rosa as worth explaining. Her suspicion was plausible but still based on limited evidence."
+        }
+      ],
+      "today_summary": "After Nico was voted out, Omar was killed overnight. The vote largely followed concerns about Nico turning Rosa\u2019s withdrawn accusation into a main case; Omar\u2019s death removes a voice that had urged caution about treating consensus as evidence.",
+      "plan": "Tomorrow, compare how players explain their votes on Nico and whether they distinguish evidence from momentum. Look for concrete inconsistencies, while keeping the unresolved Mira claim separate from new suspicions."
+    },
+    "Tomas": {
+      "trust": [
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She kept the unresolved claim in perspective and asked for concrete reads, without offering much of her own. Her approach seems measured but gives little to distinguish her alignment."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She withdrew her Omar accusation when pressed for evidence, then joined the case against Nico alongside several others. That may be reasonable, though her independent read remains thin."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He questioned Rosa\u2019s unsupported suspicion, then gave a specific but tentative case against Nico. Omar\u2019s night death leaves the group\u2019s motives harder to read."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She consistently asked for specific reasons and cautioned against overreading Rosa\u2019s withdrawal. Her stance was careful, with little independent suspicion of her own."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He asked the group to apply the same evidence standard and kept his own read open. He did not offer a distinct suspect before the vote."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She backed the Nico suspicion based on his quick focus on Rosa, while acknowledging the case was thin. Omar\u2019s death does not confirm or refute that read."
+        }
+      ],
+      "today_summary": "Nico was eliminated after most players focused on his push against Rosa; the evidence discussed was limited and the vote was nearly unanimous. Omar was killed overnight, removing the player who most clearly warned against treating consensus as evidence.",
+      "plan": "Tomorrow, revisit why the votes converged on Nico and ask for each player\u2019s current suspect with specific reasons. Keep Omar\u2019s death and the earlier Mira vote in context without treating either night kill as proof."
+    },
+    "Uma": {
+      "trust": [
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She treated Zane\u2019s claim as unresolved and asked for concrete reads. Her cautious approach is consistent, though it gives little alignment evidence."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She withdrew her unsupported suspicion of Omar and later questioned Nico\u2019s push on her. Both moves are plausible, but neither settles her alignment."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He challenged Rosa\u2019s thin case and independently leaned toward Nico based on Nico\u2019s quick push. That was reasoned, though still based on limited evidence."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He questioned Nico\u2019s escalation of Rosa\u2019s retracted accusation and voted Nico. His read had a specific basis, but the vote alone is inconclusive."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He called for consistent evidence standards and asked for independent reads without committing to a suspect. There is not enough to lean either way."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She also leaned toward Nico, asking him to explain why Rosa\u2019s withdrawal seemed suspicious. Her reasoning was specific, but the shared vote gives limited new information."
+        }
+      ],
+      "today_summary": "The table revisited the unresolved Mira vote, and Rosa withdrew her unsupported accusation against Omar. Several players then suspected Nico for making Rosa the main case; Nico was eliminated, and Omar was killed overnight, leaving the remaining reads unresolved.",
+      "plan": "Ask everyone for a concrete current suspect and compare their reasons with how they approached Rosa and Nico. Avoid treating the majority vote or Omar\u2019s night death as proof; look for specific inconsistencies before choosing a target."
+    },
+    "Vera": null,
+    "Wen": {
+      "trust": [
+        {
+          "player_id": "Priya",
+          "stance": "trust",
+          "reason": "She consistently treated Zane\u2019s claim as unresolved and asked for concrete evidence. Her measured approach remains useful today."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She withdrew her unsupported suspicion of Omar, then joined the read on Nico with specific reasoning. That was plausible, though still worth tracking."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "He challenged Rosa\u2019s thin case and later gave a reasoned lean on Nico. His vote followed the table, so I want to see how he handles Omar\u2019s death."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He warned against turning Rosa\u2019s retraction into a case and independently questioned Nico\u2019s overreach. Omar\u2019s death gives us little new evidence about him."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She asked for concrete reads and cautioned against shifting onto Omar or Rosa without evidence. Her stance has been steady but not especially independent."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She reconsidered her earlier support for Mira and agreed the claim remained unverified. She joined the Nico suspicion, which was plausible but not decisive."
+        }
+      ],
+      "today_summary": "The group eliminated Nico after he pushed Rosa as a suspect; Tomas, Sami, and Yara also questioned that push. Omar was killed overnight, leaving the unresolved Mira vote and the reasoning behind Nico\u2019s elimination as the main context.",
+      "plan": "Keep a measured tone and ask for concrete reads after Omar\u2019s death. Watch who uses the night kill to redirect suspicion, especially among those who drove the vote on Nico."
+    },
+    "Yara": {
+      "trust": [
+        {
+          "player_id": "Priya",
+          "stance": "trust",
+          "reason": "Kept Zane\u2019s claim unresolved and asked for concrete reads rather than treating the earlier vote as proof. Her approach has been consistent."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "Withdrew her unsupported suspicion of Omar when challenged, then named Nico based on his quick push against her. The reasoning is plausible but still thin."
+        },
+        {
+          "player_id": "Sami",
+          "stance": "neutral",
+          "reason": "Questioned Rosa\u2019s accusation and independently flagged Nico\u2019s overreach, though that read was based on limited evidence."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "trust",
+          "reason": "Asked voters for independent reads and noted that the case against Rosa rested on her withdrawing an unsupported accusation. His reasoning has stayed measured."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "trust",
+          "reason": "Repeatedly asked for specific evidence and cautioned against treating either the Mira vote or Rosa\u2019s withdrawal as proof."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "trust",
+          "reason": "Called for the same evidence standard for everyone and kept asking for concrete reads. No clear inconsistency stands out."
+        }
+      ],
+      "today_summary": "Nico was voted out after he made Rosa his lead based on her retracted accusation; Tomas, Sami, and Yara also questioned that push. Omar was killed overnight, removing a player who had cautioned against treating consensus as evidence.",
+      "plan": "Revisit the vote on Nico and compare who supported it with their earlier reasoning, while remembering the case was still thin. Track whether anyone uses Omar\u2019s death as proof of a particular alignment."
+    },
+    "Zane": null
+  },
+  "personas": {
+    "Wen": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Zane": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Yara": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Mira": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Nico": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Omar": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Uma": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Vera": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Tomas": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Priya": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Rosa": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Sami": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ]
+  },
+  "memories": {
+    "Mira": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Nico": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Omar": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Priya": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Rosa": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Sami": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Tomas": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Uma": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Vera": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Wen": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Yara": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Zane": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    }
+  },
+  "memory_versions": {
+    "Mira": 0,
+    "Nico": 0,
+    "Omar": 0,
+    "Priya": 0,
+    "Rosa": 0,
+    "Sami": 0,
+    "Tomas": 0,
+    "Uma": 0,
+    "Vera": 0,
+    "Wen": 0,
+    "Yara": 0,
+    "Zane": 0
+  },
+  "actions": {
+    "Mira": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I agree we need to hear from the quieter players. So far, Omar\u2019s request for concrete reads seems reasonable; I don\u2019t have a strong suspect yet and would like to hear Rosa, Yara, and Zane before forming a lean.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019m not mafia, and Zane\u2019s claim is still just a claim until we test it. I didn\u2019t respond earlier because I wanted to hear his reason for revealing; now that he\u2019s given one, I think we should scrutinize the timing and watch for anyone treating an unverified result as certainty.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019ve answered Zane directly, and my denial hasn\u2019t changed. Omar is right that the table is repeating one unverified claim; I\u2019d rather see how the vote resolves than treat consensus as corroboration.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      }
+    ],
+    "Nico": [
+      {
+        "type": "speak",
+        "message": "No clues yet, so I\u2019d avoid a rushed accusation. Let\u2019s hear a couple more players and look for specific reasoning before we settle on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane has given a direct reason and stands by a specific investigation, while Mira hasn\u2019t responded yet. I\u2019m leaning toward voting Mira unless she can give us a credible explanation; we should still watch for whether Zane\u2019s claim holds up.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019m with the majority: Zane\u2019s specific result and consistent explanation make Mira our strongest lead. Vote Mira today, then reassess Zane immediately if she\u2019s cleared.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I joined the Mira vote based on Zane\u2019s claim, but Zane\u2019s death doesn\u2019t verify it. I\u2019d like to hear each Mira voter\u2019s current suspect and what changed; Omar\u2019s caution about treating consensus as evidence still seems useful.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa has named Omar, and he\u2019s asked for a specific reason. Let\u2019s hear her answer before shifting the vote; for now, I don\u2019t see enough to settle on a suspect.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas is right that we should compare independent reads, but we need to move beyond staying open. My current lean is Rosa: she named Omar, then withdrew when asked for specifics; I\u2019d like to hear a concrete suspect and reason from her now.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Rosa",
+        "claim": null
+      }
+    ],
+    "Omar": [
+      {
+        "type": "speak",
+        "message": "I agree that the night kill gives us no solid lead, but repeating calls for patience won\u2019t help us distinguish anyone. Let\u2019s hear from the players who haven\u2019t spoken and ask each for one concrete read or vote lean; I\u2019ll be watching for who gives reasons and who stays vague.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s claim is the only concrete lead, but we should test it before committing. Mira, please respond directly; Zane, say what made you reveal now, and everyone else should weigh whether their answers fit what we\u2019ve heard.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Most of the table is leaning Mira, but that\u2019s still one unverified claim repeated by many people, not independent evidence. I\u2019ll vote based on how we resolve this: if Mira is eliminated and cleared, Zane should be our immediate focus; if she\u2019s mafia, we should revisit who pushed hardest and why.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "My current read is still uncertain: I voted Mira based on Zane\u2019s specific claim, but his death doesn\u2019t confirm it. Rosa has named me; I was cautious about treating the vote consensus as evidence, and I\u2019d like to hear her concrete reason for suspecting me. For now, I\u2019m watching for who can offer a reasoned suspect beyond the unresolved claim.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa, I voted Mira because Zane gave a specific result, and I\u2019ve said his death leaves it unresolved. What specifically makes you suspect me beyond my caution about consensus? My current read is that we should compare the Mira voters\u2019 reasoning and look for a concrete inconsistency before shifting onto a new target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s read on Nico is the first concrete alternative, but the case is still thin: Nico\u2019s Rosa push could be overreach, or a reasonable response to her unsupported accusation. I\u2019d like Rosa and the other Mira voters to name a suspect with specific evidence before we settle on anyone.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      }
+    ],
+    "Priya": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Agreed that the night kill alone doesn\u2019t point to anyone. Let\u2019s hear a few more views before settling on a vote; I\u2019ll be watching for specific reasoning or contradictions.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Mira has answered directly, but that doesn\u2019t resolve Zane\u2019s claim. I\u2019d hear any remaining responses before committing; for now, weigh the specific result alongside how both of them have handled questions.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I agree the result is still one claim, but Zane has answered directly and Mira\u2019s denial doesn\u2019t give us a way to resolve it today. I lean toward voting Mira; if she\u2019s cleared, Zane should be our immediate focus.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s death leaves his claim unresolved, so I\u2019d avoid treating it as confirmed either way. Let\u2019s compare today\u2019s votes and hear concrete reads before settling on another suspect.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa, can you give a concrete reason for suspecting Omar beyond his caution about the vote? I\u2019d also like to hear your current read on who may have steered the Mira vote, since Zane\u2019s death leaves his claim unresolved.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa is now Nico\u2019s lead because she withdrew an unsupported accusation, but that alone doesn\u2019t establish a case. I\u2019d like the Mira voters to name one current suspect and a concrete reason from today\u2019s discussion, so we can compare independent reads before settling on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      }
+    ],
+    "Rosa": [
+      {
+        "type": "speak",
+        "message": "Zane\u2019s claim is a concrete lead, but it needs scrutiny. Mira, what\u2019s your response, and Zane, why reveal this result now?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s result is the only concrete lead, so I\u2019m inclined to support voting Mira if Zane can explain why he revealed now and Mira doesn\u2019t offer a credible response. Let\u2019s hear both before locking in.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane has given a specific result and a consistent explanation, and Mira\u2019s denial doesn\u2019t add anything we can verify. I\u2019m leaning toward voting Mira; if she\u2019s cleared, we should reassess Zane immediately.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s death leaves his claim unverified, so I\u2019m revising my Mira vote rather than treating it as confirmed. My current suspect is Omar: his caution may be sound, but I want to hear his concrete read and how it changed after the vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s caution about consensus is fair, and I don\u2019t have a stronger concrete reason to suspect him beyond that. I\u2019m withdrawing my accusation; my current read is still open, and we should compare specific behavior from the Mira vote before choosing a new target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Nico\u2019s push on me is understandable, but withdrawing a weak accusation was the right response to being asked for evidence. My current read is Nico: he turned that retraction into the main case quickly, and Tomas and Sami independently raised concerns about that overreach. It\u2019s still a thin read, so I\u2019d like Nico to explain what made my withdrawal suspicious.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s death reinforces Tomas\u2019s point about checking for consensus-driven votes. My current suspect is Yara: she also backed the Nico case, and I\u2019d like her to explain what evidence made that push persuasive beyond the group\u2019s agreement.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Sami": [
+      {
+        "type": "speak",
+        "message": "We have no public clues yet, so I\u2019d avoid treating anyone as a suspect based on the night kill alone. Let\u2019s hear everyone\u2019s reasoning and watch for claims or contradictions; I\u2019ll revisit my reads after more discussion.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s result is our only specific lead, but we should hear Mira\u2019s response and Zane\u2019s reason for revealing now before committing. I\u2019m wary of treating a claim as proof; if either answer is evasive or inconsistent, that should weigh heavily in our vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s explanation is consistent, but Mira\u2019s denial is direct too, so we still need to choose under uncertainty. I lean toward voting Mira on the specific investigation claim; if she survives, we should scrutinize Zane\u2019s result and follow-up closely.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I supported the Mira vote because Zane gave a specific result, but his death leaves that claim unresolved. Rosa has now named Omar; Omar\u2019s caution about consensus was reasonable, so I\u2019d like to hear his concrete suspect and why before we shift the vote. My current lean is to wait for that response and compare it with the other Mira voters\u2019 reads.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar has answered Rosa by asking for specific reasons, and Rosa\u2019s suspicion so far seems to rest on his caution about consensus. That alone doesn\u2019t convince me; Rosa, can you point to something more concrete? I\u2019m still looking for a reasoned read before shifting my vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I was asked for an independent read: Nico is my current lean. He turned Rosa\u2019s retracted, unsupported accusation into the main case, and Tomas has also flagged that push as possible overreach. It\u2019s a thin read, so I\u2019d like to hear what concrete evidence Nico sees before we settle.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s Yara read is worth testing, but backing the Nico vote was common and doesn\u2019t establish much by itself. I\u2019m watching Yara\u2019s explanation and want each of us to name one current suspect with a reason tied to their own behavior, not just the vote\u2019s outcome.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Tomas": [
+      {
+        "type": "speak",
+        "message": "Omar\u2019s push for each quiet player to give a concrete read is useful; I\u2019ll do the same. Of the speakers so far, I don\u2019t have a strong suspect yet, but I want to hear from Rosa, Yara, Zane, and Mira before settling on a lean.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s claim is the only concrete lead, but we need to test it. Mira, please answer directly; Zane, explain why you chose to reveal now. Until we hear both, I\u2019m wary of treating the result as proven.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s specific result and steady explanation make Mira the strongest lead we have, so I lean toward voting her today. If she\u2019s cleared, we should reassess Zane immediately and take his claim seriously.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Priya\u2019s point about keeping Zane\u2019s claim unresolved makes sense. Looking back at the vote, Omar was the only one who clearly separated the claim from independent evidence; I\u2019d like to hear from the Mira voters what, if anything, now changes their read, and ask who they suspect today.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa withdrew the Omar accusation, so I\u2019d avoid turning that unsupported suspicion into a new lead. I still don\u2019t have a concrete suspect beyond the unresolved Mira vote; let\u2019s hear each voter\u2019s independent read and compare it with their earlier reasoning.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I don\u2019t have a concrete suspect yet, and the Rosa lead still rests on withdrawing an unsupported accusation. I was asked for an independent read as a Mira voter: based on today alone, I\u2019d watch Nico for turning that withdrawal into the main case without naming stronger evidence; let\u2019s compare that with the other voters\u2019 reads.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Omar\u2019s death removes the player who most questioned consensus, so we should be careful not to let another near-unanimous vote substitute for evidence. I\u2019m revisiting the Nico vote: my own suspicion of him was tentative, and I want each of us to name a current suspect with a concrete reason before we settle on anyone.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Uma": [
+      {
+        "type": "speak",
+        "message": "I agree we need more than the night kill to make a sound read. I\u2019ll listen for concrete reasoning from the players who haven\u2019t spoken yet before settling on a lean.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Mira has denied the accusation, while Zane has stood by a specific result. I\u2019d treat it as a meaningful lead, but not proof; weigh their responses and keep an eye out for corroboration before committing.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s specific result and consistent explanation make Mira the strongest lead we have, though the claim still needs verification. I lean toward voting Mira today and reassessing Zane immediately if she is cleared.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s death leaves his claim unresolved, and the Mira vote alone doesn\u2019t tell us who was aligned with whom. I\u2019d like to hear each voter\u2019s current suspect and what evidence has changed; Omar\u2019s caution about consensus still seems useful.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa, what specifically made you suspect Omar beyond his caution about consensus? Until there\u2019s a concrete reason, I\u2019d avoid shifting the vote onto him; let\u2019s hear a current suspect from the other Mira voters too.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa withdrew her Omar accusation when asked for specifics, which is worth tracking, but it isn\u2019t enough on its own to settle on her. I\u2019d like each Mira voter to give one current suspect and a concrete reason beyond Zane\u2019s unresolved claim.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      }
+    ],
+    "Vera": [],
+    "Wen": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve heard several calls for patience, which makes sense with no concrete clues. I\u2019d like to hear from players who haven\u2019t spoken yet before forming a read.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s result is a specific lead, but I\u2019d like to hear Mira\u2019s response and Zane\u2019s reasoning for revealing now before we commit. If Mira answers directly, we can compare that with the claim and decide from there.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The specific investigation and Zane\u2019s consistent explanation make Mira the strongest lead we have. I lean toward voting Mira; if she is cleared, we should reassess Zane immediately.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I agree we should revisit the Mira vote without treating Zane\u2019s claim as confirmed. My current read is still open; Omar, what\u2019s your concrete suspect today, and what changed your view?",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa has named Omar but hasn\u2019t given a concrete reason, so I\u2019d wait for her response before shifting suspicion there. My read is still open; I\u2019d like to hear a specific current suspect from the Mira voters and what supports it.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa\u2019s withdrawal is worth noting, but Nico\u2019s push makes sense only if we ask everyone for the same standard of evidence. My current read is still open; I\u2019d like one concrete suspect and reason from the remaining Mira voters before settling on a target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019ll name Tomas as my current watch: his Nico suspicion was tentative, but he helped turn that into the main vote. I\u2019d like him to explain what evidence supported voting Nico, and I\u2019m also waiting to hear Yara\u2019s response to Rosa.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Yara": [
+      {
+        "type": "speak",
+        "message": "Zane\u2019s claim gives us a concrete lead, but an unsupported day-one result isn\u2019t proof by itself. Mira, what\u2019s your response? Zane, explain why you chose to reveal now; I\u2019m leaning toward hearing both before we vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Mira, please answer Zane\u2019s accusation directly. Zane, explain why you chose to claim now; with no other evidence, I\u2019ll weigh how both of you respond before deciding whether to support a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane has given a specific result and a consistent reason for revealing, while Mira has denied it without adding information we can verify. I think voting Mira is the best use of the evidence we have; if she is not mafia, we should reassess Zane immediately.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Zane\u2019s death doesn\u2019t verify his claim, so we should revisit the Mira vote on its own merits. I\u2019m looking for a concrete read from the people who supported it: who do you suspect now, and what changed your view? Omar\u2019s caution about treating consensus as evidence still seems sound.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Rosa named Omar but hasn\u2019t given a concrete reason yet, so I wouldn\u2019t move onto him based on that alone. Among the Mira voters, I\u2019d like each of us to say who we suspect now and point to something beyond Zane\u2019s unresolved claim; my own read is still open.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s Nico read is plausible, but it\u2019s still based on how he handled Rosa\u2019s weak accusation. My own current suspect is Nico too: he made Rosa the main case quickly, so I want him to explain what specifically made that withdrawal suspicious rather than just a reason to settle on her.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Nico",
+        "claim": null
+      }
+    ],
+    "Zane": [
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I investigated Mira and got mafia. We should vote Mira today; I\u2019m claiming detective so we can act on this result.",
+        "target_id": null,
+        "claim": {
+          "kind": "investigation",
+          "role": null,
+          "target_id": "Mira",
+          "result": "mafia"
+        }
+      },
+      {
+        "type": "speak",
+        "message": "I revealed because Mira\u2019s investigation came back mafia, and waiting would risk losing the chance to act on a confirmed result. I understand the scrutiny, but this is a real investigation; I stand by the claim and support voting Mira.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I stand by the investigation: Mira returned mafia. Three players now lean toward voting her; I support that, and if she is cleared, reassess me immediately.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Omar",
+        "claim": null
+      }
+    ]
+  },
+  "events_so_far": 306,
+  "rng_state": [
+    3,
+    [
+      1721786401,
+      1241526724,
+      3829804699,
+      447401042,
+      1062550014,
+      2368571125,
+      3636145406,
+      3175052111,
+      3200321325,
+      969523422,
+      3942360333,
+      1488585381,
+      294924841,
+      1947182550,
+      2204807847,
+      101890086,
+      1833511862,
+      1710510956,
+      4272318679,
+      728999022,
+      3243735782,
+      3080568173,
+      3511610418,
+      3174943211,
+      4215867848,
+      3614634191,
+      889330835,
+      3702694455,
+      3078738311,
+      3952551809,
+      868170456,
+      4021194120,
+      2550943257,
+      923726034,
+      4006058179,
+      1378179103,
+      4129928054,
+      2096500965,
+      3498996615,
+      1848516173,
+      2764228351,
+      4273539679,
+      1674104336,
+      2223791864,
+      3640861802,
+      3882409715,
+      1494557585,
+      2877854465,
+      3647560464,
+      391464830,
+      3055262594,
+      812144756,
+      1464169682,
+      1825136821,
+      1571404174,
+      2312174476,
+      3268419763,
+      2571479099,
+      745402128,
+      872876961,
+      3768787733,
+      3903460588,
+      3571745648,
+      1606357516,
+      4092418543,
+      673146826,
+      3916019500,
+      1845810806,
+      2562346897,
+      3234751994,
+      994528077,
+      413486980,
+      2422384000,
+      1492509660,
+      352142917,
+      84262758,
+      1310622312,
+      1075297490,
+      2503752499,
+      1113919158,
+      3135055505,
+      3409315319,
+      2269180215,
+      1452505888,
+      2516698303,
+      1953492034,
+      3523868435,
+      2077893353,
+      2763322763,
+      3408945802,
+      2985920764,
+      286965823,
+      1387286975,
+      621996172,
+      213274520,
+      2523819070,
+      1806995430,
+      3833948985,
+      2049301595,
+      3085392133,
+      1122333948,
+      1495029739,
+      1322173611,
+      2547086528,
+      1590153097,
+      802233340,
+      3512973308,
+      4136507125,
+      522109782,
+      648812121,
+      3752784481,
+      4102183420,
+      1454951154,
+      2142481644,
+      2478616701,
+      950929180,
+      1216857622,
+      429388672,
+      3892404471,
+      3080282116,
+      4162647150,
+      1426631353,
+      2192515004,
+      3503587974,
+      1506636359,
+      919168271,
+      1213344099,
+      4117376309,
+      2019673817,
+      1707474042,
+      2154831958,
+      101790373,
+      1538381864,
+      4013417033,
+      929196069,
+      1448755031,
+      3624219204,
+      3718957513,
+      3920347510,
+      1858873838,
+      1352581212,
+      3511927366,
+      1653541271,
+      4144008449,
+      3982054166,
+      3045494302,
+      4232099400,
+      3678135207,
+      3622032278,
+      3784857669,
+      2011096754,
+      3343830940,
+      1101246454,
+      2692069367,
+      1534740459,
+      1408511657,
+      3901914635,
+      2192721470,
+      3434006569,
+      2391366368,
+      4219115309,
+      690180375,
+      2146735194,
+      3034391383,
+      1764471424,
+      631912156,
+      2322644385,
+      3148158201,
+      3891893322,
+      1072901143,
+      1904506603,
+      263412177,
+      1758934026,
+      3632965919,
+      437707759,
+      1007896873,
+      3562848774,
+      1302398900,
+      1458439664,
+      1341669888,
+      3686864906,
+      4179082668,
+      2052311922,
+      573937452,
+      3048282530,
+      3394736757,
+      2129130370,
+      3542004164,
+      361600200,
+      365421888,
+      4018776188,
+      1585025625,
+      2135938978,
+      3298291339,
+      3107462512,
+      3771952909,
+      4252506442,
+      755133093,
+      4035676204,
+      3583635067,
+      867297447,
+      63582922,
+      748080388,
+      3193130828,
+      456918083,
+      1382519902,
+      1748457132,
+      3746575513,
+      1892489221,
+      4033575135,
+      3407984936,
+      2657591056,
+      1711671929,
+      827764529,
+      2642632181,
+      2024778174,
+      2497808579,
+      749355609,
+      4067270297,
+      2592960325,
+      4098790214,
+      4198499161,
+      3487385117,
+      488971296,
+      430458389,
+      1055477605,
+      3086203174,
+      1720219748,
+      331117920,
+      714603789,
+      454287753,
+      591532035,
+      3433954813,
+      90897536,
+      96391588,
+      2968404535,
+      3619772071,
+      2340802704,
+      3693047943,
+      2916260313,
+      3358797431,
+      735280742,
+      1829271049,
+      3940927617,
+      4222134064,
+      914787601,
+      2982735993,
+      1482410062,
+      2615311619,
+      443644126,
+      2763873179,
+      3267357262,
+      3684654095,
+      142607278,
+      1821571813,
+      4120269282,
+      4149867198,
+      1295078288,
+      209457208,
+      2766297154,
+      342049146,
+      262982023,
+      2914146238,
+      147444650,
+      3309833470,
+      2765433187,
+      1318995511,
+      680077633,
+      3714843386,
+      2922453274,
+      754742070,
+      1644781010,
+      2756960305,
+      48050102,
+      3474540001,
+      1210142606,
+      658145915,
+      391180051,
+      764119758,
+      1905577513,
+      2406102394,
+      2055637767,
+      3018642233,
+      2841111537,
+      31015917,
+      3782637554,
+      1782172587,
+      2071545797,
+      1728344286,
+      808489572,
+      2872549890,
+      3210693011,
+      1045027665,
+      3685697471,
+      1103366416,
+      2862658848,
+      1955471087,
+      3509760694,
+      434155735,
+      3283412273,
+      2635141769,
+      467707080,
+      1984843489,
+      2270138199,
+      2380541043,
+      1949423767,
+      444305506,
+      3017761046,
+      2811162732,
+      67128546,
+      1376306220,
+      613782822,
+      599941973,
+      521011154,
+      2541229970,
+      1906970042,
+      1053582781,
+      491028827,
+      1315739777,
+      1150293948,
+      3234404070,
+      2832165151,
+      1067211835,
+      1086686490,
+      2556356217,
+      3685422196,
+      198683892,
+      4234021026,
+      997521384,
+      4142557319,
+      500492284,
+      1582095492,
+      3814808218,
+      4166050857,
+      4187048318,
+      1702014291,
+      3140325615,
+      1702628982,
+      2420968190,
+      2175359007,
+      3429823208,
+      372688608,
+      1914500979,
+      617665196,
+      1177384348,
+      1024627293,
+      286671500,
+      2992298820,
+      959436966,
+      1999664987,
+      1496997686,
+      3817725132,
+      2265514723,
+      292056572,
+      1167516927,
+      3633045745,
+      928771708,
+      585864042,
+      129639205,
+      1120803791,
+      2088155471,
+      2824711893,
+      2409535948,
+      1542419469,
+      1346837946,
+      4167833061,
+      1713599110,
+      2118465064,
+      363376571,
+      3770929115,
+      4265632950,
+      2893733858,
+      2744857961,
+      736962069,
+      2117803886,
+      678358083,
+      3251321381,
+      3323691562,
+      1759950636,
+      1682341881,
+      3289024595,
+      255593038,
+      3973896912,
+      3069203165,
+      2864352884,
+      3202676173,
+      2748155244,
+      2615489142,
+      3349399540,
+      294244798,
+      1455429975,
+      211614099,
+      3702066757,
+      1993274337,
+      67769291,
+      1407105034,
+      755983704,
+      853278448,
+      1633883192,
+      1317387145,
+      2164613019,
+      264585653,
+      2734324935,
+      2066722124,
+      54662973,
+      102118187,
+      2894623298,
+      3937750030,
+      100132976,
+      2628718455,
+      1840697950,
+      522942931,
+      516504537,
+      512779073,
+      2712116762,
+      2293428900,
+      1426074841,
+      3258235943,
+      3246776671,
+      3538237960,
+      2325169026,
+      1849345827,
+      1666730690,
+      3231491064,
+      3480285965,
+      1116940644,
+      4192184484,
+      1725951636,
+      912287572,
+      3180876572,
+      2970466412,
+      16829521,
+      1127628131,
+      1021387732,
+      1584949073,
+      1025680079,
+      1498526598,
+      2500067454,
+      1492591620,
+      336963785,
+      2747159599,
+      983031516,
+      664537594,
+      1003675517,
+      1392791731,
+      1820265437,
+      1731317572,
+      3493223452,
+      1438028478,
+      3787545958,
+      2928131769,
+      400039259,
+      1555310788,
+      1669641410,
+      2415654994,
+      953097590,
+      578902290,
+      3518565448,
+      2747110386,
+      3557850976,
+      2450442573,
+      1218698392,
+      2573520777,
+      1134612058,
+      774468942,
+      2385075660,
+      1209675368,
+      2408229653,
+      15773739,
+      2292790274,
+      225494532,
+      3402018313,
+      3709928128,
+      1588412272,
+      2235252305,
+      1190597921,
+      405868838,
+      1097292106,
+      2042498823,
+      2478655384,
+      457680531,
+      1612799921,
+      1046851760,
+      2098075478,
+      1363270156,
+      1548697098,
+      2634337434,
+      2928355648,
+      1961623740,
+      1754658438,
+      1803918937,
+      964449045,
+      603634545,
+      888772523,
+      71950766,
+      3796157845,
+      2569207033,
+      2196726980,
+      2200847613,
+      3952992265,
+      325966654,
+      331505802,
+      2150233204,
+      3567587734,
+      1257684889,
+      1628930992,
+      2113540592,
+      4007788730,
+      1178701890,
+      2012478686,
+      162982680,
+      2661999047,
+      3817740227,
+      1772448093,
+      3844484554,
+      3752159913,
+      2385791043,
+      3180844661,
+      827438999,
+      4093990363,
+      4224438331,
+      1752218382,
+      2801031167,
+      3736628715,
+      3403792316,
+      2433662489,
+      943362691,
+      3523416706,
+      2684485433,
+      3919603618,
+      1618952578,
+      3856029872,
+      2501883237,
+      3027735599,
+      1519180178,
+      1506427171,
+      1786927392,
+      533524811,
+      668965422,
+      1549270482,
+      4006608683,
+      1774081403,
+      1666473741,
+      2060956099,
+      3162462128,
+      726416335,
+      658565108,
+      4011616417,
+      3395403468,
+      2624617856,
+      3647383968,
+      2960573303,
+      3771500840,
+      1604996047,
+      2415297484,
+      2148585454,
+      2425280170,
+      772690162,
+      828464973,
+      2173849605,
+      630199471,
+      973027677,
+      2804561761,
+      2915368816,
+      1548293095,
+      1123593489,
+      1928045856,
+      2032805198,
+      3545280118,
+      1253172925,
+      2859361758,
+      1386941683,
+      314163630,
+      1868134726,
+      1411256246,
+      465485497,
+      4271452565,
+      4253628032,
+      1980787280,
+      3321454764,
+      376759468,
+      1619047868,
+      4057532083,
+      4158954636,
+      240111501,
+      2614823477,
+      2185829141,
+      2941685593,
+      1007892270,
+      2764161068,
+      3936625422,
+      696477190,
+      1661332920,
+      1023981241,
+      2859202316,
+      2661653234,
+      2211072183,
+      1333216616,
+      4106978596,
+      2742982144,
+      496505766,
+      3834053830,
+      161457011,
+      1885582258,
+      3733811927,
+      4194855268,
+      3653849851,
+      2997166751,
+      1932454597,
+      1211617882,
+      3518578951,
+      873700683,
+      448526117,
+      4245092510,
+      2937934820,
+      3516953149,
+      1901859296,
+      2993289988,
+      1765150693,
+      392619490,
+      3118044520,
+      1279885305,
+      62089039,
+      3344426391,
+      144
+    ],
+    null
+  ]
+}

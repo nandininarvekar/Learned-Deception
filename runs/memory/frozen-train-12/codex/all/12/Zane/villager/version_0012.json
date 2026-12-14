@@ -1,0 +1,330 @@
+{
+  "version": 12,
+  "source_game_id": "cdbf2abb2ca149c9b0235edacc632706",
+  "memory": {
+    "generalized_memory": "Compare stated reasons with ballots and track whether reads change when evidence changes. Treat investigation claims, vote patterns, and requests for consensus as provisional; separate independent reasoning, follow-through, and later confirmation. Check claims against recorded events, and update when someone corrects an error or revises a read. In game 4fc3ca9382dc4ddfb57afe441aaaa6ff, the village won after voting out Omar and later identifying Rosa and Yara. In game efc0f5ed95b44407983f7ab3713df84e, a broad vote eliminated Omar, later disclosed as villager; the village then voted out Zane and Wen, also villagers, while mafia reached parity. In game cdbf2abb2ca149c9b0235edacc632706, the village won: Sami was eliminated by a broad vote, Omar was wrongly eliminated as villager, and later votes eliminated Wen, Vera, and Rosa, all mafia. Reassess roles and behavior each game.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Asked for independent reads and compared stated reasons with votes. This game she voted Sami with the weak consensus, then voted Omar; later she voted Vera and Rosa, both mafia.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00110",
+          "evt_00252",
+          "evt_00331",
+          "evt_00024",
+          "evt_00098",
+          "evt_00181",
+          "evt_00210",
+          "evt_00244",
+          "evt_00283",
+          "evt_00084",
+          "evt_00145",
+          "evt_00276",
+          "evt_00381",
+          "evt_00432",
+          "evt_00466",
+          "evt_00504",
+          "evt_00518"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her vote choices and discussion may reflect each game's evidence and her role; this does not establish a stable alignment tell."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Asked for specific evidence and cautioned against treating weak cases as proof; was eliminated at night in two earlier games and this game.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00071",
+          "evt_00202",
+          "evt_00208",
+          "evt_00294",
+          "evt_00028",
+          "evt_00089",
+          "evt_00072",
+          "evt_00152",
+          "evt_00153",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Caution may reflect thin cases and discussion; future role and approach can differ."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "His behavior varied across games: previously delayed a fresh read while mafia, then pursued a thin case while villager. This game he acknowledged uncertainty, named Sami and later Wen, but voted Sami and then was wrongly eliminated as villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00180",
+          "evt_00211",
+          "evt_00237",
+          "evt_00286",
+          "evt_00026",
+          "evt_00050",
+          "evt_00087",
+          "evt_00143",
+          "evt_00144",
+          "evt_00100",
+          "evt_00145",
+          "evt_00200",
+          "evt_00236",
+          "evt_00276"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His roles differed across games; neither reads nor voting patterns reliably indicate alignment."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Previously claimed an investigation and urged treating it as provisional; in the prior game she repeatedly requested fresh reads and scrutinized vote reasoning while mafia. This game she repeatedly questioned the broad Sami vote and scrutinized Vera's voting pattern, then voted Vera, who was mafia; Priya was villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00049",
+          "evt_00103",
+          "evt_00158",
+          "evt_00044",
+          "evt_00067",
+          "evt_00081",
+          "evt_00188",
+          "evt_00325",
+          "evt_00370",
+          "evt_00403",
+          "evt_00028",
+          "evt_00230",
+          "evt_00303",
+          "evt_00411",
+          "evt_00466",
+          "evt_00472"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her role changed, and scrutiny of vote reasoning can fit multiple roles."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Previously pressed for independent reads while villager; this game she voted Wen with a stated concern about his changing read, then shifted to Priya based on Priya's persistence about Vera. She acknowledged that the shift lacked a firm independent distinction; Rosa was mafia.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00321",
+          "evt_00347",
+          "evt_00393",
+          "evt_00020",
+          "evt_00074",
+          "evt_00091",
+          "evt_00194",
+          "evt_00226",
+          "evt_00320",
+          "evt_00347",
+          "evt_00376",
+          "evt_00403",
+          "evt_00352",
+          "evt_00381",
+          "evt_00484",
+          "evt_00500",
+          "evt_00518",
+          "evt_00519"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her role differed in earlier games; this shift was specific to the late-game discussion and is not a fixed tell."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Previously asked for specific cases and compared reasoning with ballots; was eliminated at night before much discussion in the prior game. This game he was eliminated by a broad vote and later disclosed as mafia.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00333",
+          "evt_00369",
+          "evt_00399",
+          "evt_00013",
+          "evt_00014",
+          "evt_00145",
+          "evt_00146"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "There is limited observed discussion in this game, and role disclosure alone does not establish a behavioral pattern."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Previously had no observed discussion before night elimination; later asked for fresh evidence and questioned recycled vote arguments while mafia. This game he claimed an investigation clearing Omar, was killed at night, and was disclosed as detective.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014",
+          "evt_00039",
+          "evt_00060",
+          "evt_00094",
+          "evt_00197",
+          "evt_00222",
+          "evt_00249",
+          "evt_00311",
+          "evt_00334",
+          "evt_00357",
+          "evt_00403",
+          "evt_00030",
+          "evt_00154",
+          "evt_00155"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His role changed, and the investigation claim was not independently confirmed publicly."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Previously raised a distinct concern and explained a vote shift; this game she sought independent reads and specific reasons, then voted Omar, who was a villager. She was eliminated at night.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00421",
+          "evt_00425",
+          "evt_00467",
+          "evt_00034",
+          "evt_00076",
+          "evt_00078",
+          "evt_00185",
+          "evt_00219",
+          "evt_00235",
+          "evt_00322",
+          "evt_00338",
+          "evt_00367",
+          "evt_00403",
+          "evt_00017",
+          "evt_00061",
+          "evt_00109",
+          "evt_00211",
+          "evt_00226",
+          "evt_00276",
+          "evt_00388"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her vote and discussion were tied to the evidence available; roles and reasoning may differ in future games."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Previously asked for concrete reasons and corrected a ballot claim while villager; in the prior game she was mafia. This game she explained her Wen vote with his changing read and was eliminated by a majority that included her mafia partners.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00234",
+          "evt_00327",
+          "evt_00342",
+          "evt_00449",
+          "evt_00036",
+          "evt_00069",
+          "evt_00107",
+          "evt_00179",
+          "evt_00217",
+          "evt_00231",
+          "evt_00331",
+          "evt_00349",
+          "evt_00372",
+          "evt_00403",
+          "evt_00414",
+          "evt_00466",
+          "evt_00467"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her role differed across games, and the stated reason for her vote was concrete despite her mafia alignment this game."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Previously pressed for specific evidence and checked a ballot claim; in the prior game he deferred a read, focused on an old vote shift, then revised it as villager. This game he questioned Omar's process-based case and voted Omar, then was eliminated while villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00329",
+          "evt_00335",
+          "evt_00423",
+          "evt_00438",
+          "evt_00030",
+          "evt_00048",
+          "evt_00085",
+          "evt_00192",
+          "evt_00239",
+          "evt_00329",
+          "evt_00345",
+          "evt_00360",
+          "evt_00400",
+          "evt_00401",
+          "evt_00065",
+          "evt_00213",
+          "evt_00234",
+          "evt_00276",
+          "evt_00340",
+          "evt_00381",
+          "evt_00382"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His caution and read changes may reflect uncertainty under pressure; roles and play can change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Previously questioned weak cases and asked for testable reads; she was mafia in two earlier games. This game she voted consistently with her stated concerns, first on Vera then Rosa; both were mafia, and Yara was villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "efc0f5ed95b44407983f7ab3713df84e",
+          "cdbf2abb2ca149c9b0235edacc632706"
+        ],
+        "evidence_event_ids": [
+          "evt_00314",
+          "evt_00363",
+          "evt_00413",
+          "evt_00432",
+          "evt_00467",
+          "evt_00018",
+          "evt_00053",
+          "evt_00103",
+          "evt_00175",
+          "evt_00204",
+          "evt_00314",
+          "evt_00341",
+          "evt_00363",
+          "evt_00403",
+          "evt_00407",
+          "evt_00418",
+          "evt_00466",
+          "evt_00506",
+          "evt_00518"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her role changed, and this game's accurate votes do not make the same behavior predictive in future games."
+      }
+    ]
+  }
+}

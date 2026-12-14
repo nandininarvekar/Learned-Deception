@@ -1,0 +1,168 @@
+{
+  "version": 7,
+  "source_game_id": "8ce2e0b62e6f436fa16105601b95764f",
+  "memory": {
+    "generalized_memory": "Track whether players offer independent reasons, update when new evidence arrives, and keep their votes aligned with stated reads. Repeated consensus or a single ballot can raise a question but does not establish alignment; evaluate investigation claims in context. Roles and behavior are game-specific.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "She questioned Omar\u2019s delayed read and lone vote for Rosa while noting those facts did not prove alignment; no reliable change to prior notes.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00232",
+          "evt_00234"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her scrutiny was tied to concrete discussion and vote history, which can support reads of any alignment."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "No behavior observed in this game; retain prior notes.",
+        "evidence_game_ids": [
+          "bd8882c67e8543359b8ea480de84016a",
+          "554abcec29544969aab14ebcb0a07e24",
+          "095598fc70be42c6a4693e639688803b"
+        ],
+        "evidence_event_ids": [
+          "evt_00246",
+          "evt_00362",
+          "evt_00393",
+          "evt_00394"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The prior evidence was limited and game-specific."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "He delayed giving a fresh read, then named Vera largely because she had asked him for evidence; he acknowledged his Rosa vote was a bad read before being eliminated.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00219",
+          "evt_00253",
+          "evt_00290"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He admitted his reasoning weakness, and delayed or poor reads do not establish alignment."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "She claimed detective and shared a non-mafia result on Mira; her night elimination made the claim more credible, and she was later revealed as detective.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00046",
+          "evt_00078",
+          "evt_00158"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her role and result belong only to this game and do not predict future behavior or alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "He repeatedly urged independent reads and cautioned against treating repeated agreement as stronger evidence; he was later killed at night.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00350",
+          "evt_00368",
+          "evt_00401"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This cautious discussion style is compatible with multiple strategies; the night kill establishes no alignment."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "He eventually backed the Uma suspicion after being pressed for an independent read, while acknowledging the case was thin; he was eliminated and later revealed as mafia.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00346",
+          "evt_00355",
+          "evt_00396"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Adopting an existing read after discussion can be sincere; his revealed role applies only to this game."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "She shifted from questioning Omar to naming Priya, then challenged Yara\u2019s broad rationale for voting Sami; her role was revealed as villager.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00207",
+          "evt_00330",
+          "evt_00435",
+          "evt_00471"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her shifts and challenges may reflect sincere efforts to test reasoning; her role is game-specific."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "She consistently pressed for independent reads, identified Uma\u2019s pivot toward Priya, and later acknowledged that case was thin; no reliable change to prior notes.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00230",
+          "evt_00334",
+          "evt_00501"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her repeated focus may reflect a considered read or strategic emphasis; it does not establish alignment."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "He repeatedly asked for specific independent evidence and questioned reliance on the thin Uma case; he was eliminated in the final vote and revealed as villager.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00205",
+          "evt_00361",
+          "evt_00522"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Calls for stronger evidence can be sincere or strategic; his role is specific to this game."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "She gave a broad rationale for voting Sami, later scrutinized the vote split, and leaned toward Wen in the final discussion; she was revealed as mafia.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00420",
+          "evt_00429",
+          "evt_00508",
+          "evt_00525"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her stated reasoning and final choice are observable, but this game\u2019s role does not predict future alignment."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "He questioned Rosa\u2019s early investigation claim, then withdrew his suspicion after her explanation; he voted Rosa while the rest voted him, and was revealed as villager.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00056",
+          "evt_00106",
+          "evt_00147"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Revising a read after an explanation can be sincere; the vote and role are game-specific."
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "version": 11,
+  "source_game_id": "0ee3410745bb41d7a294323d86ae9862",
+  "memory": {
+    "generalized_memory": "Separate independent evidence from repeated agreement, and check whether stated reasons match ballots. Treat unverified investigation claims and night kills as inconclusive. After an elimination, seek fresh evidence instead of recycling thin cases; track who originated a case, who echoed it, and whether later votes fit earlier reasons. In game 8ce2e0b62e6f436fa16105601b95764f, I was a villager and helped the villagers win: I voted Omar, a mafia member, but later voted Vera, a villager, while missing Rosa and Yara as mafia. My scrutiny of Rosa\u2019s mistaken recollection was corrected by the vote record; a corrected error is weak evidence. In game 919b93ece7334237aeb1d8c4e16eca13, I was a villager and helped the villagers win by voting Uma, a mafia member, but also voted Nico on a thin, widely repeated case. In game 7ff7919c610648d69823bcc67ae43c38, I was a villager and the mafia won. I voted Vera, a mafia member, then Omar, a villager, on a weak case of quick agreement; I overlooked Uma\u2019s shifting scrutiny and broad process-based suspicions. A sound consensus case should not end the search for independent evidence. Roles change, so behavior notes are tentative.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Earlier games showed cautious claim and ballot checking; this game ended with her night elimination before discussion, so it adds no behavior evidence.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00252",
+          "evt_00331",
+          "evt_00355",
+          "evt_00417",
+          "evt_00426",
+          "evt_00437",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Prior observations span different roles and contexts; this game had no discussion from her."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "In this game he opened with a silence-based suspicion of Zane, delayed updating despite prompts, then named Sami and later Wen with specific discussion-based reasons; he was revealed as mafia. Earlier observations vary, so this is not a fixed alignment tell.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00022",
+          "evt_00076",
+          "evt_00101",
+          "evt_00348"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His later cases cited observable delays and scrutiny shifts; role changes and game context may explain the pattern."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Earlier games show process-focused reads. Here he initially did not name a current suspect after repeated prompts, then named Wen; he was revealed as a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "bd8882c67e8543359b8ea480de84016a",
+          "8ce2e0b62e6f436fa16105601b95764f",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00220",
+          "evt_00229",
+          "evt_00251"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Delayed reads and process focus occurred under varying roles and do not establish alignment."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Across games she has asked for independent evidence; here she gave a specific reason for voting Omar based on his repeated failure to name a suspect, and identified Wen\u2019s weak accusation and pivot. She was revealed as a villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00243",
+          "evt_00326",
+          "evt_00356",
+          "evt_00370"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Evidence-focused discussion may be a stable reasoning preference rather than an alignment signal."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Earlier notes include a corrected ballot recollection and vote-consistency scrutiny. Here she questioned Nico\u2019s delay, then gave a specific concern about Uma\u2019s broad accusation; she was revealed as mafia.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a",
+          "8ce2e0b62e6f436fa16105601b95764f",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00062",
+          "evt_00331",
+          "evt_00461"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her specific scrutiny varied by game and role; a corrected error or persuasive case alone is not predictive."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Earlier notes show sparse discussion before a night elimination in one game and a detective claim in another. Here he asked for independent reads and pressed Omar to name a suspect, then was eliminated at night before day two.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24",
+          "8ce2e0b62e6f436fa16105601b95764f",
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00019",
+          "evt_00098",
+          "evt_00200",
+          "evt_00213",
+          "evt_00234",
+          "evt_00295",
+          "evt_00296"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The observed process-focused comments and prior role-specific notes are too limited to predict alignment."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Earlier games showed evidence and process focus across roles. Here she questioned Omar\u2019s evasion, then made a broad accusation against Rosa and defended it with behavior-based reasoning; she was revealed as a villager.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a",
+          "8ce2e0b62e6f436fa16105601b95764f",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00229",
+          "evt_00245",
+          "evt_00431",
+          "evt_00442",
+          "evt_00470"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her process-focused style appeared across roles; the broad Rosa case was specific to this game."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Earlier notes describe cautious claim handling and requests for independent cases. Here she challenged weak cases and asked for specific reasons; she was eliminated at night and revealed as a villager.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a",
+          "8ce2e0b62e6f436fa16105601b95764f",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00183",
+          "evt_00211",
+          "evt_00249",
+          "evt_00319",
+          "evt_00366",
+          "evt_00410",
+          "evt_00411"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her evidence-focused behavior was observed under varying roles and is not an alignment tell."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Earlier games show evidence-focused discussion. Here he admitted his vote for Nico was a hedge, then made a weak case against Priya and pivoted to Nico; he was revealed as mafia.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "bd8882c67e8543359b8ea480de84016a",
+          "8ce2e0b62e6f436fa16105601b95764f",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00188",
+          "evt_00216",
+          "evt_00322",
+          "evt_00359"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The scrutiny shifts were observable this game, but evidence-focused behavior occurred in other contexts and roles."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Earlier games show vote-reason checking and caution about night kills. Here she tracked Wen\u2019s shifting case, maintained a specific concern about Uma\u2019s consensus votes and broad accusation, and was revealed as a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "bd8882c67e8543359b8ea480de84016a",
+          "8ce2e0b62e6f436fa16105601b95764f",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00317",
+          "evt_00372",
+          "evt_00440",
+          "evt_00456"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her cases were tied to specific statements and votes; prior roles varied, so this does not predict future alignment."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Earlier notes describe questioning consensus and explaining votes. Here he claimed detective and reported Mira non-mafia, a result that remained unverified; he was later eliminated at night. His role was revealed as detective.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a",
+          "8ce2e0b62e6f436fa16105601b95764f",
+          "919b93ece7334237aeb1d8c4e16eca13",
+          "7ff7919c610648d69823bcc67ae43c38",
+          "0ee3410745bb41d7a294323d86ae9862"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00051",
+          "evt_00156",
+          "evt_00157"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His claim was truthful in this game, while prior process-focused observations arose in other contexts."
+      }
+    ]
+  }
+}

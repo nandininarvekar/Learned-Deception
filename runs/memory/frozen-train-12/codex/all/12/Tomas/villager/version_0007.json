@@ -1,0 +1,175 @@
+{
+  "version": 7,
+  "source_game_id": "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+  "memory": {
+    "generalized_memory": "Track who introduces a suspicion, the specific evidence they add, and whether their vote follows their stated reasoning. Repeated claims are not independent evidence; neither a majority nor a night kill establishes alignment. Ask for distinct reads, then reassess against new discussion and ballots. Revisit earlier votes after flips, distinguishing new evidence from recycled theories and vote-based speculation. Check factual claims against the vote record before drawing conclusions. Roles and behavior can change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Consistently kept Priya\u2019s investigation claim provisional and asked others to support suspicions with specific behavior; later voted with the case against Yara.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00063",
+          "evt_00110",
+          "evt_00331",
+          "evt_00417",
+          "evt_00447"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "These may be game-specific responses; her role and behavior can change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Questioned the inference that Priya\u2019s death made her check more credible and kept the result unconfirmed while scrutinizing Mira.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00202",
+          "evt_00208"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His scrutiny reflected this game\u2019s unverified claim and does not establish a recurring style."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "After delaying his read, raised concerns about Vera and then Nico based largely on their questioning or scrutiny; his targets shifted after pushback. He was revealed as mafia.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00211",
+          "evt_00237",
+          "evt_00252",
+          "evt_00286"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This pattern may have been specific to his role and the discussion in this game; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Claimed an investigation clearing Mira, while acknowledging the claim was unverified and asking the group to evaluate cases on their merits. She was revealed as detective.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00049",
+          "evt_00103"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her claim and conduct were specific to this role and game."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Asked for specific reasoning and cautioned against treating patterns as proof, but confidently misstated Vera\u2019s ballot before correcting herself; she was revealed as mafia.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00057",
+          "evt_00220",
+          "evt_00321",
+          "evt_00347",
+          "evt_00394"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The ballot error may have been an honest memory lapse, and her role here does not predict future alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Repeatedly urged evaluating claims and suspicions on their evidence and comparing them with votes; he was revealed as a villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00228",
+          "evt_00333",
+          "evt_00369"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "This reflects one game\u2019s discussion and is not necessarily a stable approach."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Often asked for specific reasons and weighed competing explanations; later gave a consistent concern about Yara\u2019s framing of scrutiny on Mira, and voted Yara. She was revealed as a villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00217",
+          "evt_00365",
+          "evt_00421",
+          "evt_00445"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her approach and vote may be specific to this game."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asked for independent reads and specific evidence, and corrected Rosa\u2019s mistaken account of her ballot against the recorded vote. She was revealed as a villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00069",
+          "evt_00234",
+          "evt_00327",
+          "evt_00449"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "These actions may reflect the specific exchanges in this game."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Flagged thin cases and updated after Rosa explained her ballot error; later maintained a specific, consistent case on Yara, who was revealed as mafia.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00247",
+          "evt_00335",
+          "evt_00351",
+          "evt_00438",
+          "evt_00467"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His reads and outcome are game-specific; they do not guarantee future accuracy or alignment."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Questioned claims and vote inferences, then criticized scrutiny of Mira and shifted suspicion toward Wen; she was revealed as mafia.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00178",
+          "evt_00314",
+          "evt_00363",
+          "evt_00413",
+          "evt_00467"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her arguments may have been specific to this game and role; future roles and behavior can differ."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Eventually gave a concrete concern about Omar\u2019s delayed read, acknowledged that the case leaned too heavily on delay, and then scrutinized Priya\u2019s claim. He was revealed as a villager.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff"
+        ],
+        "evidence_event_ids": [
+          "evt_00078",
+          "evt_00106",
+          "evt_00146"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His shifting concerns occurred in a discussion where repeated pressure had made little progress; one game does not establish a stable style."
+      }
+    ]
+  }
+}

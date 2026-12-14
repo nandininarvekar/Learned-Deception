@@ -1,0 +1,266 @@
+{
+  "version": 6,
+  "source_game_id": "bd8882c67e8543359b8ea480de84016a",
+  "memory": {
+    "generalized_memory": "Separate independent evidence from repeated agreement, and check whether stated reasons match ballots. A claimed investigative result needs scrutiny until confirmed; a confirmed result is strong evidence. Revisit votes after eliminations, but do not treat a night kill, vote pattern, or broad consensus alone as proof of alignment. Ask for concrete reads, apply the same standard to everyone, and avoid letting repeated prompts substitute for independent judgment. In game 5ff04b78292c4b819f7f03d5e6b0dcb5, I was a villager and the mafia won at parity after the village eliminated Omar, Nico, Zane, and Sami; my votes for Omar, Nico, and Zane were mistaken. In game 554abcec29544969aab14ebcb0a07e24, I was a villager and won with the village; Tomas\u2019s detective result on Omar was confirmed by the elimination, and the village later eliminated Vera, Uma, and Mira. My vote for Zane was mistaken. In game bd8882c67e8543359b8ea480de84016a, I was a villager and the mafia won at parity after the village eliminated Omar, Vera, Nico, and Wen; my votes for Omar, Vera, and Uma were mistaken. I treated the table\u2019s repeated suspicion of Vera as stronger than it was, then failed to develop a sufficiently evidence-based alternative after her elimination. Roles change, so treat behavior notes as tentative.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "In a prior game, endorsed scrutiny of Omar\u2019s admission and then voted Omar; this game, gave similar reasons for suspecting Omar and voted him. Both votes were mistaken, as he was a villager.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00104",
+          "evt_00146",
+          "evt_00197",
+          "evt_00411",
+          "evt_00459",
+          "evt_00460",
+          "evt_00104",
+          "evt_00145",
+          "evt_00146"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The judgments may have been sincere reads based on Omar\u2019s discussion; repeated mistaken votes in two games do not establish a lasting pattern."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Previously pressed for concrete reads and was later revealed as a villager. In this game, raised concerns about consensus and asked for fresh evidence, but voted Omar, Vera, and then Zane; all three were villagers.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00075",
+          "evt_00223",
+          "evt_00275",
+          "evt_00276",
+          "evt_00028",
+          "evt_00078",
+          "evt_00224",
+          "evt_00246",
+          "evt_00145",
+          "evt_00286",
+          "evt_00393"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His calls for independent evidence were consistent, while his specific reads were fallible; roles and judgment vary by game."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Previously delayed naming a suspicion and acknowledged joining a case without an independent reason; was revealed as mafia. In this game he repeated that behavior, admitted following the Vera case without an independent read, and was revealed as a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00042",
+          "evt_00094",
+          "evt_00144",
+          "evt_00145",
+          "evt_00022",
+          "evt_00072",
+          "evt_00082",
+          "evt_00145",
+          "evt_00146"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The similar discussion pattern appeared with different roles, so it is not a reliable alignment tell."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "In two earlier games, encouraged independent reads and cautioned against thin consensus; in the latest game she was killed on the first night, so there is no new discussion evidence.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00017",
+          "evt_00048",
+          "evt_00341",
+          "evt_00385",
+          "evt_00386",
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "These are situational observations and do not predict future alignment."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Previously asked for explained reads and compared reasoning with ballots. In this game, voted Uma based on her unexplained ballot, then voted Zane and Wen; she was revealed as mafia.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00177",
+          "evt_00232",
+          "evt_00406",
+          "evt_00435",
+          "evt_00459",
+          "evt_00460",
+          "evt_00314",
+          "evt_00421",
+          "evt_00477",
+          "evt_00484",
+          "evt_00485"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Careful-sounding questions and vote explanations are compatible with multiple roles; the observation is limited to these games."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Previously claimed detective results, including a confirmed mafia result on Omar. In this game, as a villager, repeatedly questioned Zane\u2019s speculative case on Uma and voted Zane, then Wen; both were villagers.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00052",
+          "evt_00097",
+          "evt_00146",
+          "evt_00147",
+          "evt_00155",
+          "evt_00156",
+          "evt_00416",
+          "evt_00441",
+          "evt_00450",
+          "evt_00477",
+          "evt_00484",
+          "evt_00485"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The earlier investigation was specific to that game; this game\u2019s mistaken votes do not imply a stable tendency."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Previously questioned repeated cases and asked for concrete reasoning; in the prior game she was revealed as mafia. In this game, again challenged repeated suspicions, explained her vote for Zane, and was revealed as mafia after voting Wen in the runoff.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00312",
+          "evt_00326",
+          "evt_00357",
+          "evt_00385",
+          "evt_00386",
+          "evt_00200",
+          "evt_00211",
+          "evt_00317",
+          "evt_00426",
+          "evt_00433",
+          "evt_00446",
+          "evt_00477",
+          "evt_00484",
+          "evt_00487"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Her process-focused challenges occurred across games with different discussion contexts; they do not establish future role or alignment."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "In the prior game, shifted suspicion when challenged and was a villager. In this game, again faced criticism for broad framing and redirecting scrutiny, was voted out, and was revealed as mafia.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00194",
+          "evt_00223",
+          "evt_00236",
+          "evt_00277",
+          "evt_00278",
+          "evt_00041",
+          "evt_00059",
+          "evt_00087",
+          "evt_00188",
+          "evt_00227",
+          "evt_00286",
+          "evt_00287"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Similar discussion behavior occurred with different roles, and the broad consensus against her should not itself be treated as evidence."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Previously gave a reasoned concern about Omar and was revealed as a villager. In this game, joined the repeated Vera case, later shifted attention among players, and was eliminated as a villager at parity.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00069",
+          "evt_00191",
+          "evt_00209",
+          "evt_00282",
+          "evt_00283",
+          "evt_00026",
+          "evt_00054",
+          "evt_00100",
+          "evt_00185",
+          "evt_00240",
+          "evt_00414",
+          "evt_00443",
+          "evt_00457",
+          "evt_00484",
+          "evt_00485"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His shifts may reflect adapting to discussion evidence; one shared pattern of careful reasoning does not predict alignment."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Previously revealed as detective after a non-mafia result on Mira that matched her role. In this game, claimed a non-mafia result on Sami; she was killed that night, but the result could not be confirmed from the supplied disclosures.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00037",
+          "evt_00013",
+          "evt_00014",
+          "evt_00032",
+          "evt_00156",
+          "evt_00157"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "The investigation and role are game-specific; her latest claim remains unconfirmed."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Across games, questioned weak cases and asked for independent support. In this game, criticized Vera\u2019s broad framing, later questioned Uma and Wen, and voted Uma, Wen, and Wen; the first two were mafia, and the final vote was on a villager.",
+        "evidence_game_ids": [
+          "5ff04b78292c4b819f7f03d5e6b0dcb5",
+          "554abcec29544969aab14ebcb0a07e24",
+          "bd8882c67e8543359b8ea480de84016a"
+        ],
+        "evidence_event_ids": [
+          "evt_00053",
+          "evt_00245",
+          "evt_00309",
+          "evt_00341",
+          "evt_00383",
+          "evt_00045",
+          "evt_00056",
+          "evt_00244",
+          "evt_00325",
+          "evt_00418",
+          "evt_00459",
+          "evt_00477",
+          "evt_00484",
+          "evt_00487"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His evidence-focused approach has led to both accurate and mistaken votes; it does not establish future role."
+      }
+    ]
+  }
+}

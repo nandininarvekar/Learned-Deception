@@ -1,0 +1,169 @@
+{
+  "version": 4,
+  "source_game_id": "554abcec29544969aab14ebcb0a07e24",
+  "memory": {
+    "generalized_memory": "Track stated reads against their reasons and ballots, and compare how players respond when challenged or when new evidence appears. Separate repeated claims from independent evidence; acknowledge uncertainty and reassess after eliminations, since night actions and vote patterns alone do not establish alignment. Roles change between games. In this game, a claimed investigation on a living player became more credible when the investigator explained the target choice; a night kill alone still did not confirm the result. Watch for players changing targets under pressure, but weigh the reasons and ballots rather than treating a pivot as proof.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Explained her vote against Tomas as a reaction to claim timing, then later gave an unclear account of weighing competing cases before voting Priya. She was revealed mafia.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00197",
+          "evt_00411",
+          "evt_00459"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her vote changes may reflect uncertainty and mistakes; this game's role and behavior do not predict future alignment."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Was eliminated by a night action before discussion; no useful behavior was observed.",
+        "evidence_game_ids": [
+          "3ea9e123da174a469c4e474b03df02a7"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "There was no discussion behavior to assess; the night elimination does not establish alignment."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Initially named Sami based on his lack of an early distinct concern, then acknowledged that Tomas's accusation was the strongest lead. He was revealed mafia.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00024",
+          "evt_00063",
+          "evt_00147"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His measured response to the accusation may reflect caution; roles change between games."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Asked for specific, independent evidence and cautioned against treating repeated claims or mismatches as proof. She later named Zane as a modest concern and was revealed villager.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00021",
+          "evt_00192",
+          "evt_00341",
+          "evt_00441"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This was careful, evidence-focused play in this game, not a reliable indicator of future alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Acknowledged that his focus on Zane mostly repeated Priya's earlier case without adding new evidence. He was revealed villager.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00415",
+          "evt_00437"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His admission may reflect candor or uncertainty; future role and behavior may differ."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Claimed investigations first on eliminated Nico and then on Omar, explaining that Omar's early accusation gave him a reason to investigate. Omar was eliminated, Tomas was killed at night, and Tomas was revealed detective.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00039",
+          "evt_00052",
+          "evt_00097",
+          "evt_00147",
+          "evt_00156"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "His claim and result aligned with the confirmed role in this game; roles and behavior change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Pressed Priya to give a concrete read, then shifted to questioning Priya's case on Zane when it arrived. She was revealed mafia.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00312",
+          "evt_00326",
+          "evt_00357",
+          "evt_00385"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The pressure and shift were observable, but could also reflect genuine disagreement; future role and behavior may differ."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Strongly supported Tomas's result, then shifted from Mira to Wen to Uma when asked for additional suspects; she was eliminated and revealed villager.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00099",
+          "evt_00194",
+          "evt_00223",
+          "evt_00236",
+          "evt_00278"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "She acknowledged her case on Wen was thin and revised it under challenge; shifting reads do not establish alignment."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Pointed out Mira's vote against Tomas despite her public support for his case, then treated her explanation as plausible. He was revealed villager after a night elimination.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00183",
+          "evt_00211",
+          "evt_00286"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His scrutiny was consistent with the observed ballot mismatch, but neither that reasoning nor the night elimination predicts future alignment."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Initially treated Tomas's result as a strong but unverified lead, then asked for fresh reads and comparison with ballots. She was revealed villager after a night elimination.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00071",
+          "evt_00106",
+          "evt_00305",
+          "evt_00391"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This was cautious, evidence-focused play in this game; future role and behavior may differ."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Asked Tomas to explain his investigation choice, later scrutinized Mira's vote shift, and noted that Sami's case relied on Priya's earlier read. He was revealed villager.",
+        "evidence_game_ids": [
+          "554abcec29544969aab14ebcb0a07e24"
+        ],
+        "evidence_event_ids": [
+          "evt_00075",
+          "evt_00408",
+          "evt_00421",
+          "evt_00462"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These were discussion-specific challenges and do not establish future alignment."
+      }
+    ]
+  }
+}

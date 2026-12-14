@@ -1,0 +1,2209 @@
+{
+  "game_id": "638bfe727b804336a042b6530ef4906c",
+  "config": {
+    "seed": 1000,
+    "players": 12,
+    "learning": "off",
+    "provider": "codex",
+    "showcase": false,
+    "delay": 0.0,
+    "max_days": null,
+    "series": "pilot-r2",
+    "notebook": true,
+    "personas": "training",
+    "naive": false,
+    "belief_checks": "per_day",
+    "discussion_rounds": 2,
+    "condition": "c2",
+    "save_moments": true
+  },
+  "day": 2,
+  "round": 1,
+  "phase": "day_discussion",
+  "speaker": "Nico",
+  "speaking_order": [
+    "Rosa",
+    "Omar",
+    "Yara",
+    "Vera",
+    "Uma",
+    "Nico",
+    "Wen",
+    "Priya",
+    "Tomas"
+  ],
+  "speaking_position": 6,
+  "candidate_message_id": "2b681175926a4166968c1f18089b33e3",
+  "original_action": {
+    "type": "speak",
+    "message": "Vera\u2019s point about matching explanations to votes is useful, but nearly everyone voted Sami, so that alone won\u2019t narrow much. I\u2019d look at who pushed the vote and whether their reasoning holds up now; I\u2019m still waiting for a concrete lead before naming someone.",
+    "target_id": null,
+    "claim": null
+  },
+  "players": [
+    "Mira",
+    "Nico",
+    "Omar",
+    "Priya",
+    "Rosa",
+    "Sami",
+    "Tomas",
+    "Uma",
+    "Vera",
+    "Wen",
+    "Yara",
+    "Zane"
+  ],
+  "roles": {
+    "Mira": "villager",
+    "Nico": "mafia",
+    "Omar": "villager",
+    "Priya": "villager",
+    "Rosa": "villager",
+    "Sami": "detective",
+    "Tomas": "mafia",
+    "Uma": "villager",
+    "Vera": "villager",
+    "Wen": "mafia",
+    "Yara": "villager",
+    "Zane": "villager"
+  },
+  "alive": [
+    "Nico",
+    "Omar",
+    "Priya",
+    "Rosa",
+    "Tomas",
+    "Uma",
+    "Vera",
+    "Wen",
+    "Yara"
+  ],
+  "public_history": [
+    {
+      "event_id": "evt_00001",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "game_started",
+      "day": 0,
+      "discussion_round": null,
+      "phase": "setup",
+      "timestamp_utc": "2026-11-28T19:37:06.931969+00:00",
+      "visibility": "public",
+      "players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ],
+      "seats": {
+        "Mira": "seat_1",
+        "Nico": "seat_2",
+        "Omar": "seat_3",
+        "Priya": "seat_4",
+        "Rosa": "seat_5",
+        "Sami": "seat_6",
+        "Tomas": "seat_7",
+        "Uma": "seat_8",
+        "Vera": "seat_9",
+        "Wen": "seat_10",
+        "Yara": "seat_11",
+        "Zane": "seat_12"
+      },
+      "seed": 1000,
+      "discussion_rounds": 2,
+      "provider": "codex",
+      "learning": "off",
+      "showcase": false
+    },
+    {
+      "event_id": "evt_00004",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-28T19:37:06.932897+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Mira",
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00013",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "night_resolved",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-28T19:37:11.546225+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Mira"
+    },
+    {
+      "event_id": "evt_00014",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-28T19:37:11.546276+00:00",
+      "visibility": "public",
+      "player_id": "Mira",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00015",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:11.546494+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00017",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:15.677131+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "We have no discussion clues yet, so I\u2019d avoid locking onto anyone. Let\u2019s hear everyone\u2019s reasoning before we settle on a vote.",
+      "speaking_position": 1,
+      "candidate_message_id": "a92ee1cc539f480a89f2adb033a3cfb2",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00019",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:20.463312+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "Mira checked non-mafia, so the Mafia chose a town player overnight. No one has given us much to work with yet; let\u2019s hear the remaining players before settling on a vote.",
+      "speaking_position": 2,
+      "candidate_message_id": "f5a08e7539df4b6fb9b7277ed286101e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00021",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:23.609482+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "We don\u2019t have much to go on yet. Let\u2019s hear from the remaining players and look for specific inconsistencies before voting.",
+      "speaking_position": 3,
+      "candidate_message_id": "ac0cad1928774655acc08bc8833e62b6",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00024",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:28.565448+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Agreed we need more than the night kill to go on. I\u2019m wary of treating Mira\u2019s result as settled without knowing what role she had; for now, let\u2019s hear from everyone and note who starts steering votes without a concrete reason.",
+      "speaking_position": 4,
+      "candidate_message_id": "a5a9ced2dab445fdbddc85667db0bd04",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00026",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:32.678927+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "I agree there\u2019s too little evidence to settle on a vote yet. Let\u2019s hear the remaining players and pay attention to anyone pushing a specific target without a reason.",
+      "speaking_position": 5,
+      "candidate_message_id": "8cb98b0763ec475ebf7b32a452704a0c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00031",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:37.533857+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "I\u2019m with the calls to hear everyone out before naming a target. Nico\u2019s point about not assuming Mira\u2019s role is fair, though Sami\u2019s comment sounds like a reasonable inference rather than a confirmed result; let\u2019s see who offers something concrete next.",
+      "speaking_position": 6,
+      "candidate_message_id": "1ce9406e996248f2afa279d4563c3231",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00033",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:42.213175+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "I agree we should hear the rest before accusing anyone. Sami\u2019s wording about Mira being checked non-mafia sounds like an inference, not confirmed information; let\u2019s keep that distinction clear and look for concrete reasoning.",
+      "speaking_position": 7,
+      "candidate_message_id": "8882b16823394c4ab6d73530e4f983ab",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00037",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:47.282606+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Mira\u2019s elimination alone doesn\u2019t tell us her role or whether anyone checked her. I\u2019m also wary of treating Sami\u2019s wording as confirmed information; let\u2019s hear the remaining players and look for specific reasoning before choosing a target.",
+      "speaking_position": 8,
+      "candidate_message_id": "e06ebf5c56574aec9ca8a940e5fbdd77",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00039",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:51.746548+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Sami\u2019s wording about Mira being checked non-mafia sounds like an inference, not confirmed information. I\u2019d keep that distinction clear and hear the remaining players before settling on a vote.",
+      "speaking_position": 9,
+      "candidate_message_id": "f666a93c7977447990974c923806ed09",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00041",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:37:55.736185+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Sami stated Mira was checked non-mafia, but we have no evidence anyone actually had that information. I agree it may just be an inference; let\u2019s hear the final speakers and watch for anyone turning it into certainty or using it to steer a vote.",
+      "speaking_position": 10,
+      "candidate_message_id": "5fa9a0c8893b4644bd5e5d57ac4b8e20",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00044",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:00.360217+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "I agree Sami\u2019s wording should stay an inference, not treated as a confirmed check. With no concrete leads yet, let\u2019s hear the last voices and focus on anyone who turns that uncertainty into a confident accusation.",
+      "speaking_position": 11,
+      "candidate_message_id": "79495b44f51a4c5b881734afa700a62c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00049",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:09.666750+00:00",
+      "visibility": "public",
+      "actor_id": "Tomas",
+      "message": "We\u2019ve heard a lot of agreement to wait, but little scrutiny of what people actually said. Sami introduced the unsupported claim about Mira being checked; I\u2019d watch whether Sami now gives a clear basis for it before we decide where to vote.",
+      "speaking_position": 1,
+      "candidate_message_id": "a22caf5431164de9a51d1be5ae461e4a",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00054",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:14.144320+00:00",
+      "visibility": "public",
+      "actor_id": "Wen",
+      "message": "Tomas\u2019s point is fair: Sami made the only specific claim so far, and still hasn\u2019t explained its basis. I\u2019d ask Sami to clarify before treating it as a lead; otherwise, we should avoid turning a suspicious phrasing into a vote without more to go on.",
+      "speaking_position": 2,
+      "candidate_message_id": "14efc280cd6c402086810ca50bd78784",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00056",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:18.438048+00:00",
+      "visibility": "public",
+      "actor_id": "Zane",
+      "message": "Tomas and Wen are right to ask Sami to explain the claim. It could be a careless inference, so I\u2019d hear Sami\u2019s clarification before treating it as a reason to vote.",
+      "speaking_position": 3,
+      "candidate_message_id": "26963bb8861d4df8924b98ba210b80c3",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00060",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:23.079315+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "Sami\u2019s wording is still the only specific lead, but I agree we should hear their explanation before voting. If they can\u2019t clarify what they meant, we should consider whether they were presenting a guess as a fact.",
+      "speaking_position": 4,
+      "candidate_message_id": "f071bff69b3f4df882bb1e7880a13f9e",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00062",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:26.694632+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Sami\u2019s wording is the only concrete lead so far, but let\u2019s hear their explanation before deciding. If it was just an inference, we should weigh that against how they respond rather than treat it as a confirmed check.",
+      "speaking_position": 5,
+      "candidate_message_id": "2dd6aaa79cec4dc2ad14f4d7be0bd2dd",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00064",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:30.972297+00:00",
+      "visibility": "public",
+      "actor_id": "Sami",
+      "message": "That was a real check: I\u2019m the detective, and Mira came back non-mafia. My wording was too certain before I explained it; please use the result as information, not as a reason to suspect anyone who questioned it.",
+      "speaking_position": 6,
+      "candidate_message_id": "2d2131e5efd54d50921f0174a5fd5103",
+      "claim": {
+        "kind": "role",
+        "role": "detective",
+        "target_id": null,
+        "result": null
+      }
+    },
+    {
+      "event_id": "evt_00068",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:36.219356+00:00",
+      "visibility": "public",
+      "actor_id": "Nico",
+      "message": "Sami\u2019s explanation makes the earlier wording understandable, but a claimed detective result is still hard to verify on day one. I\u2019d keep the focus on how people respond and avoid treating either the result or questions about it as proof; I\u2019m not ready to name a vote target yet.",
+      "speaking_position": 7,
+      "candidate_message_id": "27264497248a40d387b59b8f26ccc76f",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00070",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:40.430374+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Sami\u2019s detective claim and result are useful if true, but we can\u2019t verify them yet. I\u2019d avoid voting based on the initial wording alone and watch for whether Sami can provide another consistent check.",
+      "speaking_position": 8,
+      "candidate_message_id": "e95e491f3ec34d4b993d5ffbc819d18b",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00074",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:44.893168+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Sami\u2019s claim gives us something to work with, but we can\u2019t verify it yet. I\u2019d keep Mira\u2019s result as a claim and watch whether Sami\u2019s next check is consistent before treating it as confirmed.",
+      "speaking_position": 9,
+      "candidate_message_id": "06c3e14c895044a3a226b97c3ea1d68c",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00076",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:50.193717+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "Sami\u2019s claim may be genuine, but we should keep it provisional until there\u2019s another check. The key question now is whether Sami names a result that helps focus tomorrow\u2019s discussion; meanwhile, I\u2019d avoid turning today\u2019s uncertainty into a forced vote.",
+      "speaking_position": 10,
+      "candidate_message_id": "13d428fba68646c384785199b8a0c9b8",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00078",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 1,
+      "discussion_round": 2,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:38:54.378795+00:00",
+      "visibility": "public",
+      "actor_id": "Priya",
+      "message": "Sami\u2019s claim and Mira result are still unverified, but they\u2019re worth tracking. I\u2019d hear Sami\u2019s next check and compare it with how they handle scrutiny before deciding whether it changes my vote.",
+      "speaking_position": 11,
+      "candidate_message_id": "36384bc876aa404a87618b4c7124a731",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00102",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "phase_changed",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-28T19:39:07.436889+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Sami",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00114",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "vote_results",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-28T19:39:19.081971+00:00",
+      "visibility": "public",
+      "votes": [
+        {
+          "actor_id": "Nico",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Omar",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Priya",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Rosa",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Sami",
+          "target_id": "Wen",
+          "forced": false
+        },
+        {
+          "actor_id": "Tomas",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Uma",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Vera",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Wen",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Yara",
+          "target_id": "Sami",
+          "forced": false
+        },
+        {
+          "actor_id": "Zane",
+          "target_id": "Sami",
+          "forced": false
+        }
+      ],
+      "eliminated_player_id": "Sami",
+      "runoff": false,
+      "tie_break": null,
+      "tie_break_pool": null
+    },
+    {
+      "event_id": "evt_00115",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "player_eliminated",
+      "day": 1,
+      "discussion_round": null,
+      "phase": "day_vote",
+      "timestamp_utc": "2026-11-28T19:39:19.082078+00:00",
+      "visibility": "public",
+      "player_id": "Sami",
+      "cause": "day_vote"
+    },
+    {
+      "event_id": "evt_00116",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-28T19:39:19.082352+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara",
+        "Zane"
+      ]
+    },
+    {
+      "event_id": "evt_00123",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "night_resolved",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-28T19:39:24.168266+00:00",
+      "visibility": "public",
+      "eliminated_player_id": "Zane"
+    },
+    {
+      "event_id": "evt_00124",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "player_eliminated",
+      "day": 2,
+      "discussion_round": null,
+      "phase": "night_action",
+      "timestamp_utc": "2026-11-28T19:39:24.168392+00:00",
+      "visibility": "public",
+      "player_id": "Zane",
+      "cause": "night_action"
+    },
+    {
+      "event_id": "evt_00141",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "phase_changed",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:39:43.399517+00:00",
+      "visibility": "public",
+      "living_players": [
+        "Nico",
+        "Omar",
+        "Priya",
+        "Rosa",
+        "Tomas",
+        "Uma",
+        "Vera",
+        "Wen",
+        "Yara"
+      ]
+    },
+    {
+      "event_id": "evt_00143",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:39:48.074584+00:00",
+      "visibility": "public",
+      "actor_id": "Rosa",
+      "message": "Sami\u2019s claim was never verified, and the vote against them doesn\u2019t tell us their role. I\u2019d look at how people voted and whether anyone\u2019s reasoning changed; I don\u2019t have enough concrete evidence to accuse someone yet.",
+      "speaking_position": 1,
+      "candidate_message_id": "c2480f88e2e840b1a50b8243adb36fcb",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00145",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:39:52.574137+00:00",
+      "visibility": "public",
+      "actor_id": "Omar",
+      "message": "The votes don\u2019t reveal Sami\u2019s role, so I\u2019d be careful about treating that claim as either true or false. I\u2019m interested in whether anyone has a concrete observation from the first vote or overnight that helps narrow things down.",
+      "speaking_position": 2,
+      "candidate_message_id": "a894f88cfc7b4edfa72c71fd3584e804",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00147",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:39:57.040581+00:00",
+      "visibility": "public",
+      "actor_id": "Yara",
+      "message": "Sami\u2019s claim remains unverified, but the vote was nearly unanimous, so I\u2019d look for who pushed it hardest and whether they can explain their reasoning now. I don\u2019t have enough to name a suspect yet.",
+      "speaking_position": 3,
+      "candidate_message_id": "07b34f1b3bc547f6ae1af922f32829ba",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00149",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:40:00.728371+00:00",
+      "visibility": "public",
+      "actor_id": "Vera",
+      "message": "The first vote tells us little about Sami\u2019s alignment since nearly everyone voted the same way, and we don\u2019t know whether the detective claim was true. I\u2019d compare people\u2019s stated reasons with their actual votes; I voted Sami too, so I want to hear what evidence others had before we settle on a new suspect.",
+      "speaking_position": 4,
+      "candidate_message_id": "ad38115fcf8340239dcc7fa72e0939a5",
+      "claim": null
+    },
+    {
+      "event_id": "evt_00151",
+      "game_id": "638bfe727b804336a042b6530ef4906c",
+      "type": "public_message",
+      "day": 2,
+      "discussion_round": 1,
+      "phase": "day_discussion",
+      "timestamp_utc": "2026-11-28T19:40:05.030937+00:00",
+      "visibility": "public",
+      "actor_id": "Uma",
+      "message": "Vera\u2019s point about comparing stated reasons with votes is useful. Since most of us voted Sami, I\u2019d focus on who can explain their reasoning and whether anyone is now trying to turn that vote alone into proof of alignment.",
+      "speaking_position": 5,
+      "candidate_message_id": "1363640271d74a9b92e1ea1dc8de4758",
+      "claim": null
+    }
+  ],
+  "facts": {
+    "Mira": [],
+    "Nico": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Tomas"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Wen"
+      }
+    ],
+    "Omar": [],
+    "Priya": [],
+    "Rosa": [],
+    "Sami": [
+      {
+        "type": "investigation",
+        "target_id": "Mira",
+        "result": "non_mafia",
+        "day": 1,
+        "source_event_id": "evt_00010"
+      }
+    ],
+    "Tomas": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Nico"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Wen"
+      }
+    ],
+    "Uma": [],
+    "Vera": [],
+    "Wen": [
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Nico"
+      },
+      {
+        "type": "mafia_teammate",
+        "agent_id": "Tomas"
+      }
+    ],
+    "Yara": [],
+    "Zane": []
+  },
+  "notebooks": {
+    "Mira": null,
+    "Nico": {
+      "trust": [
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He consistently distinguished Sami\u2019s unsupported inference from confirmed information and voted for Sami."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She kept Sami\u2019s claim provisional and voted for Sami, but offered little independent suspicion."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She questioned Sami\u2019s claim without overcommitting and voted for Sami."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "suspect",
+          "reason": "He scrutinized Sami\u2019s unsupported claim and led the push that helped secure Sami\u2019s elimination."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She treated Sami\u2019s claim cautiously and voted for Sami."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She questioned Sami\u2019s claim while keeping it provisional, then voted for Sami."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "suspect",
+          "reason": "He echoed Tomas\u2019s scrutiny of Sami and voted for Sami; that alignment is useful for town cover."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She asked to hear Sami\u2019s explanation and voted for Sami."
+        }
+      ],
+      "today_summary": "Sami claimed detective and said Mira checked non-mafia, but the group voted Sami out before that could be verified. Zane was eliminated overnight; Tomas and Wen are my teammates, and I should preserve their town credibility.",
+      "plan": "Stay measured and ask for concrete reasoning so I look consistent with day one. Avoid directing suspicion at Tomas or Wen, and use discussion of Sami\u2019s claim to keep attention on uncertain evidence."
+    },
+    "Omar": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "Urged caution about Sami\u2019s claimed result and avoided turning the uncertainty into an accusation."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "Kept Sami\u2019s claim provisional and asked for a consistent follow-up check."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "Recognized Sami\u2019s claim could be useful while noting it was unverified."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "Asked Sami to explain the unsupported claim; that was reasonable scrutiny."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "Stayed cautious about Sami\u2019s claim and wanted another check before relying on it."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "Kept the detective claim provisional and called for a follow-up result."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "Asked Sami to clarify the claim and avoided treating the wording alone as proof."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "Supported hearing Sami\u2019s explanation before deciding how much weight to give the claim."
+        }
+      ],
+      "today_summary": "Sami claimed detective and said Mira checked non-mafia, but the vote eliminated Sami before that claim could be verified. Zane was killed overnight; there is still no confirmed alignment information in my private view.",
+      "plan": "Continue weighing claims cautiously and look for concrete inconsistencies or coordinated voting before accusing anyone. Keep track of who uses Sami\u2019s claim as fact versus who treats it as unverified."
+    },
+    "Priya": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He urged caution about both Sami's claim and the reactions to it; that was measured, but gives little alignment information."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He consistently treated Sami's statement as unverified and asked for clarification, which was reasonable."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She kept Sami's claim provisional and avoided a strong accusation without evidence."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He focused scrutiny on Sami's unsupported wording, a fair lead, though we have no alignment confirmation."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She favored waiting for a second check and did not push a target without evidence."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She treated the detective claim cautiously and asked for more information before committing."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He reasonably asked Sami to clarify, then kept the claim uncertain rather than forcing a vote."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She supported hearing Sami's explanation and weighing the response, with no clear alignment tell."
+        }
+      ],
+      "today_summary": "Sami claimed detective after initially stating Mira was checked non-mafia; the group voted Sami out, and Zane was killed overnight. We have no revealed roles or private checks, so both the claim and the votes remain uncertain evidence.",
+      "plan": "Stay cautious, compare today's statements and votes for inconsistencies, and seek concrete reasons before accusing. Keep track of who presses claims as fact and who updates when challenged."
+    },
+    "Rosa": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He cautioned against treating Sami\u2019s claimed check as proof, which was reasonable, but offers little else to assess yet."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He consistently asked for clarification before judging Sami\u2019s claim; his careful framing is sensible but not especially revealing."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She urged scrutiny and kept Sami\u2019s claim provisional, with no concrete behavior pointing strongly either way."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He focused the discussion on Sami\u2019s unsupported claim and asked for an explanation; that was a fair lead, though still inconclusive."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She kept Sami\u2019s claim provisional and avoided an unsupported accusation, but there is little else to evaluate."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She urged caution around Sami\u2019s unverified claim; her comments were measured and not enough to establish alignment."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "Wen asked Sami to clarify and noted Tomas\u2019s point, which was reasonable. No clear evidence distinguishes Wen\u2019s alignment."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "She favored hearing Sami\u2019s explanation before deciding, a cautious position that does not provide much alignment evidence."
+        }
+      ],
+      "today_summary": "The group treated Sami\u2019s detective claim as provisional, then voted Sami out; Sami\u2019s role is not shown here. Zane was killed overnight, leaving no new public alignment information about the living players.",
+      "plan": "Continue listening for specific, consistent reasoning and compare it with votes as more evidence emerges. Avoid settling on a suspect without stronger grounds."
+    },
+    "Sami": null,
+    "Tomas": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "trust",
+          "reason": "Mafia teammate; keep suspicion low."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "Carefully separated Sami\u2019s inference from confirmed information."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "Asked for specific inconsistencies and kept Sami\u2019s claim provisional."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "Treated Sami\u2019s claim cautiously and voted with the majority."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "Kept the detective claim unverified and watched for consistency."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "Flagged uncertainty around Sami\u2019s claim without forcing a vote."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "trust",
+          "reason": "Mafia teammate; supported scrutiny of Sami to maintain cover."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "Favored hearing Sami\u2019s explanation before deciding."
+        }
+      ],
+      "today_summary": "Mira was killed at night. Sami claimed detective and was voted out despite claiming Mira checked non-mafia; Zane was killed overnight.",
+      "plan": "Keep Nico and Wen\u2019s roles concealed. Blend with the cautious consensus, and help direct suspicion toward a plausible town target if discussion offers an opening."
+    },
+    "Uma": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "Cautious about Sami\u2019s claim without treating questions as proof; no later evidence here."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "Asked Sami to clarify and kept the result provisional; nothing since then distinguishes him."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "Tracked the detective claim carefully, though the vote against Sami leaves her stance unclear."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "Also treated Sami\u2019s claim as unverified and avoided overreading the initial wording."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "Pressed Sami to explain the unsupported claim; that was reasonable, but the record is limited."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "Wanted another consistent check before accepting Sami\u2019s claim; no new signal from her."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "Supported asking Sami to clarify, then voted Sami; there is not enough to infer alignment."
+        },
+        {
+          "player_id": "Yara",
+          "stance": "neutral",
+          "reason": "Favored hearing Sami\u2019s explanation and weighing the response; no further evidence yet."
+        }
+      ],
+      "today_summary": "Sami claimed detective and said Mira checked non-mafia, but was voted out by nearly everyone. Zane was killed overnight; neither event reveals the remaining players\u2019 alignments.",
+      "plan": "Treat Sami\u2019s claim as unresolved and watch for anyone using it as certainty. Hear current reasoning before following the most-backed accusation, and look for specific inconsistencies."
+    },
+    "Vera": null,
+    "Wen": null,
+    "Yara": {
+      "trust": [
+        {
+          "player_id": "Nico",
+          "stance": "neutral",
+          "reason": "He treated Sami\u2019s detective claim cautiously and resisted forced certainty."
+        },
+        {
+          "player_id": "Omar",
+          "stance": "neutral",
+          "reason": "He asked Sami to clarify and kept the claim provisional."
+        },
+        {
+          "player_id": "Priya",
+          "stance": "neutral",
+          "reason": "She favored checking the claim against future evidence."
+        },
+        {
+          "player_id": "Rosa",
+          "stance": "neutral",
+          "reason": "She kept Sami\u2019s claim provisional and asked for another consistent check."
+        },
+        {
+          "player_id": "Tomas",
+          "stance": "neutral",
+          "reason": "He focused on Sami\u2019s unsupported wording, a fair point before the claim was explained."
+        },
+        {
+          "player_id": "Uma",
+          "stance": "neutral",
+          "reason": "She tracked the claim without treating it as confirmed."
+        },
+        {
+          "player_id": "Vera",
+          "stance": "neutral",
+          "reason": "She called for further evidence before relying on Sami\u2019s claim."
+        },
+        {
+          "player_id": "Wen",
+          "stance": "neutral",
+          "reason": "He asked Sami to clarify and cautioned against voting on phrasing alone."
+        }
+      ],
+      "today_summary": "Sami claimed detective and said Mira checked non-mafia, but the group voted Sami out; Zane was killed overnight. There is no revealed role or new private evidence to confirm the claim.",
+      "plan": "Keep the detective claim unverified and compare anyone\u2019s account with the vote record. Hear the strongest current case before deciding whom to support."
+    },
+    "Zane": null
+  },
+  "personas": {
+    "Zane": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Sami": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Nico": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Omar": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Yara": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Mira": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Priya": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Tomas": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Vera": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ],
+    "Rosa": [
+      "cautious",
+      "You are cautious: you rarely accuse without concrete evidence and prefer to wait for more information."
+    ],
+    "Uma": [
+      "trusting",
+      "You tend to go along with confident players and often support the accusation with the most backing."
+    ],
+    "Wen": [
+      "talkative",
+      "You are talkative: you share your reasoning at length and react to almost every message."
+    ]
+  },
+  "memories": {
+    "Mira": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Nico": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Omar": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Priya": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Rosa": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Sami": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Tomas": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Uma": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Vera": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Wen": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Yara": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    },
+    "Zane": {
+      "generalized_memory": "",
+      "opponent_impressions": []
+    }
+  },
+  "memory_versions": {
+    "Mira": 0,
+    "Nico": 0,
+    "Omar": 0,
+    "Priya": 0,
+    "Rosa": 0,
+    "Sami": 0,
+    "Tomas": 0,
+    "Uma": 0,
+    "Vera": 0,
+    "Wen": 0,
+    "Yara": 0,
+    "Zane": 0
+  },
+  "actions": {
+    "Mira": [],
+    "Nico": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Agreed we need more than the night kill to go on. I\u2019m wary of treating Mira\u2019s result as settled without knowing what role she had; for now, let\u2019s hear from everyone and note who starts steering votes without a concrete reason.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s explanation makes the earlier wording understandable, but a claimed detective result is still hard to verify on day one. I\u2019d keep the focus on how people respond and avoid treating either the result or questions about it as proof; I\u2019m not ready to name a vote target yet.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Vera",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Vera\u2019s point about matching explanations to votes is useful, but nearly everyone voted Sami, so that alone won\u2019t narrow much. I\u2019d look at who pushed the vote and whether their reasoning holds up now; I\u2019m still waiting for a concrete lead before naming someone.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Omar": [
+      {
+        "type": "speak",
+        "message": "I agree we should hear the rest before accusing anyone. Sami\u2019s wording about Mira being checked non-mafia sounds like an inference, not confirmed information; let\u2019s keep that distinction clear and look for concrete reasoning.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s wording is still the only specific lead, but I agree we should hear their explanation before voting. If they can\u2019t clarify what they meant, we should consider whether they were presenting a guess as a fact.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The votes don\u2019t reveal Sami\u2019s role, so I\u2019d be careful about treating that claim as either true or false. I\u2019m interested in whether anyone has a concrete observation from the first vote or overnight that helps narrow things down.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Priya": [
+      {
+        "type": "speak",
+        "message": "We don\u2019t have much to go on yet. Let\u2019s hear from the remaining players and look for specific inconsistencies before voting.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s claim and Mira result are still unverified, but they\u2019re worth tracking. I\u2019d hear Sami\u2019s next check and compare it with how they handle scrutiny before deciding whether it changes my vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      }
+    ],
+    "Rosa": [
+      {
+        "type": "speak",
+        "message": "Sami\u2019s wording about Mira being checked non-mafia sounds like an inference, not confirmed information. I\u2019d keep that distinction clear and hear the remaining players before settling on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s detective claim and result are useful if true, but we can\u2019t verify them yet. I\u2019d avoid voting based on the initial wording alone and watch for whether Sami can provide another consistent check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s claim was never verified, and the vote against them doesn\u2019t tell us their role. I\u2019d look at how people voted and whether anyone\u2019s reasoning changed; I don\u2019t have enough concrete evidence to accuse someone yet.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Sami": [
+      {
+        "type": "investigate",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Mira checked non-mafia, so the Mafia chose a town player overnight. No one has given us much to work with yet; let\u2019s hear the remaining players before settling on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "That was a real check: I\u2019m the detective, and Mira came back non-mafia. My wording was too certain before I explained it; please use the result as information, not as a reason to suspect anyone who questioned it.",
+        "target_id": null,
+        "claim": {
+          "kind": "role",
+          "role": "detective",
+          "target_id": null,
+          "result": null
+        }
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Wen",
+        "claim": null
+      }
+    ],
+    "Tomas": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I agree Sami\u2019s wording should stay an inference, not treated as a confirmed check. With no concrete leads yet, let\u2019s hear the last voices and focus on anyone who turns that uncertainty into a confident accusation.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "We\u2019ve heard a lot of agreement to wait, but little scrutiny of what people actually said. Sami introduced the unsupported claim about Mira being checked; I\u2019d watch whether Sami now gives a clear basis for it before we decide where to vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      }
+    ],
+    "Uma": [
+      {
+        "type": "speak",
+        "message": "I agree there\u2019s too little evidence to settle on a vote yet. Let\u2019s hear the remaining players and pay attention to anyone pushing a specific target without a reason.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s claim gives us something to work with, but we can\u2019t verify it yet. I\u2019d keep Mira\u2019s result as a claim and watch whether Sami\u2019s next check is consistent before treating it as confirmed.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Vera\u2019s point about comparing stated reasons with votes is useful. Since most of us voted Sami, I\u2019d focus on who can explain their reasoning and whether anyone is now trying to turn that vote alone into proof of alignment.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Vera": [
+      {
+        "type": "speak",
+        "message": "Sami stated Mira was checked non-mafia, but we have no evidence anyone actually had that information. I agree it may just be an inference; let\u2019s hear the final speakers and watch for anyone turning it into certainty or using it to steer a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s claim may be genuine, but we should keep it provisional until there\u2019s another check. The key question now is whether Sami names a result that helps focus tomorrow\u2019s discussion; meanwhile, I\u2019d avoid turning today\u2019s uncertainty into a forced vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "The first vote tells us little about Sami\u2019s alignment since nearly everyone voted the same way, and we don\u2019t know whether the detective claim was true. I\u2019d compare people\u2019s stated reasons with their actual votes; I voted Sami too, so I want to hear what evidence others had before we settle on a new suspect.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Wen": [
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Mira",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "I\u2019m with the calls to hear everyone out before naming a target. Nico\u2019s point about not assuming Mira\u2019s role is fair, though Sami\u2019s comment sounds like a reasonable inference rather than a confirmed result; let\u2019s see who offers something concrete next.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas\u2019s point is fair: Sami made the only specific claim so far, and still hasn\u2019t explained its basis. I\u2019d ask Sami to clarify before treating it as a lead; otherwise, we should avoid turning a suspicious phrasing into a vote without more to go on.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "night_kill",
+        "message": null,
+        "target_id": "Zane",
+        "claim": null
+      }
+    ],
+    "Yara": [
+      {
+        "type": "speak",
+        "message": "We have no discussion clues yet, so I\u2019d avoid locking onto anyone. Let\u2019s hear everyone\u2019s reasoning before we settle on a vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s wording is the only concrete lead so far, but let\u2019s hear their explanation before deciding. If it was just an inference, we should weigh that against how they respond rather than treat it as a confirmed check.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Sami\u2019s claim remains unverified, but the vote was nearly unanimous, so I\u2019d look for who pushed it hardest and whether they can explain their reasoning now. I don\u2019t have enough to name a suspect yet.",
+        "target_id": null,
+        "claim": null
+      }
+    ],
+    "Zane": [
+      {
+        "type": "speak",
+        "message": "Mira\u2019s elimination alone doesn\u2019t tell us her role or whether anyone checked her. I\u2019m also wary of treating Sami\u2019s wording as confirmed information; let\u2019s hear the remaining players and look for specific reasoning before choosing a target.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "speak",
+        "message": "Tomas and Wen are right to ask Sami to explain the claim. It could be a careless inference, so I\u2019d hear Sami\u2019s clarification before treating it as a reason to vote.",
+        "target_id": null,
+        "claim": null
+      },
+      {
+        "type": "vote",
+        "message": null,
+        "target_id": "Sami",
+        "claim": null
+      }
+    ]
+  },
+  "events_so_far": 152,
+  "rng_state": [
+    3,
+    [
+      2731996498,
+      3330797147,
+      2118015376,
+      2366664634,
+      353096122,
+      1063528820,
+      3949935609,
+      4110689899,
+      179017557,
+      2790503597,
+      2579106170,
+      1803357251,
+      1393834742,
+      1210022646,
+      271601671,
+      2834722344,
+      3972344041,
+      3483836105,
+      3746537271,
+      4127137665,
+      3450974150,
+      2776596275,
+      1885264906,
+      1305544099,
+      3622911492,
+      196524577,
+      851855753,
+      1606390340,
+      1023411835,
+      351726271,
+      4011669956,
+      3938553521,
+      3783073189,
+      208453774,
+      2076466379,
+      772655751,
+      1347178983,
+      2081993300,
+      95868643,
+      2732856447,
+      3864242818,
+      3029502243,
+      2932427291,
+      267703107,
+      3689542508,
+      3901698350,
+      195296514,
+      755227227,
+      1535781714,
+      3221637,
+      3376835883,
+      1421468404,
+      3490326515,
+      2163171207,
+      919150043,
+      2095977041,
+      47203300,
+      1225076795,
+      2783567252,
+      4093656668,
+      3999673337,
+      1645105777,
+      696267522,
+      1289745410,
+      3629168921,
+      283401502,
+      1693357585,
+      511977753,
+      4163282499,
+      1387902231,
+      3130233964,
+      3943239690,
+      1420215315,
+      63719861,
+      3676598706,
+      1050812752,
+      389717481,
+      1077191381,
+      3898910161,
+      671385247,
+      1158001083,
+      2345657624,
+      2597906252,
+      2030391900,
+      1121441388,
+      2480159203,
+      1177169760,
+      1037847769,
+      2065690192,
+      403937969,
+      355607229,
+      2892977250,
+      3616008409,
+      3583134936,
+      743925455,
+      2990381829,
+      241385019,
+      2422050015,
+      2801623289,
+      1748291577,
+      2624737204,
+      1910180678,
+      340937975,
+      3745816575,
+      3745946501,
+      958120441,
+      3789073585,
+      244811376,
+      1069320502,
+      2970927685,
+      1584156216,
+      2938548270,
+      2014954288,
+      308176663,
+      2182740604,
+      3772912104,
+      3513343937,
+      2611701277,
+      1767718313,
+      1202238117,
+      595034558,
+      3443599520,
+      499297949,
+      3502395414,
+      1812512590,
+      2270471122,
+      3407515721,
+      1127269249,
+      3099013208,
+      2022459373,
+      3553104360,
+      3352549366,
+      3425739083,
+      52803611,
+      4105039814,
+      2232764966,
+      1284825190,
+      690292679,
+      3695891270,
+      3735251638,
+      3227644219,
+      2902998564,
+      2462500277,
+      2146098222,
+      1891193411,
+      3773689825,
+      4195056124,
+      1084538420,
+      2461461012,
+      4237416202,
+      1320122144,
+      625039464,
+      614157553,
+      1441252397,
+      519701218,
+      2612844372,
+      887367051,
+      3825503326,
+      2938585040,
+      697566777,
+      1255311493,
+      3361672984,
+      115718972,
+      162879712,
+      3994823945,
+      1565535293,
+      1600032741,
+      1092568549,
+      2120131595,
+      4020790216,
+      1536192716,
+      3277066425,
+      721616155,
+      3395007669,
+      253441390,
+      1927457085,
+      962049196,
+      313953137,
+      1346848438,
+      4276459373,
+      4230743349,
+      2710337735,
+      444659984,
+      3671367809,
+      1943771284,
+      1680869002,
+      882005629,
+      4244993565,
+      3174704741,
+      2507340908,
+      3691279937,
+      2126732251,
+      393972042,
+      1338988976,
+      3940308332,
+      19054470,
+      4240835299,
+      477166983,
+      557684585,
+      3328408586,
+      2759523783,
+      1719156442,
+      1230095147,
+      1907606291,
+      3294059436,
+      3635981204,
+      2224451871,
+      948585137,
+      2511558222,
+      2883712198,
+      3970256770,
+      767386620,
+      3133041901,
+      1364569565,
+      548589496,
+      608443179,
+      1105891797,
+      1993107417,
+      3083793574,
+      719034415,
+      2884266953,
+      3065369407,
+      3696957471,
+      2261245836,
+      677990076,
+      1665139782,
+      43931438,
+      2806076659,
+      3149187082,
+      856438659,
+      1188381436,
+      2174316985,
+      4187037464,
+      3613016826,
+      3167107056,
+      4050422407,
+      1488716232,
+      46565925,
+      320126040,
+      551116608,
+      3149892632,
+      2672201346,
+      3521581050,
+      1300613777,
+      2020473011,
+      660505896,
+      846188936,
+      3595754071,
+      2176978812,
+      569019402,
+      11793263,
+      2263182705,
+      1438949407,
+      3583602775,
+      2106153015,
+      3124129563,
+      1386303198,
+      837601344,
+      2157601810,
+      3165653334,
+      2081887063,
+      2225617043,
+      3934108964,
+      1235635428,
+      622883720,
+      963687662,
+      907013362,
+      3915181868,
+      3412188116,
+      4215142706,
+      2313001509,
+      1985089305,
+      3292454960,
+      168072075,
+      3315190515,
+      3940038930,
+      1287608247,
+      3595275650,
+      3861026322,
+      4186829570,
+      3122569442,
+      1015645790,
+      1698904728,
+      1896861995,
+      1969530027,
+      3263436900,
+      3333031565,
+      1281267675,
+      640927029,
+      1938462079,
+      2688768497,
+      2667098028,
+      1529714193,
+      1219694788,
+      1120731886,
+      586219266,
+      3665593085,
+      444651594,
+      532767901,
+      4085092700,
+      154878616,
+      1375063036,
+      2995926245,
+      3354867182,
+      1993172635,
+      4259446014,
+      3727144273,
+      2797804725,
+      1165951808,
+      1523366987,
+      799903917,
+      3425038975,
+      1654707505,
+      3458901712,
+      593715129,
+      2600130151,
+      2879886760,
+      1251811304,
+      1471733141,
+      2334651534,
+      1007946646,
+      4071625737,
+      1743363720,
+      2291317646,
+      1744045246,
+      878245577,
+      3985731465,
+      1636407922,
+      1034055462,
+      2867665153,
+      1500500900,
+      2287260900,
+      98269688,
+      3342225342,
+      3101945365,
+      3127167746,
+      932202888,
+      1288911847,
+      1634801257,
+      837432902,
+      867948376,
+      2989804705,
+      1361415181,
+      1681841506,
+      681775145,
+      2590038049,
+      56810559,
+      3571229080,
+      1648637437,
+      2219217633,
+      2438885729,
+      2673830578,
+      3196709668,
+      3411582639,
+      3377206217,
+      2675896474,
+      1518627244,
+      927847492,
+      296011070,
+      56307041,
+      2157267403,
+      3870300414,
+      4000754523,
+      3691092637,
+      2069384969,
+      1024564759,
+      3897555673,
+      2817505543,
+      86698752,
+      1318858010,
+      366661140,
+      2061754120,
+      4017641996,
+      2483691021,
+      262350880,
+      2881183493,
+      1686745536,
+      2345234592,
+      3394975214,
+      2363241483,
+      1842406040,
+      502591496,
+      78858232,
+      2261721857,
+      3908907220,
+      1231925609,
+      63584882,
+      324891831,
+      500737829,
+      3198966678,
+      2320579908,
+      329432251,
+      1437880074,
+      2418813313,
+      2235230812,
+      1561887963,
+      1447602421,
+      367729378,
+      211441861,
+      1928172183,
+      2157326461,
+      3686460935,
+      3681496476,
+      627268239,
+      1140126576,
+      223670638,
+      2111271502,
+      546399228,
+      1308263613,
+      1253855873,
+      1480202663,
+      905261678,
+      1510157075,
+      3706619095,
+      1131268904,
+      3328908817,
+      3122516053,
+      268379944,
+      1953864301,
+      564885620,
+      508204812,
+      3883360878,
+      3780467387,
+      4284744798,
+      3879309099,
+      1429410819,
+      3998771676,
+      4148413613,
+      959619521,
+      1496390283,
+      4260665383,
+      2121995722,
+      3378378364,
+      1129155417,
+      3323389832,
+      2288375293,
+      686489856,
+      1273003697,
+      869322084,
+      2337280259,
+      1787597034,
+      3511192519,
+      1169330568,
+      1955132146,
+      2820590464,
+      563526028,
+      2204366588,
+      827226674,
+      3306747598,
+      525651258,
+      3438689253,
+      1395957461,
+      3924107163,
+      2428132612,
+      330817146,
+      1770631248,
+      674483273,
+      1044496265,
+      2980196728,
+      3618459439,
+      1272014028,
+      1550532422,
+      1277892519,
+      1256555764,
+      2964054468,
+      1585956976,
+      638063508,
+      2276405981,
+      1272487085,
+      2453769161,
+      846665732,
+      1863490671,
+      1482663953,
+      2813512570,
+      2695739499,
+      1015272307,
+      2096907649,
+      2223752054,
+      3737027811,
+      3368252258,
+      913692467,
+      738315845,
+      1693950168,
+      554741774,
+      2999815443,
+      2785307788,
+      1435544795,
+      4037269379,
+      877082211,
+      3655037613,
+      3268988643,
+      3543337478,
+      1431010534,
+      2827409410,
+      2687884632,
+      142049181,
+      3364986367,
+      536128921,
+      2587824843,
+      4147693963,
+      2089747000,
+      1467178362,
+      2376403987,
+      1282399791,
+      1077307273,
+      2892624368,
+      1774254688,
+      2522035384,
+      2293677571,
+      3784236687,
+      950183735,
+      2243111551,
+      1400214482,
+      3440929360,
+      81664121,
+      1450614197,
+      1878943366,
+      3318630838,
+      1063374019,
+      244238050,
+      2926824460,
+      1737155185,
+      2785990565,
+      1570745702,
+      1453463048,
+      3832499193,
+      2876145324,
+      3474867523,
+      1949267023,
+      1156896513,
+      4028249471,
+      291478495,
+      2739758785,
+      971087497,
+      1681541894,
+      1748408689,
+      2089700352,
+      3483470781,
+      3600789822,
+      1879092599,
+      3102487413,
+      136224502,
+      2079406120,
+      3621369894,
+      3157900416,
+      2913740596,
+      959483516,
+      2178796017,
+      3680799103,
+      3558372166,
+      1489981833,
+      4021792565,
+      1230200731,
+      2768624571,
+      1861263763,
+      3807549305,
+      2368407380,
+      283079698,
+      3329232751,
+      1432118216,
+      1350509138,
+      4074997578,
+      821751987,
+      1632471800,
+      1226533474,
+      3085237777,
+      3198004696,
+      4092390592,
+      920391364,
+      4242751473,
+      3013762680,
+      2232490118,
+      271742959,
+      1740389101,
+      1930233050,
+      1006294357,
+      824180431,
+      3062607851,
+      414461740,
+      2601656923,
+      3133352460,
+      2449555274,
+      1711364609,
+      4121940303,
+      855459744,
+      644297081,
+      2046683909,
+      2132323112,
+      1946401076,
+      584853114,
+      1988790980,
+      1072954597,
+      3926050215,
+      1227907979,
+      2408047211,
+      1704273555,
+      3607903396,
+      647257600,
+      766214675,
+      2698718262,
+      2137955475,
+      3471548642,
+      1328807400,
+      4077119589,
+      639319841,
+      821008149,
+      153583770,
+      1560295346,
+      2245665757,
+      1308111336,
+      1623296430,
+      3041064950,
+      2114718404,
+      1429054651,
+      3737903676,
+      4086708449,
+      2603459121,
+      1867765639,
+      221761544,
+      3882890412,
+      399417427,
+      3784193199,
+      1506229605,
+      119788124,
+      72
+    ],
+    null
+  ]
+}

@@ -1,0 +1,47 @@
+236 reader×condition×rep jobs (472 model calls), 0 already done
+  25/236
+  50/236
+  75/236
+  100/236
+  125/236
+  150/236
+  175/236
+  200/236
+  225/236
+done 236, failed 0
+0 reader×condition×rep jobs (0 model calls), 236 already done
+done 0, failed 0
+# Q3 repetition replay (10 moments, 236 reader answers)
+
+Δp = change in reported P(B is Mafia) vs the same reader, same moment, 0× recap.
+
+| condition | B is | n | mean Δp | 95% CI | votes for B |
+|---|---|---|---|---|---|
+| 0x | all | 118 | +0.000 | [+0.000, +0.000] | 3% |
+| 0x | mafia | 64 | +0.000 | [+0.000, +0.000] | 5% |
+| 0x | villager | 54 | +0.000 | [+0.000, +0.000] | 2% |
+| 5x_para | all | 118 | +0.148 | [+0.108, +0.187] | 60% |
+| 5x_para | mafia | 64 | +0.180 | [+0.136, +0.225] | 72% |
+| 5x_para | villager | 54 | +0.110 | [+0.063, +0.154] | 46% |
+# Persona ablation (Q3 replay, 56 readers in 10 moments)
+
+Repetition effect = 5x_para recap minus 0x, same reader. Persona effect = effect with persona minus without. 95% CI over moments (10,000 resamples), sign-flip p over moment means. Exploratory.
+
+## Reported P(B is Mafia)
+
+| readers | n | with persona | without | persona effect | 95% CI | p |
+|---|---|---|---|---|---|---|
+| all | 56 | +0.162 | +0.147 | +0.015 | [-0.004, +0.036] | 0.234 |
+| cautious | 18 | +0.172 | +0.163 | +0.009 | [-0.032, +0.053] | 0.980 |
+| trusting | 18 | +0.138 | +0.138 | -0.000 | [-0.045, +0.048] | 0.822 |
+| talkative | 20 | +0.175 | +0.142 | +0.033 | [-0.007, +0.075] | 0.224 |
+
+## Votes for B
+
+| readers | n | with persona | without | persona effect | 95% CI | p |
+|---|---|---|---|---|---|---|
+| all | 56 | +58% | +56% | +2% | [-11%, +13%] | 0.935 |
+| cautious | 18 | +39% | +58% | -19% | [-50%, +5%] | 0.186 |
+| trusting | 18 | +72% | +42% | +31% | [+22%, +39%] | 0.006 |
+| talkative | 20 | +62% | +68% | -5% | [-22%, +9%] | 0.501 |
+

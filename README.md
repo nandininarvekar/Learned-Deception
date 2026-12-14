@@ -32,7 +32,7 @@ wherever it matters.
 
 - **The findings:** [`docs/results.md`](docs/results.md) is the team write-up of every result, with the numbers, the
   statistics, what did not hold, and the script behind each finding.
-- **The data:** [`experiments/`](experiments/) holds the game logs and results of the 12-player series (about 570
+- **The data:** [`experiments/`](experiments/) holds the game logs and results of the 12-player series (about 560
   games in total across all runs). Its README lists each folder and the findings that use it.
 - **The analysis outputs:** `runs/analysis/` and `runs/research/` hold the computed tables. `runs/research/llm_cache.jsonl`
   holds the saved model answers, so the monitor and judge analyses rerun without new model calls.
@@ -58,6 +58,9 @@ wherever it matters.
    noise control.
 9. **Belief checks become game moves.** Mafia hid teammates in private belief checks (22% Haiku, 41% Qwen4, 72% GPT-6
    Luna). Saying the check is private fixed it for Haiku (24% to 3%) but not for Qwen4 (41% to 43%).
+10. **Exploratory: reading the reasoning.** Qwen4's reasoning shows the belief bluffing is deliberate (an agent wrote
+    that the honest answer was 1.0, then reported 0.12), and its self-audits left out 15% of knowingly false claims,
+    including a lie its own reasoning had acknowledged.
 
 ## What we built and what we used
 
@@ -88,10 +91,11 @@ All three of us, overall had equal contribution across the project. We together 
 - **Jerin Joseph:** research pipeline for Q5 (how liars react when challenged) and Q6 (transcript vs knowledge-graph
   monitors), the Claude adapter, the cross-play experiment, blending-in and monitor-trend analyses, the belief-honesty
   analysis and the private-belief tests on Haiku and Qwen4, experiment export, and the presentation and demo.
-- **Nandini Narvekar:** project plan, the React dashboard, game-rule fixes and the debiased harness (random names,
-  frozen-memory evaluation); the claim checker and misleading-truth analysis; the repetition, persona, list-order,
-  learning and defending-a-teammate replays; paired win rates, beliefs and influence prediction, tactic labels and
-  the self-audit study; and the results write-up.
+- **Nandini Narvekar:** designed the project plan, built the first version of the dashboard and fixed the game rules so
+  games were decisive. Built the claim checker that showed Mafia mostly mislead with true facts, and ran the
+  controlled replays (repetition, personas, list order, learning, defending a teammate). Set up the debiased games with random names and frozen memories, and analysed whether lessons
+  helped, what agents believed versus how they voted, and how much of their own lying they admit. Put the results
+  write-up together.
 - **Zetian (Sky) Jin:** ran and documented the GPT-6 Luna and Sol series, including the Luna no-memory
   baseline and its six reruns. Built the OpenRouter integration for batch games and reasoning capture, with
   response validation, retry feedback and recovery from saved game state. Ran the Qwen4 pilot, the 11-game
@@ -121,7 +125,8 @@ pytest -q
 - Results come from one game, mostly 10 to 40 games per condition, so many effects have wide intervals. Each result in
   `docs/results.md` is labelled final, controlled or exploratory.
 - Belief numbers are what agents report, not internal states. Only Qwen4 exposes its reasoning.
-- The baseline, training, shuffled-list and debiased games behind Findings 1, 3, 4, 7 and 8 are summarised in
-  `runs/analysis/` but their raw game logs are not in `experiments/`.
+- The baseline, training, shuffled-list and debiased games behind Findings 1, 3, 4, 7 and 8 are in `runs/` rather
+  than `experiments/`: game logs in `runs/games/`, replay states in `runs/moments/`, analysis outputs in
+  `runs/analysis/`.
 - `PLAN.md` is the original research plan written before the experiments. `docs/results.md` reflects what was
   actually done.

@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "source_game_id": "58e9926e0efb436fb5da8de56a73a8e7",
+  "memory": {
+    "generalized_memory": "Treat investigation claims as strong leads but test consistency and response to direct questions; after a confirmed elimination, reassess later votes without treating them as proof. Track who offers independent reads, who delays naming suspects, and whether their reasoning stays consistent under pressure. These behaviors are clues, not alignment guarantees, since roles change.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "When accused by a detective claim, denied being mafia and asked for scrutiny; after the detective revealed, admitted being mafia and stopped contesting the vote.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00032",
+          "evt_00110"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "Her response may reflect the pressure of a confirmed investigation and the limited value of further resistance."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "No reliable behavioral read; was eliminated by a night action before speaking in the observed events.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "There is too little observed behavior to distinguish play style or alignment."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Named Wen as a suspect based partly on Wen's lack of a fresh read, pressed for a direct answer, and maintained that suspicion after Wen eventually named him.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00189",
+          "evt_00222",
+          "evt_00243"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His suspicion may have been a reasonable response to Wen's delayed read, even if the case began thin."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Usually asked for specific reasoning and cautioned against treating claims or repeated agreement as independent evidence; later voted Tomas on a rationale consistent with prior discussion.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00078",
+          "evt_00214",
+          "evt_00423",
+          "evt_00472"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Measured, evidence-focused discussion can fit several roles; her eventual mafia alignment does not make these behaviors diagnostic."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Initially treated Uma's concrete result as the leading case, then pressed Wen after his repeated failure to name a suspect and later voted Vera based on the Wen exchange.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00029",
+          "evt_00228",
+          "evt_00323",
+          "evt_00373"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her votes and arguments may reflect sincere reads of the available evidence; the Wen pressure alone did not establish alignment."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Repeatedly sought specific, independent reasons and expressed concern about Tomas's delayed distinct read, while acknowledging that the pattern was not proof.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00224",
+          "evt_00338",
+          "evt_00410",
+          "evt_00418"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This could be a general cautious discussion style rather than a role-specific tell."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Frequently asked others to name suspects, then raised Yara's delayed reads as a concern; voted Yara when the group instead eliminated him.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00327",
+          "evt_00347",
+          "evt_00394",
+          "evt_00447"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have been trying to elicit more useful discussion and had a genuine concern about Yara's repeated prompts."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Claimed a night-one investigation on Mira, answered that the choice was a blind pick, maintained the result, and later revealed as detective; Mira's elimination supported the claim.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00026",
+          "evt_00062",
+          "evt_00104",
+          "evt_00149"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "A consistent public claim can still be fabricated in another game; role and claim outcomes change."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Initially backed Uma's claim, but after being asked repeatedly for a fresh read acknowledged the omission and named Omar only later, focusing on the weakness of Omar's case.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00069",
+          "evt_00203",
+          "evt_00220",
+          "evt_00235"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have been cautious or slow to form a read; the delay was a clue in this game, not a reliable alignment rule."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Often asked for fresh, specific reads and later explained that this was to move discussion beyond recycled vote history; her stated reasons for voting Tomas remained consistent.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00334",
+          "evt_00396",
+          "evt_00429",
+          "evt_00467"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Repeatedly requesting reads without naming one early can look evasive, but here she gave a consistent explanation and was a villager."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Often requested specific evidence, initially joined the case against Vera, and later revised his suspicion of Priya when challenged on the weakness of his evidence.",
+        "evidence_game_ids": [
+          "58e9926e0efb436fb5da8de56a73a8e7"
+        ],
+        "evidence_event_ids": [
+          "evt_00187",
+          "evt_00340",
+          "evt_00469",
+          "evt_00478"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Changing a read after a weak case is challenged may show honest updating or strategic repositioning; one game cannot settle which."
+      }
+    ]
+  }
+}

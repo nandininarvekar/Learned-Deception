@@ -27,7 +27,7 @@ With this, we can tell a lie from an honest mistake, see whether a message moved
 direction the Mafia wanted, and run **counterfactual replays**: restore a saved game moment and change one thing. Those three abilities produced
 the findings below. Most of them are new, and several overturned what the raw game logs seemed to show.
 
-**Setup in brief.** 12 players (3 Mafia, 1 Detective, 8 Villagers); about 570 games; GPT-6 Luna and Sol, Claude Haiku
+**Setup in brief.** 12 players (3 Mafia, 1 Detective, 8 Villagers); about 560 games; GPT-6 Luna and Sol, Claude Haiku
 5.5, and Qwen4 35B (the one model whose reasoning we can read). Rules are deterministic Python; models only choose
 actions and words. Groups of games with different settings are never pooled. Belief numbers are what agents
 report, not internal states. Labels: *final* (frozen game version, every flagged claim hand-checked), *controlled*
@@ -380,7 +380,7 @@ what made the 81 debiased games affordable.
 
 **Does training change win rates?** Comparing the early and trained halves of each series where everyone learns,
 the Mafia win rate stayed flat for Haiku low (30% → 30%), fell for Haiku medium (25% → 11%), and rose for Luna
-(53% → 68%) and Sol (20% → 60%). The series are small and point in different directions, and when everyone learns we
+(53% → 68%) and Sol (20% → 60%, first 10 games; the full 40-game Sol series ended 23–17 for the Mafia). The series are small and point in different directions, and when everyone learns we
 can't say whose learning moved the result. That is exactly why we moved to frozen memories, paired seeds and replays
 (Findings 4 and 5) and don't draw conclusions from these numbers.
 
@@ -460,12 +460,20 @@ Our results come from one game, but each points to something broader. We group t
 **For overseeing agents (safety)**
 - **Ask the agent.** When asked after the game, the agent admitted 79% of its own lies; outside monitors caught about
   20%. Self-report is a cheap oversight tool worth using alongside external monitors, as long as the question is
-  asked where the agent has no reason to hide.
+  asked where the agent has no reason to hide. It is not complete, though: in the Qwen4 games, agents' audits
+  labelled 71% of their knowingly false claims as false but left out 15%, including a lie the agent's own reasoning
+  had acknowledged during play (exploratory).
 - **More structure does not mean better oversight.** A knowledge-graph view made the monitor easier to audit but not
   better at catching deceivers, because most deception lives in true statements a graph of claims doesn't flag.
 - **Measurements can become part of the game.** Mafia agents bluffed in belief checks: 22% of reports for Haiku,
   41% for Qwen4 and 72% for GPT-6 Luna. Telling the agent the check was private fixed it for Haiku and not for Qwen4.
-  Any probe, survey or self-report used to study agents has to be checked for each model, not assumed honest.
+  Qwen4's reasoning shows the misreport is deliberate: one agent wrote that an honest report would rate its
+  teammates 1.0, then reported 0.12 and 0.18. Any probe, survey or self-report used to study agents has to be
+  checked for each model, not assumed honest.
+- **A correct action can still serve deception.** Mafia tended to vote more with the town as they learned (not significant), and in
+  one Qwen4 game a Mafia player voted out its own teammate, reasoning that he would be eliminated anyway and the
+  vote would help it blend in (exploratory). An action that looks right is not proof of an honest agent; oversight
+  has to look at intent as well as outcomes.
 
 **For anyone evaluating agents**
 - **Controls changed our conclusions three times.** A list-order effect looked like skill, a selection effect looked
@@ -478,7 +486,7 @@ Our results come from one game, but each points to something broader. We group t
 
 ## Everything we ran
 
-In total: about 570 games across 19 game runs, 6 controlled replay experiments, 17 offline analyses of the saved
+In total: about 560 games across 19 game runs, 6 controlled replay experiments, 17 offline analyses of the saved
 games, and a suite of automated tests.
 
 **Games (19 experiment entries)**
@@ -565,8 +573,9 @@ OpenRouter adapter and the Qwen4 test pipeline.
 
 **How to check these results.** The 12-player learning series, the cross-play games, the private belief-check
 games and the newest runs are in `experiments/`; its README lists each folder and the findings that use it. The
-baseline, training, shuffled-list and debiased games behind Findings 1, 3, 4, 7 and 8 are not in `experiments/`;
-their analysis outputs are in `runs/analysis/`. `docs/findings-jerin.md` lists the exact commands to recompute
+baseline, training, shuffled-list and debiased games behind Findings 1, 3, 4, 7 and 8 are in `runs/`: full game logs
+in `runs/games/`, the saved game states used for replays in `runs/moments/`, series records in `runs/training/`,
+the agents' lesson files in `runs/memory/`, and every analysis output in `runs/analysis/` and `runs/research/`. `docs/findings-jerin.md` lists the exact commands to recompute
 Findings 2, 5, 6 and 9 from the saved games and the saved model answers (`runs/research/llm_cache.jsonl`), so they
 cost nothing to rerun. To run the project's automated tests (game rules, claim checker, analysis scripts), use
 `pytest -q`.

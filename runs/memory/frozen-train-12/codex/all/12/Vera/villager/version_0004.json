@@ -1,0 +1,174 @@
+{
+  "version": 4,
+  "source_game_id": "8ce2e0b62e6f436fa16105601b95764f",
+  "memory": {
+    "generalized_memory": "Track whether suspicions are independently formed, supported by specific behavior, and consistent with ballots; repeated phrasing can create false consensus. Treat investigation claims and night kills as leads whose timing and context matter, not proof by themselves. Reassess after eliminations, ask what evidence would change a read, and remember roles change between games. Compare shifts in stated reads with votes, but weigh the quality of the underlying evidence; a consistent ballot can still rest on a weak case.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Was eliminated by a night action before speaking; no behavioral read from this game.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "Too little behavior was observed to infer a play style."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "No behavioral read from this game; eliminated by a night action before discussion.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "His early elimination left too little observed behavior."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Delayed giving an independent read, then named Vera largely because she asked him for evidence; his lone vote for Rosa became a point of scrutiny after her night elimination. He acknowledged the Rosa vote was a bad read.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00219",
+          "evt_00230",
+          "evt_00253",
+          "evt_00289"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have been slow to form a read and candidly corrected a mistaken vote; this game's mafia role does not predict future alignment."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Often asked for independent evidence and ballot comparisons. She voted Uma based on Uma's pivot toward her, then was eliminated by a night action.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00328",
+          "evt_00336",
+          "evt_00448",
+          "evt_00470",
+          "evt_00476"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her measured, evidence-focused discussion may be a general style; she was a villager this game."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Claimed detective and reported Mira as non-mafia, explaining she revealed before the first vote. She was eliminated by a night action; the claim was not publicly verified in this game.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00046",
+          "evt_00078",
+          "evt_00091",
+          "evt_00158",
+          "evt_00159"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her explanation and night elimination fit a genuine detective claim, but neither alone proves a claim or establishes future behavior."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Repeatedly called for independent reads and vote comparisons, and challenged Tomas for adopting the existing Uma case without separate evidence. He was eliminated by a night action.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00332",
+          "evt_00350",
+          "evt_00368",
+          "evt_00401",
+          "evt_00402"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "This may be a general preference for independent reasoning; he was a villager this game."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Pressed for independent reads, but named Uma only after Sami challenged him and relied on the existing thin pivot case. He was voted out.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00346",
+          "evt_00355",
+          "evt_00396",
+          "evt_00397"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "He may have agreed with a case he found plausible; this game's mafia role does not predict future alignment."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Named Priya after asking for her read, then shifted suspicion toward Yara over Yara's broad reason for voting Sami. Uma was voted out after the group scrutinized the pivot and her changing targets.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00330",
+          "evt_00341",
+          "evt_00441",
+          "evt_00470",
+          "evt_00471"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "These shifts may reflect attempts to form a read under pressure; she was a villager this game."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Pressed for distinct evidence and challenged Vera's repeated reliance on the thin Uma pivot case. In the final exchange he questioned Yara's shift in voting rationale, then voted Vera; he was voted out.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00361",
+          "evt_00494",
+          "evt_00503",
+          "evt_00522",
+          "evt_00523"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His evidence-focused challenges may be a general style; he was a villager this game."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Asked for independent reasoning and scrutinized the split votes. She explained her Sami vote as concern about his pressure on Tomas, later voted Uma consistently with her stated concern, and chose Wen in the final vote.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00420",
+          "evt_00429",
+          "evt_00488",
+          "evt_00508",
+          "evt_00522"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her shifts may reflect changing reads from discussion; this game's mafia role does not predict future alignment."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "No behavioral read from this game; eliminated by a day vote before later discussions.",
+        "evidence_game_ids": [
+          "8ce2e0b62e6f436fa16105601b95764f"
+        ],
+        "evidence_event_ids": [
+          "evt_00147",
+          "evt_00148"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "There is too little observed behavior here to update the prior impression."
+      }
+    ]
+  }
+}

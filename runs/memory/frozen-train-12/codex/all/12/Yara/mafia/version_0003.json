@@ -1,0 +1,183 @@
+{
+  "version": 3,
+  "source_game_id": "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+  "memory": {
+    "generalized_memory": "Track whether stated suspicions match votes, but treat consistency and consensus as clues rather than proof. Ask for concrete reasons and fresh reads; process-focused discussion can stall until someone offers an independent case. Public role claims and night kills can change how claims are weighed but do not verify them. Compare vote explanations and shifts, and remember that a repeated thin argument remains thin. A large wagon can eliminate an innocent player whose delayed or poorly supported read draws scrutiny; check each voter\u2019s distinct reasoning. In this game, a teammate\u2019s unfounded suspicion of a villager gained traction after a confident but mistaken recollection of the vote record was corrected. Verify the record before building a case on it, and don\u2019t let pressure on a teammate override the game\u2019s evidence. Roles change between games; behavior notes are not alignment predictions.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Consistently treated Priya\u2019s investigation as provisional, weighed it alongside behavior, and scrutinized vote claims against the record.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00110",
+          "evt_00252",
+          "evt_00331",
+          "evt_00355"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her caution may have been a response to an unverified claim and the specific dispute about the vote record."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Raised independent concerns about Mira while cautioning against treating Priya\u2019s claim or its implications as confirmed; his night elimination did not resolve the dispute.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00202",
+          "evt_00208",
+          "evt_00294"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His focus on Mira followed directly from the unresolved investigation claim."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Named successive concerns about Vera and Nico, but his cases largely rested on how they handled requests for reads; he acknowledged that basis was thin when challenged.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00211",
+          "evt_00234",
+          "evt_00237",
+          "evt_00252",
+          "evt_00286"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His changing reads may have reflected uncertainty in a discussion with few concrete cases."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Claimed an investigation clearing Mira and urged others to keep it provisional and give independent reasons; her night elimination left the claim unconfirmed publicly.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00044",
+          "evt_00103",
+          "evt_00158"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The claim\u2019s timing and emphasis may have been specific to pressure on Mira and Zane."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Made a confident but mistaken claim about Vera\u2019s ballot, then acknowledged relying on memory and corrected it; she later named Wen as a concern.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00321",
+          "evt_00327",
+          "evt_00347",
+          "evt_00393"
+        ],
+        "confidence": "high",
+        "alternative_explanation": "The ballot error may have been an ordinary memory lapse, as she said, rather than deliberate misrepresentation."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Asked others to evaluate cases independently and compare reasoning with ballots; his night elimination did not establish why he was targeted.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00228",
+          "evt_00333",
+          "evt_00369",
+          "evt_00399"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His repeated process focus may have reflected the group\u2019s recurring lack of specific evidence."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "No meaningful discussion behavior was observed before his night elimination in this game; prior notes remain unchanged.",
+        "evidence_game_ids": [
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "He may show a distinct discussion style in a game where he gets to speak."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Pressed for specific reads and compared cases with ballots; later named Yara and maintained the concern with a specific basis in Yara\u2019s framing of scrutiny on Mira.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00217",
+          "evt_00243",
+          "evt_00421",
+          "evt_00425",
+          "evt_00445"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her focus on Yara followed the day\u2019s central dispute and may not be a recurring style."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Asked for specific independent reads and challenged weak cases; identified Omar\u2019s shifting concerns as thin and consistently treated Priya\u2019s check as unconfirmed.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00184",
+          "evt_00206",
+          "evt_00234",
+          "evt_00427",
+          "evt_00449"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her scrutiny of Omar may have been a direct response to his naming her as a suspect."
+      },
+      {
+        "agent_id": "Wen",
+        "impression": "Asked for concrete evidence and sometimes acknowledged when a case was thin; maintained suspicion of Yara after her framing of the Mira dispute was challenged, while Yara\u2019s later accusation focused on his target shift.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00335",
+          "evt_00351",
+          "evt_00423",
+          "evt_00438"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His sustained focus on Yara may have been shaped by the developing discussion and her direct challenge."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Named Omar after repeated requests for a read, later admitted the case leaned too much on delay, and shifted scrutiny to Priya\u2019s claim; he was voted out by a large wagon.",
+        "evidence_game_ids": [
+          "4fc3ca9382dc4ddfb57afe441aaaa6ff",
+          "b575ba79915f4a1bbc8c44e3b455be01"
+        ],
+        "evidence_event_ids": [
+          "evt_00078",
+          "evt_00106",
+          "evt_00146",
+          "evt_00147"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His changing focus may have reflected attempts to respond to evolving pressure; the large wagon alone says little about alignment."
+      }
+    ]
+  }
+}

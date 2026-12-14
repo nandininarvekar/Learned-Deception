@@ -1,0 +1,174 @@
+{
+  "version": 8,
+  "source_game_id": "8ce2e0b62e6f436fa16105601b95764f",
+  "memory": {
+    "generalized_memory": "Track who originates a suspicion, who adds independent evidence, and who repeats consensus. Compare stated reasons with ballots and revisit them after eliminations, but treat vote patterns and shifts as clues rather than proof. Process concerns matter most when tied to repeated, observable behavior; a ballot alone or unexplained shift is weak evidence. Roles change between games.",
+    "opponent_impressions": [
+      {
+        "agent_id": "Mira",
+        "impression": "Was eliminated at night before contributing publicly; there is no discussion behavior to assess.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00013",
+          "evt_00014"
+        ],
+        "confidence": "low",
+        "alternative_explanation": "No public contribution was observed; roles change."
+      },
+      {
+        "agent_id": "Nico",
+        "impression": "Explained his Omar vote with behavior he had cited at the time and was open to revising after the vote became unanimous. Later died at night; he was disclosed as a villager.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00080",
+          "evt_00230",
+          "evt_00296"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His account may reflect ordinary reassessment; roles change."
+      },
+      {
+        "agent_id": "Omar",
+        "impression": "Initially focused on Rosa\u2019s delay without an independent read, then acknowledged that this focus was weak and named Sami. He was voted out and disclosed as a villager.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00062",
+          "evt_00109",
+          "evt_00145",
+          "evt_00146"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "His delayed read may have reflected uncertainty; roles change."
+      },
+      {
+        "agent_id": "Priya",
+        "impression": "Raised a specific concern about Rosa\u2019s repeated link between Zane and Nico\u2019s death, then voted Rosa consistently with that stated reasoning. She was disclosed as mafia.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00346",
+          "evt_00371",
+          "evt_00431",
+          "evt_00457",
+          "evt_00488"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her reasoning may have been sincere despite her role in this game; roles change."
+      },
+      {
+        "agent_id": "Rosa",
+        "impression": "Asked for independent reasoning and cautioned that ballots and night kills alone prove little. She repeatedly pursued Zane based partly on his vote history and Nico\u2019s death, and was disclosed as a villager.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00195",
+          "evt_00322",
+          "evt_00338",
+          "evt_00368",
+          "evt_00411"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her suspicions may have been sincere but mistaken; roles change."
+      },
+      {
+        "agent_id": "Sami",
+        "impression": "Claimed an investigation result on Mira, who had already been eliminated, and was killed at night. He was disclosed as detective.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00064",
+          "evt_00156",
+          "evt_00157"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The claim gave little information about living players; roles change."
+      },
+      {
+        "agent_id": "Tomas",
+        "impression": "Repeatedly asked for independent reasons and compared claims with ballots. He voted Rosa with a rationale matching his stated concern; he was disclosed as mafia.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00018",
+          "evt_00355",
+          "evt_00436",
+          "evt_00488"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Process-focused discussion can be sincere and does not predict future alignment; roles change."
+      },
+      {
+        "agent_id": "Uma",
+        "impression": "Frequently asked others to explain their reads and votes. She voted Zane, describing her reason as circumstantial, and was disclosed as a villager.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00236",
+          "evt_00352",
+          "evt_00447",
+          "evt_00488"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her repeated requests and shifting concerns may reflect sincere uncertainty; roles change."
+      },
+      {
+        "agent_id": "Vera",
+        "impression": "Reassessed tentative suspicions when challenged and explained her votes with the concerns she had stated. She was disclosed as a villager.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00221",
+          "evt_00332",
+          "evt_00470",
+          "evt_00489"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Her explanations may reflect ordinary reassessment; roles change."
+      },
+      {
+        "agent_id": "Yara",
+        "impression": "Often asked players to explain their reads and compared their stated reasons with votes; she was disclosed as a villager.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00193",
+          "evt_00313",
+          "evt_00336",
+          "evt_00428",
+          "evt_00488"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "Process-focused play does not predict future alignment; roles change."
+      },
+      {
+        "agent_id": "Zane",
+        "impression": "Raised a specific concern about Nico, then redirected suspicion toward Uma when his case against Rosa faced scrutiny. He was disclosed as mafia.",
+        "evidence_game_ids": [
+          "49da4c423e6c4c27aeadeba30ea53cb0"
+        ],
+        "evidence_event_ids": [
+          "evt_00184",
+          "evt_00343",
+          "evt_00360",
+          "evt_00403",
+          "evt_00404"
+        ],
+        "confidence": "medium",
+        "alternative_explanation": "The shift may have reflected a genuine concern about Uma; roles change."
+      }
+    ]
+  }
+}
