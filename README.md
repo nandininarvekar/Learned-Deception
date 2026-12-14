@@ -1,4 +1,4 @@
-# Learning to Mislead: How LLM Mafia Agents Deceive, Learn, and Get Caught
+# Learning Deception: How LLM Mafia Agents Deceive, Learn, and Get Caught
 
 BU CAS CS 598 A1, Agentic AI for Everything, Fall 2026. Research track final project.
 
@@ -83,14 +83,15 @@ for the design. `PLAN.md` lists the papers we started from.
 
 ## Who did what
 
-All three of us worked on the engine, the agents and the demo. Beyond that:
+All three of us, overall had equal contribution across the project. We together worked on the engine, the agents and the demo. Beyond that, some specifics are as follows:
 
 - **Jerin Joseph:** research pipeline for Q5 (how liars react when challenged) and Q6 (transcript vs knowledge-graph
   monitors), the Claude adapter, the cross-play experiment, blending-in and monitor-trend analyses, the belief-honesty
   analysis and the private-belief tests on Haiku and Qwen4, experiment export, and the presentation and demo.
-- **Nandini Narvekar:** the claim checker and misleading-truth analysis, the repetition, persona and list-order replays,
-  the learning and defending-a-teammate replays, tactic labelling, the debiased games and self-audit study, and the
-  team results write-up.
+- **Nandini Narvekar:** project plan, the React dashboard, game-rule fixes and the debiased harness (random names,
+  frozen-memory evaluation); the claim checker and misleading-truth analysis; the repetition, persona, list-order,
+  learning and defending-a-teammate replays; paired win rates, beliefs and influence prediction, tactic labels and
+  the self-audit study; and the results write-up.
 - **Zetian (Sky) Jin:** the GPT-6 Sol series, the OpenRouter adapter and retry handling, the Qwen4 reasoning pilot,
   the Qwen4 learning and no-memory series, and the GPT-6 Luna no-memory baseline.
 
