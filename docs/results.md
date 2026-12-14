@@ -413,9 +413,11 @@ we don't compare the rates directly. The 61 false statements about their own vot
 they voted, the same territory as the false vote stories in Finding 1.
 
 
-**Luna no-memory baseline.** In the original 20 games, Mafia won 14. The folder also holds six
-independent reruns of seeds that had errors. Prompts and retry handling changed during the series,
-so the baseline gives an exploratory reference for the Luna learning series.
+**Luna no-memory baseline.** Mafia won **14 of the original 20 games (70%)**, including six
+games flagged for errors. Mafia won five of the six independent reruns. Taking one result per seed
+and substituting those six reruns for the flagged originals gives **16 Mafia wins in 20 games (80%)**.
+The original games and the reruns are both archived. Prompts and retry handling changed between runs,
+so both totals are exploratory and depend on which result is used for each of the six seeds.
 [Original games and reruns](../experiments/gpt-6-luna-low-20games-12players-2026-12-13-c0/)
 
 
@@ -481,15 +483,20 @@ games, and a suite of automated tests.
 
 **Games (19 experiment entries)**
 
-1. **Early 4- and 6-player games** (61 + 81, GPT-6 Luna): checked that the engine, agents and logging work end to end.
+1. **Early GPT-6 Luna games** (61 four-player and 81 six-player records): checked the engine, agents and
+   logging. These counts come from the early experiment folders and include stopped attempts.
+   [Early experiment inventory](../experiments/README.md#early-luna-and-mock-runs)
 2. **Scripted (mock) games** (4, 6 and 12 players): tested rules and the pipeline without any model calls.
 3. **Rule pilots**: tested runoff votes for ties and 2 vs 3 discussion rounds to make games decisive and balanced.
 4. **First learning series** (63 attempts, older rules): everyone learns from an empty memory.
 5. **Baseline games** (10, learning off): the reference games for the repetition and false-claim studies.
 6. **Training series** (19): produced the lessons used in the repetition-protection test.
 7. **Second learning series** (40, Luna): an independent replication of the false-claim results and a learning trend.
-8. **Learning series with other models** (Haiku low 20, Haiku medium 17, Sol 10): compared models and reasoning levels.
-9. **Extended Sol series** (40): more data for the Sol model.
+8. **Haiku learning series** (20 at low effort, 17 at medium effort): compared reasoning levels.
+9. **[GPT-6 Sol learning series](../experiments/gpt-6-sol-reasoning-low-40games-12players-2026-12-11/)** (40 unique games):
+   Mafia won 23 and Villagers won 17. Two games had incomplete memory updates. The earlier 10-game export
+   is exactly the first ten games of this series, with the same game IDs. Analyses that use that export
+   report on the 10-game subset.
 10. **Shuffled-list games** (8, same seeds as baseline): tested the fix for the list-order bias.
 11. **Debiased games** (81): random names, one learning Mafia, a gullible villager and a self-audit after every game.
 12. **Cross-play games** (4 conditions × 10): lessons given to nobody, the Mafia, the town or both, on the same seeds.
